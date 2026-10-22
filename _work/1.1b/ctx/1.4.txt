@@ -1,0 +1,18 @@
+# gemini model=gemini-3.8-flash duration=4.22 chunks=[0.0, 4.22]
+
+## [0:00.04–0:01.25] Qulayroq oʻrnashib oling.
+[0:00.04–0:00.46] Qulayroq
+[0:00.46–0:00.95] oʻrnashib
+[0:00.95–0:01.25] oling.
+
+## [0:01.38–0:04.22] Video foydali boʻladigan boʻlsa, layk va podpiskani ham bosib qoʻying.
+[0:01.38–0:01.68] Video
+[0:01.68–0:02.12] foydali
+[0:02.12–0:02.58] boʻladigan
+[0:02.58–0:02.87] boʻlsa,
+[0:02.97–0:03.22] layk
+[0:03.22–0:03.36] va
+[0:03.36–0:03.92] podpiskani
+[0:03.92–0:04.12] ham
+[0:04.12–0:04.22] bosib
+[0:04.38–0:04.22] qoʻying.

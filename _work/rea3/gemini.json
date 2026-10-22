@@ -1,0 +1,145 @@
+{
+ "model": "gemini-3.1-pro-preview",
+ "chunks": [
+  0.0,
+  8.96
+ ],
+ "sentences": [
+  {
+   "text": "Ikkalasida deyarli umuman farqi yoʻq.",
+   "start": 0.0,
+   "end": 1.6,
+   "words": [
+    {
+     "w": "Ikkalasida",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "w": "deyarli",
+     "start": 0.4,
+     "end": 0.7
+    },
+    {
+     "w": "umuman",
+     "start": 0.7,
+     "end": 1.1
+    },
+    {
+     "w": "farqi",
+     "start": 1.1,
+     "end": 1.4
+    },
+    {
+     "w": "yoʻq.",
+     "start": 1.4,
+     "end": 1.6
+    }
+   ]
+  },
+  {
+   "text": "Hammaga assalomu alaykum, mening ismim Xondamir.",
+   "start": 1.8,
+   "end": 3.9,
+   "words": [
+    {
+     "w": "Hammaga",
+     "start": 1.8,
+     "end": 2.1
+    },
+    {
+     "w": "assalomu",
+     "start": 2.1,
+     "end": 2.6
+    },
+    {
+     "w": "alaykum,",
+     "start": 2.6,
+     "end": 2.9
+    },
+    {
+     "w": "mening",
+     "start": 2.9,
+     "end": 3.1
+    },
+    {
+     "w": "ismim",
+     "start": 3.1,
+     "end": 3.4
+    },
+    {
+     "w": "Xondamir.",
+     "start": 3.4,
+     "end": 3.9
+    }
+   ]
+  },
+  {
+   "text": "Bugungi videoda biz reverse engineering bilan tanishamiz, yaʼni oʻzbekchasiga aytganda qayta muhandislik.",
+   "start": 4.0,
+   "end": 8.9,
+   "words": [
+    {
+     "w": "Bugungi",
+     "start": 4.0,
+     "end": 4.4
+    },
+    {
+     "w": "videoda",
+     "start": 4.4,
+     "end": 4.8
+    },
+    {
+     "w": "biz",
+     "start": 4.8,
+     "end": 5.0
+    },
+    {
+     "w": "reverse",
+     "start": 5.0,
+     "end": 5.4
+    },
+    {
+     "w": "engineering",
+     "start": 5.4,
+     "end": 5.9
+    },
+    {
+     "w": "bilan",
+     "start": 5.9,
+     "end": 6.1
+    },
+    {
+     "w": "tanishamiz,",
+     "start": 6.1,
+     "end": 6.6
+    },
+    {
+     "w": "yaʼni",
+     "start": 6.6,
+     "end": 6.9
+    },
+    {
+     "w": "oʻzbekchasiga",
+     "start": 6.9,
+     "end": 7.5
+    },
+    {
+     "w": "aytganda",
+     "start": 7.5,
+     "end": 7.9
+    },
+    {
+     "w": "qayta",
+     "start": 7.9,
+     "end": 8.3
+    },
+    {
+     "w": "muhandislik.",
+     "start": 8.3,
+     "end": 8.9
+    }
+   ]
+  }
+ ]
+}

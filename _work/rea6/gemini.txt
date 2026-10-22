@@ -1,0 +1,77 @@
+# gemini model=gemini-3.1-pro-preview duration=24.58 chunks=[0.0, 24.58]
+
+## [0:00.00–0:05.08] Keling endi mana shu reverse engineer anything degan MCPni oʻzimizga oʻrnatib olamiz va qanaqadir bitta app yasab koʻramiz.
+[0:00.00–0:00.28] Keling
+[0:00.28–0:00.48] endi
+[0:00.48–0:00.66] mana
+[0:00.66–0:00.84] shu
+[0:00.84–0:01.18] reverse
+[0:01.18–0:01.48] engineer
+[0:01.48–0:01.78] anything
+[0:01.78–0:01.98] degan
+[0:01.98–0:02.28] MCPni
+[0:02.28–0:02.68] oʻzimizga
+[0:02.68–0:02.98] oʻrnatib
+[0:02.98–0:03.28] olamiz
+[0:03.28–0:03.48] va
+[0:03.48–0:03.88] qanaqadir
+[0:03.88–0:04.18] bitta
+[0:04.18–0:04.48] app
+[0:04.48–0:04.78] yasab
+[0:04.78–0:05.08] koʻramiz.
+
+## [0:06.00–0:09.68] Men bu videoda test tariqasida Ustoz AI platformasini yasab koʻrsataman.
+[0:06.00–0:06.18] Men
+[0:06.18–0:06.38] bu
+[0:06.38–0:06.78] videoda
+[0:06.78–0:07.08] test
+[0:07.08–0:07.58] tariqasida
+[0:07.58–0:07.98] Ustoz
+[0:07.98–0:08.28] AI
+[0:08.28–0:08.88] platformasini
+[0:08.88–0:09.28] yasab
+[0:09.28–0:09.68] koʻrsataman.
+
+## [0:10.00–0:15.08] Agar bilmasangiz, Ustoz AI bu yetmishtadan ortiq har xil zamonaviy kasblarni oʻrgatadigan platforma.
+[0:10.00–0:10.28] Agar
+[0:10.28–0:10.78] bilmasangiz,
+[0:10.78–0:11.18] Ustoz
+[0:11.18–0:11.48] AI
+[0:11.48–0:11.78] bu
+[0:11.78–0:12.28] yetmishtadan
+[0:12.28–0:12.58] ortiq
+[0:12.58–0:12.78] har
+[0:12.78–0:13.08] xil
+[0:13.08–0:13.58] zamonaviy
+[0:13.58–0:14.08] kasblarni
+[0:14.08–0:14.58] oʻrgatadigan
+[0:14.58–0:15.08] platforma.
+
+## [0:15.08–0:21.08] U yerdan siz sunʼiy intellekt, mobilografiya, montaj, grafik dizayn va yana boshqa har xil kasblarni topishingiz mumkin.
+[0:15.08–0:15.18] U
+[0:15.18–0:15.48] yerdan
+[0:15.48–0:15.78] siz
+[0:15.78–0:16.18] sunʼiy
+[0:16.18–0:16.58] intellekt,
+[0:16.58–0:17.18] mobilografiya,
+[0:17.18–0:17.68] montaj,
+[0:17.68–0:18.08] grafik
+[0:18.08–0:18.48] dizayn
+[0:18.48–0:18.68] va
+[0:18.68–0:18.88] yana
+[0:18.88–0:19.18] boshqa
+[0:19.18–0:19.38] har
+[0:19.38–0:19.58] xil
+[0:19.58–0:20.08] kasblarni
+[0:20.08–0:20.58] topishingiz
+[0:20.58–0:21.08] mumkin.
+
+## [0:21.08–0:24.48] Pastdagi havola orqali platformani oʻzingizga yuklab olsangiz boʻladi.
+[0:21.08–0:21.48] Pastdagi
+[0:21.48–0:21.88] havola
+[0:21.88–0:22.28] orqali
+[0:22.28–0:22.78] platformani
+[0:22.78–0:23.28] oʻzingizga
+[0:23.28–0:23.68] yuklab
+[0:23.68–0:24.08] olsangiz
+[0:24.08–0:24.48] boʻladi.

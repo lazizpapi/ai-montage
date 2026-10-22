@@ -1,0 +1,374 @@
+{
+ "model": "gemini-3.1-pro-preview",
+ "chunks": [
+  0.0,
+  24.576
+ ],
+ "sentences": [
+  {
+   "text": "Keling endi mana shu reverse engineer anything degan MCPni oʻzimizga oʻrnatib olamiz va qanaqadir bitta app yasab koʻramiz.",
+   "start": 0.0,
+   "end": 5.08,
+   "words": [
+    {
+     "w": "Keling",
+     "start": 0.0,
+     "end": 0.28
+    },
+    {
+     "w": "endi",
+     "start": 0.28,
+     "end": 0.48
+    },
+    {
+     "w": "mana",
+     "start": 0.48,
+     "end": 0.66
+    },
+    {
+     "w": "shu",
+     "start": 0.66,
+     "end": 0.84
+    },
+    {
+     "w": "reverse",
+     "start": 0.84,
+     "end": 1.18
+    },
+    {
+     "w": "engineer",
+     "start": 1.18,
+     "end": 1.48
+    },
+    {
+     "w": "anything",
+     "start": 1.48,
+     "end": 1.78
+    },
+    {
+     "w": "degan",
+     "start": 1.78,
+     "end": 1.98
+    },
+    {
+     "w": "MCPni",
+     "start": 1.98,
+     "end": 2.28
+    },
+    {
+     "w": "oʻzimizga",
+     "start": 2.28,
+     "end": 2.68
+    },
+    {
+     "w": "oʻrnatib",
+     "start": 2.68,
+     "end": 2.98
+    },
+    {
+     "w": "olamiz",
+     "start": 2.98,
+     "end": 3.28
+    },
+    {
+     "w": "va",
+     "start": 3.28,
+     "end": 3.48
+    },
+    {
+     "w": "qanaqadir",
+     "start": 3.48,
+     "end": 3.88
+    },
+    {
+     "w": "bitta",
+     "start": 3.88,
+     "end": 4.18
+    },
+    {
+     "w": "app",
+     "start": 4.18,
+     "end": 4.48
+    },
+    {
+     "w": "yasab",
+     "start": 4.48,
+     "end": 4.78
+    },
+    {
+     "w": "koʻramiz.",
+     "start": 4.78,
+     "end": 5.08
+    }
+   ]
+  },
+  {
+   "text": "Men bu videoda test tariqasida Ustoz AI platformasini yasab koʻrsataman.",
+   "start": 6.0,
+   "end": 9.68,
+   "words": [
+    {
+     "w": "Men",
+     "start": 6.0,
+     "end": 6.18
+    },
+    {
+     "w": "bu",
+     "start": 6.18,
+     "end": 6.38
+    },
+    {
+     "w": "videoda",
+     "start": 6.38,
+     "end": 6.78
+    },
+    {
+     "w": "test",
+     "start": 6.78,
+     "end": 7.08
+    },
+    {
+     "w": "tariqasida",
+     "start": 7.08,
+     "end": 7.58
+    },
+    {
+     "w": "Ustoz",
+     "start": 7.58,
+     "end": 7.98
+    },
+    {
+     "w": "AI",
+     "start": 7.98,
+     "end": 8.28
+    },
+    {
+     "w": "platformasini",
+     "start": 8.28,
+     "end": 8.88
+    },
+    {
+     "w": "yasab",
+     "start": 8.88,
+     "end": 9.28
+    },
+    {
+     "w": "koʻrsataman.",
+     "start": 9.28,
+     "end": 9.68
+    }
+   ]
+  },
+  {
+   "text": "Agar bilmasangiz, Ustoz AI bu yetmishtadan ortiq har xil zamonaviy kasblarni oʻrgatadigan platforma.",
+   "start": 10.0,
+   "end": 15.08,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 10.0,
+     "end": 10.28
+    },
+    {
+     "w": "bilmasangiz,",
+     "start": 10.28,
+     "end": 10.78
+    },
+    {
+     "w": "Ustoz",
+     "start": 10.78,
+     "end": 11.18
+    },
+    {
+     "w": "AI",
+     "start": 11.18,
+     "end": 11.48
+    },
+    {
+     "w": "bu",
+     "start": 11.48,
+     "end": 11.78
+    },
+    {
+     "w": "yetmishtadan",
+     "start": 11.78,
+     "end": 12.28
+    },
+    {
+     "w": "ortiq",
+     "start": 12.28,
+     "end": 12.58
+    },
+    {
+     "w": "har",
+     "start": 12.58,
+     "end": 12.78
+    },
+    {
+     "w": "xil",
+     "start": 12.78,
+     "end": 13.08
+    },
+    {
+     "w": "zamonaviy",
+     "start": 13.08,
+     "end": 13.58
+    },
+    {
+     "w": "kasblarni",
+     "start": 13.58,
+     "end": 14.08
+    },
+    {
+     "w": "oʻrgatadigan",
+     "start": 14.08,
+     "end": 14.58
+    },
+    {
+     "w": "platforma.",
+     "start": 14.58,
+     "end": 15.08
+    }
+   ]
+  },
+  {
+   "text": "U yerdan siz sunʼiy intellekt, mobilografiya, montaj, grafik dizayn va yana boshqa har xil kasblarni topishingiz mumkin.",
+   "start": 15.08,
+   "end": 21.08,
+   "words": [
+    {
+     "w": "U",
+     "start": 15.08,
+     "end": 15.18
+    },
+    {
+     "w": "yerdan",
+     "start": 15.18,
+     "end": 15.48
+    },
+    {
+     "w": "siz",
+     "start": 15.48,
+     "end": 15.78
+    },
+    {
+     "w": "sunʼiy",
+     "start": 15.78,
+     "end": 16.18
+    },
+    {
+     "w": "intellekt,",
+     "start": 16.18,
+     "end": 16.58
+    },
+    {
+     "w": "mobilografiya,",
+     "start": 16.58,
+     "end": 17.18
+    },
+    {
+     "w": "montaj,",
+     "start": 17.18,
+     "end": 17.68
+    },
+    {
+     "w": "grafik",
+     "start": 17.68,
+     "end": 18.08
+    },
+    {
+     "w": "dizayn",
+     "start": 18.08,
+     "end": 18.48
+    },
+    {
+     "w": "va",
+     "start": 18.48,
+     "end": 18.68
+    },
+    {
+     "w": "yana",
+     "start": 18.68,
+     "end": 18.88
+    },
+    {
+     "w": "boshqa",
+     "start": 18.88,
+     "end": 19.18
+    },
+    {
+     "w": "har",
+     "start": 19.18,
+     "end": 19.38
+    },
+    {
+     "w": "xil",
+     "start": 19.38,
+     "end": 19.58
+    },
+    {
+     "w": "kasblarni",
+     "start": 19.58,
+     "end": 20.08
+    },
+    {
+     "w": "topishingiz",
+     "start": 20.08,
+     "end": 20.58
+    },
+    {
+     "w": "mumkin.",
+     "start": 20.58,
+     "end": 21.08
+    }
+   ]
+  },
+  {
+   "text": "Pastdagi havola orqali platformani oʻzingizga yuklab olsangiz boʻladi.",
+   "start": 21.08,
+   "end": 24.48,
+   "words": [
+    {
+     "w": "Pastdagi",
+     "start": 21.08,
+     "end": 21.48
+    },
+    {
+     "w": "havola",
+     "start": 21.48,
+     "end": 21.88
+    },
+    {
+     "w": "orqali",
+     "start": 21.88,
+     "end": 22.28
+    },
+    {
+     "w": "platformani",
+     "start": 22.28,
+     "end": 22.78
+    },
+    {
+     "w": "oʻzingizga",
+     "start": 22.78,
+     "end": 23.28
+    },
+    {
+     "w": "yuklab",
+     "start": 23.28,
+     "end": 23.68
+    },
+    {
+     "w": "olsangiz",
+     "start": 23.68,
+     "end": 24.08
+    },
+    {
+     "w": "boʻladi.",
+     "start": 24.08,
+     "end": 24.48
+    }
+   ]
+  }
+ ]
+}

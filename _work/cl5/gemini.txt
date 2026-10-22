@@ -1,0 +1,25 @@
+# gemini model=gemini-3.8-flash duration=6.02 chunks=[0.0, 6.02]
+
+## [0:00.04–0:04.20] Keling hozir men sizga oʻzim Jeff bilan yaratgan uch xil proyektni koʻrsatib beraman.
+[0:00.04–0:00.32] Keling
+[0:00.34–0:00.60] hozir
+[0:00.60–0:00.76] men
+[0:00.76–0:01.10] sizga
+[0:01.14–0:01.48] oʻzim
+[0:01.48–0:01.76] Jeff
+[0:01.76–0:02.00] bilan
+[0:02.00–0:02.52] yaratgan
+[0:02.56–0:02.76] uch
+[0:02.76–0:02.94] xil
+[0:02.94–0:03.44] proyektni
+[0:03.44–0:03.84] koʻrsatib
+[0:03.84–0:04.20] beraman.
+
+## [0:04.32–0:06.02] Shu orqali siz Jeffni koʻproq tushunib olasiz.
+[0:04.32–0:04.46] Shu
+[0:04.46–0:04.88] orqali
+[0:04.88–0:05.08] siz
+[0:05.08–0:05.48] Jeffni
+[0:05.48–0:05.86] koʻproq
+[0:05.86–0:06.02] tushunib
+[0:06.20–0:06.02] olasiz.

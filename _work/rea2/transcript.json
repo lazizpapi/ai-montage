@@ -1,0 +1,97 @@
+{
+ "model": "mms_fa (text from gemini-3.1-pro-preview)",
+ "sentences": [
+  {
+   "text": "Koʻrishingiz mumkin chap tomonda Duolingoni haqiqiy versiyasi, a oʻng tomonda esa oʻsha Claude yaratib bergan birga-bir nusxasi.",
+   "start": 0.02,
+   "end": 6.367,
+   "words": [
+    {
+     "w": "Koʻrishingiz",
+     "start": 0.02,
+     "end": 0.4
+    },
+    {
+     "w": "mumkin",
+     "start": 0.4,
+     "end": 0.641
+    },
+    {
+     "w": "chap",
+     "start": 0.681,
+     "end": 0.841
+    },
+    {
+     "w": "tomonda",
+     "start": 0.901,
+     "end": 1.241
+    },
+    {
+     "w": "Duolingoni",
+     "start": 1.341,
+     "end": 1.922
+    },
+    {
+     "w": "haqiqiy",
+     "start": 1.982,
+     "end": 2.402
+    },
+    {
+     "w": "versiyasi,",
+     "start": 2.443,
+     "end": 2.903
+    },
+    {
+     "w": "a",
+     "start": 3.083,
+     "end": 3.103
+    },
+    {
+     "w": "oʻng",
+     "start": 3.283,
+     "end": 3.403
+    },
+    {
+     "w": "tomonda",
+     "start": 3.444,
+     "end": 3.804
+    },
+    {
+     "w": "esa",
+     "start": 3.864,
+     "end": 4.044
+    },
+    {
+     "w": "oʻsha",
+     "start": 4.104,
+     "end": 4.264
+    },
+    {
+     "w": "Claude",
+     "start": 4.344,
+     "end": 4.625
+    },
+    {
+     "w": "yaratib",
+     "start": 4.625,
+     "end": 4.925
+    },
+    {
+     "w": "bergan",
+     "start": 4.945,
+     "end": 5.305
+    },
+    {
+     "w": "birga-bir",
+     "start": 5.406,
+     "end": 5.826
+    },
+    {
+     "w": "nusxasi.",
+     "start": 5.906,
+     "end": 6.367
+    }
+   ]
+  }
+ ]
+}

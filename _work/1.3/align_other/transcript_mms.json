@@ -1,0 +1,122 @@
+{
+ "model": "mms_fa (text from gemini-3.8-flash)",
+ "sentences": [
+  {
+   "text": "Agar siz dasturchi, SMM-chi, Telegram menejer, biznes egasi yoki frilans boʻlib pul topish istagida boʻlgan boʻlsangiz, mana bu video aynan siz uchun.",
+   "start": 0.1,
+   "end": 8.114,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 0.1,
+     "end": 0.321
+    },
+    {
+     "w": "siz",
+     "start": 0.361,
+     "end": 0.501
+    },
+    {
+     "w": "dasturchi,",
+     "start": 0.541,
+     "end": 1.062
+    },
+    {
+     "w": "SMM-chi,",
+     "start": 1.322,
+     "end": 1.783
+    },
+    {
+     "w": "Telegram",
+     "start": 1.984,
+     "end": 2.384
+    },
+    {
+     "w": "menejer,",
+     "start": 2.444,
+     "end": 2.845
+    },
+    {
+     "w": "biznes",
+     "start": 2.905,
+     "end": 3.206
+    },
+    {
+     "w": "egasi",
+     "start": 3.306,
+     "end": 3.647
+    },
+    {
+     "w": "yoki",
+     "start": 3.727,
+     "end": 3.927
+    },
+    {
+     "w": "frilans",
+     "start": 3.987,
+     "end": 4.408
+    },
+    {
+     "w": "boʻlib",
+     "start": 4.448,
+     "end": 4.668
+    },
+    {
+     "w": "pul",
+     "start": 4.708,
+     "end": 4.829
+    },
+    {
+     "w": "topish",
+     "start": 4.869,
+     "end": 5.149
+    },
+    {
+     "w": "istagida",
+     "start": 5.229,
+     "end": 5.65
+    },
+    {
+     "w": "boʻlgan",
+     "start": 5.71,
+     "end": 5.971
+    },
+    {
+     "w": "boʻlsangiz,",
+     "start": 6.011,
+     "end": 6.351
+    },
+    {
+     "w": "mana",
+     "start": 6.732,
+     "end": 6.932
+    },
+    {
+     "w": "bu",
+     "start": 6.972,
+     "end": 7.053
+    },
+    {
+     "w": "video",
+     "start": 7.133,
+     "end": 7.333
+    },
+    {
+     "w": "aynan",
+     "start": 7.393,
+     "end": 7.654
+    },
+    {
+     "w": "siz",
+     "start": 7.694,
+     "end": 7.874
+    },
+    {
+     "w": "uchun.",
+     "start": 7.914,
+     "end": 8.114
+    }
+   ]
+  }
+ ]
+}

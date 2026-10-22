@@ -1,0 +1,127 @@
+{
+ "model": "mms_fa (text from gemini-3.1-pro-preview)",
+ "sentences": [
+  {
+   "text": "Mana shu sunʼiy intellektga xuddi mana shu texnikani ulaganimdan keyin, Claude sunʼiy intellekti bor-yoʻgʻi bittagina prompt orqali Duolingo ilovasini noldan toʻliq yasab berdi.",
+   "start": 0.04,
+   "end": 8.65,
+   "words": [
+    {
+     "w": "Mana",
+     "start": 0.04,
+     "end": 0.22
+    },
+    {
+     "w": "shu",
+     "start": 0.24,
+     "end": 0.32
+    },
+    {
+     "w": "sunʼiy",
+     "start": 0.32,
+     "end": 0.441
+    },
+    {
+     "w": "intellektga",
+     "start": 0.441,
+     "end": 0.961
+    },
+    {
+     "w": "xuddi",
+     "start": 1.041,
+     "end": 1.262
+    },
+    {
+     "w": "mana",
+     "start": 1.302,
+     "end": 1.462
+    },
+    {
+     "w": "shu",
+     "start": 1.482,
+     "end": 1.562
+    },
+    {
+     "w": "texnikani",
+     "start": 1.582,
+     "end": 2.022
+    },
+    {
+     "w": "ulaganimdan",
+     "start": 2.042,
+     "end": 2.523
+    },
+    {
+     "w": "keyin,",
+     "start": 2.563,
+     "end": 2.883
+    },
+    {
+     "w": "Claude",
+     "start": 3.164,
+     "end": 3.404
+    },
+    {
+     "w": "sunʼiy",
+     "start": 3.404,
+     "end": 3.604
+    },
+    {
+     "w": "intellekti",
+     "start": 3.604,
+     "end": 4.045
+    },
+    {
+     "w": "bor-yoʻgʻi",
+     "start": 4.105,
+     "end": 4.465
+    },
+    {
+     "w": "bittagina",
+     "start": 4.525,
+     "end": 4.946
+    },
+    {
+     "w": "prompt",
+     "start": 5.006,
+     "end": 5.266
+    },
+    {
+     "w": "orqali",
+     "start": 5.326,
+     "end": 5.687
+    },
+    {
+     "w": "Duolingo",
+     "start": 5.827,
+     "end": 6.288
+    },
+    {
+     "w": "ilovasini",
+     "start": 6.348,
+     "end": 6.828
+    },
+    {
+     "w": "noldan",
+     "start": 7.029,
+     "end": 7.449
+    },
+    {
+     "w": "toʻliq",
+     "start": 7.769,
+     "end": 8.07
+    },
+    {
+     "w": "yasab",
+     "start": 8.11,
+     "end": 8.35
+    },
+    {
+     "w": "berdi.",
+     "start": 8.37,
+     "end": 8.65
+    }
+   ]
+  }
+ ]
+}

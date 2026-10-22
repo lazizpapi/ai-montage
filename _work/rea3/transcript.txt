@@ -1,0 +1,30 @@
+# forced alignment: torchaudio MMS_FA, text from gemini.json
+
+## [0:00.12–0:01.98] Ikkalasida deyarli umuman farqi yoʻq.
+[0:00.12–0:00.62] Ikkalasida
+[0:00.68–0:01.00] deyarli
+[0:01.10–0:01.42] umuman
+[0:01.44–0:01.76] farqi
+[0:01.76–0:01.98] yoʻq.
+
+## [0:02.02–0:03.75] Hammaga assalomu alaykum, mening ismim Xondamir.
+[0:02.02–0:02.31] Hammaga
+[0:02.33–0:02.65] assalomu
+[0:02.65–0:02.93] alaykum,
+[0:02.97–0:03.13] mening
+[0:03.13–0:03.29] ismim
+[0:03.35–0:03.75] Xondamir.
+
+## [0:03.87–0:08.92] Bugungi videoda biz reverse engineering bilan tanishamiz, yaʼni oʻzbekchasiga aytganda qayta muhandislik.
+[0:03.87–0:04.17] Bugungi
+[0:04.21–0:04.53] videoda
+[0:04.63–0:04.75] biz
+[0:04.91–0:05.27] reverse
+[0:05.29–0:05.73] engineering
+[0:05.75–0:05.91] bilan
+[0:05.95–0:06.45] tanishamiz,
+[0:06.58–0:06.74] yaʼni
+[0:06.88–0:07.40] oʻzbekchasiga
+[0:07.44–0:07.80] aytganda
+[0:07.92–0:08.24] qayta
+[0:08.34–0:08.92] muhandislik.

@@ -1,0 +1,370 @@
+{
+ "model": "mms_fa (text from gemini-3.1-pro-preview)",
+ "sentences": [
+  {
+   "text": "Keling endi mana shu reverse engineer anything degan MCPni oʻzimizga oʻrnatib olamiz va qanaqadir bitta app yasab koʻramiz.",
+   "start": 0.04,
+   "end": 6.124,
+   "words": [
+    {
+     "w": "Keling",
+     "start": 0.04,
+     "end": 0.28
+    },
+    {
+     "w": "endi",
+     "start": 0.3,
+     "end": 0.46
+    },
+    {
+     "w": "mana",
+     "start": 0.48,
+     "end": 0.62
+    },
+    {
+     "w": "shu",
+     "start": 0.64,
+     "end": 0.7
+    },
+    {
+     "w": "reverse",
+     "start": 0.76,
+     "end": 1.061
+    },
+    {
+     "w": "engineer",
+     "start": 1.081,
+     "end": 1.441
+    },
+    {
+     "w": "anything",
+     "start": 1.541,
+     "end": 1.901
+    },
+    {
+     "w": "degan",
+     "start": 1.921,
+     "end": 2.121
+    },
+    {
+     "w": "MCPni",
+     "start": 2.261,
+     "end": 2.682
+    },
+    {
+     "w": "oʻzimizga",
+     "start": 2.902,
+     "end": 3.282
+    },
+    {
+     "w": "oʻrnatib",
+     "start": 3.362,
+     "end": 3.682
+    },
+    {
+     "w": "olamiz",
+     "start": 3.702,
+     "end": 4.023
+    },
+    {
+     "w": "va",
+     "start": 4.543,
+     "end": 4.623
+    },
+    {
+     "w": "qanaqadir",
+     "start": 4.783,
+     "end": 5.183
+    },
+    {
+     "w": "bitta",
+     "start": 5.203,
+     "end": 5.384
+    },
+    {
+     "w": "app",
+     "start": 5.424,
+     "end": 5.564
+    },
+    {
+     "w": "yasab",
+     "start": 5.564,
+     "end": 5.764
+    },
+    {
+     "w": "koʻramiz.",
+     "start": 5.804,
+     "end": 6.124
+    }
+   ]
+  },
+  {
+   "text": "Men bu videoda test tariqasida Ustoz AI platformasini yasab koʻrsataman.",
+   "start": 6.404,
+   "end": 10.347,
+   "words": [
+    {
+     "w": "Men",
+     "start": 6.404,
+     "end": 6.544
+    },
+    {
+     "w": "bu",
+     "start": 6.584,
+     "end": 6.664
+    },
+    {
+     "w": "videoda",
+     "start": 6.744,
+     "end": 7.125
+    },
+    {
+     "w": "test",
+     "start": 7.265,
+     "end": 7.445
+    },
+    {
+     "w": "tariqasida",
+     "start": 7.465,
+     "end": 8.065
+    },
+    {
+     "w": "Ustoz",
+     "start": 8.205,
+     "end": 8.506
+    },
+    {
+     "w": "AI",
+     "start": 8.706,
+     "end": 8.806
+    },
+    {
+     "w": "platformasini",
+     "start": 8.866,
+     "end": 9.526
+    },
+    {
+     "w": "yasab",
+     "start": 9.566,
+     "end": 9.806
+    },
+    {
+     "w": "koʻrsataman.",
+     "start": 9.866,
+     "end": 10.347
+    }
+   ]
+  },
+  {
+   "text": "Agar bilmasangiz, Ustoz AI bu yetmishtadan ortiq har xil zamonaviy kasblarni oʻrgatadigan platforma.",
+   "start": 10.587,
+   "end": 15.29,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 10.587,
+     "end": 10.787
+    },
+    {
+     "w": "bilmasangiz,",
+     "start": 10.827,
+     "end": 11.327
+    },
+    {
+     "w": "Ustoz",
+     "start": 11.407,
+     "end": 11.728
+    },
+    {
+     "w": "AI",
+     "start": 11.928,
+     "end": 12.048
+    },
+    {
+     "w": "bu",
+     "start": 12.108,
+     "end": 12.188
+    },
+    {
+     "w": "yetmishtadan",
+     "start": 12.308,
+     "end": 12.708
+    },
+    {
+     "w": "ortiq",
+     "start": 12.728,
+     "end": 12.968
+    },
+    {
+     "w": "har",
+     "start": 13.008,
+     "end": 13.169
+    },
+    {
+     "w": "xil",
+     "start": 13.209,
+     "end": 13.329
+    },
+    {
+     "w": "zamonaviy",
+     "start": 13.389,
+     "end": 13.809
+    },
+    {
+     "w": "kasblarni",
+     "start": 13.829,
+     "end": 14.209
+    },
+    {
+     "w": "oʻrgatadigan",
+     "start": 14.269,
+     "end": 14.81
+    },
+    {
+     "w": "platforma.",
+     "start": 14.83,
+     "end": 15.29
+    }
+   ]
+  },
+  {
+   "text": "U yerdan siz sunʼiy intellekt, mobilografiya, montaj, grafik dizayn va yana boshqa har xil kasblarni topishingiz mumkin.",
+   "start": 15.47,
+   "end": 21.514,
+   "words": [
+    {
+     "w": "U",
+     "start": 15.47,
+     "end": 15.49
+    },
+    {
+     "w": "yerdan",
+     "start": 15.53,
+     "end": 15.83
+    },
+    {
+     "w": "siz",
+     "start": 15.89,
+     "end": 16.05
+    },
+    {
+     "w": "sunʼiy",
+     "start": 16.11,
+     "end": 16.351
+    },
+    {
+     "w": "intellekt,",
+     "start": 16.371,
+     "end": 16.791
+    },
+    {
+     "w": "mobilografiya,",
+     "start": 16.811,
+     "end": 17.531
+    },
+    {
+     "w": "montaj,",
+     "start": 17.611,
+     "end": 18.092
+    },
+    {
+     "w": "grafik",
+     "start": 18.152,
+     "end": 18.472
+    },
+    {
+     "w": "dizayn",
+     "start": 18.532,
+     "end": 18.892
+    },
+    {
+     "w": "va",
+     "start": 19.152,
+     "end": 19.213
+    },
+    {
+     "w": "yana",
+     "start": 19.273,
+     "end": 19.433
+    },
+    {
+     "w": "boshqa",
+     "start": 19.473,
+     "end": 19.713
+    },
+    {
+     "w": "har",
+     "start": 19.793,
+     "end": 20.033
+    },
+    {
+     "w": "xil",
+     "start": 20.093,
+     "end": 20.253
+    },
+    {
+     "w": "kasblarni",
+     "start": 20.313,
+     "end": 20.794
+    },
+    {
+     "w": "topishingiz",
+     "start": 20.814,
+     "end": 21.174
+    },
+    {
+     "w": "mumkin.",
+     "start": 21.214,
+     "end": 21.514
+    }
+   ]
+  },
+  {
+   "text": "Pastdagi havola orqali platformani oʻzingizga yuklab olsangiz boʻladi.",
+   "start": 21.694,
+   "end": 24.476,
+   "words": [
+    {
+     "w": "Pastdagi",
+     "start": 21.694,
+     "end": 22.074
+    },
+    {
+     "w": "havola",
+     "start": 22.094,
+     "end": 22.375
+    },
+    {
+     "w": "orqali",
+     "start": 22.415,
+     "end": 22.755
+    },
+    {
+     "w": "platformani",
+     "start": 22.815,
+     "end": 23.355
+    },
+    {
+     "w": "oʻzingizga",
+     "start": 23.395,
+     "end": 23.655
+    },
+    {
+     "w": "yuklab",
+     "start": 23.675,
+     "end": 23.916
+    },
+    {
+     "w": "olsangiz",
+     "start": 23.956,
+     "end": 24.176
+    },
+    {
+     "w": "boʻladi.",
+     "start": 24.196,
+     "end": 24.476
+    }
+   ]
+  }
+ ]
+}

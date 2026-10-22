@@ -1,0 +1,144 @@
+{
+ "model": "mms_fa (text from gemini-3.8-flash)",
+ "sentences": [
+  {
+   "text": "Oʻzi avtomatik tarzda modellarni list qiladi.",
+   "start": 0.1,
+   "end": 2.264,
+   "words": [
+    {
+     "w": "Oʻzi",
+     "start": 0.1,
+     "end": 0.22
+    },
+    {
+     "w": "avtomatik",
+     "start": 0.341,
+     "end": 0.781
+    },
+    {
+     "w": "tarzda",
+     "start": 0.821,
+     "end": 1.122
+    },
+    {
+     "w": "modellarni",
+     "start": 1.182,
+     "end": 1.683
+    },
+    {
+     "w": "list",
+     "start": 1.763,
+     "end": 1.983
+    },
+    {
+     "w": "qiladi.",
+     "start": 2.003,
+     "end": 2.264
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun bizda Haiku bor, Sonnet, Opus bor va unga berib koʻradi, qaysi biri bunga yaxshi javob bera oladi.",
+   "start": 2.524,
+   "end": 7.993,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 2.524,
+     "end": 2.724
+    },
+    {
+     "w": "uchun",
+     "start": 2.744,
+     "end": 2.845
+    },
+    {
+     "w": "bizda",
+     "start": 2.865,
+     "end": 3.085
+    },
+    {
+     "w": "Haiku",
+     "start": 3.145,
+     "end": 3.466
+    },
+    {
+     "w": "bor,",
+     "start": 3.546,
+     "end": 3.746
+    },
+    {
+     "w": "Sonnet,",
+     "start": 3.986,
+     "end": 4.287
+    },
+    {
+     "w": "Opus",
+     "start": 4.427,
+     "end": 4.688
+    },
+    {
+     "w": "bor",
+     "start": 4.928,
+     "end": 5.249
+    },
+    {
+     "w": "va",
+     "start": 5.569,
+     "end": 5.629
+    },
+    {
+     "w": "unga",
+     "start": 5.749,
+     "end": 5.91
+    },
+    {
+     "w": "berib",
+     "start": 5.97,
+     "end": 6.17
+    },
+    {
+     "w": "koʻradi,",
+     "start": 6.19,
+     "end": 6.45
+    },
+    {
+     "w": "qaysi",
+     "start": 6.491,
+     "end": 6.751
+    },
+    {
+     "w": "biri",
+     "start": 6.771,
+     "end": 6.891
+    },
+    {
+     "w": "bunga",
+     "start": 6.931,
+     "end": 7.132
+    },
+    {
+     "w": "yaxshi",
+     "start": 7.172,
+     "end": 7.372
+    },
+    {
+     "w": "javob",
+     "start": 7.392,
+     "end": 7.552
+    },
+    {
+     "w": "bera",
+     "start": 7.572,
+     "end": 7.733
+    },
+    {
+     "w": "oladi.",
+     "start": 7.773,
+     "end": 7.993
+    }
+   ]
+  }
+ ]
+}

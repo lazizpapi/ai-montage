@@ -1,0 +1,151 @@
+{
+ "model": "gemini-3.8-flash",
+ "chunks": [
+  0.0,
+  10.688
+ ],
+ "sentences": [
+  {
+   "text": "ChatGPT, Claude, Gemini va yana boshqa sun'iy intellektlar bir-biridan kim o'zarga jang qilishayotganda, mana bu birodar tomonidan yangi sun'iy intellekt taqdim qilindi va uning nomi Jeff AI.",
+   "start": 0.04,
+   "end": 10.5,
+   "words": [
+    {
+     "w": "ChatGPT,",
+     "start": 0.04,
+     "end": 0.72
+    },
+    {
+     "w": "Claude,",
+     "start": 0.76,
+     "end": 1.16
+    },
+    {
+     "w": "Gemini",
+     "start": 1.2,
+     "end": 1.7
+    },
+    {
+     "w": "va",
+     "start": 1.74,
+     "end": 1.88
+    },
+    {
+     "w": "yana",
+     "start": 1.88,
+     "end": 2.14
+    },
+    {
+     "w": "boshqa",
+     "start": 2.14,
+     "end": 2.5
+    },
+    {
+     "w": "sun'iy",
+     "start": 2.54,
+     "end": 2.9
+    },
+    {
+     "w": "intellektlar",
+     "start": 2.9,
+     "end": 3.56
+    },
+    {
+     "w": "bir-biridan",
+     "start": 3.58,
+     "end": 4.1
+    },
+    {
+     "w": "kim",
+     "start": 4.12,
+     "end": 4.3
+    },
+    {
+     "w": "o'zarga",
+     "start": 4.3,
+     "end": 4.64
+    },
+    {
+     "w": "jang",
+     "start": 4.68,
+     "end": 4.9
+    },
+    {
+     "w": "qilishayotganda,",
+     "start": 4.9,
+     "end": 5.76
+    },
+    {
+     "w": "mana",
+     "start": 5.82,
+     "end": 6.02
+    },
+    {
+     "w": "bu",
+     "start": 6.02,
+     "end": 6.18
+    },
+    {
+     "w": "birodar",
+     "start": 6.22,
+     "end": 6.7
+    },
+    {
+     "w": "tomonidan",
+     "start": 6.7,
+     "end": 7.18
+    },
+    {
+     "w": "yangi",
+     "start": 7.22,
+     "end": 7.52
+    },
+    {
+     "w": "sun'iy",
+     "start": 7.52,
+     "end": 7.84
+    },
+    {
+     "w": "intellekt",
+     "start": 7.84,
+     "end": 8.36
+    },
+    {
+     "w": "taqdim",
+     "start": 8.38,
+     "end": 8.74
+    },
+    {
+     "w": "qilindi",
+     "start": 8.74,
+     "end": 9.2
+    },
+    {
+     "w": "va",
+     "start": 9.24,
+     "end": 9.42
+    },
+    {
+     "w": "uning",
+     "start": 9.42,
+     "end": 9.68
+    },
+    {
+     "w": "nomi",
+     "start": 9.68,
+     "end": 9.94
+    },
+    {
+     "w": "Jeff",
+     "start": 9.96,
+     "end": 10.22
+    },
+    {
+     "w": "AI.",
+     "start": 10.22,
+     "end": 10.5
+    }
+   ]
+  }
+ ]
+}

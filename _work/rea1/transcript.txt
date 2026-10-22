@@ -1,0 +1,26 @@
+# forced alignment: torchaudio MMS_FA, text from gemini.json
+
+## [0:00.04–0:08.65] Mana shu sunʼiy intellektga xuddi mana shu texnikani ulaganimdan keyin, Claude sunʼiy intellekti bor-yoʻgʻi bittagina prompt orqali Duolingo ilovasini noldan toʻliq yasab berdi.
+[0:00.04–0:00.22] Mana
+[0:00.24–0:00.32] shu
+[0:00.32–0:00.44] sunʼiy
+[0:00.44–0:00.96] intellektga
+[0:01.04–0:01.26] xuddi
+[0:01.30–0:01.46] mana
+[0:01.48–0:01.56] shu
+[0:01.58–0:02.02] texnikani
+[0:02.04–0:02.52] ulaganimdan
+[0:02.56–0:02.88] keyin,
+[0:03.16–0:03.40] Claude
+[0:03.40–0:03.60] sunʼiy
+[0:03.60–0:04.04] intellekti
+[0:04.11–0:04.46] bor-yoʻgʻi
+[0:04.53–0:04.95] bittagina
+[0:05.01–0:05.27] prompt
+[0:05.33–0:05.69] orqali
+[0:05.83–0:06.29] Duolingo
+[0:06.35–0:06.83] ilovasini
+[0:07.03–0:07.45] noldan
+[0:07.77–0:08.07] toʻliq
+[0:08.11–0:08.35] yasab
+[0:08.37–0:08.65] berdi.

@@ -1,0 +1,52 @@
+# forced alignment: torchaudio MMS_FA, text from transcript_gemini.json
+
+## [0:00.02–0:02.62] Xoʻp, endi bizda botimiz onlayn va bu ishlashni boshlaydi.
+[0:00.02–0:00.16] Xoʻp
+[0:00.22–0:00.36] endi
+[0:00.38–0:00.54] bizda
+[0:00.58–0:00.92] botimiz
+[0:01.02–0:01.32] onlayn
+[0:01.40–0:01.44] va
+[0:01.52–0:01.60] bu
+[0:01.82–0:02.20] ishlashni
+[0:02.24–0:02.62] boshlaydi
+
+## [0:02.98–0:04.96] Lekin men bu yoqqa bitta narsani qoʻshmadim,
+[0:02.98–0:03.28] Lekin
+[0:03.40–0:03.54] men
+[0:03.58–0:03.86] bu yoqqa
+[0:03.90–0:04.08] bitta
+[0:04.12–0:04.46] narsani
+[0:04.50–0:04.96] qoʻshmadim
+
+## [0:05.64–0:08.45] buni siz xohlasangiz qoʻshishingiz mumkin, xohlasangiz qoʻshmasligingiz mumkin.
+[0:05.64–0:05.80] buni
+[0:05.82–0:05.96] siz
+[0:06.02–0:06.40] xohlasangiz
+[0:06.46–0:06.80] qoʻshishingiz
+[0:06.84–0:07.08] mumkin
+[0:07.14–0:07.50] xohlasangiz
+[0:07.57–0:08.16] qoʻshmasligingiz
+[0:08.21–0:08.45] mumkin
+
+## [0:08.57–0:08.93] Bu nima?
+[0:08.57–0:08.65] Bu
+[0:08.75–0:08.93] nima
+
+## [0:09.13–0:10.35] Bu botning xotirasi.
+[0:09.13–0:09.21] Bu
+[0:09.47–0:09.83] botning
+[0:09.89–0:10.35] xotirasi
+
+## [0:10.75–0:13.55] Misol uchun siz Telegramda hamma har xil yozadi.
+[0:10.75–0:11.01] Misol
+[0:11.05–0:11.23] uchun
+[0:11.33–0:11.63] siz
+[0:12.13–0:12.57] Telegramda
+[0:12.65–0:12.85] hamma
+[0:12.91–0:13.07] har
+[0:13.11–0:13.21] xil
+[0:13.27–0:13.55] yozadi
+
+## [0:13.79–0:14.07] Deylik,
+[0:13.79–0:14.07] Deylik

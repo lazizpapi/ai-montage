@@ -1,0 +1,40 @@
+# model=small lang=uz duration=12.03
+
+## [0:00.00–0:01.94] Enghzige video judexam addi bolete.
+[0:00.00–0:00.50] Enghzige
+[0:00.50–0:00.82] video
+[0:00.82–0:01.32] judexam
+[0:01.32–0:01.62] addi
+[0:01.62–0:01.94] bolete.
+
+## [0:02.14–0:06.32] Sizge API kyalet yarat unge yana karakadru pultu olaqili boshiz artotir miman
+[0:02.14–0:02.40] Sizge
+[0:02.40–0:02.66] API
+[0:02.66–0:03.10] kyalet
+[0:03.10–0:03.40] yarat
+[0:03.40–0:03.80] unge
+[0:03.80–0:04.02] yana
+[0:04.02–0:04.46] karakadru
+[0:04.46–0:04.88] pultu
+[0:04.88–0:05.22] olaqili
+[0:05.22–0:05.56] boshiz
+[0:05.56–0:06.04] artotir
+[0:06.04–0:06.32] miman
+
+## [0:06.32–0:08.94] Prostasiz ayer cloud yoki GPT abonasi bose
+[0:06.32–0:07.08] Prostasiz
+[0:07.08–0:07.38] ayer
+[0:07.38–0:07.66] cloud
+[0:07.66–0:07.94] yoki
+[0:07.94–0:08.34] GPT
+[0:08.34–0:08.66] abonasi
+[0:08.66–0:08.94] bose
+
+## [0:08.94–0:11.88] Siz az yarat adge khamanarsamne bemal olaqalas
+[0:08.94–0:09.44] Siz
+[0:09.44–0:09.60] az
+[0:09.60–0:09.90] yarat
+[0:09.90–0:10.16] adge
+[0:10.16–0:10.92] khamanarsamne
+[0:10.92–0:11.38] bemal
+[0:11.38–0:11.88] olaqalas

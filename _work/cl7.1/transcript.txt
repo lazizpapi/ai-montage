@@ -1,0 +1,30 @@
+# forced alignment: torchaudio MMS_FA, text from gemini.json
+
+## [0:00.10–0:02.26] Oʻzi avtomatik tarzda modellarni list qiladi.
+[0:00.10–0:00.22] Oʻzi
+[0:00.34–0:00.78] avtomatik
+[0:00.82–0:01.12] tarzda
+[0:01.18–0:01.68] modellarni
+[0:01.76–0:01.98] list
+[0:02.00–0:02.26] qiladi.
+
+## [0:02.52–0:07.99] Misol uchun bizda Haiku bor, Sonnet, Opus bor va unga berib koʻradi, qaysi biri bunga yaxshi javob bera oladi.
+[0:02.52–0:02.72] Misol
+[0:02.74–0:02.85] uchun
+[0:02.87–0:03.08] bizda
+[0:03.15–0:03.47] Haiku
+[0:03.55–0:03.75] bor,
+[0:03.99–0:04.29] Sonnet,
+[0:04.43–0:04.69] Opus
+[0:04.93–0:05.25] bor
+[0:05.57–0:05.63] va
+[0:05.75–0:05.91] unga
+[0:05.97–0:06.17] berib
+[0:06.19–0:06.45] koʻradi,
+[0:06.49–0:06.75] qaysi
+[0:06.77–0:06.89] biri
+[0:06.93–0:07.13] bunga
+[0:07.17–0:07.37] yaxshi
+[0:07.39–0:07.55] javob
+[0:07.57–0:07.73] bera
+[0:07.77–0:07.99] oladi.

@@ -1,0 +1,24 @@
+# gemini model=gemini-3.8-flash duration=7.68 chunks=[0.0, 7.68]
+
+## [0:00.08–0:07.68] Bugungi videoda GenAI oʻzi bu nima, u bilan yaratgan uch xil proyektim va siz oʻzingiz qanaqa qilib GenAIdan foydalanishingizni koʻrsatib beraman.
+[0:00.08–0:00.50] Bugungi
+[0:00.50–0:01.02] videoda
+[0:01.02–0:01.62] GenAI
+[0:01.62–0:01.94] oʻzi
+[0:01.94–0:02.14] bu
+[0:02.14–0:02.46] nima,
+[0:02.50–0:02.70] u
+[0:02.70–0:02.96] bilan
+[0:02.96–0:03.44] yaratgan
+[0:03.44–0:03.70] uch
+[0:03.70–0:03.90] xil
+[0:03.90–0:04.54] proyektim
+[0:04.54–0:04.70] va
+[0:04.70–0:04.92] siz
+[0:04.92–0:05.34] oʻzingiz
+[0:05.34–0:05.72] qanaqa
+[0:05.72–0:05.98] qilib
+[0:05.98–0:06.64] GenAIdan
+[0:06.64–0:07.34] foydalanishingizni
+[0:07.34–0:07.68] koʻrsatib
+[0:07.78–0:07.68] beraman.

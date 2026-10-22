@@ -1,0 +1,52 @@
+# gemini model=gemini-3.8-flash duration=14.23 chunks=[0.0, 14.23]
+
+## [0:00.04–0:02.82] Xoʻp, endi bizda botimiz onlayn va bu ishlashni boshlaydi.
+[0:00.04–0:00.26] Xoʻp
+[0:00.26–0:00.46] endi
+[0:00.46–0:00.74] bizda
+[0:00.74–0:01.10] botimiz
+[0:01.10–0:01.54] onlayn
+[0:01.54–0:01.68] va
+[0:01.68–0:01.84] bu
+[0:01.84–0:02.26] ishlashni
+[0:02.26–0:02.82] boshlaydi
+
+## [0:02.92–0:05.08] Lekin men bu yoqqa bitta narsani qoʻshmadim,
+[0:02.92–0:03.28] Lekin
+[0:03.28–0:03.46] men
+[0:03.46–0:03.78] bu yoqqa
+[0:03.78–0:03.96] bitta
+[0:03.96–0:04.40] narsani
+[0:04.40–0:05.08] qoʻshmadim
+
+## [0:05.48–0:08.44] buni siz xohlasangiz qoʻshishingiz mumkin, xohlasangiz qoʻshmasligingiz mumkin.
+[0:05.48–0:05.72] buni
+[0:05.72–0:05.86] siz
+[0:05.86–0:06.28] xohlasangiz
+[0:06.28–0:06.78] qoʻshishingiz
+[0:06.78–0:07.08] mumkin
+[0:07.08–0:07.50] xohlasangiz
+[0:07.50–0:08.16] qoʻshmasligingiz
+[0:08.16–0:08.44] mumkin
+
+## [0:08.58–0:09.12] Bu nima?
+[0:08.58–0:08.82] Bu
+[0:08.82–0:09.12] nima
+
+## [0:09.38–0:10.66] Bu botning xotirasi.
+[0:09.38–0:09.54] Bu
+[0:09.54–0:09.94] botning
+[0:09.94–0:10.66] xotirasi
+
+## [0:10.82–0:13.90] Misol uchun siz Telegramda hamma har xil yozadi.
+[0:10.82–0:11.20] Misol
+[0:11.20–0:11.44] uchun
+[0:11.58–0:11.96] siz
+[0:12.30–0:12.80] Telegramda
+[0:12.80–0:13.06] hamma
+[0:13.06–0:13.24] har
+[0:13.24–0:13.44] xil
+[0:13.44–0:13.90] yozadi
+
+## [0:14.10–0:14.23] Deylik,
+[0:14.10–0:14.23] Deylik

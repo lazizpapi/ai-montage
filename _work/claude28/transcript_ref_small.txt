@@ -1,0 +1,387 @@
+# model=small lang=uz duration=150.58
+
+## [0:00.00–0:05.56] Qob shili yetot qan, lekin asle doona qanakishelat shi beli medyaan cloud soni intellect haqda qepli shemzi
+[0:00.00–0:00.30] Qob
+[0:00.30–0:00.48] shili
+[0:00.48–0:00.82] yetot
+[0:00.82–0:01.02] qan,
+[0:01.16–0:01.36] lekin
+[0:01.36–0:01.70] asle
+[0:01.70–0:01.96] doona
+[0:01.96–0:02.50] qanakishelat
+[0:02.50–0:02.68] shi
+[0:02.68–0:02.92] beli
+[0:02.92–0:03.48] medyaan
+[0:03.48–0:03.86] cloud
+[0:03.86–0:04.28] soni
+[0:04.28–0:04.46] intellect
+[0:04.46–0:04.94] haqda
+[0:04.94–0:05.24] qepli
+[0:05.24–0:05.56] shemzi
+
+## [0:05.56–0:09.80] wa 15 minut orqa li masilege kharekatiklama cloud nma undan qanakishelat shi bolada
+[0:05.56–0:05.76] wa
+[0:05.76–0:06.12] 15
+[0:06.12–0:06.52] minut
+[0:06.52–0:06.78] orqa
+[0:06.78–0:06.88] li
+[0:06.88–0:07.32] masilege
+[0:07.32–0:07.94] kharekatiklama
+[0:07.94–0:08.32] cloud
+[0:08.32–0:08.60] nma
+[0:08.60–0:08.92] undan
+[0:08.92–0:09.48] qanakishelat
+[0:09.48–0:09.60] shi
+[0:09.60–0:09.80] bolada
+
+## [0:09.80–0:12.36] qanaka foydalansi bolada nma vazmojtlara bar
+[0:09.80–0:10.14] qanaka
+[0:10.14–0:10.60] foydalansi
+[0:10.60–0:10.92] bolada
+[0:10.92–0:11.56] nma
+[0:11.56–0:12.18] vazmojtlara
+[0:12.18–0:12.36] bar
+
+## [0:12.36–0:16.62] Qob shi sora shiz munkun nmege aynan cloud nmege aynan cloud da bzeh videopomzi
+[0:12.36–0:12.66] Qob
+[0:12.66–0:12.82] shi
+[0:12.82–0:13.04] sora
+[0:13.04–0:13.22] shiz
+[0:13.22–0:13.58] munkun
+[0:13.58–0:13.92] nmege
+[0:13.92–0:14.22] aynan
+[0:14.22–0:14.52] cloud
+[0:14.52–0:14.90] nmege
+[0:14.90–0:15.28] aynan
+[0:15.28–0:15.54] cloud
+[0:15.54–0:15.72] da
+[0:15.72–0:15.94] bzeh
+[0:15.94–0:16.62] videopomzi
+
+## [0:16.62–0:21.38] sababa cloud khazur kunda yirli daromata $30,000 doldur na akshqa
+[0:16.62–0:17.18] sababa
+[0:17.18–0:17.84] cloud
+[0:17.84–0:18.30] khazur
+[0:18.30–0:18.64] kunda
+[0:18.64–0:19.32] yirli
+[0:19.32–0:19.86] daromata
+[0:19.86–0:20.28] $30
+[0:20.28–0:20.56] ,000
+[0:20.56–0:20.90] doldur
+[0:20.90–0:21.02] na
+[0:21.02–0:21.38] akshqa
+
+## [0:21.38–0:25.92] wa foydalansi lartsana $30,000 na akshun insan aynan cloud dan foydalansi
+[0:21.38–0:21.62] wa
+[0:21.62–0:22.18] foydalansi
+[0:22.18–0:22.60] lartsana
+[0:22.60–0:23.28] $30
+[0:23.28–0:23.46] ,000
+[0:23.46–0:23.68] na
+[0:23.68–0:24.04] akshun
+[0:24.04–0:24.28] insan
+[0:24.28–0:24.78] aynan
+[0:24.78–0:24.98] cloud
+[0:24.98–0:25.18] dan
+[0:25.18–0:25.92] foydalansi
+
+## [0:25.92–0:29.80] qunnashiz shi juz chun deyar li butum uzbegis na akshqa arsi ge tein ge halk
+[0:25.92–0:26.32] qunnashiz
+[0:26.32–0:26.44] shi
+[0:26.44–0:26.44] juz
+[0:26.44–0:26.64] chun
+[0:26.64–0:27.06] deyar
+[0:27.06–0:27.26] li
+[0:27.26–0:28.00] butum
+[0:28.00–0:28.46] uzbegis
+[0:28.46–0:28.56] na
+[0:28.56–0:28.78] akshqa
+[0:28.78–0:28.98] arsi
+[0:28.98–0:29.06] ge
+[0:29.06–0:29.38] tein
+[0:29.38–0:29.50] ge
+[0:29.50–0:29.80] halk
+
+## [0:29.80–0:33.38] butun dun yada aynan cloud dan foydalansi aynan tashkara
+[0:29.80–0:30.42] butun
+[0:30.42–0:30.56] dun
+[0:30.56–0:30.86] yada
+[0:30.86–0:31.56] aynan
+[0:31.56–0:31.72] cloud
+[0:31.72–0:31.92] dan
+[0:31.92–0:32.42] foydalansi
+[0:32.42–0:32.78] aynan
+[0:32.78–0:33.38] tashkara
+
+## [0:33.92–0:37.90] kunda nkungu qopayu akti ke yane bitta yokimuz ekite kisi dan ibarat
+[0:33.82–0:34.16] kunda
+[0:34.16–0:34.56] nkungu
+[0:34.56–0:34.94] qopayu
+[0:34.94–0:35.22] akti
+[0:35.22–0:35.34] ke
+[0:35.34–0:35.76] yane
+[0:35.76–0:36.24] bitta
+[0:36.24–0:36.70] yokimuz
+[0:36.70–0:37.04] ekite
+[0:37.04–0:37.22] kisi
+[0:37.22–0:37.36] dan
+[0:37.36–0:37.90] ibarat
+
+## [0:37.90–0:41.76] qottu qottu campayele yaralot yani solo founder gen chun qebuygen
+[0:37.90–0:38.38] qottu
+[0:38.38–0:38.80] qottu
+[0:38.80–0:39.50] campayele
+[0:39.50–0:39.94] yaralot
+[0:39.94–0:40.22] yani
+[0:40.22–0:40.52] solo
+[0:40.52–0:40.80] founder
+[0:40.80–0:41.08] gen
+[0:41.08–0:41.30] chun
+[0:41.30–0:41.76] qebuygen
+
+## [0:41.76–0:46.58] bitta adam otiru cloud orqa li cely bitta qottu preiki yaratis waqtu
+[0:41.76–0:42.48] bitta
+[0:42.48–0:42.66] adam
+[0:42.66–0:43.34] otiru
+[0:43.34–0:43.86] cloud
+[0:43.86–0:44.28] orqa
+[0:44.28–0:44.42] li
+[0:44.42–0:44.84] cely
+[0:44.84–0:45.20] bitta
+[0:45.20–0:45.54] qottu
+[0:45.54–0:45.84] preiki
+[0:45.84–0:46.16] yaratis
+[0:46.16–0:46.58] waqtu
+
+## [0:46.58–0:50.12] wa ulan qiimat baza qiimat brinnechi million doldur na akshvort
+[0:46.58–0:46.72] wa
+[0:46.72–0:47.12] ulan
+[0:47.12–0:47.76] qiimat
+[0:47.76–0:48.22] baza
+[0:48.22–0:48.62] qiimat
+[0:48.62–0:49.20] brinnechi
+[0:49.20–0:49.40] million
+[0:49.40–0:49.72] doldur
+[0:49.72–0:49.84] na
+[0:49.84–0:50.12] akshvort
+
+## [0:50.12–0:52.80] bunakie campayele na sora kunda nkungu qopayu akti
+[0:50.12–0:50.84] bunakie
+[0:50.84–0:51.18] campayele
+[0:51.18–0:51.32] na
+[0:51.32–0:51.48] sora
+[0:51.48–0:51.82] kunda
+[0:51.82–0:52.08] nkungu
+[0:52.08–0:52.46] qopayu
+[0:52.46–0:52.80] akti
+
+## [0:52.80–0:54.82] bunak hamasige sabab kruveta diyomsi
+[0:52.80–0:53.16] bunak
+[0:53.16–0:53.74] hamasige
+[0:53.74–0:54.08] sabab
+[0:54.08–0:54.46] kruveta
+[0:54.46–0:54.82] diyomsi
+
+## [0:54.82–0:57.78] aynan manhamaishi cloud sistem as qhsablanar
+[0:54.82–0:55.24] aynan
+[0:55.24–0:55.92] manhamaishi
+[0:55.92–0:56.72] cloud
+[0:56.72–0:57.02] sistem
+[0:57.02–0:57.28] as
+[0:57.28–0:57.78] qhsablanar
+
+## [1:00.84–1:02.44] svum azbe boxod yiru
+[1:00.84–1:01.54] svum
+[1:01.54–1:01.90] azbe
+[1:01.90–1:02.24] boxod
+[1:02.24–1:02.44] yiru
+
+## [1:02.44–1:06.60] yudefs i.t. kampayasin asas shisima i.t.da unikildan oshu tashkige begeygema
+[1:02.44–1:02.86] yudefs
+[1:02.86–1:02.96] i
+[1:02.96–1:03.06] .t.
+[1:03.14–1:03.62] kampayasin
+[1:03.62–1:03.96] asas
+[1:03.96–1:04.32] shisima
+[1:04.32–1:04.62] i
+[1:04.62–1:04.78] .t
+[1:04.78–1:04.94] .da
+[1:04.94–1:05.50] unikildan
+[1:05.50–1:05.76] oshu
+[1:05.76–1:06.08] tashkige
+[1:06.08–1:06.60] begeygema
+
+## [1:06.60–1:09.76] waqtu orqe briyildo omde bizi ozumizam campayam zada
+[1:06.60–1:07.28] waqtu
+[1:07.28–1:07.42] orqe
+[1:07.42–1:07.94] briyildo
+[1:07.94–1:08.24] omde
+[1:08.24–1:08.52] bizi
+[1:08.52–1:09.02] ozumizam
+[1:09.02–1:09.52] campayam
+[1:09.52–1:09.76] zada
+
+## [1:09.76–1:13.24] aynan manhamaishi cloud maksimal isilatisimiz okubatida
+[1:09.76–1:10.16] aynan
+[1:10.16–1:10.70] manhamaishi
+[1:10.70–1:11.04] cloud
+[1:11.04–1:11.98] maksimal
+[1:11.98–1:12.60] isilatisimiz
+[1:12.60–1:13.24] okubatida
+
+## [1:13.82–1:16.18] bize xodumlarum sora boxda saksu ontobusi
+[1:13.67–1:14.02] bize
+[1:14.02–1:14.68] xodumlarum
+[1:14.68–1:14.96] sora
+[1:14.96–1:15.40] boxda
+[1:15.40–1:15.76] saksu
+[1:15.76–1:16.18] ontobusi
+
+## [1:16.18–1:18.74] xozur kungu ekilip uza qexta dan ham kemaib getti
+[1:16.18–1:16.66] xozur
+[1:16.66–1:16.96] kungu
+[1:16.96–1:17.30] ekilip
+[1:17.30–1:17.44] uza
+[1:17.44–1:17.82] qexta
+[1:17.82–1:17.94] dan
+[1:17.94–1:18.06] ham
+[1:18.06–1:18.40] kemaib
+[1:18.40–1:18.74] getti
+
+## [1:18.74–1:21.84] leke nkhuotkan preiki larumizi sora umuma kemaigan yur
+[1:18.74–1:19.36] leke
+[1:19.36–1:19.88] nkhuotkan
+[1:19.88–1:20.20] preiki
+[1:20.20–1:20.62] larumizi
+[1:20.62–1:20.84] sora
+[1:20.84–1:21.24] umuma
+[1:21.24–1:21.74] kemaigan
+[1:21.74–1:21.84] yur
+
+## [1:21.84–1:24.72] bunge enkotta sabab cely ben bitta se aynan manhamaishi
+[1:21.84–1:22.24] bunge
+[1:22.24–1:22.90] enkotta
+[1:22.90–1:23.12] sabab
+[1:23.12–1:23.22] cely
+[1:23.22–1:23.38] ben
+[1:23.38–1:23.62] bitta
+[1:23.62–1:23.72] se
+[1:23.72–1:24.06] aynan
+[1:24.06–1:24.72] manhamaishi
+
+## [1:24.72–1:27.46] cloud platform as qhsablanarada sabab i.t.da
+[1:24.72–1:25.28] cloud
+[1:25.28–1:25.72] platform
+[1:25.72–1:25.98] as
+[1:25.98–1:26.50] qhsablanarada
+[1:26.50–1:26.96] sabab
+[1:26.96–1:27.08] i
+[1:27.08–1:27.18] .t
+[1:27.18–1:27.46] .da
+
+## [1:27.46–1:29.38] cloud code diya modulambor
+[1:27.46–1:28.16] cloud
+[1:28.16–1:28.46] code
+[1:28.46–1:28.74] diya
+[1:28.74–1:29.38] modulambor
+
+## [1:29.38–1:32.26] wa bu modul orqaleisiz butum boxda i.t.da site larum
+[1:29.38–1:29.54] wa
+[1:29.54–1:29.74] bu
+[1:29.74–1:30.08] modul
+[1:30.08–1:30.76] orqaleisiz
+[1:30.76–1:31.46] butum
+[1:31.46–1:31.68] boxda
+[1:31.68–1:31.78] i
+[1:31.78–1:31.88] .t
+[1:31.88–1:32.02] .da
+[1:32.02–1:32.02] site
+[1:32.02–1:32.26] larum
+
+## [1:32.26–1:34.20] qotu qotu preiki larum i.t.da ozu i.t.da noldan
+[1:32.26–1:32.52] qotu
+[1:32.52–1:32.78] qotu
+[1:32.78–1:33.04] preiki
+[1:33.04–1:33.30] larum
+[1:33.30–1:33.34] i
+[1:33.34–1:33.56] .t
+[1:33.56–1:33.56] .da
+[1:33.56–1:33.80] ozu
+[1:33.80–1:33.86] i
+[1:33.86–1:33.90] .t
+[1:33.90–1:34.02] .da
+[1:34.02–1:34.20] noldan
+
+## [1:34.20–1:35.06] qotar se isi boladi
+[1:34.20–1:34.58] qotar
+[1:34.58–1:34.68] se
+[1:34.68–1:34.78] isi
+[1:34.78–1:35.06] boladi
+
+## [1:35.06–1:37.10] bize dhe khar bitta preiki i.t.da shilawak i.t.da
+[1:35.06–1:35.60] bize
+[1:35.60–1:35.76] dhe
+[1:35.76–1:35.96] khar
+[1:35.96–1:36.24] bitta
+[1:36.24–1:36.48] preiki
+[1:36.48–1:36.58] i
+[1:36.58–1:36.58] .t
+[1:36.58–1:36.68] .da
+[1:36.68–1:36.86] shilawak
+[1:36.86–1:36.96] i
+[1:36.96–1:37.00] .t
+[1:37.00–1:37.10] .da
+
+## [1:37.10–1:37.96] asturcilana sora unia
+[1:37.10–1:37.58] asturcilana
+[1:37.58–1:37.80] sora
+[1:37.80–1:37.96] unia
+
+## [1:37.96–1:40.06] boxda i.t.da 5-ta 6-ta i.t.da diyomsi
+[1:37.96–1:38.44] boxda
+[1:38.44–1:38.66] i
+[1:38.66–1:38.82] .t
+[1:38.82–1:38.82] .da
+[1:38.82–1:38.82] 5
+[1:38.82–1:38.94] -ta
+[1:38.94–1:39.16] 6
+[1:39.16–1:39.34] -ta
+[1:39.34–1:39.44] i
+[1:39.44–1:39.62] .t
+[1:39.62–1:39.66] .da
+[1:39.66–1:40.06] diyomsi
+
+## [1:40.72–1:42.04] xozur kungu bitta i.t.da i.t.da
+[1:40.62–1:40.82] xozur
+[1:40.82–1:41.02] kungu
+[1:41.02–1:41.38] bitta
+[1:41.38–1:41.46] i
+[1:41.46–1:41.56] .t
+[1:41.56–1:41.68] .da
+[1:41.68–1:41.68] i
+[1:41.68–1:42.04] .t
+[1:42.04–1:42.04] .da
+
+## [1:42.04–1:43.52] 2-ta dan i.t.da asturca orqalei bize
+[1:42.04–1:42.04] 2
+[1:42.04–1:42.16] -ta
+[1:42.16–1:42.38] dan
+[1:42.38–1:42.48] i
+[1:42.48–1:42.54] .t
+[1:42.54–1:42.60] .da
+[1:42.60–1:42.90] asturca
+[1:42.90–1:43.34] orqalei
+[1:43.34–1:43.52] bize
+
+## [1:43.52–1:54.70] butum boxda i.t.da preiki larum i.t.da noldan
+[1:43.52–1:44.26] butum
+[1:44.26–1:44.50] boxda
+[1:44.50–1:44.58] i
+[1:44.58–1:44.62] .t
+[1:44.62–1:44.74] .da
+[1:44.74–1:44.88] preiki
+[1:44.88–1:45.06] larum
+[1:45.06–1:45.14] i
+[1:45.14–1:54.70] .t
+[1:54.70–1:54.70] .da
+[1:54.70–1:54.70] noldan

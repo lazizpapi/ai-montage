@@ -1,0 +1,14 @@
+# gemini model=gemini-3.1-pro-preview duration=4.52 chunks=[0.0, 4.52]
+
+## [0:00.00–0:04.10] Qoʻllab-quvvatlash uchun layk va podpiska tugmasini bosishni unutmang va bizlar boshladik.
+[0:00.00–0:00.60] Qoʻllab-quvvatlash
+[0:00.60–0:00.80] uchun
+[0:00.80–0:01.10] layk
+[0:01.10–0:01.20] va
+[0:01.20–0:01.70] podpiska
+[0:01.70–0:02.20] tugmasini
+[0:02.20–0:02.60] bosishni
+[0:02.60–0:03.10] unutmang
+[0:03.10–0:03.30] va
+[0:03.30–0:03.60] bizlar
+[0:03.60–0:04.10] boshladik

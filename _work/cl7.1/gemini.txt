@@ -1,0 +1,30 @@
+# gemini model=gemini-3.8-flash duration=8.21 chunks=[0.0, 8.21]
+
+## [0:00.08–0:02.68] Oʻzi avtomatik tarzda modellarni list qiladi.
+[0:00.08–0:00.32] Oʻzi
+[0:00.34–0:00.94] avtomatik
+[0:00.94–0:01.36] tarzda
+[0:01.38–0:01.96] modellarni
+[0:01.98–0:02.26] list
+[0:02.26–0:02.68] qiladi.
+
+## [0:02.76–0:08.21] Misol uchun bizda Haiku bor, Sonnet, Opus bor va unga berib koʻradi, qaysi biri bunga yaxshi javob bera oladi.
+[0:02.76–0:03.04] Misol
+[0:03.04–0:03.26] uchun
+[0:03.26–0:03.52] bizda
+[0:03.52–0:03.88] Haiku
+[0:03.88–0:04.14] bor,
+[0:04.16–0:04.54] Sonnet,
+[0:04.54–0:04.94] Opus
+[0:04.94–0:05.18] bor
+[0:05.34–0:05.48] va
+[0:05.48–0:05.74] unga
+[0:05.74–0:06.02] berib
+[0:06.02–0:06.40] koʻradi,
+[0:06.50–0:06.82] qaysi
+[0:06.82–0:07.06] biri
+[0:07.06–0:07.34] bunga
+[0:07.34–0:07.72] yaxshi
+[0:07.72–0:08.00] javob
+[0:08.00–0:08.21] bera
+[0:08.28–0:08.21] oladi.

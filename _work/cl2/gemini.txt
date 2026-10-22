@@ -1,0 +1,23 @@
+# gemini model=gemini-3.8-flash duration=8.26 chunks=[0.0, 8.26]
+
+## [0:00.00–0:08.22] DeepSeek biz bilgan boshqa sun'iy intellektlardan ikki yuz barobar tezroq va ikki yuz barobar arzonroq boʻlganligi sababli koʻpchilikning eʼtiborini tortdi.
+[0:00.00–0:00.70] DeepSeek
+[0:00.74–0:01.02] biz
+[0:01.02–0:01.30] bilgan
+[0:01.30–0:01.68] boshqa
+[0:01.68–0:02.04] sun'iy
+[0:02.04–0:02.86] intellektlardan
+[0:02.90–0:03.06] ikki
+[0:03.06–0:03.24] yuz
+[0:03.24–0:03.65] barobar
+[0:03.65–0:04.12] tezroq
+[0:04.15–0:04.28] va
+[0:04.28–0:04.46] ikki
+[0:04.46–0:04.64] yuz
+[0:04.64–0:05.05] barobar
+[0:05.05–0:05.60] arzonroq
+[0:05.60–0:06.15] boʻlganligi
+[0:06.15–0:06.64] sababli
+[0:06.68–0:07.26] koʻpchilikning
+[0:07.26–0:07.74] eʼtiborini
+[0:07.74–0:08.22] tortdi

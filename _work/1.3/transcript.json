@@ -1,0 +1,206 @@
+{
+ "model": "mms_fa (text from gemini-3.8-flash)",
+ "sentences": [
+  {
+   "text": "Eng qizigʻi, video juda ham oddiy boʻladi.",
+   "start": 0.1,
+   "end": 1.982,
+   "words": [
+    {
+     "w": "Eng",
+     "start": 0.1,
+     "end": 0.2
+    },
+    {
+     "w": "qizigʻi,",
+     "start": 0.22,
+     "end": 0.521
+    },
+    {
+     "w": "video",
+     "start": 0.681,
+     "end": 0.881
+    },
+    {
+     "w": "juda",
+     "start": 0.941,
+     "end": 1.101
+    },
+    {
+     "w": "ham",
+     "start": 1.141,
+     "end": 1.301
+    },
+    {
+     "w": "oddiy",
+     "start": 1.381,
+     "end": 1.602
+    },
+    {
+     "w": "boʻladi.",
+     "start": 1.642,
+     "end": 1.982
+    }
+   ]
+  },
+  {
+   "text": "Sizga API kalit yarat, unga yana qanaqadir pul toʻla qilib boshingizni ogʻritib oʻtirmayman.",
+   "start": 2.162,
+   "end": 6.326,
+   "words": [
+    {
+     "w": "Sizga",
+     "start": 2.162,
+     "end": 2.382
+    },
+    {
+     "w": "API",
+     "start": 2.482,
+     "end": 2.663
+    },
+    {
+     "w": "kalit",
+     "start": 2.823,
+     "end": 3.103
+    },
+    {
+     "w": "yarat,",
+     "start": 3.163,
+     "end": 3.463
+    },
+    {
+     "w": "unga",
+     "start": 3.624,
+     "end": 3.784
+    },
+    {
+     "w": "yana",
+     "start": 3.844,
+     "end": 4.024
+    },
+    {
+     "w": "qanaqadir",
+     "start": 4.084,
+     "end": 4.464
+    },
+    {
+     "w": "pul",
+     "start": 4.545,
+     "end": 4.685
+    },
+    {
+     "w": "toʻla",
+     "start": 4.745,
+     "end": 4.985
+    },
+    {
+     "w": "qilib",
+     "start": 5.065,
+     "end": 5.265
+    },
+    {
+     "w": "boshingizni",
+     "start": 5.285,
+     "end": 5.606
+    },
+    {
+     "w": "ogʻritib",
+     "start": 5.626,
+     "end": 5.826
+    },
+    {
+     "w": "oʻtirmayman.",
+     "start": 5.846,
+     "end": 6.326
+    }
+   ]
+  },
+  {
+   "text": "Prosta sizda agar Claude yoki GPT obunasi boʻlsa, siz hozir yaratadigan hamma narsamni bemalol qila olasiz.",
+   "start": 6.607,
+   "end": 11.972,
+   "words": [
+    {
+     "w": "Prosta",
+     "start": 6.607,
+     "end": 6.907
+    },
+    {
+     "w": "sizda",
+     "start": 6.947,
+     "end": 7.147
+    },
+    {
+     "w": "agar",
+     "start": 7.207,
+     "end": 7.407
+    },
+    {
+     "w": "Claude",
+     "start": 7.467,
+     "end": 7.828
+    },
+    {
+     "w": "yoki",
+     "start": 7.828,
+     "end": 7.988
+    },
+    {
+     "w": "GPT",
+     "start": 8.048,
+     "end": 8.288
+    },
+    {
+     "w": "obunasi",
+     "start": 8.348,
+     "end": 8.689
+    },
+    {
+     "w": "boʻlsa,",
+     "start": 8.729,
+     "end": 8.969
+    },
+    {
+     "w": "siz",
+     "start": 9.349,
+     "end": 9.489
+    },
+    {
+     "w": "hozir",
+     "start": 9.53,
+     "end": 9.71
+    },
+    {
+     "w": "yaratadigan",
+     "start": 9.73,
+     "end": 10.23
+    },
+    {
+     "w": "hamma",
+     "start": 10.27,
+     "end": 10.47
+    },
+    {
+     "w": "narsamni",
+     "start": 10.51,
+     "end": 10.911
+    },
+    {
+     "w": "bemalol",
+     "start": 11.031,
+     "end": 11.411
+    },
+    {
+     "w": "qila",
+     "start": 11.451,
+     "end": 11.572
+    },
+    {
+     "w": "olasiz.",
+     "start": 11.592,
+     "end": 11.972
+    }
+   ]
+  }
+ ]
+}

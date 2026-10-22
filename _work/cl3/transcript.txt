@@ -1,0 +1,24 @@
+# forced alignment: torchaudio MMS_FA, text from gemini.json
+
+## [0:00.08–0:07.58] Bugungi videoda GenAI oʻzi bu nima, u bilan yaratgan uch xil proyektim va siz oʻzingiz qanaqa qilib GenAIdan foydalanishingizni koʻrsatib beraman.
+[0:00.08–0:00.38] Bugungi
+[0:00.42–0:00.74] videoda
+[0:00.82–0:01.26] GenAI
+[0:01.34–0:01.50] oʻzi
+[0:01.52–0:01.60] bu
+[0:01.70–0:01.91] nima,
+[0:02.10–0:02.13] u
+[0:02.17–0:02.35] bilan
+[0:02.39–0:02.79] yaratgan
+[0:02.85–0:02.97] uch
+[0:02.99–0:03.11] xil
+[0:03.15–0:03.61] proyektim
+[0:03.71–0:03.79] va
+[0:03.97–0:04.15] siz
+[0:04.35–0:04.59] oʻzingiz
+[0:04.63–0:04.89] qanaqa
+[0:04.91–0:05.09] qilib
+[0:05.13–0:05.66] GenAIdan
+[0:05.70–0:06.40] foydalanishingizni
+[0:06.76–0:07.18] koʻrsatib
+[0:07.22–0:07.58] beraman.

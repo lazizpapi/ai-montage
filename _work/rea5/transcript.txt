@@ -1,0 +1,16 @@
+# forced alignment: torchaudio MMS_FA, text from gemini.json
+
+## [0:00.08–0:04.36] Videoni boshlashimdan oldin videoga layk va menga obuna boʻlishni unutmang va bizlar boshladik.
+[0:00.08–0:00.34] Videoni
+[0:00.38–0:00.88] boshlashimdan
+[0:00.94–0:01.19] oldin
+[0:01.23–0:01.53] videoga
+[0:01.59–0:01.79] layk
+[0:01.85–0:01.91] va
+[0:01.95–0:02.17] menga
+[0:02.31–0:02.55] obuna
+[0:02.59–0:02.89] boʻlishni
+[0:02.95–0:03.35] unutmang
+[0:03.45–0:03.52] va
+[0:03.58–0:03.80] bizlar
+[0:03.90–0:04.36] boshladik

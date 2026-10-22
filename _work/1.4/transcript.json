@@ -1,0 +1,84 @@
+{
+ "model": "mms_fa (text from gemini-3.8-flash)",
+ "sentences": [
+  {
+   "text": "Qulayroq oʻrnashib oling.",
+   "start": 0.04,
+   "end": 0.986,
+   "words": [
+    {
+     "w": "Qulayroq",
+     "start": 0.04,
+     "end": 0.402
+    },
+    {
+     "w": "oʻrnashib",
+     "start": 0.422,
+     "end": 0.744
+    },
+    {
+     "w": "oling.",
+     "start": 0.764,
+     "end": 0.986
+    }
+   ]
+  },
+  {
+   "text": "Video foydali boʻladigan boʻlsa, layk va podpiskani ham bosib qoʻying.",
+   "start": 1.086,
+   "end": 4.103,
+   "words": [
+    {
+     "w": "Video",
+     "start": 1.086,
+     "end": 1.328
+    },
+    {
+     "w": "foydali",
+     "start": 1.408,
+     "end": 1.75
+    },
+    {
+     "w": "boʻladigan",
+     "start": 1.77,
+     "end": 2.172
+    },
+    {
+     "w": "boʻlsa,",
+     "start": 2.213,
+     "end": 2.414
+    },
+    {
+     "w": "layk",
+     "start": 2.514,
+     "end": 2.695
+    },
+    {
+     "w": "va",
+     "start": 2.736,
+     "end": 2.796
+    },
+    {
+     "w": "podpiskani",
+     "start": 2.836,
+     "end": 3.339
+    },
+    {
+     "w": "ham",
+     "start": 3.379,
+     "end": 3.52
+    },
+    {
+     "w": "bosib",
+     "start": 3.56,
+     "end": 3.802
+    },
+    {
+     "w": "qoʻying.",
+     "start": 3.822,
+     "end": 4.103
+    }
+   ]
+  }
+ ]
+}

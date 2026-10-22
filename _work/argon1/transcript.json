@@ -1,0 +1,612 @@
+{
+ "model": "mms_fa (text from gemini-3.1-pro-preview)",
+ "sentences": [
+  {
+   "text": "Nihoyat hammamiz kutgan Gemini toʻrt Argon sunʼiy intellekt modeli taqdim qilindi.",
+   "start": 0.06,
+   "end": 4.262,
+   "words": [
+    {
+     "w": "Nihoyat",
+     "start": 0.06,
+     "end": 0.36
+    },
+    {
+     "w": "hammamiz",
+     "start": 0.4,
+     "end": 0.74
+    },
+    {
+     "w": "kutgan",
+     "start": 0.78,
+     "end": 1.12
+    },
+    {
+     "w": "Gemini",
+     "start": 1.18,
+     "end": 1.541
+    },
+    {
+     "w": "toʻrt",
+     "start": 1.621,
+     "end": 1.861
+    },
+    {
+     "w": "Argon",
+     "start": 2.041,
+     "end": 2.421
+    },
+    {
+     "w": "sunʼiy",
+     "start": 2.561,
+     "end": 2.741
+    },
+    {
+     "w": "intellekt",
+     "start": 2.741,
+     "end": 3.061
+    },
+    {
+     "w": "modeli",
+     "start": 3.081,
+     "end": 3.401
+    },
+    {
+     "w": "taqdim",
+     "start": 3.501,
+     "end": 3.841
+    },
+    {
+     "w": "qilindi.",
+     "start": 3.902,
+     "end": 4.262
+    }
+   ]
+  },
+  {
+   "text": "U bilan hozir odamlar Garri Potterdagi xuddi mana shunaqa shaxmat oʻyinini yoki mana bunaqa arkad stildagi oʻyinlarni yoki boʻlmasa mana bunaqa uch de obyektlarni ham yaratishyapti.",
+   "start": 4.462,
+   "end": 13.905,
+   "words": [
+    {
+     "w": "U",
+     "start": 4.462,
+     "end": 4.482
+    },
+    {
+     "w": "bilan",
+     "start": 4.502,
+     "end": 4.682
+    },
+    {
+     "w": "hozir",
+     "start": 4.722,
+     "end": 4.942
+    },
+    {
+     "w": "odamlar",
+     "start": 4.962,
+     "end": 5.382
+    },
+    {
+     "w": "Garri",
+     "start": 5.522,
+     "end": 5.702
+    },
+    {
+     "w": "Potterdagi",
+     "start": 5.742,
+     "end": 6.322
+    },
+    {
+     "w": "xuddi",
+     "start": 6.443,
+     "end": 6.663
+    },
+    {
+     "w": "mana",
+     "start": 6.703,
+     "end": 6.863
+    },
+    {
+     "w": "shunaqa",
+     "start": 6.863,
+     "end": 7.203
+    },
+    {
+     "w": "shaxmat",
+     "start": 7.303,
+     "end": 7.683
+    },
+    {
+     "w": "oʻyinini",
+     "start": 7.723,
+     "end": 8.063
+    },
+    {
+     "w": "yoki",
+     "start": 8.123,
+     "end": 8.363
+    },
+    {
+     "w": "mana",
+     "start": 8.463,
+     "end": 8.643
+    },
+    {
+     "w": "bunaqa",
+     "start": 8.643,
+     "end": 8.983
+    },
+    {
+     "w": "arkad",
+     "start": 9.224,
+     "end": 9.524
+    },
+    {
+     "w": "stildagi",
+     "start": 9.604,
+     "end": 9.984
+    },
+    {
+     "w": "oʻyinlarni",
+     "start": 10.124,
+     "end": 10.544
+    },
+    {
+     "w": "yoki",
+     "start": 10.844,
+     "end": 11.064
+    },
+    {
+     "w": "boʻlmasa",
+     "start": 11.084,
+     "end": 11.424
+    },
+    {
+     "w": "mana",
+     "start": 11.504,
+     "end": 11.625
+    },
+    {
+     "w": "bunaqa",
+     "start": 11.625,
+     "end": 11.885
+    },
+    {
+     "w": "uch",
+     "start": 12.025,
+     "end": 12.145
+    },
+    {
+     "w": "de",
+     "start": 12.225,
+     "end": 12.305
+    },
+    {
+     "w": "obyektlarni",
+     "start": 12.445,
+     "end": 12.905
+    },
+    {
+     "w": "ham",
+     "start": 12.945,
+     "end": 13.145
+    },
+    {
+     "w": "yaratishyapti.",
+     "start": 13.225,
+     "end": 13.905
+    }
+   ]
+  },
+  {
+   "text": "Bugungi videoda bizlar Gemini toʻrt Argon sunʼiy intellekt modeli narxi va uni tezligini boshqa sunʼiy intellekt modellariga, yaʼni Opus beshu besh va GPT olti Astraga taqqoslashtirib koʻramiz.",
+   "start": 14.065,
+   "end": 24.49,
+   "words": [
+    {
+     "w": "Bugungi",
+     "start": 14.065,
+     "end": 14.366
+    },
+    {
+     "w": "videoda",
+     "start": 14.386,
+     "end": 14.686
+    },
+    {
+     "w": "bizlar",
+     "start": 14.786,
+     "end": 14.986
+    },
+    {
+     "w": "Gemini",
+     "start": 15.046,
+     "end": 15.366
+    },
+    {
+     "w": "toʻrt",
+     "start": 15.466,
+     "end": 15.706
+    },
+    {
+     "w": "Argon",
+     "start": 15.846,
+     "end": 16.126
+    },
+    {
+     "w": "sunʼiy",
+     "start": 16.166,
+     "end": 16.326
+    },
+    {
+     "w": "intellekt",
+     "start": 16.326,
+     "end": 16.626
+    },
+    {
+     "w": "modeli",
+     "start": 16.646,
+     "end": 16.987
+    },
+    {
+     "w": "narxi",
+     "start": 17.147,
+     "end": 17.507
+    },
+    {
+     "w": "va",
+     "start": 17.787,
+     "end": 17.867
+    },
+    {
+     "w": "uni",
+     "start": 17.987,
+     "end": 18.127
+    },
+    {
+     "w": "tezligini",
+     "start": 18.207,
+     "end": 18.727
+    },
+    {
+     "w": "boshqa",
+     "start": 19.047,
+     "end": 19.307
+    },
+    {
+     "w": "sunʼiy",
+     "start": 19.348,
+     "end": 19.528
+    },
+    {
+     "w": "intellekt",
+     "start": 19.528,
+     "end": 19.848
+    },
+    {
+     "w": "modellariga,",
+     "start": 19.868,
+     "end": 20.408
+    },
+    {
+     "w": "yaʼni",
+     "start": 20.488,
+     "end": 20.708
+    },
+    {
+     "w": "Opus",
+     "start": 20.788,
+     "end": 21.028
+    },
+    {
+     "w": "beshu",
+     "start": 21.108,
+     "end": 21.308
+    },
+    {
+     "w": "besh",
+     "start": 21.408,
+     "end": 21.628
+    },
+    {
+     "w": "va",
+     "start": 21.688,
+     "end": 21.748
+    },
+    {
+     "w": "GPT",
+     "start": 21.808,
+     "end": 22.089
+    },
+    {
+     "w": "olti",
+     "start": 22.269,
+     "end": 22.469
+    },
+    {
+     "w": "Astraga",
+     "start": 22.569,
+     "end": 23.029
+    },
+    {
+     "w": "taqqoslashtirib",
+     "start": 23.349,
+     "end": 24.029
+    },
+    {
+     "w": "koʻramiz.",
+     "start": 24.069,
+     "end": 24.49
+    }
+   ]
+  },
+  {
+   "text": "Nimaga Opus Fable emas deb sizga savol tugʻilsa, chunki Opus beshu besh modeli bu Fable beshu bir modelidan koʻra yaxshiroq va yangiroq boʻlganligi sababli bizlar...",
+   "start": 24.63,
+   "end": 33.773,
+   "words": [
+    {
+     "w": "Nimaga",
+     "start": 24.63,
+     "end": 24.89
+    },
+    {
+     "w": "Opus",
+     "start": 24.99,
+     "end": 25.27
+    },
+    {
+     "w": "Fable",
+     "start": 25.35,
+     "end": 25.65
+    },
+    {
+     "w": "emas",
+     "start": 25.67,
+     "end": 25.85
+    },
+    {
+     "w": "deb",
+     "start": 25.91,
+     "end": 26.01
+    },
+    {
+     "w": "sizga",
+     "start": 26.05,
+     "end": 26.25
+    },
+    {
+     "w": "savol",
+     "start": 26.31,
+     "end": 26.53
+    },
+    {
+     "w": "tugʻilsa,",
+     "start": 26.55,
+     "end": 26.93
+    },
+    {
+     "w": "chunki",
+     "start": 27.051,
+     "end": 27.371
+    },
+    {
+     "w": "Opus",
+     "start": 27.551,
+     "end": 27.811
+    },
+    {
+     "w": "beshu",
+     "start": 27.931,
+     "end": 28.171
+    },
+    {
+     "w": "besh",
+     "start": 28.231,
+     "end": 28.391
+    },
+    {
+     "w": "modeli",
+     "start": 28.431,
+     "end": 28.771
+    },
+    {
+     "w": "bu",
+     "start": 28.891,
+     "end": 28.991
+    },
+    {
+     "w": "Fable",
+     "start": 29.371,
+     "end": 29.712
+    },
+    {
+     "w": "beshu",
+     "start": 29.752,
+     "end": 29.952
+    },
+    {
+     "w": "bir",
+     "start": 29.992,
+     "end": 30.092
+    },
+    {
+     "w": "modelidan",
+     "start": 30.132,
+     "end": 30.552
+    },
+    {
+     "w": "koʻra",
+     "start": 30.612,
+     "end": 30.792
+    },
+    {
+     "w": "yaxshiroq",
+     "start": 30.872,
+     "end": 31.392
+    },
+    {
+     "w": "va",
+     "start": 31.512,
+     "end": 31.572
+    },
+    {
+     "w": "yangiroq",
+     "start": 31.692,
+     "end": 32.112
+    },
+    {
+     "w": "boʻlganligi",
+     "start": 32.172,
+     "end": 32.633
+    },
+    {
+     "w": "sababli",
+     "start": 32.713,
+     "end": 33.173
+    },
+    {
+     "w": "bizlar...",
+     "start": 33.533,
+     "end": 33.773
+    }
+   ]
+  },
+  {
+   "text": "Bizlar Opus besh u beshni man bugun tanlaganman.",
+   "start": 33.773,
+   "end": 35.994,
+   "words": [
+    {
+     "w": "Bizlar",
+     "start": 33.773,
+     "end": 33.953
+    },
+    {
+     "w": "Opus",
+     "start": 33.973,
+     "end": 34.213
+    },
+    {
+     "w": "besh",
+     "start": 34.293,
+     "end": 34.433
+    },
+    {
+     "w": "u",
+     "start": 34.453,
+     "end": 34.473
+    },
+    {
+     "w": "beshni",
+     "start": 34.513,
+     "end": 34.814
+    },
+    {
+     "w": "man",
+     "start": 34.934,
+     "end": 35.114
+    },
+    {
+     "w": "bugun",
+     "start": 35.174,
+     "end": 35.414
+    },
+    {
+     "w": "tanlaganman.",
+     "start": 35.454,
+     "end": 35.994
+    }
+   ]
+  },
+  {
+   "text": "Siz esa bemalol o'tirib olib o'zingizga ichadigan va yeydigan narsalaringizni olib oling va bizlar videoni boshladik.",
+   "start": 36.154,
+   "end": 41.056,
+   "words": [
+    {
+     "w": "Siz",
+     "start": 36.154,
+     "end": 36.294
+    },
+    {
+     "w": "esa",
+     "start": 36.334,
+     "end": 36.474
+    },
+    {
+     "w": "bemalol",
+     "start": 36.554,
+     "end": 36.814
+    },
+    {
+     "w": "o'tirib",
+     "start": 36.874,
+     "end": 37.114
+    },
+    {
+     "w": "olib",
+     "start": 37.134,
+     "end": 37.294
+    },
+    {
+     "w": "o'zingizga",
+     "start": 37.314,
+     "end": 37.595
+    },
+    {
+     "w": "ichadigan",
+     "start": 37.635,
+     "end": 38.075
+    },
+    {
+     "w": "va",
+     "start": 38.135,
+     "end": 38.195
+    },
+    {
+     "w": "yeydigan",
+     "start": 38.255,
+     "end": 38.575
+    },
+    {
+     "w": "narsalaringizni",
+     "start": 38.615,
+     "end": 39.115
+    },
+    {
+     "w": "olib",
+     "start": 39.135,
+     "end": 39.295
+    },
+    {
+     "w": "oling",
+     "start": 39.295,
+     "end": 39.575
+    },
+    {
+     "w": "va",
+     "start": 39.675,
+     "end": 39.735
+    },
+    {
+     "w": "bizlar",
+     "start": 39.815,
+     "end": 40.076
+    },
+    {
+     "w": "videoni",
+     "start": 40.216,
+     "end": 40.556
+    },
+    {
+     "w": "boshladik.",
+     "start": 40.596,
+     "end": 41.056
+    }
+   ]
+  }
+ ]
+}

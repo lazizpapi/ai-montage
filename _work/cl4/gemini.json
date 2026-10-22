@@ -1,0 +1,71 @@
+{
+ "model": "gemini-3.1-pro-preview",
+ "chunks": [
+  0.0,
+  4.5226875
+ ],
+ "sentences": [
+  {
+   "text": "Qoʻllab-quvvatlash uchun layk va podpiska tugmasini bosishni unutmang va bizlar boshladik.",
+   "start": 0.0,
+   "end": 4.1,
+   "words": [
+    {
+     "w": "Qoʻllab-quvvatlash",
+     "start": 0.0,
+     "end": 0.6
+    },
+    {
+     "w": "uchun",
+     "start": 0.6,
+     "end": 0.8
+    },
+    {
+     "w": "layk",
+     "start": 0.8,
+     "end": 1.1
+    },
+    {
+     "w": "va",
+     "start": 1.1,
+     "end": 1.2
+    },
+    {
+     "w": "podpiska",
+     "start": 1.2,
+     "end": 1.7
+    },
+    {
+     "w": "tugmasini",
+     "start": 1.7,
+     "end": 2.2
+    },
+    {
+     "w": "bosishni",
+     "start": 2.2,
+     "end": 2.6
+    },
+    {
+     "w": "unutmang",
+     "start": 2.6,
+     "end": 3.1
+    },
+    {
+     "w": "va",
+     "start": 3.1,
+     "end": 3.3
+    },
+    {
+     "w": "bizlar",
+     "start": 3.3,
+     "end": 3.6
+    },
+    {
+     "w": "boshladik",
+     "start": 3.6,
+     "end": 4.1
+    }
+   ]
+  }
+ ]
+}

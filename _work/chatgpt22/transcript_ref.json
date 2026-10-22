@@ -1,0 +1,2687 @@
+{
+ "model": "gemini-3.8-flash",
+ "chunks": [
+  0.0,
+  27.225,
+  60.275,
+  93.525,
+  126.62500000000001,
+  153.07500000000002,
+  182.82500000000002,
+  195.9531875
+ ],
+ "sentences": [
+  {
+   "text": "Bugun sizlar bilan hammaga mashhur ChatGPTni eng oxirgi va judayam zo'r bo'lgan funksiyalari to'g'risida o'zbekcha video ko'rib chiqamiz.",
+   "start": 0.0,
+   "end": 7.74,
+   "words": [
+    {
+     "w": "Bugun",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "w": "sizlar",
+     "start": 0.32,
+     "end": 0.64
+    },
+    {
+     "w": "bilan",
+     "start": 0.64,
+     "end": 0.9
+    },
+    {
+     "w": "hammaga",
+     "start": 0.9,
+     "end": 1.38
+    },
+    {
+     "w": "mashhur",
+     "start": 1.38,
+     "end": 1.88
+    },
+    {
+     "w": "ChatGPTni",
+     "start": 1.88,
+     "end": 2.82
+    },
+    {
+     "w": "eng",
+     "start": 2.82,
+     "end": 3.04
+    },
+    {
+     "w": "oxirgi",
+     "start": 3.04,
+     "end": 3.54
+    },
+    {
+     "w": "va",
+     "start": 3.54,
+     "end": 3.74
+    },
+    {
+     "w": "judayam",
+     "start": 3.74,
+     "end": 4.28
+    },
+    {
+     "w": "zo'r",
+     "start": 4.28,
+     "end": 4.54
+    },
+    {
+     "w": "bo'lgan",
+     "start": 4.54,
+     "end": 4.88
+    },
+    {
+     "w": "funksiyalari",
+     "start": 4.88,
+     "end": 5.58
+    },
+    {
+     "w": "to'g'risida",
+     "start": 5.58,
+     "end": 6.18
+    },
+    {
+     "w": "o'zbekcha",
+     "start": 6.18,
+     "end": 6.66
+    },
+    {
+     "w": "video",
+     "start": 6.66,
+     "end": 7.02
+    },
+    {
+     "w": "ko'rib",
+     "start": 7.02,
+     "end": 7.3
+    },
+    {
+     "w": "chiqamiz.",
+     "start": 7.3,
+     "end": 7.74
+    }
+   ]
+  },
+  {
+   "text": "Ko'pchilik ChatGPT haqida eshitgan va ChatGPTni xuddi Google poiskka o'xshab ishlatishadi va agar ishlatadigan tanishlaringiz bo'lsa, ularni orasida shunaqa miflar yuradi, ya'ni ChatGPT yolg'onchi, aldoqchi, gap olib qochadi, to'g'ri savol bersam noto'g'ri javob beradi, i tak dalee, i tak dalee, shunga o'xshagan judayam ko'plab har xil gaplar yuradi ChatGPT atrofida, lekin",
+   "start": 7.96,
+   "end": 27.23,
+   "words": [
+    {
+     "w": "Ko'pchilik",
+     "start": 7.96,
+     "end": 8.56
+    },
+    {
+     "w": "ChatGPT",
+     "start": 8.56,
+     "end": 9.18
+    },
+    {
+     "w": "haqida",
+     "start": 9.18,
+     "end": 9.52
+    },
+    {
+     "w": "eshitgan",
+     "start": 9.52,
+     "end": 9.96
+    },
+    {
+     "w": "va",
+     "start": 9.96,
+     "end": 10.16
+    },
+    {
+     "w": "ChatGPTni",
+     "start": 10.16,
+     "end": 10.84
+    },
+    {
+     "w": "xuddi",
+     "start": 10.84,
+     "end": 11.16
+    },
+    {
+     "w": "Google",
+     "start": 11.16,
+     "end": 11.44
+    },
+    {
+     "w": "poiskka",
+     "start": 11.44,
+     "end": 11.9
+    },
+    {
+     "w": "o'xshab",
+     "start": 11.9,
+     "end": 12.24
+    },
+    {
+     "w": "ishlatishadi",
+     "start": 12.24,
+     "end": 12.78
+    },
+    {
+     "w": "va",
+     "start": 12.78,
+     "end": 13.0
+    },
+    {
+     "w": "agar",
+     "start": 13.0,
+     "end": 13.26
+    },
+    {
+     "w": "ishlatadigan",
+     "start": 13.26,
+     "end": 13.82
+    },
+    {
+     "w": "tanishlaringiz",
+     "start": 13.82,
+     "end": 14.34
+    },
+    {
+     "w": "bo'lsa,",
+     "start": 14.34,
+     "end": 14.54
+    },
+    {
+     "w": "ularni",
+     "start": 14.54,
+     "end": 14.86
+    },
+    {
+     "w": "orasida",
+     "start": 14.86,
+     "end": 15.3
+    },
+    {
+     "w": "shunaqa",
+     "start": 15.3,
+     "end": 15.82
+    },
+    {
+     "w": "miflar",
+     "start": 15.82,
+     "end": 16.24
+    },
+    {
+     "w": "yuradi,",
+     "start": 16.24,
+     "end": 16.54
+    },
+    {
+     "w": "ya'ni",
+     "start": 16.54,
+     "end": 17.06
+    },
+    {
+     "w": "ChatGPT",
+     "start": 17.06,
+     "end": 17.58
+    },
+    {
+     "w": "yolg'onchi,",
+     "start": 17.58,
+     "end": 18.16
+    },
+    {
+     "w": "aldoqchi,",
+     "start": 18.16,
+     "end": 18.84
+    },
+    {
+     "w": "gap",
+     "start": 18.84,
+     "end": 19.04
+    },
+    {
+     "w": "olib",
+     "start": 19.04,
+     "end": 19.24
+    },
+    {
+     "w": "qochadi,",
+     "start": 19.24,
+     "end": 19.74
+    },
+    {
+     "w": "to'g'ri",
+     "start": 19.74,
+     "end": 20.0
+    },
+    {
+     "w": "savol",
+     "start": 20.0,
+     "end": 20.24
+    },
+    {
+     "w": "bersam",
+     "start": 20.24,
+     "end": 20.7
+    },
+    {
+     "w": "noto'g'ri",
+     "start": 20.7,
+     "end": 21.08
+    },
+    {
+     "w": "javob",
+     "start": 21.08,
+     "end": 21.36
+    },
+    {
+     "w": "beradi,",
+     "start": 21.36,
+     "end": 21.84
+    },
+    {
+     "w": "i",
+     "start": 21.84,
+     "end": 21.94
+    },
+    {
+     "w": "tak",
+     "start": 21.94,
+     "end": 22.06
+    },
+    {
+     "w": "dalee,",
+     "start": 22.06,
+     "end": 22.28
+    },
+    {
+     "w": "i",
+     "start": 22.28,
+     "end": 22.38
+    },
+    {
+     "w": "tak",
+     "start": 22.38,
+     "end": 22.5
+    },
+    {
+     "w": "dalee,",
+     "start": 22.5,
+     "end": 22.7
+    },
+    {
+     "w": "shunga",
+     "start": 22.7,
+     "end": 22.98
+    },
+    {
+     "w": "o'xshagan",
+     "start": 22.98,
+     "end": 23.36
+    },
+    {
+     "w": "judayam",
+     "start": 23.36,
+     "end": 23.76
+    },
+    {
+     "w": "ko'plab",
+     "start": 23.76,
+     "end": 24.42
+    },
+    {
+     "w": "har",
+     "start": 24.42,
+     "end": 24.56
+    },
+    {
+     "w": "xil",
+     "start": 24.56,
+     "end": 24.84
+    },
+    {
+     "w": "gaplar",
+     "start": 24.84,
+     "end": 25.18
+    },
+    {
+     "w": "yuradi",
+     "start": 25.18,
+     "end": 25.64
+    },
+    {
+     "w": "ChatGPT",
+     "start": 25.64,
+     "end": 26.16
+    },
+    {
+     "w": "atrofida,",
+     "start": 26.16,
+     "end": 26.72
+    },
+    {
+     "w": "lekin",
+     "start": 26.96,
+     "end": 27.23
+    }
+   ]
+  },
+  {
+   "text": "Aslida esa bu umuman unaqa emas.",
+   "start": 27.23,
+   "end": 29.33,
+   "words": [
+    {
+     "w": "Aslida",
+     "start": 27.23,
+     "end": 27.83
+    },
+    {
+     "w": "esa",
+     "start": 27.83,
+     "end": 28.03
+    },
+    {
+     "w": "bu",
+     "start": 28.03,
+     "end": 28.21
+    },
+    {
+     "w": "umuman",
+     "start": 28.21,
+     "end": 28.65
+    },
+    {
+     "w": "unaqa",
+     "start": 28.65,
+     "end": 29.05
+    },
+    {
+     "w": "emas.",
+     "start": 29.05,
+     "end": 29.33
+    }
+   ]
+  },
+  {
+   "text": "Agar siz videoni oxirigacha ko'radigan bo'lsangiz, biz bugun sizlar bilan aynan ChatGPT nima, u qanaqa ishlaydi va undan qanaqa promptlar orqali foydalanish kerakligini va uni umumiy hisobda faqat searchdan, ya'ni poiskdan tashqari yana aynan qanaqa funksiyalari borligi to'g'risida gaplashib chiqamiz.",
+   "start": 29.43,
+   "end": 44.7,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 29.43,
+     "end": 29.75
+    },
+    {
+     "w": "siz",
+     "start": 29.75,
+     "end": 29.98
+    },
+    {
+     "w": "videoni",
+     "start": 29.98,
+     "end": 30.3
+    },
+    {
+     "w": "oxirigacha",
+     "start": 30.3,
+     "end": 30.75
+    },
+    {
+     "w": "ko'radigan",
+     "start": 30.75,
+     "end": 31.12
+    },
+    {
+     "w": "bo'lsangiz,",
+     "start": 31.12,
+     "end": 31.51
+    },
+    {
+     "w": "biz",
+     "start": 31.57,
+     "end": 31.77
+    },
+    {
+     "w": "bugun",
+     "start": 31.77,
+     "end": 31.98
+    },
+    {
+     "w": "sizlar",
+     "start": 31.98,
+     "end": 32.23
+    },
+    {
+     "w": "bilan",
+     "start": 32.23,
+     "end": 32.45
+    },
+    {
+     "w": "aynan",
+     "start": 32.45,
+     "end": 32.79
+    },
+    {
+     "w": "ChatGPT",
+     "start": 32.79,
+     "end": 33.33
+    },
+    {
+     "w": "nima,",
+     "start": 33.33,
+     "end": 33.69
+    },
+    {
+     "w": "u",
+     "start": 33.87,
+     "end": 34.06
+    },
+    {
+     "w": "qanaqa",
+     "start": 34.06,
+     "end": 34.3
+    },
+    {
+     "w": "ishlaydi",
+     "start": 34.3,
+     "end": 34.73
+    },
+    {
+     "w": "va",
+     "start": 34.73,
+     "end": 34.87
+    },
+    {
+     "w": "undan",
+     "start": 34.87,
+     "end": 35.16
+    },
+    {
+     "w": "qanaqa",
+     "start": 35.16,
+     "end": 35.66
+    },
+    {
+     "w": "promptlar",
+     "start": 35.66,
+     "end": 36.15
+    },
+    {
+     "w": "orqali",
+     "start": 36.15,
+     "end": 36.47
+    },
+    {
+     "w": "foydalanish",
+     "start": 36.47,
+     "end": 36.91
+    },
+    {
+     "w": "kerakligini",
+     "start": 36.91,
+     "end": 37.42
+    },
+    {
+     "w": "va",
+     "start": 37.61,
+     "end": 37.89
+    },
+    {
+     "w": "uni",
+     "start": 37.89,
+     "end": 38.2
+    },
+    {
+     "w": "umumiy",
+     "start": 38.2,
+     "end": 38.62
+    },
+    {
+     "w": "hisobda",
+     "start": 38.62,
+     "end": 39.01
+    },
+    {
+     "w": "faqat",
+     "start": 39.29,
+     "end": 39.73
+    },
+    {
+     "w": "searchdan,",
+     "start": 39.73,
+     "end": 40.29
+    },
+    {
+     "w": "ya'ni",
+     "start": 40.29,
+     "end": 40.61
+    },
+    {
+     "w": "poiskdan",
+     "start": 40.61,
+     "end": 41.15
+    },
+    {
+     "w": "tashqari",
+     "start": 41.15,
+     "end": 41.59
+    },
+    {
+     "w": "yana",
+     "start": 41.59,
+     "end": 41.89
+    },
+    {
+     "w": "aynan",
+     "start": 41.89,
+     "end": 42.16
+    },
+    {
+     "w": "qanaqa",
+     "start": 42.16,
+     "end": 42.45
+    },
+    {
+     "w": "funksiyalari",
+     "start": 42.45,
+     "end": 42.98
+    },
+    {
+     "w": "borligi",
+     "start": 42.98,
+     "end": 43.3
+    },
+    {
+     "w": "to'g'risida",
+     "start": 43.3,
+     "end": 43.8
+    },
+    {
+     "w": "gaplashib",
+     "start": 43.8,
+     "end": 44.28
+    },
+    {
+     "w": "chiqamiz.",
+     "start": 44.28,
+     "end": 44.7
+    }
+   ]
+  },
+  {
+   "text": "Ismim Azizbek Bahodirov, Udevs kompaniyasining asoschisiman.",
+   "start": 44.8,
+   "end": 47.89,
+   "words": [
+    {
+     "w": "Ismim",
+     "start": 44.8,
+     "end": 45.15
+    },
+    {
+     "w": "Azizbek",
+     "start": 45.15,
+     "end": 45.59
+    },
+    {
+     "w": "Bahodirov,",
+     "start": 45.59,
+     "end": 46.19
+    },
+    {
+     "w": "Udevs",
+     "start": 46.3,
+     "end": 46.69
+    },
+    {
+     "w": "kompaniyasining",
+     "start": 46.69,
+     "end": 47.3
+    },
+    {
+     "w": "asoschisiman.",
+     "start": 47.3,
+     "end": 47.89
+    }
+   ]
+  },
+  {
+   "text": "Biz ITda oxirgi yetti yildan beri turli xil proyektlar qilganmiz, bularning umumiy soni bir yuz elliktadan oshiq.",
+   "start": 48.11,
+   "end": 53.77,
+   "words": [
+    {
+     "w": "Biz",
+     "start": 48.11,
+     "end": 48.3
+    },
+    {
+     "w": "ITda",
+     "start": 48.3,
+     "end": 48.75
+    },
+    {
+     "w": "oxirgi",
+     "start": 48.75,
+     "end": 49.12
+    },
+    {
+     "w": "yetti",
+     "start": 49.12,
+     "end": 49.41
+    },
+    {
+     "w": "yildan",
+     "start": 49.41,
+     "end": 49.67
+    },
+    {
+     "w": "beri",
+     "start": 49.67,
+     "end": 50.01
+    },
+    {
+     "w": "turli",
+     "start": 50.01,
+     "end": 50.47
+    },
+    {
+     "w": "xil",
+     "start": 50.47,
+     "end": 50.69
+    },
+    {
+     "w": "proyektlar",
+     "start": 50.69,
+     "end": 51.17
+    },
+    {
+     "w": "qilganmiz,",
+     "start": 51.17,
+     "end": 51.7
+    },
+    {
+     "w": "bularning",
+     "start": 51.8,
+     "end": 52.06
+    },
+    {
+     "w": "umumiy",
+     "start": 52.06,
+     "end": 52.37
+    },
+    {
+     "w": "soni",
+     "start": 52.37,
+     "end": 52.61
+    },
+    {
+     "w": "bir",
+     "start": 52.61,
+     "end": 52.78
+    },
+    {
+     "w": "yuz",
+     "start": 52.78,
+     "end": 52.92
+    },
+    {
+     "w": "elliktadan",
+     "start": 52.92,
+     "end": 53.45
+    },
+    {
+     "w": "oshiq.",
+     "start": 53.45,
+     "end": 53.77
+    }
+   ]
+  },
+  {
+   "text": "Oxirgi ikki-uch yildan beri biz o'zimiz ham judayam intensiv tarzda sun'iy intellektdan foydalanib kelyapmiz va",
+   "start": 54.2,
+   "end": 60.27,
+   "words": [
+    {
+     "w": "Oxirgi",
+     "start": 54.2,
+     "end": 54.61
+    },
+    {
+     "w": "ikki-uch",
+     "start": 54.61,
+     "end": 54.98
+    },
+    {
+     "w": "yildan",
+     "start": 54.98,
+     "end": 55.2
+    },
+    {
+     "w": "beri",
+     "start": 55.2,
+     "end": 55.47
+    },
+    {
+     "w": "biz",
+     "start": 55.47,
+     "end": 55.75
+    },
+    {
+     "w": "o'zimiz",
+     "start": 55.75,
+     "end": 56.06
+    },
+    {
+     "w": "ham",
+     "start": 56.06,
+     "end": 56.3
+    },
+    {
+     "w": "judayam",
+     "start": 56.33,
+     "end": 57.03
+    },
+    {
+     "w": "intensiv",
+     "start": 57.11,
+     "end": 57.77
+    },
+    {
+     "w": "tarzda",
+     "start": 57.77,
+     "end": 58.2
+    },
+    {
+     "w": "sun'iy",
+     "start": 58.2,
+     "end": 58.62
+    },
+    {
+     "w": "intellektdan",
+     "start": 58.62,
+     "end": 59.06
+    },
+    {
+     "w": "foydalanib",
+     "start": 59.06,
+     "end": 59.55
+    },
+    {
+     "w": "kelyapmiz",
+     "start": 59.55,
+     "end": 59.97
+    },
+    {
+     "w": "va",
+     "start": 59.97,
+     "end": 60.27
+    }
+   ]
+  },
+  {
+   "text": "Aynan shu sun'iy intellekt orqali bizlar o'zimizning kompaniyamizning effektivligini uch-to'rt barobardan ham oshiqroqqa oshira oldik",
+   "start": 60.32,
+   "end": 67.0,
+   "words": [
+    {
+     "w": "Aynan",
+     "start": 60.32,
+     "end": 60.71
+    },
+    {
+     "w": "shu",
+     "start": 60.74,
+     "end": 61.0
+    },
+    {
+     "w": "sun'iy",
+     "start": 61.0,
+     "end": 61.38
+    },
+    {
+     "w": "intellekt",
+     "start": 61.38,
+     "end": 61.91
+    },
+    {
+     "w": "orqali",
+     "start": 61.93,
+     "end": 62.32
+    },
+    {
+     "w": "bizlar",
+     "start": 62.32,
+     "end": 62.64
+    },
+    {
+     "w": "o'zimizning",
+     "start": 62.64,
+     "end": 63.09
+    },
+    {
+     "w": "kompaniyamizning",
+     "start": 63.09,
+     "end": 63.77
+    },
+    {
+     "w": "effektivligini",
+     "start": 63.78,
+     "end": 64.47
+    },
+    {
+     "w": "uch-to'rt",
+     "start": 64.47,
+     "end": 65.16
+    },
+    {
+     "w": "barobardan",
+     "start": 65.16,
+     "end": 65.7
+    },
+    {
+     "w": "ham",
+     "start": 65.7,
+     "end": 65.83
+    },
+    {
+     "w": "oshiqroqqa",
+     "start": 65.83,
+     "end": 66.38
+    },
+    {
+     "w": "oshira",
+     "start": 66.38,
+     "end": 66.69
+    },
+    {
+     "w": "oldik",
+     "start": 66.69,
+     "end": 67.0
+    }
+   ]
+  },
+  {
+   "text": "va video davomida ko'radigan bo'lsangiz aynan bizlar buni qanaqa amalga oshirdik va bu yerda ChatGPTning tutgan o'rni nimaligi to'g'risida ham gapirib o'tib ketaman.",
+   "start": 67.14,
+   "end": 75.0,
+   "words": [
+    {
+     "w": "va",
+     "start": 67.14,
+     "end": 67.42
+    },
+    {
+     "w": "video",
+     "start": 67.42,
+     "end": 67.69
+    },
+    {
+     "w": "davomida",
+     "start": 67.69,
+     "end": 68.11
+    },
+    {
+     "w": "ko'radigan",
+     "start": 68.11,
+     "end": 68.52
+    },
+    {
+     "w": "bo'lsangiz",
+     "start": 68.52,
+     "end": 68.91
+    },
+    {
+     "w": "aynan",
+     "start": 69.14,
+     "end": 69.44
+    },
+    {
+     "w": "bizlar",
+     "start": 69.44,
+     "end": 69.75
+    },
+    {
+     "w": "buni",
+     "start": 69.75,
+     "end": 69.95
+    },
+    {
+     "w": "qanaqa",
+     "start": 69.95,
+     "end": 70.27
+    },
+    {
+     "w": "amalga",
+     "start": 70.27,
+     "end": 70.64
+    },
+    {
+     "w": "oshirdik",
+     "start": 70.64,
+     "end": 71.17
+    },
+    {
+     "w": "va",
+     "start": 71.27,
+     "end": 71.5
+    },
+    {
+     "w": "bu",
+     "start": 71.5,
+     "end": 71.64
+    },
+    {
+     "w": "yerda",
+     "start": 71.64,
+     "end": 71.8
+    },
+    {
+     "w": "ChatGPTning",
+     "start": 71.8,
+     "end": 72.45
+    },
+    {
+     "w": "tutgan",
+     "start": 72.45,
+     "end": 72.8
+    },
+    {
+     "w": "o'rni",
+     "start": 72.8,
+     "end": 73.05
+    },
+    {
+     "w": "nimaligi",
+     "start": 73.05,
+     "end": 73.5
+    },
+    {
+     "w": "to'g'risida",
+     "start": 73.5,
+     "end": 73.83
+    },
+    {
+     "w": "ham",
+     "start": 73.83,
+     "end": 74.0
+    },
+    {
+     "w": "gapirib",
+     "start": 74.0,
+     "end": 74.34
+    },
+    {
+     "w": "o'tib",
+     "start": 74.34,
+     "end": 74.55
+    },
+    {
+     "w": "ketaman.",
+     "start": 74.55,
+     "end": 75.0
+    }
+   ]
+  },
+  {
+   "text": "Boshlashimizdan oldin ChatGPT haqida qisqacha faktlar bilan tanishtirib o'tsam.",
+   "start": 75.16,
+   "end": 79.11,
+   "words": [
+    {
+     "w": "Boshlashimizdan",
+     "start": 75.16,
+     "end": 75.92
+    },
+    {
+     "w": "oldin",
+     "start": 75.92,
+     "end": 76.2
+    },
+    {
+     "w": "ChatGPT",
+     "start": 76.2,
+     "end": 76.78
+    },
+    {
+     "w": "haqida",
+     "start": 76.78,
+     "end": 77.16
+    },
+    {
+     "w": "qisqacha",
+     "start": 77.16,
+     "end": 77.66
+    },
+    {
+     "w": "faktlar",
+     "start": 77.66,
+     "end": 78.03
+    },
+    {
+     "w": "bilan",
+     "start": 78.03,
+     "end": 78.25
+    },
+    {
+     "w": "tanishtirib",
+     "start": 78.25,
+     "end": 78.8
+    },
+    {
+     "w": "o'tsam.",
+     "start": 78.8,
+     "end": 79.11
+    }
+   ]
+  },
+  {
+   "text": "ChatGPT bu OpenAI kompaniyasi tomonidan ishlab chiqarilgan produkt",
+   "start": 79.19,
+   "end": 82.83,
+   "words": [
+    {
+     "w": "ChatGPT",
+     "start": 79.19,
+     "end": 79.78
+    },
+    {
+     "w": "bu",
+     "start": 79.78,
+     "end": 80.0
+    },
+    {
+     "w": "OpenAI",
+     "start": 80.0,
+     "end": 80.58
+    },
+    {
+     "w": "kompaniyasi",
+     "start": 80.58,
+     "end": 81.16
+    },
+    {
+     "w": "tomonidan",
+     "start": 81.16,
+     "end": 81.64
+    },
+    {
+     "w": "ishlab",
+     "start": 81.64,
+     "end": 81.92
+    },
+    {
+     "w": "chiqarilgan",
+     "start": 81.92,
+     "end": 82.33
+    },
+    {
+     "w": "produkt",
+     "start": 82.33,
+     "end": 82.83
+    }
+   ]
+  },
+  {
+   "text": "va ChatGPT ikki ming yigirma ikkinchi yili noyabr oyida zapusk qilingan ya'ni ishlatishga ommaga taqdim etilgan.",
+   "start": 82.84,
+   "end": 88.44,
+   "words": [
+    {
+     "w": "va",
+     "start": 82.84,
+     "end": 83.06
+    },
+    {
+     "w": "ChatGPT",
+     "start": 83.06,
+     "end": 83.63
+    },
+    {
+     "w": "ikki",
+     "start": 83.63,
+     "end": 83.86
+    },
+    {
+     "w": "ming",
+     "start": 83.86,
+     "end": 84.02
+    },
+    {
+     "w": "yigirma",
+     "start": 84.02,
+     "end": 84.35
+    },
+    {
+     "w": "ikkinchi",
+     "start": 84.35,
+     "end": 84.75
+    },
+    {
+     "w": "yili",
+     "start": 84.75,
+     "end": 84.94
+    },
+    {
+     "w": "noyabr",
+     "start": 84.94,
+     "end": 85.31
+    },
+    {
+     "w": "oyida",
+     "start": 85.31,
+     "end": 85.69
+    },
+    {
+     "w": "zapusk",
+     "start": 85.72,
+     "end": 86.06
+    },
+    {
+     "w": "qilingan",
+     "start": 86.06,
+     "end": 86.52
+    },
+    {
+     "w": "ya'ni",
+     "start": 86.52,
+     "end": 86.75
+    },
+    {
+     "w": "ishlatishga",
+     "start": 86.75,
+     "end": 87.23
+    },
+    {
+     "w": "ommaga",
+     "start": 87.23,
+     "end": 87.62
+    },
+    {
+     "w": "taqdim",
+     "start": 87.62,
+     "end": 87.97
+    },
+    {
+     "w": "etilgan.",
+     "start": 87.97,
+     "end": 88.44
+    }
+   ]
+  },
+  {
+   "text": "Eng qiziq ma'lumot dunyoda odamlar bir milliontalik foydalanuvchiga chiqadigan vaqt",
+   "start": 88.58,
+   "end": 93.53,
+   "words": [
+    {
+     "w": "Eng",
+     "start": 88.58,
+     "end": 88.88
+    },
+    {
+     "w": "qiziq",
+     "start": 88.88,
+     "end": 89.14
+    },
+    {
+     "w": "ma'lumot",
+     "start": 89.14,
+     "end": 89.78
+    },
+    {
+     "w": "dunyoda",
+     "start": 90.02,
+     "end": 90.5
+    },
+    {
+     "w": "odamlar",
+     "start": 90.5,
+     "end": 91.0
+    },
+    {
+     "w": "bir",
+     "start": 91.2,
+     "end": 91.53
+    },
+    {
+     "w": "milliontalik",
+     "start": 91.53,
+     "end": 92.11
+    },
+    {
+     "w": "foydalanuvchiga",
+     "start": 92.11,
+     "end": 92.82
+    },
+    {
+     "w": "chiqadigan",
+     "start": 92.82,
+     "end": 93.42
+    },
+    {
+     "w": "vaqt",
+     "start": 93.42,
+     "end": 93.53
+    }
+   ]
+  },
+  {
+   "text": "har xil kompaniyalarda, har xil produktlarda har xil vaqt olgan.",
+   "start": 93.53,
+   "end": 96.92,
+   "words": [
+    {
+     "w": "har",
+     "start": 93.53,
+     "end": 94.04
+    },
+    {
+     "w": "xil",
+     "start": 94.04,
+     "end": 94.25
+    },
+    {
+     "w": "kompaniyalarda,",
+     "start": 94.25,
+     "end": 94.97
+    },
+    {
+     "w": "har",
+     "start": 94.97,
+     "end": 95.15
+    },
+    {
+     "w": "xil",
+     "start": 95.15,
+     "end": 95.36
+    },
+    {
+     "w": "produktlarda",
+     "start": 95.36,
+     "end": 95.9
+    },
+    {
+     "w": "har",
+     "start": 95.9,
+     "end": 96.11
+    },
+    {
+     "w": "xil",
+     "start": 96.11,
+     "end": 96.29
+    },
+    {
+     "w": "vaqt",
+     "start": 96.29,
+     "end": 96.56
+    },
+    {
+     "w": "olgan.",
+     "start": 96.56,
+     "end": 96.92
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun, radio butun bir millionta odam foydalanishi uchun bir necha oʻnlab yillab vaqt ketgan.",
+   "start": 96.95,
+   "end": 102.31,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 96.95,
+     "end": 97.37
+    },
+    {
+     "w": "uchun,",
+     "start": 97.37,
+     "end": 97.67
+    },
+    {
+     "w": "radio",
+     "start": 97.82,
+     "end": 98.39
+    },
+    {
+     "w": "butun",
+     "start": 98.39,
+     "end": 98.69
+    },
+    {
+     "w": "bir",
+     "start": 98.69,
+     "end": 98.81
+    },
+    {
+     "w": "millionta",
+     "start": 98.81,
+     "end": 99.29
+    },
+    {
+     "w": "odam",
+     "start": 99.29,
+     "end": 99.62
+    },
+    {
+     "w": "foydalanishi",
+     "start": 99.62,
+     "end": 100.25
+    },
+    {
+     "w": "uchun",
+     "start": 100.25,
+     "end": 100.48
+    },
+    {
+     "w": "bir",
+     "start": 100.48,
+     "end": 100.67
+    },
+    {
+     "w": "necha",
+     "start": 100.67,
+     "end": 100.94
+    },
+    {
+     "w": "oʻnlab",
+     "start": 100.94,
+     "end": 101.27
+    },
+    {
+     "w": "yillab",
+     "start": 101.27,
+     "end": 101.69
+    },
+    {
+     "w": "vaqt",
+     "start": 101.69,
+     "end": 101.96
+    },
+    {
+     "w": "ketgan.",
+     "start": 101.96,
+     "end": 102.31
+    }
+   ]
+  },
+  {
+   "text": "Televizorda ham bu bir necha yillar davom etadi.",
+   "start": 102.38,
+   "end": 104.75,
+   "words": [
+    {
+     "w": "Televizorda",
+     "start": 102.38,
+     "end": 102.92
+    },
+    {
+     "w": "ham",
+     "start": 102.92,
+     "end": 103.09
+    },
+    {
+     "w": "bu",
+     "start": 103.09,
+     "end": 103.22
+    },
+    {
+     "w": "bir",
+     "start": 103.22,
+     "end": 103.4
+    },
+    {
+     "w": "necha",
+     "start": 103.4,
+     "end": 103.67
+    },
+    {
+     "w": "yillar",
+     "start": 103.67,
+     "end": 104.0
+    },
+    {
+     "w": "davom",
+     "start": 104.0,
+     "end": 104.36
+    },
+    {
+     "w": "etadi.",
+     "start": 104.36,
+     "end": 104.75
+    }
+   ]
+  },
+  {
+   "text": "Eng oxirgi rekordlardan bittasi bu Facebookda boʻlgan va aynan ChatGPT bu rekordlarni hamma-hammasini judayam tezlik bilan yangiladi.",
+   "start": 104.99,
+   "end": 112.19,
+   "words": [
+    {
+     "w": "Eng",
+     "start": 104.99,
+     "end": 105.17
+    },
+    {
+     "w": "oxirgi",
+     "start": 105.17,
+     "end": 105.53
+    },
+    {
+     "w": "rekordlardan",
+     "start": 105.53,
+     "end": 106.16
+    },
+    {
+     "w": "bittasi",
+     "start": 106.16,
+     "end": 106.49
+    },
+    {
+     "w": "bu",
+     "start": 106.49,
+     "end": 106.61
+    },
+    {
+     "w": "Facebookda",
+     "start": 106.61,
+     "end": 107.15
+    },
+    {
+     "w": "boʻlgan",
+     "start": 107.15,
+     "end": 107.51
+    },
+    {
+     "w": "va",
+     "start": 107.59,
+     "end": 107.81
+    },
+    {
+     "w": "aynan",
+     "start": 107.81,
+     "end": 108.17
+    },
+    {
+     "w": "ChatGPT",
+     "start": 108.17,
+     "end": 108.92
+    },
+    {
+     "w": "bu",
+     "start": 108.92,
+     "end": 109.06
+    },
+    {
+     "w": "rekordlarni",
+     "start": 109.06,
+     "end": 109.67
+    },
+    {
+     "w": "hamma-hammasini",
+     "start": 109.67,
+     "end": 110.42
+    },
+    {
+     "w": "judayam",
+     "start": 110.42,
+     "end": 111.05
+    },
+    {
+     "w": "tezlik",
+     "start": 111.05,
+     "end": 111.38
+    },
+    {
+     "w": "bilan",
+     "start": 111.38,
+     "end": 111.59
+    },
+    {
+     "w": "yangiladi.",
+     "start": 111.59,
+     "end": 112.19
+    }
+   ]
+  },
+  {
+   "text": "Sababi, bor-yoʻgʻi besh kun ichida ChatGPTni dunyo boʻyicha foydalanuvchilar soni bir milliondan oshgan.",
+   "start": 112.25,
+   "end": 118.7,
+   "words": [
+    {
+     "w": "Sababi,",
+     "start": 112.25,
+     "end": 112.88
+    },
+    {
+     "w": "bor-yoʻgʻi",
+     "start": 113.39,
+     "end": 113.93
+    },
+    {
+     "w": "besh",
+     "start": 113.93,
+     "end": 114.2
+    },
+    {
+     "w": "kun",
+     "start": 114.2,
+     "end": 114.41
+    },
+    {
+     "w": "ichida",
+     "start": 114.41,
+     "end": 114.89
+    },
+    {
+     "w": "ChatGPTni",
+     "start": 115.19,
+     "end": 115.91
+    },
+    {
+     "w": "dunyo",
+     "start": 115.91,
+     "end": 116.21
+    },
+    {
+     "w": "boʻyicha",
+     "start": 116.21,
+     "end": 116.56
+    },
+    {
+     "w": "foydalanuvchilar",
+     "start": 116.56,
+     "end": 117.31
+    },
+    {
+     "w": "soni",
+     "start": 117.31,
+     "end": 117.65
+    },
+    {
+     "w": "bir",
+     "start": 117.65,
+     "end": 117.8
+    },
+    {
+     "w": "milliondan",
+     "start": 117.8,
+     "end": 118.34
+    },
+    {
+     "w": "oshgan.",
+     "start": 118.34,
+     "end": 118.7
+    }
+   ]
+  },
+  {
+   "text": "Tasavvur qilasizmi, bu kuniga ikki yuz mingtadan oshiq foydalanuvchi ChatGPTni skachat qilib ishlatib koʻrgan degani.",
+   "start": 118.81,
+   "end": 124.43,
+   "words": [
+    {
+     "w": "Tasavvur",
+     "start": 118.81,
+     "end": 119.21
+    },
+    {
+     "w": "qilasizmi,",
+     "start": 119.21,
+     "end": 119.66
+    },
+    {
+     "w": "bu",
+     "start": 119.75,
+     "end": 119.93
+    },
+    {
+     "w": "kuniga",
+     "start": 119.93,
+     "end": 120.31
+    },
+    {
+     "w": "ikki",
+     "start": 120.31,
+     "end": 120.53
+    },
+    {
+     "w": "yuz",
+     "start": 120.53,
+     "end": 120.71
+    },
+    {
+     "w": "mingtadan",
+     "start": 120.71,
+     "end": 121.09
+    },
+    {
+     "w": "oshiq",
+     "start": 121.09,
+     "end": 121.37
+    },
+    {
+     "w": "foydalanuvchi",
+     "start": 121.37,
+     "end": 122.06
+    },
+    {
+     "w": "ChatGPTni",
+     "start": 122.06,
+     "end": 122.72
+    },
+    {
+     "w": "skachat",
+     "start": 122.72,
+     "end": 123.14
+    },
+    {
+     "w": "qilib",
+     "start": 123.14,
+     "end": 123.38
+    },
+    {
+     "w": "ishlatib",
+     "start": 123.38,
+     "end": 123.8
+    },
+    {
+     "w": "koʻrgan",
+     "start": 123.8,
+     "end": 124.12
+    },
+    {
+     "w": "degani.",
+     "start": 124.12,
+     "end": 124.43
+    }
+   ]
+  },
+  {
+   "text": "Undan tashqari, bor-yoʻgʻi atigi",
+   "start": 124.55,
+   "end": 126.63,
+   "words": [
+    {
+     "w": "Undan",
+     "start": 124.55,
+     "end": 124.88
+    },
+    {
+     "w": "tashqari,",
+     "start": 124.88,
+     "end": 125.39
+    },
+    {
+     "w": "bor-yoʻgʻi",
+     "start": 125.59,
+     "end": 126.11
+    },
+    {
+     "w": "atigi",
+     "start": 126.11,
+     "end": 126.63
+    }
+   ]
+  },
+  {
+   "text": "Ikki oy ichida 100 milliontadan oshiq dunyo aholisi ChatGPTdan foydalanishni boshlagan,",
+   "start": 126.68,
+   "end": 131.08,
+   "words": [
+    {
+     "w": "Ikki",
+     "start": 126.68,
+     "end": 126.98
+    },
+    {
+     "w": "oy",
+     "start": 126.98,
+     "end": 127.21
+    },
+    {
+     "w": "ichida",
+     "start": 127.21,
+     "end": 127.62
+    },
+    {
+     "w": "100",
+     "start": 127.62,
+     "end": 127.97
+    },
+    {
+     "w": "milliontadan",
+     "start": 127.97,
+     "end": 128.58
+    },
+    {
+     "w": "oshiq",
+     "start": 128.58,
+     "end": 128.85
+    },
+    {
+     "w": "dunyo",
+     "start": 128.85,
+     "end": 129.08
+    },
+    {
+     "w": "aholisi",
+     "start": 129.08,
+     "end": 129.5
+    },
+    {
+     "w": "ChatGPTdan",
+     "start": 129.5,
+     "end": 130.12
+    },
+    {
+     "w": "foydalanishni",
+     "start": 130.12,
+     "end": 130.72
+    },
+    {
+     "w": "boshlagan,",
+     "start": 130.72,
+     "end": 131.08
+    }
+   ]
+  },
+  {
+   "text": "chunki bu aynan sunʼiy intellekt sohasida judayam ommaviy, eng hayp boʻlgan, eng topga chiqqan produkt boʻlgani uchun.",
+   "start": 131.3,
+   "end": 138.52,
+   "words": [
+    {
+     "w": "chunki",
+     "start": 131.3,
+     "end": 131.59
+    },
+    {
+     "w": "bu",
+     "start": 131.59,
+     "end": 131.8
+    },
+    {
+     "w": "aynan",
+     "start": 131.8,
+     "end": 132.11
+    },
+    {
+     "w": "sunʼiy",
+     "start": 132.11,
+     "end": 132.55
+    },
+    {
+     "w": "intellekt",
+     "start": 132.55,
+     "end": 132.99
+    },
+    {
+     "w": "sohasida",
+     "start": 132.99,
+     "end": 133.57
+    },
+    {
+     "w": "judayam",
+     "start": 133.71,
+     "end": 134.2
+    },
+    {
+     "w": "ommaviy,",
+     "start": 134.2,
+     "end": 134.79
+    },
+    {
+     "w": "eng",
+     "start": 134.99,
+     "end": 135.41
+    },
+    {
+     "w": "hayp",
+     "start": 135.41,
+     "end": 136.1
+    },
+    {
+     "w": "boʻlgan,",
+     "start": 136.1,
+     "end": 136.42
+    },
+    {
+     "w": "eng",
+     "start": 136.42,
+     "end": 136.68
+    },
+    {
+     "w": "topga",
+     "start": 136.68,
+     "end": 137.05
+    },
+    {
+     "w": "chiqqan",
+     "start": 137.05,
+     "end": 137.37
+    },
+    {
+     "w": "produkt",
+     "start": 137.37,
+     "end": 137.86
+    },
+    {
+     "w": "boʻlgani",
+     "start": 137.86,
+     "end": 138.26
+    },
+    {
+     "w": "uchun.",
+     "start": 138.26,
+     "end": 138.52
+    }
+   ]
+  },
+  {
+   "text": "Hozirgi kunga kelib haftalik ChatGPTning umumiy foydalanuvchilar soni 900 milliondan oshadi,",
+   "start": 138.81,
+   "end": 143.69,
+   "words": [
+    {
+     "w": "Hozirgi",
+     "start": 138.81,
+     "end": 139.2
+    },
+    {
+     "w": "kunga",
+     "start": 139.2,
+     "end": 139.41
+    },
+    {
+     "w": "kelib",
+     "start": 139.41,
+     "end": 139.67
+    },
+    {
+     "w": "haftalik",
+     "start": 139.71,
+     "end": 140.19
+    },
+    {
+     "w": "ChatGPTning",
+     "start": 140.19,
+     "end": 140.81
+    },
+    {
+     "w": "umumiy",
+     "start": 140.81,
+     "end": 141.17
+    },
+    {
+     "w": "foydalanuvchilar",
+     "start": 141.17,
+     "end": 141.88
+    },
+    {
+     "w": "soni",
+     "start": 141.88,
+     "end": 142.31
+    },
+    {
+     "w": "900",
+     "start": 142.31,
+     "end": 142.77
+    },
+    {
+     "w": "milliondan",
+     "start": 142.77,
+     "end": 143.26
+    },
+    {
+     "w": "oshadi,",
+     "start": 143.26,
+     "end": 143.69
+    }
+   ]
+  },
+  {
+   "text": "bu degani dunyodagi 10 foizdan oshiq aholi har hafta albatta ChatGPT bilan foydalanadi degani.",
+   "start": 143.72,
+   "end": 149.14,
+   "words": [
+    {
+     "w": "bu",
+     "start": 143.72,
+     "end": 143.89
+    },
+    {
+     "w": "degani",
+     "start": 143.89,
+     "end": 144.28
+    },
+    {
+     "w": "dunyodagi",
+     "start": 144.28,
+     "end": 144.88
+    },
+    {
+     "w": "10",
+     "start": 144.88,
+     "end": 145.12
+    },
+    {
+     "w": "foizdan",
+     "start": 145.12,
+     "end": 145.54
+    },
+    {
+     "w": "oshiq",
+     "start": 145.54,
+     "end": 145.79
+    },
+    {
+     "w": "aholi",
+     "start": 145.79,
+     "end": 146.27
+    },
+    {
+     "w": "har",
+     "start": 146.45,
+     "end": 146.71
+    },
+    {
+     "w": "hafta",
+     "start": 146.71,
+     "end": 147.07
+    },
+    {
+     "w": "albatta",
+     "start": 147.07,
+     "end": 147.52
+    },
+    {
+     "w": "ChatGPT",
+     "start": 147.52,
+     "end": 148.12
+    },
+    {
+     "w": "bilan",
+     "start": 148.12,
+     "end": 148.32
+    },
+    {
+     "w": "foydalanadi",
+     "start": 148.32,
+     "end": 148.88
+    },
+    {
+     "w": "degani.",
+     "start": 148.88,
+     "end": 149.14
+    }
+   ]
+  },
+  {
+   "text": "Undan tashqari, bir hafta davomida ChatGPT orqali 18",
+   "start": 149.49,
+   "end": 153.02,
+   "words": [
+    {
+     "w": "Undan",
+     "start": 149.49,
+     "end": 149.78
+    },
+    {
+     "w": "tashqari,",
+     "start": 149.78,
+     "end": 150.26
+    },
+    {
+     "w": "bir",
+     "start": 150.26,
+     "end": 150.49
+    },
+    {
+     "w": "hafta",
+     "start": 150.49,
+     "end": 150.79
+    },
+    {
+     "w": "davomida",
+     "start": 150.79,
+     "end": 151.21
+    },
+    {
+     "w": "ChatGPT",
+     "start": 151.21,
+     "end": 151.81
+    },
+    {
+     "w": "orqali",
+     "start": 151.81,
+     "end": 152.31
+    },
+    {
+     "w": "18",
+     "start": 152.38,
+     "end": 153.02
+    }
+   ]
+  },
+  {
+   "text": "milliarddan oshiq har xil informatsiyalar almashiniladi.",
+   "start": 153.12,
+   "end": 156.28,
+   "words": [
+    {
+     "w": "milliarddan",
+     "start": 153.12,
+     "end": 153.78
+    },
+    {
+     "w": "oshiq",
+     "start": 153.78,
+     "end": 154.2
+    },
+    {
+     "w": "har",
+     "start": 154.22,
+     "end": 154.42
+    },
+    {
+     "w": "xil",
+     "start": 154.42,
+     "end": 154.7
+    },
+    {
+     "w": "informatsiyalar",
+     "start": 154.7,
+     "end": 155.58
+    },
+    {
+     "w": "almashiniladi",
+     "start": 155.58,
+     "end": 156.28
+    }
+   ]
+  },
+  {
+   "text": "Shundan kelib chiqib bilishimiz mumkin, aynan kim ChatGPTni ishlatayotgan bo'lsa, u o'sha dunyoning o'n foizli qatlamiga qo'shila oladi va u boshqalarga nisbatan bir nechta qadam oldinda keta oladi.",
+   "start": 156.34,
+   "end": 166.64,
+   "words": [
+    {
+     "w": "Shundan",
+     "start": 156.34,
+     "end": 156.74
+    },
+    {
+     "w": "kelib",
+     "start": 156.74,
+     "end": 156.98
+    },
+    {
+     "w": "chiqib",
+     "start": 156.98,
+     "end": 157.26
+    },
+    {
+     "w": "bilishimiz",
+     "start": 157.26,
+     "end": 157.78
+    },
+    {
+     "w": "mumkin",
+     "start": 157.78,
+     "end": 158.14
+    },
+    {
+     "w": "aynan",
+     "start": 158.32,
+     "end": 158.64
+    },
+    {
+     "w": "kim",
+     "start": 158.64,
+     "end": 158.94
+    },
+    {
+     "w": "ChatGPTni",
+     "start": 158.94,
+     "end": 159.54
+    },
+    {
+     "w": "ishlatayotgan",
+     "start": 159.54,
+     "end": 160.2
+    },
+    {
+     "w": "bo'lsa",
+     "start": 160.2,
+     "end": 160.5
+    },
+    {
+     "w": "u",
+     "start": 160.52,
+     "end": 160.64
+    },
+    {
+     "w": "o'sha",
+     "start": 160.64,
+     "end": 160.9
+    },
+    {
+     "w": "dunyoning",
+     "start": 160.9,
+     "end": 161.4
+    },
+    {
+     "w": "o'n",
+     "start": 161.4,
+     "end": 161.66
+    },
+    {
+     "w": "foizli",
+     "start": 161.66,
+     "end": 162.18
+    },
+    {
+     "w": "qatlamiga",
+     "start": 162.18,
+     "end": 162.62
+    },
+    {
+     "w": "qo'shila",
+     "start": 162.62,
+     "end": 162.94
+    },
+    {
+     "w": "oladi",
+     "start": 162.94,
+     "end": 163.24
+    },
+    {
+     "w": "va",
+     "start": 163.3,
+     "end": 163.44
+    },
+    {
+     "w": "u",
+     "start": 163.44,
+     "end": 163.56
+    },
+    {
+     "w": "boshqalarga",
+     "start": 163.56,
+     "end": 164.22
+    },
+    {
+     "w": "nisbatan",
+     "start": 164.22,
+     "end": 164.68
+    },
+    {
+     "w": "bir",
+     "start": 164.74,
+     "end": 164.9
+    },
+    {
+     "w": "nechta",
+     "start": 164.9,
+     "end": 165.26
+    },
+    {
+     "w": "qadam",
+     "start": 165.26,
+     "end": 165.64
+    },
+    {
+     "w": "oldinda",
+     "start": 165.64,
+     "end": 166.08
+    },
+    {
+     "w": "keta",
+     "start": 166.08,
+     "end": 166.28
+    },
+    {
+     "w": "oladi",
+     "start": 166.28,
+     "end": 166.64
+    }
+   ]
+  },
+  {
+   "text": "Ana endi siz to'qqiz yuz milliontani ichida ham top bir foizga kirishingiz uchun, siz undan to'g'ri foydalanishni bilishingiz kerak.",
+   "start": 166.8,
+   "end": 173.16,
+   "words": [
+    {
+     "w": "Ana",
+     "start": 166.8,
+     "end": 167.0
+    },
+    {
+     "w": "endi",
+     "start": 167.0,
+     "end": 167.26
+    },
+    {
+     "w": "siz",
+     "start": 167.26,
+     "end": 167.48
+    },
+    {
+     "w": "to'qqiz",
+     "start": 167.48,
+     "end": 167.86
+    },
+    {
+     "w": "yuz",
+     "start": 167.86,
+     "end": 168.1
+    },
+    {
+     "w": "milliontani",
+     "start": 168.1,
+     "end": 168.56
+    },
+    {
+     "w": "ichida",
+     "start": 168.56,
+     "end": 168.9
+    },
+    {
+     "w": "ham",
+     "start": 168.9,
+     "end": 169.1
+    },
+    {
+     "w": "top",
+     "start": 169.1,
+     "end": 169.4
+    },
+    {
+     "w": "bir",
+     "start": 169.4,
+     "end": 169.62
+    },
+    {
+     "w": "foizga",
+     "start": 169.62,
+     "end": 170.1
+    },
+    {
+     "w": "kirishingiz",
+     "start": 170.1,
+     "end": 170.66
+    },
+    {
+     "w": "uchun",
+     "start": 170.66,
+     "end": 171.0
+    },
+    {
+     "w": "siz",
+     "start": 171.04,
+     "end": 171.22
+    },
+    {
+     "w": "undan",
+     "start": 171.22,
+     "end": 171.5
+    },
+    {
+     "w": "to'g'ri",
+     "start": 171.5,
+     "end": 171.78
+    },
+    {
+     "w": "foydalanishni",
+     "start": 171.78,
+     "end": 172.38
+    },
+    {
+     "w": "bilishingiz",
+     "start": 172.38,
+     "end": 172.8
+    },
+    {
+     "w": "kerak",
+     "start": 172.8,
+     "end": 173.16
+    }
+   ]
+  },
+  {
+   "text": "Lekin afsuski, to'qqiz yuz million aholining ichida daje bir foiz odam ham ChatGPT bilan o'zi aslida qanaqa to'g'ri foydalanish kerakligini bilishmaydi va agar videoni oxirigacha ko'radigan bo'lsangiz, biz sizga...",
+   "start": 173.4,
+   "end": 182.83,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 173.4,
+     "end": 173.68
+    },
+    {
+     "w": "afsuski",
+     "start": 173.68,
+     "end": 174.16
+    },
+    {
+     "w": "to'qqiz",
+     "start": 174.22,
+     "end": 174.54
+    },
+    {
+     "w": "yuz",
+     "start": 174.54,
+     "end": 174.76
+    },
+    {
+     "w": "million",
+     "start": 174.76,
+     "end": 175.14
+    },
+    {
+     "w": "aholining",
+     "start": 175.14,
+     "end": 175.54
+    },
+    {
+     "w": "ichida",
+     "start": 175.54,
+     "end": 175.92
+    },
+    {
+     "w": "daje",
+     "start": 176.0,
+     "end": 176.4
+    },
+    {
+     "w": "bir",
+     "start": 176.4,
+     "end": 176.62
+    },
+    {
+     "w": "foiz",
+     "start": 176.62,
+     "end": 177.02
+    },
+    {
+     "w": "odam",
+     "start": 177.02,
+     "end": 177.38
+    },
+    {
+     "w": "ham",
+     "start": 177.38,
+     "end": 177.58
+    },
+    {
+     "w": "ChatGPT",
+     "start": 177.58,
+     "end": 178.18
+    },
+    {
+     "w": "bilan",
+     "start": 178.18,
+     "end": 178.42
+    },
+    {
+     "w": "o'zi",
+     "start": 178.42,
+     "end": 178.72
+    },
+    {
+     "w": "aslida",
+     "start": 178.72,
+     "end": 179.12
+    },
+    {
+     "w": "qanaqa",
+     "start": 179.22,
+     "end": 179.62
+    },
+    {
+     "w": "to'g'ri",
+     "start": 179.62,
+     "end": 179.96
+    },
+    {
+     "w": "foydalanish",
+     "start": 179.96,
+     "end": 180.58
+    },
+    {
+     "w": "kerakligini",
+     "start": 180.58,
+     "end": 181.18
+    },
+    {
+     "w": "bilishmaydi",
+     "start": 181.18,
+     "end": 181.78
+    },
+    {
+     "w": "va",
+     "start": 181.86,
+     "end": 182.02
+    },
+    {
+     "w": "agar",
+     "start": 182.02,
+     "end": 182.3
+    },
+    {
+     "w": "videoni",
+     "start": 182.3,
+     "end": 182.66
+    },
+    {
+     "w": "oxirigacha",
+     "start": 182.66,
+     "end": 182.83
+    }
+   ]
+  },
+  {
+   "text": "Qanaqa qilib shu top bir foizi ichiga kirishi, yaʼni ChatGPT oʻzi nima, qanaqa funksiyalari bor va undan aynan qanaqa foydalanish kerakligini koʻrib chiqamiz.",
+   "start": 182.83,
+   "end": 190.91,
+   "words": [
+    {
+     "w": "Qanaqa",
+     "start": 182.83,
+     "end": 183.16
+    },
+    {
+     "w": "qilib",
+     "start": 183.16,
+     "end": 183.41
+    },
+    {
+     "w": "shu",
+     "start": 183.41,
+     "end": 183.57
+    },
+    {
+     "w": "top",
+     "start": 183.57,
+     "end": 183.87
+    },
+    {
+     "w": "bir",
+     "start": 183.87,
+     "end": 184.07
+    },
+    {
+     "w": "foizi",
+     "start": 184.07,
+     "end": 184.45
+    },
+    {
+     "w": "ichiga",
+     "start": 184.45,
+     "end": 184.77
+    },
+    {
+     "w": "kirishi,",
+     "start": 184.77,
+     "end": 185.17
+    },
+    {
+     "w": "yaʼni",
+     "start": 185.17,
+     "end": 185.51
+    },
+    {
+     "w": "ChatGPT",
+     "start": 185.51,
+     "end": 186.15
+    },
+    {
+     "w": "oʻzi",
+     "start": 186.15,
+     "end": 186.41
+    },
+    {
+     "w": "nima,",
+     "start": 186.41,
+     "end": 186.69
+    },
+    {
+     "w": "qanaqa",
+     "start": 186.69,
+     "end": 187.05
+    },
+    {
+     "w": "funksiyalari",
+     "start": 187.05,
+     "end": 187.71
+    },
+    {
+     "w": "bor",
+     "start": 187.71,
+     "end": 187.89
+    },
+    {
+     "w": "va",
+     "start": 187.89,
+     "end": 188.07
+    },
+    {
+     "w": "undan",
+     "start": 188.07,
+     "end": 188.39
+    },
+    {
+     "w": "aynan",
+     "start": 188.39,
+     "end": 188.75
+    },
+    {
+     "w": "qanaqa",
+     "start": 188.75,
+     "end": 189.11
+    },
+    {
+     "w": "foydalanish",
+     "start": 189.11,
+     "end": 189.71
+    },
+    {
+     "w": "kerakligini",
+     "start": 189.71,
+     "end": 190.21
+    },
+    {
+     "w": "koʻrib",
+     "start": 190.21,
+     "end": 190.47
+    },
+    {
+     "w": "chiqamiz.",
+     "start": 190.47,
+     "end": 190.91
+    }
+   ]
+  },
+  {
+   "text": "Bugun bizlar siz bilan ChatGPTni aynan bepul tarifidagi, yaʼni tekin boʻlgan tarifidagi funksiyalar...",
+   "start": 191.05,
+   "end": 195.95,
+   "words": [
+    {
+     "w": "Bugun",
+     "start": 191.05,
+     "end": 191.39
+    },
+    {
+     "w": "bizlar",
+     "start": 191.39,
+     "end": 191.75
+    },
+    {
+     "w": "siz",
+     "start": 191.75,
+     "end": 191.91
+    },
+    {
+     "w": "bilan",
+     "start": 191.91,
+     "end": 192.17
+    },
+    {
+     "w": "ChatGPTni",
+     "start": 192.17,
+     "end": 192.79
+    },
+    {
+     "w": "aynan",
+     "start": 192.79,
+     "end": 193.21
+    },
+    {
+     "w": "bepul",
+     "start": 193.21,
+     "end": 193.63
+    },
+    {
+     "w": "tarifidagi,",
+     "start": 193.63,
+     "end": 194.27
+    },
+    {
+     "w": "yaʼni",
+     "start": 194.27,
+     "end": 194.59
+    },
+    {
+     "w": "tekin",
+     "start": 194.59,
+     "end": 194.91
+    },
+    {
+     "w": "boʻlgan",
+     "start": 194.91,
+     "end": 195.25
+    },
+    {
+     "w": "tarifidagi",
+     "start": 195.25,
+     "end": 195.87
+    },
+    {
+     "w": "funksiyalar...",
+     "start": 195.87,
+     "end": 195.95
+    }
+   ]
+  }
+ ]
+}

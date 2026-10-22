@@ -1,0 +1,1323 @@
+{
+ "model": "mms_fa (text from gemini-3.1-pro-preview)",
+ "sentences": [
+  {
+   "text": "Agar siz Claude yoki GPT ishlatib yurgan boʻlsangiz, siz oʻsha modellarda qolishingizni sizga tavsiya beraman.",
+   "start": 0.04,
+   "end": 5.741,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 0.04,
+     "end": 0.28
+    },
+    {
+     "w": "siz",
+     "start": 0.34,
+     "end": 0.48
+    },
+    {
+     "w": "Claude",
+     "start": 0.56,
+     "end": 0.92
+    },
+    {
+     "w": "yoki",
+     "start": 0.92,
+     "end": 1.06
+    },
+    {
+     "w": "GPT",
+     "start": 1.12,
+     "end": 1.38
+    },
+    {
+     "w": "ishlatib",
+     "start": 1.46,
+     "end": 1.74
+    },
+    {
+     "w": "yurgan",
+     "start": 1.78,
+     "end": 2.04
+    },
+    {
+     "w": "boʻlsangiz,",
+     "start": 2.1,
+     "end": 2.58
+    },
+    {
+     "w": "siz",
+     "start": 3.221,
+     "end": 3.341
+    },
+    {
+     "w": "oʻsha",
+     "start": 3.421,
+     "end": 3.601
+    },
+    {
+     "w": "modellarda",
+     "start": 3.741,
+     "end": 4.161
+    },
+    {
+     "w": "qolishingizni",
+     "start": 4.241,
+     "end": 4.681
+    },
+    {
+     "w": "sizga",
+     "start": 4.721,
+     "end": 4.941
+    },
+    {
+     "w": "tavsiya",
+     "start": 4.981,
+     "end": 5.301
+    },
+    {
+     "w": "beraman.",
+     "start": 5.341,
+     "end": 5.741
+    }
+   ]
+  },
+  {
+   "text": "Sababi ular yigirma dollar va yigirma dollarda koʻrgan boʻlsangiz rezultati, yaʼni natijasi juda juda yomon emas.",
+   "start": 6.081,
+   "end": 12.342,
+   "words": [
+    {
+     "w": "Sababi",
+     "start": 6.081,
+     "end": 6.481
+    },
+    {
+     "w": "ular",
+     "start": 6.901,
+     "end": 7.061
+    },
+    {
+     "w": "yigirma",
+     "start": 7.121,
+     "end": 7.421
+    },
+    {
+     "w": "dollar",
+     "start": 7.461,
+     "end": 7.761
+    },
+    {
+     "w": "va",
+     "start": 7.861,
+     "end": 7.921
+    },
+    {
+     "w": "yigirma",
+     "start": 8.021,
+     "end": 8.322
+    },
+    {
+     "w": "dollarda",
+     "start": 8.382,
+     "end": 8.762
+    },
+    {
+     "w": "koʻrgan",
+     "start": 8.842,
+     "end": 9.162
+    },
+    {
+     "w": "boʻlsangiz",
+     "start": 9.202,
+     "end": 9.562
+    },
+    {
+     "w": "rezultati,",
+     "start": 9.702,
+     "end": 10.202
+    },
+    {
+     "w": "yaʼni",
+     "start": 10.242,
+     "end": 10.402
+    },
+    {
+     "w": "natijasi",
+     "start": 10.462,
+     "end": 10.942
+    },
+    {
+     "w": "juda",
+     "start": 11.282,
+     "end": 11.522
+    },
+    {
+     "w": "juda",
+     "start": 11.582,
+     "end": 11.762
+    },
+    {
+     "w": "yomon",
+     "start": 11.822,
+     "end": 12.082
+    },
+    {
+     "w": "emas.",
+     "start": 12.102,
+     "end": 12.342
+    }
+   ]
+  },
+  {
+   "text": "Oʻsha Gemini toʻrt argon bilan yomon boʻlsa kamroq, unchalik ham juda ham pastga tushib ketib qolmagan demoqchiman.",
+   "start": 12.722,
+   "end": 18.703,
+   "words": [
+    {
+     "w": "Oʻsha",
+     "start": 12.722,
+     "end": 12.902
+    },
+    {
+     "w": "Gemini",
+     "start": 13.022,
+     "end": 13.322
+    },
+    {
+     "w": "toʻrt",
+     "start": 13.342,
+     "end": 13.522
+    },
+    {
+     "w": "argon",
+     "start": 13.622,
+     "end": 13.923
+    },
+    {
+     "w": "bilan",
+     "start": 13.963,
+     "end": 14.203
+    },
+    {
+     "w": "yomon",
+     "start": 14.903,
+     "end": 15.143
+    },
+    {
+     "w": "boʻlsa",
+     "start": 15.183,
+     "end": 15.383
+    },
+    {
+     "w": "kamroq,",
+     "start": 15.443,
+     "end": 15.863
+    },
+    {
+     "w": "unchalik",
+     "start": 16.143,
+     "end": 16.503
+    },
+    {
+     "w": "ham",
+     "start": 16.503,
+     "end": 16.623
+    },
+    {
+     "w": "juda",
+     "start": 17.003,
+     "end": 17.163
+    },
+    {
+     "w": "ham",
+     "start": 17.183,
+     "end": 17.263
+    },
+    {
+     "w": "pastga",
+     "start": 17.283,
+     "end": 17.523
+    },
+    {
+     "w": "tushib",
+     "start": 17.543,
+     "end": 17.683
+    },
+    {
+     "w": "ketib",
+     "start": 17.683,
+     "end": 17.863
+    },
+    {
+     "w": "qolmagan",
+     "start": 17.883,
+     "end": 18.223
+    },
+    {
+     "w": "demoqchiman.",
+     "start": 18.243,
+     "end": 18.703
+    }
+   ]
+  },
+  {
+   "text": "Va agar siz ularni yuz dollarlik planda boʻlsangiz ham, misol uchun GPTni yoki Claudeni, ular yaqin orada baribir yaxshiroq model chiqaradi.",
+   "start": 19.003,
+   "end": 25.985,
+   "words": [
+    {
+     "w": "Va",
+     "start": 19.003,
+     "end": 19.043
+    },
+    {
+     "w": "agar",
+     "start": 19.123,
+     "end": 19.384
+    },
+    {
+     "w": "siz",
+     "start": 19.424,
+     "end": 19.544
+    },
+    {
+     "w": "ularni",
+     "start": 19.604,
+     "end": 19.804
+    },
+    {
+     "w": "yuz",
+     "start": 19.844,
+     "end": 19.964
+    },
+    {
+     "w": "dollarlik",
+     "start": 20.004,
+     "end": 20.404
+    },
+    {
+     "w": "planda",
+     "start": 20.444,
+     "end": 20.764
+    },
+    {
+     "w": "boʻlsangiz",
+     "start": 20.804,
+     "end": 21.164
+    },
+    {
+     "w": "ham,",
+     "start": 21.184,
+     "end": 21.324
+    },
+    {
+     "w": "misol",
+     "start": 21.364,
+     "end": 21.584
+    },
+    {
+     "w": "uchun",
+     "start": 21.604,
+     "end": 21.744
+    },
+    {
+     "w": "GPTni",
+     "start": 21.784,
+     "end": 22.284
+    },
+    {
+     "w": "yoki",
+     "start": 22.344,
+     "end": 22.584
+    },
+    {
+     "w": "Claudeni,",
+     "start": 22.664,
+     "end": 23.704
+    },
+    {
+     "w": "ular",
+     "start": 23.904,
+     "end": 24.064
+    },
+    {
+     "w": "yaqin",
+     "start": 24.104,
+     "end": 24.384
+    },
+    {
+     "w": "orada",
+     "start": 24.424,
+     "end": 24.664
+    },
+    {
+     "w": "baribir",
+     "start": 24.704,
+     "end": 24.945
+    },
+    {
+     "w": "yaxshiroq",
+     "start": 24.985,
+     "end": 25.305
+    },
+    {
+     "w": "model",
+     "start": 25.325,
+     "end": 25.545
+    },
+    {
+     "w": "chiqaradi.",
+     "start": 25.565,
+     "end": 25.985
+    }
+   ]
+  },
+  {
+   "text": "Toʻgʻrisini qilib aytganda Gemini toʻrt modelini biz juda ham ancha kutdik.",
+   "start": 26.385,
+   "end": 29.805,
+   "words": [
+    {
+     "w": "Toʻgʻrisini",
+     "start": 26.385,
+     "end": 26.745
+    },
+    {
+     "w": "qilib",
+     "start": 26.745,
+     "end": 26.905
+    },
+    {
+     "w": "aytganda",
+     "start": 26.925,
+     "end": 27.245
+    },
+    {
+     "w": "Gemini",
+     "start": 27.345,
+     "end": 27.725
+    },
+    {
+     "w": "toʻrt",
+     "start": 27.785,
+     "end": 28.025
+    },
+    {
+     "w": "modelini",
+     "start": 28.265,
+     "end": 28.645
+    },
+    {
+     "w": "biz",
+     "start": 28.705,
+     "end": 28.805
+    },
+    {
+     "w": "juda",
+     "start": 28.925,
+     "end": 29.125
+    },
+    {
+     "w": "ham",
+     "start": 29.145,
+     "end": 29.245
+    },
+    {
+     "w": "ancha",
+     "start": 29.285,
+     "end": 29.485
+    },
+    {
+     "w": "kutdik.",
+     "start": 29.525,
+     "end": 29.805
+    }
+   ]
+  },
+  {
+   "text": "Taxminan to'rt besh oy kutdik, ungacha GPT olti va Fablelar chiqib bemalol umumiy sun'iy intellekt bozorini yaxshi to'ldirib yurgan edi.",
+   "start": 30.466,
+   "end": 38.427,
+   "words": [
+    {
+     "w": "Taxminan",
+     "start": 30.466,
+     "end": 30.946
+    },
+    {
+     "w": "to'rt",
+     "start": 31.026,
+     "end": 31.226
+    },
+    {
+     "w": "besh",
+     "start": 31.246,
+     "end": 31.406
+    },
+    {
+     "w": "oy",
+     "start": 31.446,
+     "end": 31.506
+    },
+    {
+     "w": "kutdik,",
+     "start": 31.546,
+     "end": 31.866
+    },
+    {
+     "w": "ungacha",
+     "start": 32.206,
+     "end": 32.506
+    },
+    {
+     "w": "GPT",
+     "start": 32.566,
+     "end": 32.826
+    },
+    {
+     "w": "olti",
+     "start": 32.966,
+     "end": 33.206
+    },
+    {
+     "w": "va",
+     "start": 33.346,
+     "end": 33.426
+    },
+    {
+     "w": "Fablelar",
+     "start": 34.226,
+     "end": 34.666
+    },
+    {
+     "w": "chiqib",
+     "start": 34.706,
+     "end": 34.986
+    },
+    {
+     "w": "bemalol",
+     "start": 35.346,
+     "end": 35.867
+    },
+    {
+     "w": "umumiy",
+     "start": 35.967,
+     "end": 36.227
+    },
+    {
+     "w": "sun'iy",
+     "start": 36.307,
+     "end": 36.527
+    },
+    {
+     "w": "intellekt",
+     "start": 36.527,
+     "end": 36.847
+    },
+    {
+     "w": "bozorini",
+     "start": 36.867,
+     "end": 37.287
+    },
+    {
+     "w": "yaxshi",
+     "start": 37.347,
+     "end": 37.607
+    },
+    {
+     "w": "to'ldirib",
+     "start": 37.647,
+     "end": 37.947
+    },
+    {
+     "w": "yurgan",
+     "start": 37.987,
+     "end": 38.267
+    },
+    {
+     "w": "edi.",
+     "start": 38.287,
+     "end": 38.427
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun hozir siz yuz dollarlik plan bilan Gemini to'rt Argonga o'tib olaman desangiz ham, keyingi oy yoki bir o'n besh kun o'n kundan keyin Fable beshu besh chiqishi mumkin va u Gemini to'rtdan judayam yaxshi bo'lib chiqadi.",
+   "start": 39.007,
+   "end": 50.569,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 39.007,
+     "end": 39.247
+    },
+    {
+     "w": "uchun",
+     "start": 39.307,
+     "end": 39.447
+    },
+    {
+     "w": "hozir",
+     "start": 39.507,
+     "end": 39.807
+    },
+    {
+     "w": "siz",
+     "start": 39.827,
+     "end": 39.967
+    },
+    {
+     "w": "yuz",
+     "start": 40.027,
+     "end": 40.167
+    },
+    {
+     "w": "dollarlik",
+     "start": 40.247,
+     "end": 40.667
+    },
+    {
+     "w": "plan",
+     "start": 40.707,
+     "end": 40.927
+    },
+    {
+     "w": "bilan",
+     "start": 41.167,
+     "end": 41.388
+    },
+    {
+     "w": "Gemini",
+     "start": 41.488,
+     "end": 41.848
+    },
+    {
+     "w": "to'rt",
+     "start": 41.908,
+     "end": 42.108
+    },
+    {
+     "w": "Argonga",
+     "start": 42.188,
+     "end": 42.548
+    },
+    {
+     "w": "o'tib",
+     "start": 42.588,
+     "end": 42.728
+    },
+    {
+     "w": "olaman",
+     "start": 42.748,
+     "end": 43.008
+    },
+    {
+     "w": "desangiz",
+     "start": 43.028,
+     "end": 43.368
+    },
+    {
+     "w": "ham,",
+     "start": 43.368,
+     "end": 43.508
+    },
+    {
+     "w": "keyingi",
+     "start": 44.108,
+     "end": 44.408
+    },
+    {
+     "w": "oy",
+     "start": 44.448,
+     "end": 44.548
+    },
+    {
+     "w": "yoki",
+     "start": 44.608,
+     "end": 44.808
+    },
+    {
+     "w": "bir",
+     "start": 44.928,
+     "end": 45.028
+    },
+    {
+     "w": "o'n",
+     "start": 45.248,
+     "end": 45.348
+    },
+    {
+     "w": "besh",
+     "start": 45.388,
+     "end": 45.528
+    },
+    {
+     "w": "kun",
+     "start": 45.568,
+     "end": 45.688
+    },
+    {
+     "w": "o'n",
+     "start": 45.848,
+     "end": 45.948
+    },
+    {
+     "w": "kundan",
+     "start": 45.988,
+     "end": 46.248
+    },
+    {
+     "w": "keyin",
+     "start": 46.288,
+     "end": 46.508
+    },
+    {
+     "w": "Fable",
+     "start": 47.009,
+     "end": 47.309
+    },
+    {
+     "w": "beshu",
+     "start": 47.329,
+     "end": 47.529
+    },
+    {
+     "w": "besh",
+     "start": 47.569,
+     "end": 47.709
+    },
+    {
+     "w": "chiqishi",
+     "start": 47.729,
+     "end": 47.949
+    },
+    {
+     "w": "mumkin",
+     "start": 47.989,
+     "end": 48.249
+    },
+    {
+     "w": "va",
+     "start": 48.309,
+     "end": 48.389
+    },
+    {
+     "w": "u",
+     "start": 48.529,
+     "end": 48.549
+    },
+    {
+     "w": "Gemini",
+     "start": 48.949,
+     "end": 49.229
+    },
+    {
+     "w": "to'rtdan",
+     "start": 49.249,
+     "end": 49.529
+    },
+    {
+     "w": "judayam",
+     "start": 49.589,
+     "end": 49.949
+    },
+    {
+     "w": "yaxshi",
+     "start": 49.989,
+     "end": 50.189
+    },
+    {
+     "w": "bo'lib",
+     "start": 50.189,
+     "end": 50.309
+    },
+    {
+     "w": "chiqadi.",
+     "start": 50.329,
+     "end": 50.569
+    }
+   ]
+  },
+  {
+   "text": "Yoki GPT yetti Astra chiqishi mumkin, oltiyu bir Astra chiqishi mumkin va ular Gemini to'rtni",
+   "start": 50.589,
+   "end": 55.87,
+   "words": [
+    {
+     "w": "Yoki",
+     "start": 50.589,
+     "end": 50.809
+    },
+    {
+     "w": "GPT",
+     "start": 50.929,
+     "end": 51.249
+    },
+    {
+     "w": "yetti",
+     "start": 51.809,
+     "end": 52.049
+    },
+    {
+     "w": "Astra",
+     "start": 52.129,
+     "end": 52.389
+    },
+    {
+     "w": "chiqishi",
+     "start": 52.43,
+     "end": 52.63
+    },
+    {
+     "w": "mumkin,",
+     "start": 52.65,
+     "end": 52.89
+    },
+    {
+     "w": "oltiyu",
+     "start": 52.97,
+     "end": 53.27
+    },
+    {
+     "w": "bir",
+     "start": 53.39,
+     "end": 53.49
+    },
+    {
+     "w": "Astra",
+     "start": 53.59,
+     "end": 53.87
+    },
+    {
+     "w": "chiqishi",
+     "start": 53.91,
+     "end": 54.11
+    },
+    {
+     "w": "mumkin",
+     "start": 54.13,
+     "end": 54.39
+    },
+    {
+     "w": "va",
+     "start": 54.75,
+     "end": 54.81
+    },
+    {
+     "w": "ular",
+     "start": 54.93,
+     "end": 55.13
+    },
+    {
+     "w": "Gemini",
+     "start": 55.21,
+     "end": 55.53
+    },
+    {
+     "w": "to'rtni",
+     "start": 55.57,
+     "end": 55.87
+    }
+   ]
+  },
+  {
+   "text": "Chunki farq uncha katta emas, bemalol Gemini toʻrtdan oʻtib ketsa boʻladi-da, bitta yaxshi model chiqarib.",
+   "start": 56.73,
+   "end": 61.251,
+   "words": [
+    {
+     "w": "Chunki",
+     "start": 56.73,
+     "end": 56.93
+    },
+    {
+     "w": "farq",
+     "start": 56.97,
+     "end": 57.19
+    },
+    {
+     "w": "uncha",
+     "start": 57.21,
+     "end": 57.37
+    },
+    {
+     "w": "katta",
+     "start": 57.41,
+     "end": 57.61
+    },
+    {
+     "w": "emas,",
+     "start": 57.63,
+     "end": 57.89
+    },
+    {
+     "w": "bemalol",
+     "start": 58.031,
+     "end": 58.491
+    },
+    {
+     "w": "Gemini",
+     "start": 58.531,
+     "end": 58.791
+    },
+    {
+     "w": "toʻrtdan",
+     "start": 58.811,
+     "end": 59.071
+    },
+    {
+     "w": "oʻtib",
+     "start": 59.111,
+     "end": 59.231
+    },
+    {
+     "w": "ketsa",
+     "start": 59.231,
+     "end": 59.451
+    },
+    {
+     "w": "boʻladi-da,",
+     "start": 59.491,
+     "end": 59.851
+    },
+    {
+     "w": "bitta",
+     "start": 60.171,
+     "end": 60.391
+    },
+    {
+     "w": "yaxshi",
+     "start": 60.451,
+     "end": 60.671
+    },
+    {
+     "w": "model",
+     "start": 60.691,
+     "end": 60.931
+    },
+    {
+     "w": "chiqarib.",
+     "start": 60.971,
+     "end": 61.251
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun men sizlarga tavsiya bermayman, ultra plani bilan, yaʼni yuz dollar pul toʻlab, Gemini toʻrt Argonni ishlatishga.",
+   "start": 61.551,
+   "end": 67.012,
+   "words": [
+    {
+     "w": "Shuning",
+     "start": 61.551,
+     "end": 61.731
+    },
+    {
+     "w": "uchun",
+     "start": 61.751,
+     "end": 61.911
+    },
+    {
+     "w": "men",
+     "start": 61.951,
+     "end": 62.051
+    },
+    {
+     "w": "sizlarga",
+     "start": 62.071,
+     "end": 62.291
+    },
+    {
+     "w": "tavsiya",
+     "start": 62.331,
+     "end": 62.651
+    },
+    {
+     "w": "bermayman,",
+     "start": 62.671,
+     "end": 63.151
+    },
+    {
+     "w": "ultra",
+     "start": 63.552,
+     "end": 63.852
+    },
+    {
+     "w": "plani",
+     "start": 63.892,
+     "end": 64.192
+    },
+    {
+     "w": "bilan,",
+     "start": 64.212,
+     "end": 64.412
+    },
+    {
+     "w": "yaʼni",
+     "start": 64.452,
+     "end": 64.592
+    },
+    {
+     "w": "yuz",
+     "start": 64.652,
+     "end": 64.752
+    },
+    {
+     "w": "dollar",
+     "start": 64.792,
+     "end": 65.052
+    },
+    {
+     "w": "pul",
+     "start": 65.112,
+     "end": 65.252
+    },
+    {
+     "w": "toʻlab,",
+     "start": 65.292,
+     "end": 65.592
+    },
+    {
+     "w": "Gemini",
+     "start": 65.632,
+     "end": 65.912
+    },
+    {
+     "w": "toʻrt",
+     "start": 65.952,
+     "end": 66.112
+    },
+    {
+     "w": "Argonni",
+     "start": 66.172,
+     "end": 66.512
+    },
+    {
+     "w": "ishlatishga.",
+     "start": 66.572,
+     "end": 67.012
+    }
+   ]
+  },
+  {
+   "text": "Agar siz kundalik sharoitda bu sizga yoqib qolgan boʻlsa, gaplashish yoqib qolgan boʻlsa, bemalol olib, test qilib, umumiy kod yozib koʻrsangiz boʻladi.",
+   "start": 67.452,
+   "end": 76.354,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 67.452,
+     "end": 67.672
+    },
+    {
+     "w": "siz",
+     "start": 67.752,
+     "end": 67.972
+    },
+    {
+     "w": "kundalik",
+     "start": 68.352,
+     "end": 68.692
+    },
+    {
+     "w": "sharoitda",
+     "start": 68.692,
+     "end": 69.173
+    },
+    {
+     "w": "bu",
+     "start": 69.233,
+     "end": 69.293
+    },
+    {
+     "w": "sizga",
+     "start": 69.373,
+     "end": 69.613
+    },
+    {
+     "w": "yoqib",
+     "start": 69.633,
+     "end": 69.853
+    },
+    {
+     "w": "qolgan",
+     "start": 69.873,
+     "end": 70.113
+    },
+    {
+     "w": "boʻlsa,",
+     "start": 70.153,
+     "end": 70.373
+    },
+    {
+     "w": "gaplashish",
+     "start": 70.493,
+     "end": 70.933
+    },
+    {
+     "w": "yoqib",
+     "start": 70.973,
+     "end": 71.173
+    },
+    {
+     "w": "qolgan",
+     "start": 71.173,
+     "end": 71.453
+    },
+    {
+     "w": "boʻlsa,",
+     "start": 71.493,
+     "end": 71.713
+    },
+    {
+     "w": "bemalol",
+     "start": 72.413,
+     "end": 72.813
+    },
+    {
+     "w": "olib,",
+     "start": 72.913,
+     "end": 73.213
+    },
+    {
+     "w": "test",
+     "start": 73.773,
+     "end": 73.973
+    },
+    {
+     "w": "qilib,",
+     "start": 74.013,
+     "end": 74.293
+    },
+    {
+     "w": "umumiy",
+     "start": 74.534,
+     "end": 74.854
+    },
+    {
+     "w": "kod",
+     "start": 74.994,
+     "end": 75.194
+    },
+    {
+     "w": "yozib",
+     "start": 75.214,
+     "end": 75.494
+    },
+    {
+     "w": "koʻrsangiz",
+     "start": 75.594,
+     "end": 75.974
+    },
+    {
+     "w": "boʻladi.",
+     "start": 76.014,
+     "end": 76.354
+    }
+   ]
+  },
+  {
+   "text": "Lekin kod yozishga ham sizga oʻsha Gemini toʻrtni Argonni ishlatish uchun yuz dollarlik plani kerak ekan.",
+   "start": 76.754,
+   "end": 81.855,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 76.754,
+     "end": 76.954
+    },
+    {
+     "w": "kod",
+     "start": 76.994,
+     "end": 77.174
+    },
+    {
+     "w": "yozishga",
+     "start": 77.194,
+     "end": 77.594
+    },
+    {
+     "w": "ham",
+     "start": 77.634,
+     "end": 77.774
+    },
+    {
+     "w": "sizga",
+     "start": 77.834,
+     "end": 78.034
+    },
+    {
+     "w": "oʻsha",
+     "start": 78.074,
+     "end": 78.254
+    },
+    {
+     "w": "Gemini",
+     "start": 78.314,
+     "end": 78.614
+    },
+    {
+     "w": "toʻrtni",
+     "start": 78.654,
+     "end": 79.014
+    },
+    {
+     "w": "Argonni",
+     "start": 79.574,
+     "end": 79.874
+    },
+    {
+     "w": "ishlatish",
+     "start": 79.894,
+     "end": 80.215
+    },
+    {
+     "w": "uchun",
+     "start": 80.235,
+     "end": 80.455
+    },
+    {
+     "w": "yuz",
+     "start": 80.595,
+     "end": 80.715
+    },
+    {
+     "w": "dollarlik",
+     "start": 80.735,
+     "end": 81.115
+    },
+    {
+     "w": "plani",
+     "start": 81.135,
+     "end": 81.375
+    },
+    {
+     "w": "kerak",
+     "start": 81.395,
+     "end": 81.615
+    },
+    {
+     "w": "ekan.",
+     "start": 81.615,
+     "end": 81.855
+    }
+   ]
+  },
+  {
+   "text": "Nu mayli, nima deymiz, agar sizga video yoqqan boʻlsa, layk va podpiska bosib qoʻying.",
+   "start": 82.275,
+   "end": 85.896,
+   "words": [
+    {
+     "w": "Nu",
+     "start": 82.275,
+     "end": 82.335
+    },
+    {
+     "w": "mayli,",
+     "start": 82.375,
+     "end": 82.615
+    },
+    {
+     "w": "nima",
+     "start": 82.655,
+     "end": 82.795
+    },
+    {
+     "w": "deymiz,",
+     "start": 82.835,
+     "end": 83.115
+    },
+    {
+     "w": "agar",
+     "start": 83.255,
+     "end": 83.455
+    },
+    {
+     "w": "sizga",
+     "start": 83.495,
+     "end": 83.675
+    },
+    {
+     "w": "video",
+     "start": 83.715,
+     "end": 83.915
+    },
+    {
+     "w": "yoqqan",
+     "start": 83.915,
+     "end": 84.175
+    },
+    {
+     "w": "boʻlsa,",
+     "start": 84.195,
+     "end": 84.395
+    },
+    {
+     "w": "layk",
+     "start": 84.475,
+     "end": 84.675
+    },
+    {
+     "w": "va",
+     "start": 84.755,
+     "end": 84.855
+    },
+    {
+     "w": "podpiska",
+     "start": 85.015,
+     "end": 85.415
+    },
+    {
+     "w": "bosib",
+     "start": 85.455,
+     "end": 85.656
+    },
+    {
+     "w": "qoʻying.",
+     "start": 85.656,
+     "end": 85.896
+    }
+   ]
+  },
+  {
+   "text": "Keyingi videolarda koʻrishguncha xayr, salomat boʻling.",
+   "start": 86.236,
+   "end": 88.256,
+   "words": [
+    {
+     "w": "Keyingi",
+     "start": 86.236,
+     "end": 86.476
+    },
+    {
+     "w": "videolarda",
+     "start": 86.496,
+     "end": 86.856
+    },
+    {
+     "w": "koʻrishguncha",
+     "start": 86.896,
+     "end": 87.316
+    },
+    {
+     "w": "xayr,",
+     "start": 87.356,
+     "end": 87.656
+    },
+    {
+     "w": "salomat",
+     "start": 87.696,
+     "end": 88.036
+    },
+    {
+     "w": "boʻling.",
+     "start": 88.076,
+     "end": 88.256
+    }
+   ]
+  }
+ ]
+}

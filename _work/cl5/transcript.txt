@@ -1,0 +1,25 @@
+# forced alignment: torchaudio MMS_FA, text from gemini.json
+
+## [0:00.08–0:03.45] Keling hozir men sizga oʻzim Jeff bilan yaratgan uch xil proyektni koʻrsatib beraman.
+[0:00.08–0:00.30] Keling
+[0:00.30–0:00.50] hozir
+[0:00.50–0:00.64] men
+[0:00.68–0:00.94] sizga
+[0:01.12–0:01.34] oʻzim
+[0:01.38–0:01.56] Jeff
+[0:01.58–0:01.76] bilan
+[0:01.78–0:02.17] yaratgan
+[0:02.27–0:02.37] uch
+[0:02.39–0:02.51] xil
+[0:02.53–0:02.83] proyektni
+[0:02.85–0:03.11] koʻrsatib
+[0:03.13–0:03.45] beraman.
+
+## [0:03.77–0:05.98] Shu orqali siz Jeffni koʻproq tushunib olasiz.
+[0:03.77–0:03.87] Shu
+[0:03.93–0:04.27] orqali
+[0:04.33–0:04.51] siz
+[0:04.63–0:04.95] Jeffni
+[0:05.01–0:05.37] koʻproq
+[0:05.39–0:05.62] tushunib
+[0:05.62–0:05.98] olasiz.

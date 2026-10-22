@@ -1,0 +1,116 @@
+{
+ "model": "gemini-3.8-flash",
+ "chunks": [
+  0.0,
+  8.1066875
+ ],
+ "sentences": [
+  {
+   "text": "Sababi, bu videoda Claude yordamida Telegram bot yaratib, uni serverga joylab va shaxsiy oʻzingizni Telegram profilingizga ulashni ham koʻrsatib beraman.",
+   "start": 0.0,
+   "end": 8.11,
+   "words": [
+    {
+     "w": "Sababi,",
+     "start": 0.0,
+     "end": 0.46
+    },
+    {
+     "w": "bu",
+     "start": 0.5,
+     "end": 0.68
+    },
+    {
+     "w": "videoda",
+     "start": 0.68,
+     "end": 1.2
+    },
+    {
+     "w": "Claude",
+     "start": 1.22,
+     "end": 1.54
+    },
+    {
+     "w": "yordamida",
+     "start": 1.54,
+     "end": 2.16
+    },
+    {
+     "w": "Telegram",
+     "start": 2.16,
+     "end": 2.68
+    },
+    {
+     "w": "bot",
+     "start": 2.7,
+     "end": 2.96
+    },
+    {
+     "w": "yaratib,",
+     "start": 2.98,
+     "end": 3.48
+    },
+    {
+     "w": "uni",
+     "start": 3.52,
+     "end": 3.76
+    },
+    {
+     "w": "serverga",
+     "start": 3.76,
+     "end": 4.22
+    },
+    {
+     "w": "joylab",
+     "start": 4.22,
+     "end": 4.66
+    },
+    {
+     "w": "va",
+     "start": 4.68,
+     "end": 4.8
+    },
+    {
+     "w": "shaxsiy",
+     "start": 4.82,
+     "end": 5.24
+    },
+    {
+     "w": "oʻzingizni",
+     "start": 5.24,
+     "end": 5.66
+    },
+    {
+     "w": "Telegram",
+     "start": 5.66,
+     "end": 6.08
+    },
+    {
+     "w": "profilingizga",
+     "start": 6.08,
+     "end": 6.72
+    },
+    {
+     "w": "ulashni",
+     "start": 6.74,
+     "end": 7.16
+    },
+    {
+     "w": "ham",
+     "start": 7.16,
+     "end": 7.34
+    },
+    {
+     "w": "koʻrsatib",
+     "start": 7.34,
+     "end": 7.82
+    },
+    {
+     "w": "beraman.",
+     "start": 7.82,
+     "end": 8.11
+    }
+   ]
+  }
+ ]
+}

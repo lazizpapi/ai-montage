@@ -1,0 +1,123 @@
+{
+ "model": "gemini-3.8-flash",
+ "chunks": [
+  0.0,
+  6.016
+ ],
+ "sentences": [
+  {
+   "text": "Keling hozir men sizga oʻzim Jeff bilan yaratgan uch xil proyektni koʻrsatib beraman.",
+   "start": 0.04,
+   "end": 4.2,
+   "words": [
+    {
+     "w": "Keling",
+     "start": 0.04,
+     "end": 0.32
+    },
+    {
+     "w": "hozir",
+     "start": 0.34,
+     "end": 0.6
+    },
+    {
+     "w": "men",
+     "start": 0.6,
+     "end": 0.76
+    },
+    {
+     "w": "sizga",
+     "start": 0.76,
+     "end": 1.1
+    },
+    {
+     "w": "oʻzim",
+     "start": 1.14,
+     "end": 1.48
+    },
+    {
+     "w": "Jeff",
+     "start": 1.48,
+     "end": 1.76
+    },
+    {
+     "w": "bilan",
+     "start": 1.76,
+     "end": 2.0
+    },
+    {
+     "w": "yaratgan",
+     "start": 2.0,
+     "end": 2.52
+    },
+    {
+     "w": "uch",
+     "start": 2.56,
+     "end": 2.76
+    },
+    {
+     "w": "xil",
+     "start": 2.76,
+     "end": 2.94
+    },
+    {
+     "w": "proyektni",
+     "start": 2.94,
+     "end": 3.44
+    },
+    {
+     "w": "koʻrsatib",
+     "start": 3.44,
+     "end": 3.84
+    },
+    {
+     "w": "beraman.",
+     "start": 3.84,
+     "end": 4.2
+    }
+   ]
+  },
+  {
+   "text": "Shu orqali siz Jeffni koʻproq tushunib olasiz.",
+   "start": 4.32,
+   "end": 6.02,
+   "words": [
+    {
+     "w": "Shu",
+     "start": 4.32,
+     "end": 4.46
+    },
+    {
+     "w": "orqali",
+     "start": 4.46,
+     "end": 4.88
+    },
+    {
+     "w": "siz",
+     "start": 4.88,
+     "end": 5.08
+    },
+    {
+     "w": "Jeffni",
+     "start": 5.08,
+     "end": 5.48
+    },
+    {
+     "w": "koʻproq",
+     "start": 5.48,
+     "end": 5.86
+    },
+    {
+     "w": "tushunib",
+     "start": 5.86,
+     "end": 6.02
+    },
+    {
+     "w": "olasiz.",
+     "start": 6.2,
+     "end": 6.02
+    }
+   ]
+  }
+ ]
+}

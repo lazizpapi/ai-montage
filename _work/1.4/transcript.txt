@@ -1,0 +1,18 @@
+# forced alignment: torchaudio MMS_FA, text from transcript_gemini_ctx.json
+
+## [0:00.04–0:00.99] Qulayroq oʻrnashib oling.
+[0:00.04–0:00.40] Qulayroq
+[0:00.42–0:00.74] oʻrnashib
+[0:00.76–0:00.99] oling.
+
+## [0:01.09–0:04.10] Video foydali boʻladigan boʻlsa, layk va podpiskani ham bosib qoʻying.
+[0:01.09–0:01.33] Video
+[0:01.41–0:01.75] foydali
+[0:01.77–0:02.17] boʻladigan
+[0:02.21–0:02.41] boʻlsa,
+[0:02.51–0:02.69] layk
+[0:02.74–0:02.80] va
+[0:02.84–0:03.34] podpiskani
+[0:03.38–0:03.52] ham
+[0:03.56–0:03.80] bosib
+[0:03.82–0:04.10] qoʻying.

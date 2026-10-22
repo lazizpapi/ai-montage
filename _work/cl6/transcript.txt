@@ -1,0 +1,18 @@
+# forced alignment: torchaudio MMS_FA, text from gemini.json
+
+## [0:00.04–0:06.07] Birinchi proyektim bu sunʼiy intellektni aqlini tekshirib koʻrish uchun quiz testlarni ishlaydigan Telegramda extension yaratdim.
+[0:00.04–0:00.28] Birinchi
+[0:00.30–0:00.70] proyektim
+[0:00.76–0:00.84] bu
+[0:01.14–0:01.36] sunʼiy
+[0:01.36–0:01.82] intellektni
+[0:01.92–0:02.27] aqlini
+[0:02.33–0:02.67] tekshirib
+[0:02.71–0:02.93] koʻrish
+[0:02.95–0:03.15] uchun
+[0:03.47–0:03.69] quiz
+[0:03.73–0:04.11] testlarni
+[0:04.17–0:04.67] ishlaydigan
+[0:04.75–0:05.23] Telegramda
+[0:05.27–0:05.71] extension
+[0:05.73–0:06.07] yaratdim.

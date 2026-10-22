@@ -1,0 +1,126 @@
+# gemini model=gemini-3.1-pro-preview duration=41.22 chunks=[0.0, 33.48, 41.22]
+
+## [0:00.00–0:04.20] Nihoyat hammamiz kutgan Gemini toʻrt Argon sunʼiy intellekt modeli taqdim qilindi.
+[0:00.00–0:00.48] Nihoyat
+[0:00.48–0:00.88] hammamiz
+[0:00.88–0:01.20] kutgan
+[0:01.20–0:01.60] Gemini
+[0:01.60–0:01.90] toʻrt
+[0:01.90–0:02.30] Argon
+[0:02.30–0:02.60] sunʼiy
+[0:02.60–0:03.00] intellekt
+[0:03.00–0:03.40] modeli
+[0:03.40–0:03.80] taqdim
+[0:03.80–0:04.20] qilindi.
+
+## [0:04.20–0:13.50] U bilan hozir odamlar Garri Potterdagi xuddi mana shunaqa shaxmat oʻyinini yoki mana bunaqa arkad stildagi oʻyinlarni yoki boʻlmasa mana bunaqa uch de obyektlarni ham yaratishyapti.
+[0:04.20–0:04.40] U
+[0:04.40–0:04.60] bilan
+[0:04.60–0:04.90] hozir
+[0:04.90–0:05.30] odamlar
+[0:05.30–0:05.60] Garri
+[0:05.60–0:06.10] Potterdagi
+[0:06.10–0:06.40] xuddi
+[0:06.40–0:06.60] mana
+[0:06.60–0:07.00] shunaqa
+[0:07.00–0:07.40] shaxmat
+[0:07.40–0:07.90] oʻyinini
+[0:07.90–0:08.20] yoki
+[0:08.20–0:08.40] mana
+[0:08.40–0:08.80] bunaqa
+[0:08.80–0:09.20] arkad
+[0:09.20–0:09.70] stildagi
+[0:09.70–0:10.20] oʻyinlarni
+[0:10.20–0:10.50] yoki
+[0:10.50–0:10.90] boʻlmasa
+[0:10.90–0:11.10] mana
+[0:11.10–0:11.50] bunaqa
+[0:11.50–0:11.80] uch
+[0:11.80–0:12.00] de
+[0:12.00–0:12.60] obyektlarni
+[0:12.60–0:12.80] ham
+[0:12.80–0:13.50] yaratishyapti.
+
+## [0:13.50–0:24.40] Bugungi videoda bizlar Gemini toʻrt Argon sunʼiy intellekt modeli narxi va uni tezligini boshqa sunʼiy intellekt modellariga, yaʼni Opus beshu besh va GPT olti Astraga taqqoslashtirib koʻramiz.
+[0:13.50–0:14.00] Bugungi
+[0:14.00–0:14.50] videoda
+[0:14.50–0:14.80] bizlar
+[0:14.80–0:15.20] Gemini
+[0:15.20–0:15.50] toʻrt
+[0:15.50–0:15.90] Argon
+[0:15.90–0:16.20] sunʼiy
+[0:16.20–0:16.60] intellekt
+[0:16.60–0:17.00] modeli
+[0:17.00–0:17.40] narxi
+[0:17.40–0:17.60] va
+[0:17.60–0:17.80] uni
+[0:17.80–0:18.40] tezligini
+[0:18.40–0:18.80] boshqa
+[0:18.80–0:19.10] sunʼiy
+[0:19.10–0:19.50] intellekt
+[0:19.50–0:20.10] modellariga,
+[0:20.10–0:20.40] yaʼni
+[0:20.40–0:20.80] Opus
+[0:20.80–0:21.20] beshu
+[0:21.20–0:21.50] besh
+[0:21.50–0:21.70] va
+[0:21.70–0:22.20] GPT
+[0:22.20–0:22.50] olti
+[0:22.50–0:23.10] Astraga
+[0:23.10–0:23.90] taqqoslashtirib
+[0:23.90–0:24.40] koʻramiz.
+
+## [0:24.40–0:33.48] Nimaga Opus Fable emas deb sizga savol tugʻilsa, chunki Opus beshu besh modeli bu Fable beshu bir modelidan koʻra yaxshiroq va yangiroq boʻlganligi sababli bizlar...
+[0:24.40–0:24.80] Nimaga
+[0:24.80–0:25.20] Opus
+[0:25.20–0:25.60] Fable
+[0:25.60–0:25.90] emas
+[0:25.90–0:26.10] deb
+[0:26.10–0:26.40] sizga
+[0:26.40–0:26.80] savol
+[0:26.80–0:27.30] tugʻilsa,
+[0:27.30–0:27.60] chunki
+[0:27.60–0:28.00] Opus
+[0:28.00–0:28.40] beshu
+[0:28.40–0:28.70] besh
+[0:28.70–0:29.10] modeli
+[0:29.10–0:29.30] bu
+[0:29.30–0:29.70] Fable
+[0:29.70–0:30.10] beshu
+[0:30.10–0:30.40] bir
+[0:30.40–0:31.00] modelidan
+[0:31.00–0:31.30] koʻra
+[0:31.30–0:31.80] yaxshiroq
+[0:31.80–0:32.00] va
+[0:32.00–0:32.50] yangiroq
+[0:32.50–0:33.10] boʻlganligi
+[0:33.10–0:33.48] sababli
+[0:33.50–0:33.48] bizlar...
+
+## [0:33.48–0:35.98] Bizlar Opus besh u beshni man bugun tanlaganman.
+[0:33.48–0:33.77] Bizlar
+[0:33.77–0:34.08] Opus
+[0:34.08–0:34.38] besh
+[0:34.38–0:34.48] u
+[0:34.48–0:34.77] beshni
+[0:34.77–0:34.98] man
+[0:34.98–0:35.27] bugun
+[0:35.27–0:35.98] tanlaganman.
+
+## [0:35.98–0:41.22] Siz esa bemalol o'tirib olib o'zingizga ichadigan va yeydigan narsalaringizni olib oling va bizlar videoni boshladik.
+[0:35.98–0:36.27] Siz
+[0:36.27–0:36.48] esa
+[0:36.48–0:36.88] bemalol
+[0:36.88–0:37.18] o'tirib
+[0:37.18–0:37.38] olib
+[0:37.38–0:37.88] o'zingizga
+[0:37.88–0:38.38] ichadigan
+[0:38.38–0:38.58] va
+[0:38.58–0:38.98] yeydigan
+[0:38.98–0:39.58] narsalaringizni
+[0:39.58–0:39.77] olib
+[0:39.77–0:40.08] oling
+[0:40.08–0:40.27] va
+[0:40.27–0:40.58] bizlar
+[0:40.58–0:40.98] videoni
+[0:40.98–0:41.22] boshladik.

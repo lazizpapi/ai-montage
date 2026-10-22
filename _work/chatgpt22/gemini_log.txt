@@ -1,0 +1,8 @@
+chunk 0:00.00–0:27.23: 69 words
+chunk 0:27.23–1:00.27: 84 words
+chunk 1:00.27–1:33.53: 81 words
+chunk 1:33.53–2:06.63: 82 words
+chunk 2:06.63–2:33.08: 61 words
+chunk 2:33.08–3:02.83: 78 words
+chunk 3:02.83–3:15.95: 36 words
+wrote transcript_ref.txt

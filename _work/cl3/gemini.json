@@ -1,0 +1,121 @@
+{
+ "model": "gemini-3.8-flash",
+ "chunks": [
+  0.0,
+  7.68
+ ],
+ "sentences": [
+  {
+   "text": "Bugungi videoda GenAI oʻzi bu nima, u bilan yaratgan uch xil proyektim va siz oʻzingiz qanaqa qilib GenAIdan foydalanishingizni koʻrsatib beraman.",
+   "start": 0.08,
+   "end": 7.68,
+   "words": [
+    {
+     "w": "Bugungi",
+     "start": 0.08,
+     "end": 0.5
+    },
+    {
+     "w": "videoda",
+     "start": 0.5,
+     "end": 1.02
+    },
+    {
+     "w": "GenAI",
+     "start": 1.02,
+     "end": 1.62
+    },
+    {
+     "w": "oʻzi",
+     "start": 1.62,
+     "end": 1.94
+    },
+    {
+     "w": "bu",
+     "start": 1.94,
+     "end": 2.14
+    },
+    {
+     "w": "nima,",
+     "start": 2.14,
+     "end": 2.46
+    },
+    {
+     "w": "u",
+     "start": 2.5,
+     "end": 2.7
+    },
+    {
+     "w": "bilan",
+     "start": 2.7,
+     "end": 2.96
+    },
+    {
+     "w": "yaratgan",
+     "start": 2.96,
+     "end": 3.44
+    },
+    {
+     "w": "uch",
+     "start": 3.44,
+     "end": 3.7
+    },
+    {
+     "w": "xil",
+     "start": 3.7,
+     "end": 3.9
+    },
+    {
+     "w": "proyektim",
+     "start": 3.9,
+     "end": 4.54
+    },
+    {
+     "w": "va",
+     "start": 4.54,
+     "end": 4.7
+    },
+    {
+     "w": "siz",
+     "start": 4.7,
+     "end": 4.92
+    },
+    {
+     "w": "oʻzingiz",
+     "start": 4.92,
+     "end": 5.34
+    },
+    {
+     "w": "qanaqa",
+     "start": 5.34,
+     "end": 5.72
+    },
+    {
+     "w": "qilib",
+     "start": 5.72,
+     "end": 5.98
+    },
+    {
+     "w": "GenAIdan",
+     "start": 5.98,
+     "end": 6.64
+    },
+    {
+     "w": "foydalanishingizni",
+     "start": 6.64,
+     "end": 7.34
+    },
+    {
+     "w": "koʻrsatib",
+     "start": 7.34,
+     "end": 7.68
+    },
+    {
+     "w": "beraman.",
+     "start": 7.78,
+     "end": 7.68
+    }
+   ]
+  }
+ ]
+}

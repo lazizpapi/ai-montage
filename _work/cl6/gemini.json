@@ -1,0 +1,91 @@
+{
+ "model": "gemini-3.8-flash",
+ "chunks": [
+  0.0,
+  6.2933125
+ ],
+ "sentences": [
+  {
+   "text": "Birinchi proyektim bu sunʼiy intellektni aqlini tekshirib koʻrish uchun quiz testlarni ishlaydigan Telegramda extension yaratdim.",
+   "start": 0.0,
+   "end": 6.28,
+   "words": [
+    {
+     "w": "Birinchi",
+     "start": 0.0,
+     "end": 0.46
+    },
+    {
+     "w": "proyektim",
+     "start": 0.46,
+     "end": 0.98
+    },
+    {
+     "w": "bu",
+     "start": 0.98,
+     "end": 1.18
+    },
+    {
+     "w": "sunʼiy",
+     "start": 1.2,
+     "end": 1.62
+    },
+    {
+     "w": "intellektni",
+     "start": 1.62,
+     "end": 2.12
+    },
+    {
+     "w": "aqlini",
+     "start": 2.12,
+     "end": 2.48
+    },
+    {
+     "w": "tekshirib",
+     "start": 2.48,
+     "end": 2.9
+    },
+    {
+     "w": "koʻrish",
+     "start": 2.9,
+     "end": 3.26
+    },
+    {
+     "w": "uchun",
+     "start": 3.26,
+     "end": 3.48
+    },
+    {
+     "w": "quiz",
+     "start": 3.48,
+     "end": 3.82
+    },
+    {
+     "w": "testlarni",
+     "start": 3.82,
+     "end": 4.38
+    },
+    {
+     "w": "ishlaydigan",
+     "start": 4.38,
+     "end": 4.88
+    },
+    {
+     "w": "Telegramda",
+     "start": 4.88,
+     "end": 5.4
+    },
+    {
+     "w": "extension",
+     "start": 5.4,
+     "end": 5.92
+    },
+    {
+     "w": "yaratdim.",
+     "start": 5.92,
+     "end": 6.28
+    }
+   ]
+  }
+ ]
+}

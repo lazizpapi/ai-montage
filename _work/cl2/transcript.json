@@ -1,0 +1,112 @@
+{
+ "model": "mms_fa (text from gemini-3.8-flash)",
+ "sentences": [
+  {
+   "text": "DeepSeek biz bilgan boshqa sun'iy intellektlardan ikki yuz barobar tezroq va ikki yuz barobar arzonroq boʻlganligi sababli koʻpchilikning eʼtiborini tortdi.",
+   "start": 0.08,
+   "end": 8.116,
+   "words": [
+    {
+     "w": "DeepSeek",
+     "start": 0.08,
+     "end": 0.641
+    },
+    {
+     "w": "biz",
+     "start": 0.721,
+     "end": 0.842
+    },
+    {
+     "w": "bilgan",
+     "start": 0.942,
+     "end": 1.202
+    },
+    {
+     "w": "boshqa",
+     "start": 1.242,
+     "end": 1.483
+    },
+    {
+     "w": "sun'iy",
+     "start": 1.523,
+     "end": 1.763
+    },
+    {
+     "w": "intellektlardan",
+     "start": 1.783,
+     "end": 2.525
+    },
+    {
+     "w": "ikki",
+     "start": 2.645,
+     "end": 2.805
+    },
+    {
+     "w": "yuz",
+     "start": 2.825,
+     "end": 2.926
+    },
+    {
+     "w": "barobar",
+     "start": 2.966,
+     "end": 3.326
+    },
+    {
+     "w": "tezroq",
+     "start": 3.387,
+     "end": 3.807
+    },
+    {
+     "w": "va",
+     "start": 3.888,
+     "end": 3.948
+    },
+    {
+     "w": "ikki",
+     "start": 4.088,
+     "end": 4.288
+    },
+    {
+     "w": "yuz",
+     "start": 4.308,
+     "end": 4.409
+    },
+    {
+     "w": "barobar",
+     "start": 4.449,
+     "end": 4.769
+    },
+    {
+     "w": "arzonroq",
+     "start": 4.869,
+     "end": 5.37
+    },
+    {
+     "w": "boʻlganligi",
+     "start": 5.451,
+     "end": 5.891
+    },
+    {
+     "w": "sababli",
+     "start": 5.952,
+     "end": 6.352
+    },
+    {
+     "w": "koʻpchilikning",
+     "start": 6.793,
+     "end": 7.314
+    },
+    {
+     "w": "eʼtiborini",
+     "start": 7.314,
+     "end": 7.735
+    },
+    {
+     "w": "tortdi",
+     "start": 7.775,
+     "end": 8.116
+    }
+   ]
+  }
+ ]
+}

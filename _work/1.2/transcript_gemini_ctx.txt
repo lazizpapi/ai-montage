@@ -1,0 +1,23 @@
+# gemini model=gemini-3.8-flash duration=8.11 chunks=[0.0, 8.11]
+
+## [0:00.00–0:08.11] Sababi, bu videoda Claude yordamida Telegram bot yaratib, uni serverga joylab va shaxsiy oʻzingizni Telegram profilingizga ulashni ham koʻrsatib beraman.
+[0:00.00–0:00.46] Sababi,
+[0:00.50–0:00.68] bu
+[0:00.68–0:01.20] videoda
+[0:01.22–0:01.54] Claude
+[0:01.54–0:02.16] yordamida
+[0:02.16–0:02.68] Telegram
+[0:02.70–0:02.96] bot
+[0:02.98–0:03.48] yaratib,
+[0:03.52–0:03.76] uni
+[0:03.76–0:04.22] serverga
+[0:04.22–0:04.66] joylab
+[0:04.68–0:04.80] va
+[0:04.82–0:05.24] shaxsiy
+[0:05.24–0:05.66] oʻzingizni
+[0:05.66–0:06.08] Telegram
+[0:06.08–0:06.72] profilingizga
+[0:06.74–0:07.16] ulashni
+[0:07.16–0:07.34] ham
+[0:07.34–0:07.82] koʻrsatib
+[0:07.82–0:08.11] beraman.

@@ -1,0 +1,27 @@
+# model=small lang=uz duration=8.11
+
+## [0:00.00–0:04.14] Sababa bu video de klad yordamde telegram bot yaradip UNICEF video gejola
+[0:00.00–0:00.50] Sababa
+[0:00.50–0:00.68] bu
+[0:00.68–0:00.90] video
+[0:00.90–0:01.12] de
+[0:01.12–0:01.46] klad
+[0:01.46–0:01.96] yordamde
+[0:01.96–0:02.38] telegram
+[0:02.38–0:02.54] bot
+[0:02.54–0:03.04] yaradip
+[0:03.04–0:03.56] UNICEF
+[0:03.56–0:03.68] video
+[0:03.68–0:04.14] gejola
+
+## [0:04.14–0:07.88] va shaxsi UZIZI telegram profili zge ula shxam korsatip beraman
+[0:04.14–0:04.38] va
+[0:04.38–0:04.80] shaxsi
+[0:04.80–0:05.26] UZIZI
+[0:05.26–0:05.60] telegram
+[0:05.60–0:06.04] profili
+[0:06.04–0:06.26] zge
+[0:06.26–0:06.74] ula
+[0:06.74–0:07.06] shxam
+[0:07.06–0:07.54] korsatip
+[0:07.54–0:07.88] beraman

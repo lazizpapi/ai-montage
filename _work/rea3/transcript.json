@@ -1,0 +1,141 @@
+{
+ "model": "mms_fa (text from gemini-3.1-pro-preview)",
+ "sentences": [
+  {
+   "text": "Ikkalasida deyarli umuman farqi yoʻq.",
+   "start": 0.12,
+   "end": 1.984,
+   "words": [
+    {
+     "w": "Ikkalasida",
+     "start": 0.12,
+     "end": 0.621
+    },
+    {
+     "w": "deyarli",
+     "start": 0.682,
+     "end": 1.002
+    },
+    {
+     "w": "umuman",
+     "start": 1.102,
+     "end": 1.423
+    },
+    {
+     "w": "farqi",
+     "start": 1.443,
+     "end": 1.764
+    },
+    {
+     "w": "yoʻq.",
+     "start": 1.764,
+     "end": 1.984
+    }
+   ]
+  },
+  {
+   "text": "Hammaga assalomu alaykum, mening ismim Xondamir.",
+   "start": 2.025,
+   "end": 3.748,
+   "words": [
+    {
+     "w": "Hammaga",
+     "start": 2.025,
+     "end": 2.305
+    },
+    {
+     "w": "assalomu",
+     "start": 2.325,
+     "end": 2.646
+    },
+    {
+     "w": "alaykum,",
+     "start": 2.646,
+     "end": 2.927
+    },
+    {
+     "w": "mening",
+     "start": 2.967,
+     "end": 3.127
+    },
+    {
+     "w": "ismim",
+     "start": 3.127,
+     "end": 3.287
+    },
+    {
+     "w": "Xondamir.",
+     "start": 3.347,
+     "end": 3.748
+    }
+   ]
+  },
+  {
+   "text": "Bugungi videoda biz reverse engineering bilan tanishamiz, yaʼni oʻzbekchasiga aytganda qayta muhandislik.",
+   "start": 3.869,
+   "end": 8.92,
+   "words": [
+    {
+     "w": "Bugungi",
+     "start": 3.869,
+     "end": 4.169
+    },
+    {
+     "w": "videoda",
+     "start": 4.209,
+     "end": 4.53
+    },
+    {
+     "w": "biz",
+     "start": 4.63,
+     "end": 4.751
+    },
+    {
+     "w": "reverse",
+     "start": 4.911,
+     "end": 5.272
+    },
+    {
+     "w": "engineering",
+     "start": 5.292,
+     "end": 5.733
+    },
+    {
+     "w": "bilan",
+     "start": 5.753,
+     "end": 5.913
+    },
+    {
+     "w": "tanishamiz,",
+     "start": 5.953,
+     "end": 6.454
+    },
+    {
+     "w": "yaʼni",
+     "start": 6.575,
+     "end": 6.735
+    },
+    {
+     "w": "oʻzbekchasiga",
+     "start": 6.875,
+     "end": 7.397
+    },
+    {
+     "w": "aytganda",
+     "start": 7.437,
+     "end": 7.797
+    },
+    {
+     "w": "qayta",
+     "start": 7.918,
+     "end": 8.238
+    },
+    {
+     "w": "muhandislik.",
+     "start": 8.339,
+     "end": 8.92
+    }
+   ]
+  }
+ ]
+}

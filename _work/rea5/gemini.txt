@@ -1,0 +1,16 @@
+# gemini model=gemini-3.1-pro-preview duration=4.46 chunks=[0.0, 4.46]
+
+## [0:00.00–0:04.20] Videoni boshlashimdan oldin videoga layk va menga obuna boʻlishni unutmang va bizlar boshladik.
+[0:00.00–0:00.35] Videoni
+[0:00.35–0:00.85] boshlashimdan
+[0:00.85–0:01.15] oldin
+[0:01.15–0:01.55] videoga
+[0:01.55–0:01.85] layk
+[0:01.85–0:02.00] va
+[0:02.00–0:02.30] menga
+[0:02.30–0:02.60] obuna
+[0:02.60–0:03.00] boʻlishni
+[0:03.00–0:03.40] unutmang
+[0:03.40–0:03.55] va
+[0:03.55–0:03.85] bizlar
+[0:03.85–0:04.20] boshladik

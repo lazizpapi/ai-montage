@@ -1,0 +1,43 @@
+# gemini model=gemini-3.8-flash duration=12.03 chunks=[0.0, 12.03]
+
+## [0:00.16–0:02.50] Eng qizigʻi, video juda ham oddiy boʻladi.
+[0:00.16–0:00.38] Eng
+[0:00.38–0:00.88] qizigʻi,
+[0:01.02–0:01.40] video
+[0:01.40–0:01.62] juda
+[0:01.62–0:01.76] ham
+[0:01.76–0:02.06] oddiy
+[0:02.06–0:02.50] boʻladi.
+
+## [0:02.68–0:07.22] Sizga API kalit yarat, unga yana qanaqadir pul toʻla qilib boshingizni ogʻritib oʻtirmayman.
+[0:02.68–0:03.02] Sizga
+[0:03.02–0:03.48] API
+[0:03.48–0:03.84] kalit
+[0:03.84–0:04.14] yarat,
+[0:04.14–0:04.36] unga
+[0:04.36–0:04.54] yana
+[0:04.54–0:04.96] qanaqadir
+[0:04.96–0:05.16] pul
+[0:05.16–0:05.46] toʻla
+[0:05.46–0:05.68] qilib
+[0:05.68–0:06.22] boshingizni
+[0:06.22–0:06.70] ogʻritib
+[0:06.70–0:07.22] oʻtirmayman.
+
+## [0:07.34–0:12.03] Prosta sizda agar Claude yoki GPT obunasi boʻlsa, siz hozir yaratadigan hamma narsamni bemalol qila olasiz.
+[0:07.34–0:07.74] Prosta
+[0:07.74–0:08.04] sizda
+[0:08.04–0:08.30] agar
+[0:08.30–0:08.78] Claude
+[0:08.78–0:09.02] yoki
+[0:09.02–0:09.48] GPT
+[0:09.48–0:09.94] obunasi
+[0:09.94–0:10.36] boʻlsa,
+[0:10.46–0:10.70] siz
+[0:10.70–0:10.96] hozir
+[0:10.96–0:11.58] yaratadigan
+[0:11.58–0:11.84] hamma
+[0:11.84–0:12.03] narsamni
+[0:12.30–0:12.03] bemalol
+[0:12.70–0:12.03] qila
+[0:12.86–0:12.03] olasiz.

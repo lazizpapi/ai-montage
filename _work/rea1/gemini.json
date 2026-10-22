@@ -1,0 +1,131 @@
+{
+ "model": "gemini-3.1-pro-preview",
+ "chunks": [
+  0.0,
+  8.8106875
+ ],
+ "sentences": [
+  {
+   "text": "Mana shu sunʼiy intellektga xuddi mana shu texnikani ulaganimdan keyin, Claude sunʼiy intellekti bor-yoʻgʻi bittagina prompt orqali Duolingo ilovasini noldan toʻliq yasab berdi.",
+   "start": 0.0,
+   "end": 8.75,
+   "words": [
+    {
+     "w": "Mana",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "w": "shu",
+     "start": 0.2,
+     "end": 0.35
+    },
+    {
+     "w": "sunʼiy",
+     "start": 0.35,
+     "end": 0.65
+    },
+    {
+     "w": "intellektga",
+     "start": 0.65,
+     "end": 1.15
+    },
+    {
+     "w": "xuddi",
+     "start": 1.15,
+     "end": 1.45
+    },
+    {
+     "w": "mana",
+     "start": 1.45,
+     "end": 1.65
+    },
+    {
+     "w": "shu",
+     "start": 1.65,
+     "end": 1.85
+    },
+    {
+     "w": "texnikani",
+     "start": 1.85,
+     "end": 2.35
+    },
+    {
+     "w": "ulaganimdan",
+     "start": 2.35,
+     "end": 2.95
+    },
+    {
+     "w": "keyin,",
+     "start": 2.95,
+     "end": 3.25
+    },
+    {
+     "w": "Claude",
+     "start": 3.25,
+     "end": 3.75
+    },
+    {
+     "w": "sunʼiy",
+     "start": 3.75,
+     "end": 4.15
+    },
+    {
+     "w": "intellekti",
+     "start": 4.15,
+     "end": 4.75
+    },
+    {
+     "w": "bor-yoʻgʻi",
+     "start": 4.75,
+     "end": 5.25
+    },
+    {
+     "w": "bittagina",
+     "start": 5.25,
+     "end": 5.75
+    },
+    {
+     "w": "prompt",
+     "start": 5.75,
+     "end": 6.15
+    },
+    {
+     "w": "orqali",
+     "start": 6.15,
+     "end": 6.45
+    },
+    {
+     "w": "Duolingo",
+     "start": 6.45,
+     "end": 6.95
+    },
+    {
+     "w": "ilovasini",
+     "start": 6.95,
+     "end": 7.35
+    },
+    {
+     "w": "noldan",
+     "start": 7.35,
+     "end": 7.75
+    },
+    {
+     "w": "toʻliq",
+     "start": 7.75,
+     "end": 8.15
+    },
+    {
+     "w": "yasab",
+     "start": 8.15,
+     "end": 8.45
+    },
+    {
+     "w": "berdi.",
+     "start": 8.45,
+     "end": 8.75
+    }
+   ]
+  }
+ ]
+}

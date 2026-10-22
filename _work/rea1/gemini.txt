@@ -1,0 +1,26 @@
+# gemini model=gemini-3.1-pro-preview duration=8.81 chunks=[0.0, 8.81]
+
+## [0:00.00–0:08.75] Mana shu sunʼiy intellektga xuddi mana shu texnikani ulaganimdan keyin, Claude sunʼiy intellekti bor-yoʻgʻi bittagina prompt orqali Duolingo ilovasini noldan toʻliq yasab berdi.
+[0:00.00–0:00.20] Mana
+[0:00.20–0:00.35] shu
+[0:00.35–0:00.65] sunʼiy
+[0:00.65–0:01.15] intellektga
+[0:01.15–0:01.45] xuddi
+[0:01.45–0:01.65] mana
+[0:01.65–0:01.85] shu
+[0:01.85–0:02.35] texnikani
+[0:02.35–0:02.95] ulaganimdan
+[0:02.95–0:03.25] keyin,
+[0:03.25–0:03.75] Claude
+[0:03.75–0:04.15] sunʼiy
+[0:04.15–0:04.75] intellekti
+[0:04.75–0:05.25] bor-yoʻgʻi
+[0:05.25–0:05.75] bittagina
+[0:05.75–0:06.15] prompt
+[0:06.15–0:06.45] orqali
+[0:06.45–0:06.95] Duolingo
+[0:06.95–0:07.35] ilovasini
+[0:07.35–0:07.75] noldan
+[0:07.75–0:08.15] toʻliq
+[0:08.15–0:08.45] yasab
+[0:08.45–0:08.75] berdi.

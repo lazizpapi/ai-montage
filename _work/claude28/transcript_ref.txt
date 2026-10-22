@@ -1,0 +1,411 @@
+# gemini model=gemini-3.8-flash duration=150.58 chunks=[0.0, 28.73, 62.52, 91.13, 124.98, 150.58]
+
+## [0:00.00–0:08.52] Koʻpchilik aytayotgan, lekin aslida uni qanaqa ishlatishni bilmaydigan Claude sunʼiy intellekti haqida gaplashamiz va oʻn besh minut orqali men sizlarga harakat qilaman,
+[0:00.00–0:00.58] Koʻpchilik
+[0:00.58–0:01.10] aytayotgan,
+[0:01.10–0:01.54] lekin
+[0:01.54–0:01.94] aslida
+[0:01.94–0:02.08] uni
+[0:02.08–0:02.42] qanaqa
+[0:02.42–0:02.92] ishlatishni
+[0:02.92–0:03.76] bilmaydigan
+[0:03.76–0:04.14] Claude
+[0:04.14–0:04.54] sunʼiy
+[0:04.54–0:04.98] intellekti
+[0:04.98–0:05.28] haqida
+[0:05.28–0:05.86] gaplashamiz
+[0:05.86–0:06.06] va
+[0:06.06–0:06.32] oʻn
+[0:06.32–0:06.54] besh
+[0:06.54–0:06.84] minut
+[0:06.84–0:07.34] orqali
+[0:07.34–0:07.50] men
+[0:07.50–0:07.82] sizlarga
+[0:07.82–0:08.16] harakat
+[0:08.16–0:08.52] qilaman,
+
+## [0:08.52–0:12.64] Claude nima, undan qanaqa qilib ishlatsa boʻladi, qanaqa foydalansa boʻladi, nima vozmojnostlari bor.
+[0:08.52–0:08.84] Claude
+[0:08.84–0:09.18] nima,
+[0:09.18–0:09.48] undan
+[0:09.48–0:09.72] qanaqa
+[0:09.72–0:09.88] qilib
+[0:09.88–0:10.20] ishlatsa
+[0:10.20–0:10.42] boʻladi,
+[0:10.42–0:10.74] qanaqa
+[0:10.74–0:11.20] foydalansa
+[0:11.20–0:11.44] boʻladi,
+[0:11.44–0:11.70] nima
+[0:11.70–0:12.38] vozmojnostlari
+[0:12.38–0:12.64] bor.
+
+## [0:12.64–0:16.82] Xoʻp, siz soʻrashingiz mumkin nimaga aynan Claude, nimaga aynan Claudega biz video qilyapmiz?
+[0:12.64–0:13.06] Xoʻp,
+[0:13.06–0:13.30] siz
+[0:13.30–0:13.88] soʻrashingiz
+[0:13.88–0:14.16] mumkin
+[0:14.16–0:14.44] nimaga
+[0:14.44–0:14.80] aynan
+[0:14.80–0:15.10] Claude,
+[0:15.10–0:15.34] nimaga
+[0:15.34–0:15.60] aynan
+[0:15.60–0:15.96] Claudega
+[0:15.96–0:16.14] biz
+[0:16.14–0:16.40] video
+[0:16.40–0:16.82] qilyapmiz?
+
+## [0:16.82–0:25.68] Sababi, Claude hozirgi kunda yillik daromadi oʻttiz milliard dollardan oshgan va foydalanuvchilar soni oʻttiz milliondan oshiq inson aynan Claudedan foydalanadi.
+[0:16.82–0:17.50] Sababi,
+[0:17.50–0:18.06] Claude
+[0:18.06–0:18.42] hozirgi
+[0:18.42–0:18.84] kunda
+[0:18.84–0:19.34] yillik
+[0:19.34–0:19.92] daromadi
+[0:19.92–0:20.26] oʻttiz
+[0:20.26–0:20.58] milliard
+[0:20.58–0:21.08] dollardan
+[0:21.08–0:21.46] oshgan
+[0:21.46–0:21.80] va
+[0:21.80–0:22.48] foydalanuvchilar
+[0:22.48–0:22.84] soni
+[0:22.84–0:23.16] oʻttiz
+[0:23.16–0:23.54] milliondan
+[0:23.54–0:23.86] oshiq
+[0:23.86–0:24.32] inson
+[0:24.32–0:24.70] aynan
+[0:24.70–0:25.14] Claudedan
+[0:25.14–0:25.68] foydalanadi.
+
+## [0:25.68–0:28.73] Tushunishingiz uchun, deyarli butun Oʻzbekiston
+[0:25.68–0:26.54] Tushunishingiz
+[0:26.54–0:26.86] uchun,
+[0:26.86–0:27.66] deyarli
+[0:27.66–0:28.18] butun
+[0:28.18–0:28.73] Oʻzbekiston
+
+## [0:28.73–0:32.48] ortiq teng xalq butun dunyoda aynan Claudedan foydalanishadi.
+[0:28.73–0:29.01] ortiq
+[0:29.01–0:29.30] teng
+[0:29.30–0:29.61] xalq
+[0:29.61–0:30.21] butun
+[0:30.21–0:30.73] dunyoda
+[0:30.79–0:31.21] aynan
+[0:31.21–0:31.69] Claudedan
+[0:31.69–0:32.48] foydalanishadi.
+
+## [0:32.56–0:42.03] Undan tashqari kundan-kunga ko'payyaptiki, ya'ni bitta yoki bo'lmasa ikkita kishidan iborat katta-katta kompaniyalar yaralyapti, ya'ni solo founder degan tushuncha bo'lgan.
+[0:32.56–0:32.87] Undan
+[0:32.87–0:33.61] tashqari
+[0:33.69–0:34.20] kundan-kunga
+[0:34.20–0:35.01] ko'payyaptiki,
+[0:35.11–0:35.56] ya'ni
+[0:35.56–0:36.15] bitta
+[0:36.16–0:36.37] yoki
+[0:36.37–0:36.75] bo'lmasa
+[0:36.75–0:37.15] ikkita
+[0:37.15–0:37.55] kishidan
+[0:37.55–0:37.92] iborat
+[0:37.92–0:38.66] katta-katta
+[0:38.66–0:39.33] kompaniyalar
+[0:39.33–0:39.97] yaralyapti,
+[0:40.11–0:40.42] ya'ni
+[0:40.42–0:40.69] solo
+[0:40.69–0:41.03] founder
+[0:41.03–0:41.29] degan
+[0:41.29–0:41.70] tushuncha
+[0:41.70–0:42.03] bo'lgan.
+
+## [0:42.12–0:50.41] Bitta odam o'tirib, Claude orqali celiy bitta katta proyekt yaratishyapti va ularni qiymati, bozor qiymati bir necha million dollardan oshyapti.
+[0:42.12–0:42.51] Bitta
+[0:42.51–0:42.89] odam
+[0:42.89–0:43.42] o'tirib,
+[0:43.65–0:44.06] Claude
+[0:44.06–0:44.62] orqali
+[0:44.62–0:45.05] celiy
+[0:45.05–0:45.30] bitta
+[0:45.30–0:45.55] katta
+[0:45.55–0:45.98] proyekt
+[0:45.98–0:46.61] yaratishyapti
+[0:46.61–0:47.01] va
+[0:47.01–0:47.39] ularni
+[0:47.39–0:47.84] qiymati,
+[0:47.87–0:48.19] bozor
+[0:48.19–0:48.59] qiymati
+[0:48.59–0:48.80] bir
+[0:48.80–0:49.09] necha
+[0:49.09–0:49.41] million
+[0:49.41–0:50.01] dollardan
+[0:50.01–0:50.41] oshyapti.
+
+## [0:50.67–0:52.89] Bunaqa kompaniyalarning soni kundan-kunga ko'payyapti.
+[0:50.67–0:51.03] Bunaqa
+[0:51.03–0:51.56] kompaniyalarning
+[0:51.56–0:51.80] soni
+[0:51.80–0:52.27] kundan-kunga
+[0:52.27–0:52.89] ko'payyapti.
+
+## [0:53.05–0:57.87] Buni hammasiga sabab qilib aytadigan bo'lsak, aynan mana mana shu Claude sistemasi hisoblanadi.
+[0:53.05–0:53.33] Buni
+[0:53.33–0:53.87] hammasiga
+[0:53.87–0:54.15] sabab
+[0:54.15–0:54.41] qilib
+[0:54.41–0:54.77] aytadigan
+[0:54.77–0:55.05] bo'lsak,
+[0:55.09–0:55.51] aynan
+[0:55.51–0:55.73] mana
+[0:55.73–0:55.97] mana
+[0:55.97–0:56.25] shu
+[0:56.27–0:56.65] Claude
+[0:56.65–0:57.25] sistemasi
+[0:57.25–0:57.87] hisoblanadi.
+
+## [1:01.47–1:02.52] Ismim Aslbek Bahodirov,
+[1:01.47–1:01.88] Ismim
+[1:01.88–1:02.37] Aslbek
+[1:02.37–1:02.52] Bahodirov,
+
+## [1:02.52–1:22.08] Udevs IT kompaniyasining asoschisiman, ITda oʻn ikki yildan oshiq tajribaga egaman va oxirgi bir yil davomida biz oʻzimiz ham kompaniyamizda aynan mana shu Claudeʼni maksimal ishlatishimiz oqibatida, biz xodimlarimiz soni boshida saksonta boʻlsa, hozirgi kunga kelib uje qirqtadan ham kamayib ketdi, lekin qilayotgan proyektlarimizni soni umuman kamaygani yoʻq.
+[1:02.52–1:03.02] Udevs
+[1:03.02–1:03.28] IT
+[1:03.28–1:04.00] kompaniyasining
+[1:04.00–1:04.62] asoschisiman,
+[1:04.70–1:05.16] ITda
+[1:05.16–1:05.33] oʻn
+[1:05.33–1:05.55] ikki
+[1:05.55–1:05.80] yildan
+[1:05.80–1:06.11] oshiq
+[1:06.11–1:06.66] tajribaga
+[1:06.66–1:07.06] egaman
+[1:07.12–1:07.22] va
+[1:07.22–1:07.58] oxirgi
+[1:07.58–1:07.75] bir
+[1:07.75–1:07.91] yil
+[1:07.91–1:08.39] davomida
+[1:08.39–1:08.58] biz
+[1:08.58–1:08.98] oʻzimiz
+[1:08.98–1:09.16] ham
+[1:09.16–1:09.86] kompaniyamizda
+[1:09.86–1:10.16] aynan
+[1:10.16–1:10.34] mana
+[1:10.34–1:10.56] shu
+[1:10.56–1:11.08] Claudeʼni
+[1:11.12–1:11.70] maksimal
+[1:11.70–1:12.33] ishlatishimiz
+[1:12.33–1:12.94] oqibatida,
+[1:13.36–1:13.72] biz
+[1:13.72–1:14.36] xodimlarimiz
+[1:14.36–1:14.66] soni
+[1:14.66–1:15.06] boshida
+[1:15.06–1:15.64] saksonta
+[1:15.64–1:16.08] boʻlsa,
+[1:16.30–1:16.62] hozirgi
+[1:16.62–1:16.88] kunga
+[1:16.88–1:17.12] kelib
+[1:17.12–1:17.47] uje
+[1:17.47–1:18.14] qirqtadan
+[1:18.14–1:18.28] ham
+[1:18.28–1:18.72] kamayib
+[1:18.72–1:19.06] ketdi,
+[1:19.12–1:19.41] lekin
+[1:19.41–1:19.97] qilayotgan
+[1:19.97–1:20.58] proyektlarimizni
+[1:20.58–1:20.83] soni
+[1:20.83–1:21.22] umuman
+[1:21.22–1:21.83] kamaygani
+[1:21.83–1:22.08] yoʻq.
+
+## [1:22.38–1:30.84] Bunga eng katta sababchilardan bittasi aynan mana shu Claude platformasi hisoblanadi, sababi unda Claude Code degan modul ham bor va bu modul orqali siz
+[1:22.38–1:22.66] Bunga
+[1:22.66–1:22.83] eng
+[1:22.83–1:23.10] katta
+[1:23.10–1:23.81] sababchilardan
+[1:23.81–1:24.25] bittasi
+[1:24.25–1:24.55] aynan
+[1:24.55–1:24.70] mana
+[1:24.70–1:24.91] shu
+[1:24.91–1:25.31] Claude
+[1:25.31–1:25.92] platformasi
+[1:25.92–1:26.69] hisoblanadi,
+[1:26.81–1:27.20] sababi
+[1:27.20–1:27.48] unda
+[1:27.48–1:27.91] Claude
+[1:27.91–1:28.38] Code
+[1:28.38–1:28.69] degan
+[1:28.69–1:29.03] modul
+[1:29.03–1:29.22] ham
+[1:29.22–1:29.48] bor
+[1:29.53–1:29.69] va
+[1:29.69–1:29.84] bu
+[1:29.84–1:30.20] modul
+[1:30.20–1:30.60] orqali
+[1:30.60–1:30.84] siz
+
+## [1:31.13–1:34.91] Butun boshli saytlarni, katta-katta proyektlarni ham oʻzingiz noldan koʻtarsangiz boʻladi.
+[1:31.13–1:31.41] Butun
+[1:31.41–1:31.73] boshli
+[1:31.73–1:32.23] saytlarni,
+[1:32.23–1:32.75] katta-katta
+[1:32.75–1:33.27] proyektlarni
+[1:33.27–1:33.43] ham
+[1:33.43–1:33.79] oʻzingiz
+[1:33.79–1:34.11] noldan
+[1:34.11–1:34.61] koʻtarsangiz
+[1:34.61–1:34.91] boʻladi.
+
+## [1:35.09–1:46.13] Bizda har bitta proyektda ishlayotgan dasturchilarning soni ham boshida beshta, oltitaga yetadigan boʻlsa, hozirgi kunda bitta yoki boʻlmasa ikkita dona dasturchi orqali biz butun boshli proyektlarni noldan razrabotka qilib koʻtaryapmiz.
+[1:35.09–1:35.39] Bizda
+[1:35.39–1:35.53] har
+[1:35.53–1:35.77] bitta
+[1:35.77–1:36.19] proyektda
+[1:36.19–1:36.67] ishlayotgan
+[1:36.67–1:37.35] dasturchilarning
+[1:37.35–1:37.61] soni
+[1:37.61–1:37.77] ham
+[1:37.77–1:38.15] boshida
+[1:38.15–1:38.59] beshta,
+[1:38.59–1:39.09] oltitaga
+[1:39.09–1:39.51] yetadigan
+[1:39.51–1:39.91] boʻlsa,
+[1:40.13–1:40.51] hozirgi
+[1:40.51–1:40.77] kunda
+[1:40.77–1:41.07] bitta
+[1:41.07–1:41.27] yoki
+[1:41.27–1:41.55] boʻlmasa
+[1:41.55–1:41.87] ikkita
+[1:41.87–1:42.09] dona
+[1:42.09–1:42.57] dasturchi
+[1:42.57–1:42.97] orqali
+[1:43.09–1:43.29] biz
+[1:43.29–1:43.57] butun
+[1:43.57–1:43.85] boshli
+[1:43.85–1:44.39] proyektlarni
+[1:44.39–1:44.75] noldan
+[1:44.75–1:45.31] razrabotka
+[1:45.31–1:45.51] qilib
+[1:45.51–1:46.13] koʻtaryapmiz.
+
+## [1:46.43–1:57.81] Va agar bugun siz videoni oxirigacha koʻrib qoʻyadigan boʻlsangiz, Claudeʼda oʻzi nima, qanaqa ishlatsa boʻladi, nima foydali taraflari bor, mana mana shu hamma-hammasi toʻgʻrisida sizda juda ham katta yaxshi tushuncha paydo boʻladi.
+[1:46.43–1:46.67] Va
+[1:46.67–1:46.91] agar
+[1:46.91–1:47.21] bugun
+[1:47.21–1:47.37] siz
+[1:47.37–1:47.77] videoni
+[1:47.87–1:48.43] oxirigacha
+[1:48.43–1:48.69] koʻrib
+[1:48.69–1:49.13] qoʻyadigan
+[1:49.13–1:49.55] boʻlsangiz,
+[1:49.67–1:50.17] Claudeʼda
+[1:50.17–1:50.47] oʻzi
+[1:50.47–1:50.81] nima,
+[1:50.91–1:51.31] qanaqa
+[1:51.31–1:51.73] ishlatsa
+[1:51.73–1:52.09] boʻladi,
+[1:52.19–1:52.43] nima
+[1:52.43–1:52.85] foydali
+[1:52.85–1:53.29] taraflari
+[1:53.29–1:53.55] bor,
+[1:53.55–1:53.77] mana
+[1:53.77–1:53.95] mana
+[1:53.95–1:54.13] shu
+[1:54.13–1:54.77] hamma-hammasi
+[1:54.77–1:55.29] toʻgʻrisida
+[1:55.29–1:55.65] sizda
+[1:55.75–1:55.97] juda
+[1:55.97–1:56.11] ham
+[1:56.11–1:56.39] katta
+[1:56.39–1:56.75] yaxshi
+[1:56.75–1:57.19] tushuncha
+[1:57.19–1:57.47] paydo
+[1:57.47–1:57.81] boʻladi.
+
+## [1:58.09–2:02.67] Xoʻp, boshlaydigan boʻlsak, Claude, Claudeʼni qayerdan topsak boʻladi, qayerdan ishlatsak boʻladi?
+[1:58.09–1:58.37] Xoʻp,
+[1:58.37–1:58.89] boshlaydigan
+[1:58.89–1:59.29] boʻlsak,
+[1:59.37–1:59.79] Claude,
+[1:59.79–2:00.31] Claudeʼni
+[2:00.37–2:00.71] qayerdan
+[2:00.71–2:01.11] topsak
+[2:01.11–2:01.47] boʻladi,
+[2:01.51–2:01.87] qayerdan
+[2:01.87–2:02.31] ishlatsak
+[2:02.31–2:02.67] boʻladi?
+
+## [2:02.83–2:04.01] Buni bir nechta yoʻli bor.
+[2:02.83–2:03.07] Buni
+[2:03.07–2:03.21] bir
+[2:03.21–2:03.49] nechta
+[2:03.49–2:03.73] yoʻli
+[2:03.73–2:04.01] bor.
+
+## [2:04.13–2:04.93] Birinchisi, siz
+[2:04.13–2:04.73] Birinchisi,
+[2:04.73–2:04.93] siz
+
+## [2:05.03–2:08.97] Prosto Googlega kirasiz, Claude deb yozadigan bo'lsangiz, birinchi bo'lib sizda chiqib keladi.
+[2:05.03–2:05.42] Prosto
+[2:05.42–2:05.93] Googlega
+[2:05.93–2:06.41] kirasiz,
+[2:06.46–2:06.74] Claude
+[2:06.74–2:06.86] deb
+[2:06.86–2:07.25] yozadigan
+[2:07.25–2:07.64] bo'lsangiz,
+[2:07.74–2:08.00] birinchi
+[2:08.00–2:08.21] bo'lib
+[2:08.21–2:08.47] sizda
+[2:08.47–2:08.71] chiqib
+[2:08.71–2:08.97] keladi.
+
+## [2:09.12–2:14.15] Aynan mana shu oranjiiviy o'rtasida ikonkachasi bor sayt aynan Claudening sayti hisoblanadi.
+[2:09.12–2:09.47] Aynan
+[2:09.47–2:09.65] mana
+[2:09.65–2:09.99] shu
+[2:10.03–2:10.53] oranjiiviy
+[2:10.53–2:11.05] o'rtasida
+[2:11.05–2:11.62] ikonkachasi
+[2:11.62–2:11.92] bor
+[2:12.00–2:12.34] sayt
+[2:12.72–2:13.06] aynan
+[2:13.06–2:13.42] Claudening
+[2:13.42–2:13.69] sayti
+[2:13.69–2:14.15] hisoblanadi.
+
+## [2:14.36–2:17.28] Bu birinchi yo'li, ya'ni siz brauzer orqali ishlatsangiz bo'ladi.
+[2:14.36–2:14.56] Bu
+[2:14.56–2:14.92] birinchi
+[2:14.92–2:15.31] yo'li,
+[2:15.40–2:15.64] ya'ni
+[2:15.64–2:15.81] siz
+[2:15.81–2:16.21] brauzer
+[2:16.21–2:16.49] orqali
+[2:16.49–2:16.93] ishlatsangiz
+[2:16.93–2:17.28] bo'ladi.
+
+## [2:17.49–2:30.15] Undan tashqari siz o'zingizni desktop app orqali, ya'ni kompyuteringizga o'zining maxsus bir prilojeniyasini ustanovka qilish orqali ham ishlatsangiz bo'ladi va undan tashqari Claudeni aynan telefon orqali, ya'ni
+[2:17.49–2:17.84] Undan
+[2:17.84–2:18.28] tashqari
+[2:18.41–2:18.59] siz
+[2:18.59–2:19.09] o'zingizni
+[2:19.37–2:19.84] desktop
+[2:19.84–2:20.06] app
+[2:20.06–2:20.44] orqali,
+[2:20.62–2:20.87] ya'ni
+[2:20.87–2:21.62] kompyuteringizga
+[2:21.62–2:22.03] o'zini
+[2:22.03–2:22.46] maxsus
+[2:22.46–2:22.62] bir
+[2:22.62–2:23.49] prilojeniyasini
+[2:23.80–2:24.31] ustanovka
+[2:24.31–2:24.62] qilish
+[2:24.62–2:24.96] orqali
+[2:24.96–2:25.06] ham
+[2:25.06–2:25.46] ishlatsangiz
+[2:25.46–2:25.87] bo'ladi
+[2:25.91–2:26.15] va
+[2:26.15–2:26.44] undan
+[2:26.44–2:26.88] tashqari
+[2:26.97–2:27.40] Claudeni
+[2:28.34–2:28.93] aynan
+[2:28.94–2:29.34] telefon
+[2:29.34–2:29.75] orqali,
+[2:29.91–2:30.15] ya'ni

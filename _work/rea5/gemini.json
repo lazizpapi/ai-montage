@@ -1,0 +1,81 @@
+{
+ "model": "gemini-3.1-pro-preview",
+ "chunks": [
+  0.0,
+  4.4586875
+ ],
+ "sentences": [
+  {
+   "text": "Videoni boshlashimdan oldin videoga layk va menga obuna boʻlishni unutmang va bizlar boshladik.",
+   "start": 0.0,
+   "end": 4.2,
+   "words": [
+    {
+     "w": "Videoni",
+     "start": 0.0,
+     "end": 0.35
+    },
+    {
+     "w": "boshlashimdan",
+     "start": 0.35,
+     "end": 0.85
+    },
+    {
+     "w": "oldin",
+     "start": 0.85,
+     "end": 1.15
+    },
+    {
+     "w": "videoga",
+     "start": 1.15,
+     "end": 1.55
+    },
+    {
+     "w": "layk",
+     "start": 1.55,
+     "end": 1.85
+    },
+    {
+     "w": "va",
+     "start": 1.85,
+     "end": 2.0
+    },
+    {
+     "w": "menga",
+     "start": 2.0,
+     "end": 2.3
+    },
+    {
+     "w": "obuna",
+     "start": 2.3,
+     "end": 2.6
+    },
+    {
+     "w": "boʻlishni",
+     "start": 2.6,
+     "end": 3.0
+    },
+    {
+     "w": "unutmang",
+     "start": 3.0,
+     "end": 3.4
+    },
+    {
+     "w": "va",
+     "start": 3.4,
+     "end": 3.55
+    },
+    {
+     "w": "bizlar",
+     "start": 3.55,
+     "end": 3.85
+    },
+    {
+     "w": "boshladik",
+     "start": 3.85,
+     "end": 4.2
+    }
+   ]
+  }
+ ]
+}

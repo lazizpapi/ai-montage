@@ -1,0 +1,77 @@
+# forced alignment: torchaudio MMS_FA, text from /private/tmp/claude-501/-Users-smartbook-Documents-ai-montage/bd0123fb-ede0-4cc6-8766-2aafbc9ca25e/scratchpad/rea6/gemini.json
+
+## [0:00.04–0:06.12] Keling endi mana shu reverse engineer anything degan MCPni oʻzimizga oʻrnatib olamiz va qanaqadir bitta app yasab koʻramiz.
+[0:00.04–0:00.28] Keling
+[0:00.30–0:00.46] endi
+[0:00.48–0:00.62] mana
+[0:00.64–0:00.70] shu
+[0:00.76–0:01.06] reverse
+[0:01.08–0:01.44] engineer
+[0:01.54–0:01.90] anything
+[0:01.92–0:02.12] degan
+[0:02.26–0:02.68] MCPni
+[0:02.90–0:03.28] oʻzimizga
+[0:03.36–0:03.68] oʻrnatib
+[0:03.70–0:04.02] olamiz
+[0:04.54–0:04.62] va
+[0:04.78–0:05.18] qanaqadir
+[0:05.20–0:05.38] bitta
+[0:05.42–0:05.56] app
+[0:05.56–0:05.76] yasab
+[0:05.80–0:06.12] koʻramiz.
+
+## [0:06.40–0:10.35] Men bu videoda test tariqasida Ustoz AI platformasini yasab koʻrsataman.
+[0:06.40–0:06.54] Men
+[0:06.58–0:06.66] bu
+[0:06.74–0:07.12] videoda
+[0:07.26–0:07.45] test
+[0:07.46–0:08.06] tariqasida
+[0:08.21–0:08.51] Ustoz
+[0:08.71–0:08.81] AI
+[0:08.87–0:09.53] platformasini
+[0:09.57–0:09.81] yasab
+[0:09.87–0:10.35] koʻrsataman.
+
+## [0:10.59–0:15.29] Agar bilmasangiz, Ustoz AI bu yetmishtadan ortiq har xil zamonaviy kasblarni oʻrgatadigan platforma.
+[0:10.59–0:10.79] Agar
+[0:10.83–0:11.33] bilmasangiz,
+[0:11.41–0:11.73] Ustoz
+[0:11.93–0:12.05] AI
+[0:12.11–0:12.19] bu
+[0:12.31–0:12.71] yetmishtadan
+[0:12.73–0:12.97] ortiq
+[0:13.01–0:13.17] har
+[0:13.21–0:13.33] xil
+[0:13.39–0:13.81] zamonaviy
+[0:13.83–0:14.21] kasblarni
+[0:14.27–0:14.81] oʻrgatadigan
+[0:14.83–0:15.29] platforma.
+
+## [0:15.47–0:21.51] U yerdan siz sunʼiy intellekt, mobilografiya, montaj, grafik dizayn va yana boshqa har xil kasblarni topishingiz mumkin.
+[0:15.47–0:15.49] U
+[0:15.53–0:15.83] yerdan
+[0:15.89–0:16.05] siz
+[0:16.11–0:16.35] sunʼiy
+[0:16.37–0:16.79] intellekt,
+[0:16.81–0:17.53] mobilografiya,
+[0:17.61–0:18.09] montaj,
+[0:18.15–0:18.47] grafik
+[0:18.53–0:18.89] dizayn
+[0:19.15–0:19.21] va
+[0:19.27–0:19.43] yana
+[0:19.47–0:19.71] boshqa
+[0:19.79–0:20.03] har
+[0:20.09–0:20.25] xil
+[0:20.31–0:20.79] kasblarni
+[0:20.81–0:21.17] topishingiz
+[0:21.21–0:21.51] mumkin.
+
+## [0:21.69–0:24.48] Pastdagi havola orqali platformani oʻzingizga yuklab olsangiz boʻladi.
+[0:21.69–0:22.07] Pastdagi
+[0:22.09–0:22.38] havola
+[0:22.41–0:22.75] orqali
+[0:22.82–0:23.36] platformani
+[0:23.39–0:23.66] oʻzingizga
+[0:23.68–0:23.92] yuklab
+[0:23.96–0:24.18] olsangiz
+[0:24.20–0:24.48] boʻladi.

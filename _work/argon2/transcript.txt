@@ -1,0 +1,273 @@
+# forced alignment: torchaudio MMS_FA, text from gemini.json
+
+## [0:00.04–0:05.74] Agar siz Claude yoki GPT ishlatib yurgan boʻlsangiz, siz oʻsha modellarda qolishingizni sizga tavsiya beraman.
+[0:00.04–0:00.28] Agar
+[0:00.34–0:00.48] siz
+[0:00.56–0:00.92] Claude
+[0:00.92–0:01.06] yoki
+[0:01.12–0:01.38] GPT
+[0:01.46–0:01.74] ishlatib
+[0:01.78–0:02.04] yurgan
+[0:02.10–0:02.58] boʻlsangiz,
+[0:03.22–0:03.34] siz
+[0:03.42–0:03.60] oʻsha
+[0:03.74–0:04.16] modellarda
+[0:04.24–0:04.68] qolishingizni
+[0:04.72–0:04.94] sizga
+[0:04.98–0:05.30] tavsiya
+[0:05.34–0:05.74] beraman.
+
+## [0:06.08–0:12.34] Sababi ular yigirma dollar va yigirma dollarda koʻrgan boʻlsangiz rezultati, yaʼni natijasi juda juda yomon emas.
+[0:06.08–0:06.48] Sababi
+[0:06.90–0:07.06] ular
+[0:07.12–0:07.42] yigirma
+[0:07.46–0:07.76] dollar
+[0:07.86–0:07.92] va
+[0:08.02–0:08.32] yigirma
+[0:08.38–0:08.76] dollarda
+[0:08.84–0:09.16] koʻrgan
+[0:09.20–0:09.56] boʻlsangiz
+[0:09.70–0:10.20] rezultati,
+[0:10.24–0:10.40] yaʼni
+[0:10.46–0:10.94] natijasi
+[0:11.28–0:11.52] juda
+[0:11.58–0:11.76] juda
+[0:11.82–0:12.08] yomon
+[0:12.10–0:12.34] emas.
+
+## [0:12.72–0:18.70] Oʻsha Gemini toʻrt argon bilan yomon boʻlsa kamroq, unchalik ham juda ham pastga tushib ketib qolmagan demoqchiman.
+[0:12.72–0:12.90] Oʻsha
+[0:13.02–0:13.32] Gemini
+[0:13.34–0:13.52] toʻrt
+[0:13.62–0:13.92] argon
+[0:13.96–0:14.20] bilan
+[0:14.90–0:15.14] yomon
+[0:15.18–0:15.38] boʻlsa
+[0:15.44–0:15.86] kamroq,
+[0:16.14–0:16.50] unchalik
+[0:16.50–0:16.62] ham
+[0:17.00–0:17.16] juda
+[0:17.18–0:17.26] ham
+[0:17.28–0:17.52] pastga
+[0:17.54–0:17.68] tushib
+[0:17.68–0:17.86] ketib
+[0:17.88–0:18.22] qolmagan
+[0:18.24–0:18.70] demoqchiman.
+
+## [0:19.00–0:25.98] Va agar siz ularni yuz dollarlik planda boʻlsangiz ham, misol uchun GPTni yoki Claudeni, ular yaqin orada baribir yaxshiroq model chiqaradi.
+[0:19.00–0:19.04] Va
+[0:19.12–0:19.38] agar
+[0:19.42–0:19.54] siz
+[0:19.60–0:19.80] ularni
+[0:19.84–0:19.96] yuz
+[0:20.00–0:20.40] dollarlik
+[0:20.44–0:20.76] planda
+[0:20.80–0:21.16] boʻlsangiz
+[0:21.18–0:21.32] ham,
+[0:21.36–0:21.58] misol
+[0:21.60–0:21.74] uchun
+[0:21.78–0:22.28] GPTni
+[0:22.34–0:22.58] yoki
+[0:22.66–0:23.70] Claudeni,
+[0:23.90–0:24.06] ular
+[0:24.10–0:24.38] yaqin
+[0:24.42–0:24.66] orada
+[0:24.70–0:24.95] baribir
+[0:24.98–0:25.30] yaxshiroq
+[0:25.32–0:25.55] model
+[0:25.57–0:25.98] chiqaradi.
+
+## [0:26.39–0:29.80] Toʻgʻrisini qilib aytganda Gemini toʻrt modelini biz juda ham ancha kutdik.
+[0:26.39–0:26.75] Toʻgʻrisini
+[0:26.75–0:26.91] qilib
+[0:26.93–0:27.25] aytganda
+[0:27.34–0:27.73] Gemini
+[0:27.79–0:28.02] toʻrt
+[0:28.27–0:28.64] modelini
+[0:28.70–0:28.80] biz
+[0:28.93–0:29.12] juda
+[0:29.14–0:29.25] ham
+[0:29.29–0:29.48] ancha
+[0:29.52–0:29.80] kutdik.
+
+## [0:30.47–0:38.43] Taxminan to'rt besh oy kutdik, ungacha GPT olti va Fablelar chiqib bemalol umumiy sun'iy intellekt bozorini yaxshi to'ldirib yurgan edi.
+[0:30.47–0:30.95] Taxminan
+[0:31.03–0:31.23] to'rt
+[0:31.25–0:31.41] besh
+[0:31.45–0:31.51] oy
+[0:31.55–0:31.87] kutdik,
+[0:32.21–0:32.51] ungacha
+[0:32.57–0:32.83] GPT
+[0:32.97–0:33.21] olti
+[0:33.35–0:33.43] va
+[0:34.23–0:34.67] Fablelar
+[0:34.71–0:34.99] chiqib
+[0:35.35–0:35.87] bemalol
+[0:35.97–0:36.23] umumiy
+[0:36.31–0:36.53] sun'iy
+[0:36.53–0:36.85] intellekt
+[0:36.87–0:37.29] bozorini
+[0:37.35–0:37.61] yaxshi
+[0:37.65–0:37.95] to'ldirib
+[0:37.99–0:38.27] yurgan
+[0:38.29–0:38.43] edi.
+
+## [0:39.01–0:50.57] Misol uchun hozir siz yuz dollarlik plan bilan Gemini to'rt Argonga o'tib olaman desangiz ham, keyingi oy yoki bir o'n besh kun o'n kundan keyin Fable beshu besh chiqishi mumkin va u Gemini to'rtdan judayam yaxshi bo'lib chiqadi.
+[0:39.01–0:39.25] Misol
+[0:39.31–0:39.45] uchun
+[0:39.51–0:39.81] hozir
+[0:39.83–0:39.97] siz
+[0:40.03–0:40.17] yuz
+[0:40.25–0:40.67] dollarlik
+[0:40.71–0:40.93] plan
+[0:41.17–0:41.39] bilan
+[0:41.49–0:41.85] Gemini
+[0:41.91–0:42.11] to'rt
+[0:42.19–0:42.55] Argonga
+[0:42.59–0:42.73] o'tib
+[0:42.75–0:43.01] olaman
+[0:43.03–0:43.37] desangiz
+[0:43.37–0:43.51] ham,
+[0:44.11–0:44.41] keyingi
+[0:44.45–0:44.55] oy
+[0:44.61–0:44.81] yoki
+[0:44.93–0:45.03] bir
+[0:45.25–0:45.35] o'n
+[0:45.39–0:45.53] besh
+[0:45.57–0:45.69] kun
+[0:45.85–0:45.95] o'n
+[0:45.99–0:46.25] kundan
+[0:46.29–0:46.51] keyin
+[0:47.01–0:47.31] Fable
+[0:47.33–0:47.53] beshu
+[0:47.57–0:47.71] besh
+[0:47.73–0:47.95] chiqishi
+[0:47.99–0:48.25] mumkin
+[0:48.31–0:48.39] va
+[0:48.53–0:48.55] u
+[0:48.95–0:49.23] Gemini
+[0:49.25–0:49.53] to'rtdan
+[0:49.59–0:49.95] judayam
+[0:49.99–0:50.19] yaxshi
+[0:50.19–0:50.31] bo'lib
+[0:50.33–0:50.57] chiqadi.
+
+## [0:50.59–0:55.87] Yoki GPT yetti Astra chiqishi mumkin, oltiyu bir Astra chiqishi mumkin va ular Gemini to'rtni
+[0:50.59–0:50.81] Yoki
+[0:50.93–0:51.25] GPT
+[0:51.81–0:52.05] yetti
+[0:52.13–0:52.39] Astra
+[0:52.43–0:52.63] chiqishi
+[0:52.65–0:52.89] mumkin,
+[0:52.97–0:53.27] oltiyu
+[0:53.39–0:53.49] bir
+[0:53.59–0:53.87] Astra
+[0:53.91–0:54.11] chiqishi
+[0:54.13–0:54.39] mumkin
+[0:54.75–0:54.81] va
+[0:54.93–0:55.13] ular
+[0:55.21–0:55.53] Gemini
+[0:55.57–0:55.87] to'rtni
+
+## [0:56.73–1:01.25] Chunki farq uncha katta emas, bemalol Gemini toʻrtdan oʻtib ketsa boʻladi-da, bitta yaxshi model chiqarib.
+[0:56.73–0:56.93] Chunki
+[0:56.97–0:57.19] farq
+[0:57.21–0:57.37] uncha
+[0:57.41–0:57.61] katta
+[0:57.63–0:57.89] emas,
+[0:58.03–0:58.49] bemalol
+[0:58.53–0:58.79] Gemini
+[0:58.81–0:59.07] toʻrtdan
+[0:59.11–0:59.23] oʻtib
+[0:59.23–0:59.45] ketsa
+[0:59.49–0:59.85] boʻladi-da,
+[1:00.17–1:00.39] bitta
+[1:00.45–1:00.67] yaxshi
+[1:00.69–1:00.93] model
+[1:00.97–1:01.25] chiqarib.
+
+## [1:01.55–1:07.01] Shuning uchun men sizlarga tavsiya bermayman, ultra plani bilan, yaʼni yuz dollar pul toʻlab, Gemini toʻrt Argonni ishlatishga.
+[1:01.55–1:01.73] Shuning
+[1:01.75–1:01.91] uchun
+[1:01.95–1:02.05] men
+[1:02.07–1:02.29] sizlarga
+[1:02.33–1:02.65] tavsiya
+[1:02.67–1:03.15] bermayman,
+[1:03.55–1:03.85] ultra
+[1:03.89–1:04.19] plani
+[1:04.21–1:04.41] bilan,
+[1:04.45–1:04.59] yaʼni
+[1:04.65–1:04.75] yuz
+[1:04.79–1:05.05] dollar
+[1:05.11–1:05.25] pul
+[1:05.29–1:05.59] toʻlab,
+[1:05.63–1:05.91] Gemini
+[1:05.95–1:06.11] toʻrt
+[1:06.17–1:06.51] Argonni
+[1:06.57–1:07.01] ishlatishga.
+
+## [1:07.45–1:16.35] Agar siz kundalik sharoitda bu sizga yoqib qolgan boʻlsa, gaplashish yoqib qolgan boʻlsa, bemalol olib, test qilib, umumiy kod yozib koʻrsangiz boʻladi.
+[1:07.45–1:07.67] Agar
+[1:07.75–1:07.97] siz
+[1:08.35–1:08.69] kundalik
+[1:08.69–1:09.17] sharoitda
+[1:09.23–1:09.29] bu
+[1:09.37–1:09.61] sizga
+[1:09.63–1:09.85] yoqib
+[1:09.87–1:10.11] qolgan
+[1:10.15–1:10.37] boʻlsa,
+[1:10.49–1:10.93] gaplashish
+[1:10.97–1:11.17] yoqib
+[1:11.17–1:11.45] qolgan
+[1:11.49–1:11.71] boʻlsa,
+[1:12.41–1:12.81] bemalol
+[1:12.91–1:13.21] olib,
+[1:13.77–1:13.97] test
+[1:14.01–1:14.29] qilib,
+[1:14.53–1:14.85] umumiy
+[1:14.99–1:15.19] kod
+[1:15.21–1:15.49] yozib
+[1:15.59–1:15.97] koʻrsangiz
+[1:16.01–1:16.35] boʻladi.
+
+## [1:16.75–1:21.86] Lekin kod yozishga ham sizga oʻsha Gemini toʻrtni Argonni ishlatish uchun yuz dollarlik plani kerak ekan.
+[1:16.75–1:16.95] Lekin
+[1:16.99–1:17.17] kod
+[1:17.19–1:17.59] yozishga
+[1:17.63–1:17.77] ham
+[1:17.83–1:18.03] sizga
+[1:18.07–1:18.25] oʻsha
+[1:18.31–1:18.61] Gemini
+[1:18.65–1:19.01] toʻrtni
+[1:19.57–1:19.87] Argonni
+[1:19.89–1:20.22] ishlatish
+[1:20.23–1:20.45] uchun
+[1:20.59–1:20.72] yuz
+[1:20.73–1:21.11] dollarlik
+[1:21.14–1:21.38] plani
+[1:21.39–1:21.61] kerak
+[1:21.61–1:21.86] ekan.
+
+## [1:22.28–1:25.90] Nu mayli, nima deymiz, agar sizga video yoqqan boʻlsa, layk va podpiska bosib qoʻying.
+[1:22.28–1:22.33] Nu
+[1:22.38–1:22.61] mayli,
+[1:22.66–1:22.80] nima
+[1:22.83–1:23.11] deymiz,
+[1:23.25–1:23.45] agar
+[1:23.50–1:23.67] sizga
+[1:23.72–1:23.92] video
+[1:23.92–1:24.17] yoqqan
+[1:24.19–1:24.39] boʻlsa,
+[1:24.47–1:24.67] layk
+[1:24.75–1:24.86] va
+[1:25.02–1:25.42] podpiska
+[1:25.45–1:25.66] bosib
+[1:25.66–1:25.90] qoʻying.
+
+## [1:26.24–1:28.26] Keyingi videolarda koʻrishguncha xayr, salomat boʻling.
+[1:26.24–1:26.48] Keyingi
+[1:26.50–1:26.86] videolarda
+[1:26.90–1:27.32] koʻrishguncha
+[1:27.36–1:27.66] xayr,
+[1:27.70–1:28.04] salomat
+[1:28.08–1:28.26] boʻling.

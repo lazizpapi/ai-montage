@@ -1,0 +1,554 @@
+# gemini model=gemini-3.8-flash duration=195.95 chunks=[0.0, 27.23, 60.27, 93.53, 126.63, 153.08, 182.83, 195.95]
+
+## [0:00.00–0:07.74] Bugun sizlar bilan hammaga mashhur ChatGPTni eng oxirgi va judayam zo'r bo'lgan funksiyalari to'g'risida o'zbekcha video ko'rib chiqamiz.
+[0:00.00–0:00.32] Bugun
+[0:00.32–0:00.64] sizlar
+[0:00.64–0:00.90] bilan
+[0:00.90–0:01.38] hammaga
+[0:01.38–0:01.88] mashhur
+[0:01.88–0:02.82] ChatGPTni
+[0:02.82–0:03.04] eng
+[0:03.04–0:03.54] oxirgi
+[0:03.54–0:03.74] va
+[0:03.74–0:04.28] judayam
+[0:04.28–0:04.54] zo'r
+[0:04.54–0:04.88] bo'lgan
+[0:04.88–0:05.58] funksiyalari
+[0:05.58–0:06.18] to'g'risida
+[0:06.18–0:06.66] o'zbekcha
+[0:06.66–0:07.02] video
+[0:07.02–0:07.30] ko'rib
+[0:07.30–0:07.74] chiqamiz.
+
+## [0:07.96–0:27.23] Ko'pchilik ChatGPT haqida eshitgan va ChatGPTni xuddi Google poiskka o'xshab ishlatishadi va agar ishlatadigan tanishlaringiz bo'lsa, ularni orasida shunaqa miflar yuradi, ya'ni ChatGPT yolg'onchi, aldoqchi, gap olib qochadi, to'g'ri savol bersam noto'g'ri javob beradi, i tak dalee, i tak dalee, shunga o'xshagan judayam ko'plab har xil gaplar yuradi ChatGPT atrofida, lekin
+[0:07.96–0:08.56] Ko'pchilik
+[0:08.56–0:09.18] ChatGPT
+[0:09.18–0:09.52] haqida
+[0:09.52–0:09.96] eshitgan
+[0:09.96–0:10.16] va
+[0:10.16–0:10.84] ChatGPTni
+[0:10.84–0:11.16] xuddi
+[0:11.16–0:11.44] Google
+[0:11.44–0:11.90] poiskka
+[0:11.90–0:12.24] o'xshab
+[0:12.24–0:12.78] ishlatishadi
+[0:12.78–0:13.00] va
+[0:13.00–0:13.26] agar
+[0:13.26–0:13.82] ishlatadigan
+[0:13.82–0:14.34] tanishlaringiz
+[0:14.34–0:14.54] bo'lsa,
+[0:14.54–0:14.86] ularni
+[0:14.86–0:15.30] orasida
+[0:15.30–0:15.82] shunaqa
+[0:15.82–0:16.24] miflar
+[0:16.24–0:16.54] yuradi,
+[0:16.54–0:17.06] ya'ni
+[0:17.06–0:17.58] ChatGPT
+[0:17.58–0:18.16] yolg'onchi,
+[0:18.16–0:18.84] aldoqchi,
+[0:18.84–0:19.04] gap
+[0:19.04–0:19.24] olib
+[0:19.24–0:19.74] qochadi,
+[0:19.74–0:20.00] to'g'ri
+[0:20.00–0:20.24] savol
+[0:20.24–0:20.70] bersam
+[0:20.70–0:21.08] noto'g'ri
+[0:21.08–0:21.36] javob
+[0:21.36–0:21.84] beradi,
+[0:21.84–0:21.94] i
+[0:21.94–0:22.06] tak
+[0:22.06–0:22.28] dalee,
+[0:22.28–0:22.38] i
+[0:22.38–0:22.50] tak
+[0:22.50–0:22.70] dalee,
+[0:22.70–0:22.98] shunga
+[0:22.98–0:23.36] o'xshagan
+[0:23.36–0:23.76] judayam
+[0:23.76–0:24.42] ko'plab
+[0:24.42–0:24.56] har
+[0:24.56–0:24.84] xil
+[0:24.84–0:25.18] gaplar
+[0:25.18–0:25.64] yuradi
+[0:25.64–0:26.16] ChatGPT
+[0:26.16–0:26.72] atrofida,
+[0:26.96–0:27.23] lekin
+
+## [0:27.23–0:29.33] Aslida esa bu umuman unaqa emas.
+[0:27.23–0:27.83] Aslida
+[0:27.83–0:28.03] esa
+[0:28.03–0:28.21] bu
+[0:28.21–0:28.65] umuman
+[0:28.65–0:29.05] unaqa
+[0:29.05–0:29.33] emas.
+
+## [0:29.43–0:44.70] Agar siz videoni oxirigacha ko'radigan bo'lsangiz, biz bugun sizlar bilan aynan ChatGPT nima, u qanaqa ishlaydi va undan qanaqa promptlar orqali foydalanish kerakligini va uni umumiy hisobda faqat searchdan, ya'ni poiskdan tashqari yana aynan qanaqa funksiyalari borligi to'g'risida gaplashib chiqamiz.
+[0:29.43–0:29.75] Agar
+[0:29.75–0:29.98] siz
+[0:29.98–0:30.30] videoni
+[0:30.30–0:30.75] oxirigacha
+[0:30.75–0:31.12] ko'radigan
+[0:31.12–0:31.51] bo'lsangiz,
+[0:31.57–0:31.77] biz
+[0:31.77–0:31.98] bugun
+[0:31.98–0:32.23] sizlar
+[0:32.23–0:32.45] bilan
+[0:32.45–0:32.79] aynan
+[0:32.79–0:33.33] ChatGPT
+[0:33.33–0:33.69] nima,
+[0:33.87–0:34.06] u
+[0:34.06–0:34.30] qanaqa
+[0:34.30–0:34.73] ishlaydi
+[0:34.73–0:34.87] va
+[0:34.87–0:35.16] undan
+[0:35.16–0:35.66] qanaqa
+[0:35.66–0:36.15] promptlar
+[0:36.15–0:36.47] orqali
+[0:36.47–0:36.91] foydalanish
+[0:36.91–0:37.42] kerakligini
+[0:37.61–0:37.89] va
+[0:37.89–0:38.20] uni
+[0:38.20–0:38.62] umumiy
+[0:38.62–0:39.01] hisobda
+[0:39.29–0:39.73] faqat
+[0:39.73–0:40.29] searchdan,
+[0:40.29–0:40.61] ya'ni
+[0:40.61–0:41.15] poiskdan
+[0:41.15–0:41.59] tashqari
+[0:41.59–0:41.89] yana
+[0:41.89–0:42.16] aynan
+[0:42.16–0:42.45] qanaqa
+[0:42.45–0:42.98] funksiyalari
+[0:42.98–0:43.30] borligi
+[0:43.30–0:43.80] to'g'risida
+[0:43.80–0:44.28] gaplashib
+[0:44.28–0:44.70] chiqamiz.
+
+## [0:44.80–0:47.89] Ismim Azizbek Bahodirov, Udevs kompaniyasining asoschisiman.
+[0:44.80–0:45.15] Ismim
+[0:45.15–0:45.59] Azizbek
+[0:45.59–0:46.19] Bahodirov,
+[0:46.30–0:46.69] Udevs
+[0:46.69–0:47.30] kompaniyasining
+[0:47.30–0:47.89] asoschisiman.
+
+## [0:48.11–0:53.77] Biz ITda oxirgi yetti yildan beri turli xil proyektlar qilganmiz, bularning umumiy soni bir yuz elliktadan oshiq.
+[0:48.11–0:48.30] Biz
+[0:48.30–0:48.75] ITda
+[0:48.75–0:49.12] oxirgi
+[0:49.12–0:49.41] yetti
+[0:49.41–0:49.67] yildan
+[0:49.67–0:50.01] beri
+[0:50.01–0:50.47] turli
+[0:50.47–0:50.69] xil
+[0:50.69–0:51.17] proyektlar
+[0:51.17–0:51.70] qilganmiz,
+[0:51.80–0:52.06] bularning
+[0:52.06–0:52.37] umumiy
+[0:52.37–0:52.61] soni
+[0:52.61–0:52.78] bir
+[0:52.78–0:52.92] yuz
+[0:52.92–0:53.45] elliktadan
+[0:53.45–0:53.77] oshiq.
+
+## [0:54.20–1:00.27] Oxirgi ikki-uch yildan beri biz o'zimiz ham judayam intensiv tarzda sun'iy intellektdan foydalanib kelyapmiz va
+[0:54.20–0:54.61] Oxirgi
+[0:54.61–0:54.98] ikki-uch
+[0:54.98–0:55.20] yildan
+[0:55.20–0:55.47] beri
+[0:55.47–0:55.75] biz
+[0:55.75–0:56.06] o'zimiz
+[0:56.06–0:56.30] ham
+[0:56.33–0:57.03] judayam
+[0:57.11–0:57.77] intensiv
+[0:57.77–0:58.20] tarzda
+[0:58.20–0:58.62] sun'iy
+[0:58.62–0:59.06] intellektdan
+[0:59.06–0:59.55] foydalanib
+[0:59.55–0:59.97] kelyapmiz
+[0:59.97–1:00.27] va
+
+## [1:00.32–1:07.00] Aynan shu sun'iy intellekt orqali bizlar o'zimizning kompaniyamizning effektivligini uch-to'rt barobardan ham oshiqroqqa oshira oldik
+[1:00.32–1:00.71] Aynan
+[1:00.74–1:01.00] shu
+[1:01.00–1:01.38] sun'iy
+[1:01.38–1:01.91] intellekt
+[1:01.93–1:02.32] orqali
+[1:02.32–1:02.64] bizlar
+[1:02.64–1:03.09] o'zimizning
+[1:03.09–1:03.77] kompaniyamizning
+[1:03.78–1:04.47] effektivligini
+[1:04.47–1:05.16] uch-to'rt
+[1:05.16–1:05.70] barobardan
+[1:05.70–1:05.83] ham
+[1:05.83–1:06.38] oshiqroqqa
+[1:06.38–1:06.69] oshira
+[1:06.69–1:07.00] oldik
+
+## [1:07.14–1:15.00] va video davomida ko'radigan bo'lsangiz aynan bizlar buni qanaqa amalga oshirdik va bu yerda ChatGPTning tutgan o'rni nimaligi to'g'risida ham gapirib o'tib ketaman.
+[1:07.14–1:07.42] va
+[1:07.42–1:07.69] video
+[1:07.69–1:08.11] davomida
+[1:08.11–1:08.52] ko'radigan
+[1:08.52–1:08.91] bo'lsangiz
+[1:09.14–1:09.44] aynan
+[1:09.44–1:09.75] bizlar
+[1:09.75–1:09.95] buni
+[1:09.95–1:10.27] qanaqa
+[1:10.27–1:10.64] amalga
+[1:10.64–1:11.17] oshirdik
+[1:11.27–1:11.50] va
+[1:11.50–1:11.64] bu
+[1:11.64–1:11.80] yerda
+[1:11.80–1:12.45] ChatGPTning
+[1:12.45–1:12.80] tutgan
+[1:12.80–1:13.05] o'rni
+[1:13.05–1:13.50] nimaligi
+[1:13.50–1:13.83] to'g'risida
+[1:13.83–1:14.00] ham
+[1:14.00–1:14.34] gapirib
+[1:14.34–1:14.55] o'tib
+[1:14.55–1:15.00] ketaman.
+
+## [1:15.16–1:19.11] Boshlashimizdan oldin ChatGPT haqida qisqacha faktlar bilan tanishtirib o'tsam.
+[1:15.16–1:15.92] Boshlashimizdan
+[1:15.92–1:16.20] oldin
+[1:16.20–1:16.78] ChatGPT
+[1:16.78–1:17.16] haqida
+[1:17.16–1:17.66] qisqacha
+[1:17.66–1:18.03] faktlar
+[1:18.03–1:18.25] bilan
+[1:18.25–1:18.80] tanishtirib
+[1:18.80–1:19.11] o'tsam.
+
+## [1:19.19–1:22.83] ChatGPT bu OpenAI kompaniyasi tomonidan ishlab chiqarilgan produkt
+[1:19.19–1:19.78] ChatGPT
+[1:19.78–1:20.00] bu
+[1:20.00–1:20.58] OpenAI
+[1:20.58–1:21.16] kompaniyasi
+[1:21.16–1:21.64] tomonidan
+[1:21.64–1:21.92] ishlab
+[1:21.92–1:22.33] chiqarilgan
+[1:22.33–1:22.83] produkt
+
+## [1:22.84–1:28.44] va ChatGPT ikki ming yigirma ikkinchi yili noyabr oyida zapusk qilingan ya'ni ishlatishga ommaga taqdim etilgan.
+[1:22.84–1:23.06] va
+[1:23.06–1:23.63] ChatGPT
+[1:23.63–1:23.86] ikki
+[1:23.86–1:24.02] ming
+[1:24.02–1:24.35] yigirma
+[1:24.35–1:24.75] ikkinchi
+[1:24.75–1:24.94] yili
+[1:24.94–1:25.31] noyabr
+[1:25.31–1:25.69] oyida
+[1:25.72–1:26.06] zapusk
+[1:26.06–1:26.52] qilingan
+[1:26.52–1:26.75] ya'ni
+[1:26.75–1:27.23] ishlatishga
+[1:27.23–1:27.62] ommaga
+[1:27.62–1:27.97] taqdim
+[1:27.97–1:28.44] etilgan.
+
+## [1:28.58–1:33.53] Eng qiziq ma'lumot dunyoda odamlar bir milliontalik foydalanuvchiga chiqadigan vaqt
+[1:28.58–1:28.88] Eng
+[1:28.88–1:29.14] qiziq
+[1:29.14–1:29.78] ma'lumot
+[1:30.02–1:30.50] dunyoda
+[1:30.50–1:31.00] odamlar
+[1:31.20–1:31.53] bir
+[1:31.53–1:32.11] milliontalik
+[1:32.11–1:32.82] foydalanuvchiga
+[1:32.82–1:33.42] chiqadigan
+[1:33.42–1:33.53] vaqt
+
+## [1:33.53–1:36.92] har xil kompaniyalarda, har xil produktlarda har xil vaqt olgan.
+[1:33.53–1:34.04] har
+[1:34.04–1:34.25] xil
+[1:34.25–1:34.97] kompaniyalarda,
+[1:34.97–1:35.15] har
+[1:35.15–1:35.36] xil
+[1:35.36–1:35.90] produktlarda
+[1:35.90–1:36.11] har
+[1:36.11–1:36.29] xil
+[1:36.29–1:36.56] vaqt
+[1:36.56–1:36.92] olgan.
+
+## [1:36.95–1:42.31] Misol uchun, radio butun bir millionta odam foydalanishi uchun bir necha oʻnlab yillab vaqt ketgan.
+[1:36.95–1:37.37] Misol
+[1:37.37–1:37.67] uchun,
+[1:37.82–1:38.39] radio
+[1:38.39–1:38.69] butun
+[1:38.69–1:38.81] bir
+[1:38.81–1:39.29] millionta
+[1:39.29–1:39.62] odam
+[1:39.62–1:40.25] foydalanishi
+[1:40.25–1:40.48] uchun
+[1:40.48–1:40.67] bir
+[1:40.67–1:40.94] necha
+[1:40.94–1:41.27] oʻnlab
+[1:41.27–1:41.69] yillab
+[1:41.69–1:41.96] vaqt
+[1:41.96–1:42.31] ketgan.
+
+## [1:42.38–1:44.75] Televizorda ham bu bir necha yillar davom etadi.
+[1:42.38–1:42.92] Televizorda
+[1:42.92–1:43.09] ham
+[1:43.09–1:43.22] bu
+[1:43.22–1:43.40] bir
+[1:43.40–1:43.67] necha
+[1:43.67–1:44.00] yillar
+[1:44.00–1:44.36] davom
+[1:44.36–1:44.75] etadi.
+
+## [1:44.99–1:52.19] Eng oxirgi rekordlardan bittasi bu Facebookda boʻlgan va aynan ChatGPT bu rekordlarni hamma-hammasini judayam tezlik bilan yangiladi.
+[1:44.99–1:45.17] Eng
+[1:45.17–1:45.53] oxirgi
+[1:45.53–1:46.16] rekordlardan
+[1:46.16–1:46.49] bittasi
+[1:46.49–1:46.61] bu
+[1:46.61–1:47.15] Facebookda
+[1:47.15–1:47.51] boʻlgan
+[1:47.59–1:47.81] va
+[1:47.81–1:48.17] aynan
+[1:48.17–1:48.92] ChatGPT
+[1:48.92–1:49.06] bu
+[1:49.06–1:49.67] rekordlarni
+[1:49.67–1:50.42] hamma-hammasini
+[1:50.42–1:51.05] judayam
+[1:51.05–1:51.38] tezlik
+[1:51.38–1:51.59] bilan
+[1:51.59–1:52.19] yangiladi.
+
+## [1:52.25–1:58.70] Sababi, bor-yoʻgʻi besh kun ichida ChatGPTni dunyo boʻyicha foydalanuvchilar soni bir milliondan oshgan.
+[1:52.25–1:52.88] Sababi,
+[1:53.39–1:53.93] bor-yoʻgʻi
+[1:53.93–1:54.20] besh
+[1:54.20–1:54.41] kun
+[1:54.41–1:54.89] ichida
+[1:55.19–1:55.91] ChatGPTni
+[1:55.91–1:56.21] dunyo
+[1:56.21–1:56.56] boʻyicha
+[1:56.56–1:57.31] foydalanuvchilar
+[1:57.31–1:57.65] soni
+[1:57.65–1:57.80] bir
+[1:57.80–1:58.34] milliondan
+[1:58.34–1:58.70] oshgan.
+
+## [1:58.81–2:04.43] Tasavvur qilasizmi, bu kuniga ikki yuz mingtadan oshiq foydalanuvchi ChatGPTni skachat qilib ishlatib koʻrgan degani.
+[1:58.81–1:59.21] Tasavvur
+[1:59.21–1:59.66] qilasizmi,
+[1:59.75–1:59.93] bu
+[1:59.93–2:00.31] kuniga
+[2:00.31–2:00.53] ikki
+[2:00.53–2:00.71] yuz
+[2:00.71–2:01.09] mingtadan
+[2:01.09–2:01.37] oshiq
+[2:01.37–2:02.06] foydalanuvchi
+[2:02.06–2:02.72] ChatGPTni
+[2:02.72–2:03.14] skachat
+[2:03.14–2:03.38] qilib
+[2:03.38–2:03.80] ishlatib
+[2:03.80–2:04.12] koʻrgan
+[2:04.12–2:04.43] degani.
+
+## [2:04.55–2:06.63] Undan tashqari, bor-yoʻgʻi atigi
+[2:04.55–2:04.88] Undan
+[2:04.88–2:05.39] tashqari,
+[2:05.59–2:06.11] bor-yoʻgʻi
+[2:06.11–2:06.63] atigi
+
+## [2:06.68–2:11.08] Ikki oy ichida 100 milliontadan oshiq dunyo aholisi ChatGPTdan foydalanishni boshlagan,
+[2:06.68–2:06.98] Ikki
+[2:06.98–2:07.21] oy
+[2:07.21–2:07.62] ichida
+[2:07.62–2:07.97] 100
+[2:07.97–2:08.58] milliontadan
+[2:08.58–2:08.85] oshiq
+[2:08.85–2:09.08] dunyo
+[2:09.08–2:09.50] aholisi
+[2:09.50–2:10.12] ChatGPTdan
+[2:10.12–2:10.72] foydalanishni
+[2:10.72–2:11.08] boshlagan,
+
+## [2:11.30–2:18.52] chunki bu aynan sunʼiy intellekt sohasida judayam ommaviy, eng hayp boʻlgan, eng topga chiqqan produkt boʻlgani uchun.
+[2:11.30–2:11.59] chunki
+[2:11.59–2:11.80] bu
+[2:11.80–2:12.11] aynan
+[2:12.11–2:12.55] sunʼiy
+[2:12.55–2:12.99] intellekt
+[2:12.99–2:13.57] sohasida
+[2:13.71–2:14.20] judayam
+[2:14.20–2:14.79] ommaviy,
+[2:14.99–2:15.41] eng
+[2:15.41–2:16.10] hayp
+[2:16.10–2:16.42] boʻlgan,
+[2:16.42–2:16.68] eng
+[2:16.68–2:17.05] topga
+[2:17.05–2:17.37] chiqqan
+[2:17.37–2:17.86] produkt
+[2:17.86–2:18.26] boʻlgani
+[2:18.26–2:18.52] uchun.
+
+## [2:18.81–2:23.69] Hozirgi kunga kelib haftalik ChatGPTning umumiy foydalanuvchilar soni 900 milliondan oshadi,
+[2:18.81–2:19.20] Hozirgi
+[2:19.20–2:19.41] kunga
+[2:19.41–2:19.67] kelib
+[2:19.71–2:20.19] haftalik
+[2:20.19–2:20.81] ChatGPTning
+[2:20.81–2:21.17] umumiy
+[2:21.17–2:21.88] foydalanuvchilar
+[2:21.88–2:22.31] soni
+[2:22.31–2:22.77] 900
+[2:22.77–2:23.26] milliondan
+[2:23.26–2:23.69] oshadi,
+
+## [2:23.72–2:29.14] bu degani dunyodagi 10 foizdan oshiq aholi har hafta albatta ChatGPT bilan foydalanadi degani.
+[2:23.72–2:23.89] bu
+[2:23.89–2:24.28] degani
+[2:24.28–2:24.88] dunyodagi
+[2:24.88–2:25.12] 10
+[2:25.12–2:25.54] foizdan
+[2:25.54–2:25.79] oshiq
+[2:25.79–2:26.27] aholi
+[2:26.45–2:26.71] har
+[2:26.71–2:27.07] hafta
+[2:27.07–2:27.52] albatta
+[2:27.52–2:28.12] ChatGPT
+[2:28.12–2:28.32] bilan
+[2:28.32–2:28.88] foydalanadi
+[2:28.88–2:29.14] degani.
+
+## [2:29.49–2:33.02] Undan tashqari, bir hafta davomida ChatGPT orqali 18
+[2:29.49–2:29.78] Undan
+[2:29.78–2:30.26] tashqari,
+[2:30.26–2:30.49] bir
+[2:30.49–2:30.79] hafta
+[2:30.79–2:31.21] davomida
+[2:31.21–2:31.81] ChatGPT
+[2:31.81–2:32.31] orqali
+[2:32.38–2:33.02] 18
+
+## [2:33.12–2:36.28] milliarddan oshiq har xil informatsiyalar almashiniladi.
+[2:33.12–2:33.78] milliarddan
+[2:33.78–2:34.20] oshiq
+[2:34.22–2:34.42] har
+[2:34.42–2:34.70] xil
+[2:34.70–2:35.58] informatsiyalar
+[2:35.58–2:36.28] almashiniladi
+
+## [2:36.34–2:46.64] Shundan kelib chiqib bilishimiz mumkin, aynan kim ChatGPTni ishlatayotgan bo'lsa, u o'sha dunyoning o'n foizli qatlamiga qo'shila oladi va u boshqalarga nisbatan bir nechta qadam oldinda keta oladi.
+[2:36.34–2:36.74] Shundan
+[2:36.74–2:36.98] kelib
+[2:36.98–2:37.26] chiqib
+[2:37.26–2:37.78] bilishimiz
+[2:37.78–2:38.14] mumkin
+[2:38.32–2:38.64] aynan
+[2:38.64–2:38.94] kim
+[2:38.94–2:39.54] ChatGPTni
+[2:39.54–2:40.20] ishlatayotgan
+[2:40.20–2:40.50] bo'lsa
+[2:40.52–2:40.64] u
+[2:40.64–2:40.90] o'sha
+[2:40.90–2:41.40] dunyoning
+[2:41.40–2:41.66] o'n
+[2:41.66–2:42.18] foizli
+[2:42.18–2:42.62] qatlamiga
+[2:42.62–2:42.94] qo'shila
+[2:42.94–2:43.24] oladi
+[2:43.30–2:43.44] va
+[2:43.44–2:43.56] u
+[2:43.56–2:44.22] boshqalarga
+[2:44.22–2:44.68] nisbatan
+[2:44.74–2:44.90] bir
+[2:44.90–2:45.26] nechta
+[2:45.26–2:45.64] qadam
+[2:45.64–2:46.08] oldinda
+[2:46.08–2:46.28] keta
+[2:46.28–2:46.64] oladi
+
+## [2:46.80–2:53.16] Ana endi siz to'qqiz yuz milliontani ichida ham top bir foizga kirishingiz uchun, siz undan to'g'ri foydalanishni bilishingiz kerak.
+[2:46.80–2:47.00] Ana
+[2:47.00–2:47.26] endi
+[2:47.26–2:47.48] siz
+[2:47.48–2:47.86] to'qqiz
+[2:47.86–2:48.10] yuz
+[2:48.10–2:48.56] milliontani
+[2:48.56–2:48.90] ichida
+[2:48.90–2:49.10] ham
+[2:49.10–2:49.40] top
+[2:49.40–2:49.62] bir
+[2:49.62–2:50.10] foizga
+[2:50.10–2:50.66] kirishingiz
+[2:50.66–2:51.00] uchun
+[2:51.04–2:51.22] siz
+[2:51.22–2:51.50] undan
+[2:51.50–2:51.78] to'g'ri
+[2:51.78–2:52.38] foydalanishni
+[2:52.38–2:52.80] bilishingiz
+[2:52.80–2:53.16] kerak
+
+## [2:53.40–3:02.83] Lekin afsuski, to'qqiz yuz million aholining ichida daje bir foiz odam ham ChatGPT bilan o'zi aslida qanaqa to'g'ri foydalanish kerakligini bilishmaydi va agar videoni oxirigacha ko'radigan bo'lsangiz, biz sizga...
+[2:53.40–2:53.68] Lekin
+[2:53.68–2:54.16] afsuski
+[2:54.22–2:54.54] to'qqiz
+[2:54.54–2:54.76] yuz
+[2:54.76–2:55.14] million
+[2:55.14–2:55.54] aholining
+[2:55.54–2:55.92] ichida
+[2:56.00–2:56.40] daje
+[2:56.40–2:56.62] bir
+[2:56.62–2:57.02] foiz
+[2:57.02–2:57.38] odam
+[2:57.38–2:57.58] ham
+[2:57.58–2:58.18] ChatGPT
+[2:58.18–2:58.42] bilan
+[2:58.42–2:58.72] o'zi
+[2:58.72–2:59.12] aslida
+[2:59.22–2:59.62] qanaqa
+[2:59.62–2:59.96] to'g'ri
+[2:59.96–3:00.58] foydalanish
+[3:00.58–3:01.18] kerakligini
+[3:01.18–3:01.78] bilishmaydi
+[3:01.86–3:02.02] va
+[3:02.02–3:02.30] agar
+[3:02.30–3:02.66] videoni
+[3:02.66–3:02.83] oxirigacha
+
+## [3:02.83–3:10.91] Qanaqa qilib shu top bir foizi ichiga kirishi, yaʼni ChatGPT oʻzi nima, qanaqa funksiyalari bor va undan aynan qanaqa foydalanish kerakligini koʻrib chiqamiz.
+[3:02.83–3:03.16] Qanaqa
+[3:03.16–3:03.41] qilib
+[3:03.41–3:03.57] shu
+[3:03.57–3:03.87] top
+[3:03.87–3:04.07] bir
+[3:04.07–3:04.45] foizi
+[3:04.45–3:04.77] ichiga
+[3:04.77–3:05.17] kirishi,
+[3:05.17–3:05.51] yaʼni
+[3:05.51–3:06.15] ChatGPT
+[3:06.15–3:06.41] oʻzi
+[3:06.41–3:06.69] nima,
+[3:06.69–3:07.05] qanaqa
+[3:07.05–3:07.71] funksiyalari
+[3:07.71–3:07.89] bor
+[3:07.89–3:08.07] va
+[3:08.07–3:08.39] undan
+[3:08.39–3:08.75] aynan
+[3:08.75–3:09.11] qanaqa
+[3:09.11–3:09.71] foydalanish
+[3:09.71–3:10.21] kerakligini
+[3:10.21–3:10.47] koʻrib
+[3:10.47–3:10.91] chiqamiz.
+
+## [3:11.05–3:15.95] Bugun bizlar siz bilan ChatGPTni aynan bepul tarifidagi, yaʼni tekin boʻlgan tarifidagi funksiyalar...
+[3:11.05–3:11.39] Bugun
+[3:11.39–3:11.75] bizlar
+[3:11.75–3:11.91] siz
+[3:11.91–3:12.17] bilan
+[3:12.17–3:12.79] ChatGPTni
+[3:12.79–3:13.21] aynan
+[3:13.21–3:13.63] bepul
+[3:13.63–3:14.27] tarifidagi,
+[3:14.27–3:14.59] yaʼni
+[3:14.59–3:14.91] tekin
+[3:14.91–3:15.25] boʻlgan
+[3:15.25–3:15.87] tarifidagi
+[3:15.87–3:15.95] funksiyalar...

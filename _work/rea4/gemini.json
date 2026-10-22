@@ -1,0 +1,106 @@
+{
+ "model": "gemini-3.1-pro-preview",
+ "chunks": [
+  0.0,
+  7.5946875
+ ],
+ "sentences": [
+  {
+   "text": "Sababi bu texnikani siz sunʼiy intellektga oʻrgatish orqali har qanday veb-sayt yoki veb-dastur ilovalarni birga-bir nusxasini koʻchirsangiz boʻladi.",
+   "start": 0.0,
+   "end": 7.3,
+   "words": [
+    {
+     "w": "Sababi",
+     "start": 0.0,
+     "end": 0.38
+    },
+    {
+     "w": "bu",
+     "start": 0.38,
+     "end": 0.5
+    },
+    {
+     "w": "texnikani",
+     "start": 0.5,
+     "end": 1.02
+    },
+    {
+     "w": "siz",
+     "start": 1.02,
+     "end": 1.24
+    },
+    {
+     "w": "sunʼiy",
+     "start": 1.24,
+     "end": 1.62
+    },
+    {
+     "w": "intellektga",
+     "start": 1.62,
+     "end": 2.14
+    },
+    {
+     "w": "oʻrgatish",
+     "start": 2.14,
+     "end": 2.62
+    },
+    {
+     "w": "orqali",
+     "start": 2.62,
+     "end": 3.0
+    },
+    {
+     "w": "har",
+     "start": 3.0,
+     "end": 3.22
+    },
+    {
+     "w": "qanday",
+     "start": 3.22,
+     "end": 3.6
+    },
+    {
+     "w": "veb-sayt",
+     "start": 3.6,
+     "end": 4.12
+    },
+    {
+     "w": "yoki",
+     "start": 4.12,
+     "end": 4.34
+    },
+    {
+     "w": "veb-dastur",
+     "start": 4.34,
+     "end": 4.82
+    },
+    {
+     "w": "ilovalarni",
+     "start": 4.82,
+     "end": 5.42
+    },
+    {
+     "w": "birga-bir",
+     "start": 5.42,
+     "end": 5.84
+    },
+    {
+     "w": "nusxasini",
+     "start": 5.84,
+     "end": 6.42
+    },
+    {
+     "w": "koʻchirsangiz",
+     "start": 6.42,
+     "end": 6.92
+    },
+    {
+     "w": "boʻladi",
+     "start": 6.92,
+     "end": 7.3
+    }
+   ]
+  }
+ ]
+}
