@@ -1,0 +1,1115 @@
+[
+ {
+  "text": "You can now clone any app with Clod code, so you never have to pay for a subscription again.",
+  "start": 0.0,
+  "end": 3.52,
+  "words": [
+   {
+    "w": "You",
+    "start": 0.0,
+    "end": 0.08,
+    "p": 0.87
+   },
+   {
+    "w": "can",
+    "start": 0.08,
+    "end": 0.12,
+    "p": 1.0
+   },
+   {
+    "w": "now",
+    "start": 0.12,
+    "end": 0.26,
+    "p": 1.0
+   },
+   {
+    "w": "clone",
+    "start": 0.26,
+    "end": 0.56,
+    "p": 1.0
+   },
+   {
+    "w": "any",
+    "start": 0.56,
+    "end": 0.8,
+    "p": 0.99
+   },
+   {
+    "w": "app",
+    "start": 0.8,
+    "end": 1.12,
+    "p": 1.0
+   },
+   {
+    "w": "with",
+    "start": 1.12,
+    "end": 1.28,
+    "p": 0.99
+   },
+   {
+    "w": "Clod",
+    "start": 1.28,
+    "end": 1.52,
+    "p": 0.56
+   },
+   {
+    "w": "code,",
+    "start": 1.52,
+    "end": 1.72,
+    "p": 0.6
+   },
+   {
+    "w": "so",
+    "start": 1.86,
+    "end": 2.02,
+    "p": 1.0
+   },
+   {
+    "w": "you",
+    "start": 2.02,
+    "end": 2.14,
+    "p": 1.0
+   },
+   {
+    "w": "never",
+    "start": 2.14,
+    "end": 2.34,
+    "p": 1.0
+   },
+   {
+    "w": "have",
+    "start": 2.34,
+    "end": 2.48,
+    "p": 1.0
+   },
+   {
+    "w": "to",
+    "start": 2.48,
+    "end": 2.6,
+    "p": 1.0
+   },
+   {
+    "w": "pay",
+    "start": 2.6,
+    "end": 2.72,
+    "p": 1.0
+   },
+   {
+    "w": "for",
+    "start": 2.72,
+    "end": 2.88,
+    "p": 1.0
+   },
+   {
+    "w": "a",
+    "start": 2.88,
+    "end": 2.94,
+    "p": 0.99
+   },
+   {
+    "w": "subscription",
+    "start": 2.94,
+    "end": 3.18,
+    "p": 1.0
+   },
+   {
+    "w": "again.",
+    "start": 3.18,
+    "end": 3.52,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "It's called Replica, and it's not just another reverse engineering repo,",
+  "start": 3.68,
+  "end": 6.32,
+  "words": [
+   {
+    "w": "It's",
+    "start": 3.68,
+    "end": 3.84,
+    "p": 1.0
+   },
+   {
+    "w": "called",
+    "start": 3.84,
+    "end": 4.0,
+    "p": 1.0
+   },
+   {
+    "w": "Replica,",
+    "start": 4.0,
+    "end": 4.48,
+    "p": 0.95
+   },
+   {
+    "w": "and",
+    "start": 4.56,
+    "end": 4.7,
+    "p": 1.0
+   },
+   {
+    "w": "it's",
+    "start": 4.7,
+    "end": 4.8,
+    "p": 1.0
+   },
+   {
+    "w": "not",
+    "start": 4.8,
+    "end": 4.9,
+    "p": 1.0
+   },
+   {
+    "w": "just",
+    "start": 4.9,
+    "end": 5.08,
+    "p": 1.0
+   },
+   {
+    "w": "another",
+    "start": 5.08,
+    "end": 5.26,
+    "p": 1.0
+   },
+   {
+    "w": "reverse",
+    "start": 5.26,
+    "end": 5.56,
+    "p": 1.0
+   },
+   {
+    "w": "engineering",
+    "start": 5.56,
+    "end": 5.82,
+    "p": 0.97
+   },
+   {
+    "w": "repo,",
+    "start": 5.82,
+    "end": 6.32,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "but a collection of 11 skills that help you build a better version of any app you're paying for, completely free.",
+  "start": 6.48,
+  "end": 11.36,
+  "words": [
+   {
+    "w": "but",
+    "start": 6.48,
+    "end": 6.66,
+    "p": 1.0
+   },
+   {
+    "w": "a",
+    "start": 6.66,
+    "end": 6.72,
+    "p": 1.0
+   },
+   {
+    "w": "collection",
+    "start": 6.72,
+    "end": 7.08,
+    "p": 1.0
+   },
+   {
+    "w": "of",
+    "start": 7.08,
+    "end": 7.22,
+    "p": 1.0
+   },
+   {
+    "w": "11",
+    "start": 7.22,
+    "end": 7.4,
+    "p": 1.0
+   },
+   {
+    "w": "skills",
+    "start": 7.4,
+    "end": 7.82,
+    "p": 1.0
+   },
+   {
+    "w": "that",
+    "start": 7.82,
+    "end": 8.1,
+    "p": 1.0
+   },
+   {
+    "w": "help",
+    "start": 8.1,
+    "end": 8.26,
+    "p": 1.0
+   },
+   {
+    "w": "you",
+    "start": 8.26,
+    "end": 8.42,
+    "p": 1.0
+   },
+   {
+    "w": "build",
+    "start": 8.42,
+    "end": 8.6,
+    "p": 1.0
+   },
+   {
+    "w": "a",
+    "start": 8.6,
+    "end": 8.76,
+    "p": 1.0
+   },
+   {
+    "w": "better",
+    "start": 8.76,
+    "end": 8.98,
+    "p": 1.0
+   },
+   {
+    "w": "version",
+    "start": 8.98,
+    "end": 9.34,
+    "p": 1.0
+   },
+   {
+    "w": "of",
+    "start": 9.34,
+    "end": 9.48,
+    "p": 1.0
+   },
+   {
+    "w": "any",
+    "start": 9.48,
+    "end": 9.68,
+    "p": 1.0
+   },
+   {
+    "w": "app",
+    "start": 9.68,
+    "end": 9.92,
+    "p": 1.0
+   },
+   {
+    "w": "you're",
+    "start": 9.92,
+    "end": 10.08,
+    "p": 1.0
+   },
+   {
+    "w": "paying",
+    "start": 10.08,
+    "end": 10.26,
+    "p": 1.0
+   },
+   {
+    "w": "for,",
+    "start": 10.26,
+    "end": 10.5,
+    "p": 1.0
+   },
+   {
+    "w": "completely",
+    "start": 10.62,
+    "end": 10.94,
+    "p": 1.0
+   },
+   {
+    "w": "free.",
+    "start": 10.94,
+    "end": 11.36,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "You just install it in your Clod code and point it at any app, and first it'll map out every screen and feature.",
+  "start": 11.48,
+  "end": 16.14,
+  "words": [
+   {
+    "w": "You",
+    "start": 11.48,
+    "end": 11.62,
+    "p": 1.0
+   },
+   {
+    "w": "just",
+    "start": 11.62,
+    "end": 11.72,
+    "p": 1.0
+   },
+   {
+    "w": "install",
+    "start": 11.72,
+    "end": 12.08,
+    "p": 1.0
+   },
+   {
+    "w": "it",
+    "start": 12.08,
+    "end": 12.22,
+    "p": 1.0
+   },
+   {
+    "w": "in",
+    "start": 12.22,
+    "end": 12.32,
+    "p": 1.0
+   },
+   {
+    "w": "your",
+    "start": 12.32,
+    "end": 12.42,
+    "p": 1.0
+   },
+   {
+    "w": "Clod",
+    "start": 12.42,
+    "end": 12.68,
+    "p": 1.0
+   },
+   {
+    "w": "code",
+    "start": 12.68,
+    "end": 12.9,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 12.9,
+    "end": 13.18,
+    "p": 0.86
+   },
+   {
+    "w": "point",
+    "start": 13.18,
+    "end": 13.4,
+    "p": 1.0
+   },
+   {
+    "w": "it",
+    "start": 13.4,
+    "end": 13.56,
+    "p": 1.0
+   },
+   {
+    "w": "at",
+    "start": 13.56,
+    "end": 13.72,
+    "p": 1.0
+   },
+   {
+    "w": "any",
+    "start": 13.72,
+    "end": 13.84,
+    "p": 1.0
+   },
+   {
+    "w": "app,",
+    "start": 13.84,
+    "end": 14.12,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 14.16,
+    "end": 14.26,
+    "p": 1.0
+   },
+   {
+    "w": "first",
+    "start": 14.26,
+    "end": 14.48,
+    "p": 1.0
+   },
+   {
+    "w": "it'll",
+    "start": 14.48,
+    "end": 14.7,
+    "p": 0.99
+   },
+   {
+    "w": "map",
+    "start": 14.7,
+    "end": 14.88,
+    "p": 1.0
+   },
+   {
+    "w": "out",
+    "start": 14.88,
+    "end": 15.06,
+    "p": 1.0
+   },
+   {
+    "w": "every",
+    "start": 15.06,
+    "end": 15.3,
+    "p": 1.0
+   },
+   {
+    "w": "screen",
+    "start": 15.3,
+    "end": 15.62,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 15.62,
+    "end": 15.84,
+    "p": 1.0
+   },
+   {
+    "w": "feature.",
+    "start": 15.84,
+    "end": 16.14,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "Then it'll read through the reviews on the App Store, G2, and even Reddit to find out what users hate so it knows what to fix.",
+  "start": 16.32,
+  "end": 22.2,
+  "words": [
+   {
+    "w": "Then",
+    "start": 16.32,
+    "end": 16.54,
+    "p": 1.0
+   },
+   {
+    "w": "it'll",
+    "start": 16.54,
+    "end": 16.84,
+    "p": 0.97
+   },
+   {
+    "w": "read",
+    "start": 16.84,
+    "end": 17.06,
+    "p": 1.0
+   },
+   {
+    "w": "through",
+    "start": 17.06,
+    "end": 17.26,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 17.26,
+    "end": 17.4,
+    "p": 1.0
+   },
+   {
+    "w": "reviews",
+    "start": 17.4,
+    "end": 17.66,
+    "p": 1.0
+   },
+   {
+    "w": "on",
+    "start": 17.66,
+    "end": 17.84,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 17.84,
+    "end": 17.96,
+    "p": 1.0
+   },
+   {
+    "w": "App",
+    "start": 17.96,
+    "end": 18.12,
+    "p": 0.99
+   },
+   {
+    "w": "Store,",
+    "start": 18.12,
+    "end": 18.36,
+    "p": 1.0
+   },
+   {
+    "w": "G2,",
+    "start": 18.54,
+    "end": 18.96,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 19.14,
+    "end": 19.32,
+    "p": 1.0
+   },
+   {
+    "w": "even",
+    "start": 19.32,
+    "end": 19.54,
+    "p": 1.0
+   },
+   {
+    "w": "Reddit",
+    "start": 19.54,
+    "end": 19.88,
+    "p": 1.0
+   },
+   {
+    "w": "to",
+    "start": 19.88,
+    "end": 20.1,
+    "p": 0.98
+   },
+   {
+    "w": "find",
+    "start": 20.1,
+    "end": 20.32,
+    "p": 1.0
+   },
+   {
+    "w": "out",
+    "start": 20.32,
+    "end": 20.52,
+    "p": 1.0
+   },
+   {
+    "w": "what",
+    "start": 20.52,
+    "end": 20.68,
+    "p": 1.0
+   },
+   {
+    "w": "users",
+    "start": 20.68,
+    "end": 20.94,
+    "p": 1.0
+   },
+   {
+    "w": "hate",
+    "start": 20.94,
+    "end": 21.22,
+    "p": 1.0
+   },
+   {
+    "w": "so",
+    "start": 21.22,
+    "end": 21.42,
+    "p": 0.99
+   },
+   {
+    "w": "it",
+    "start": 21.42,
+    "end": 21.54,
+    "p": 1.0
+   },
+   {
+    "w": "knows",
+    "start": 21.54,
+    "end": 21.68,
+    "p": 1.0
+   },
+   {
+    "w": "what",
+    "start": 21.68,
+    "end": 21.86,
+    "p": 1.0
+   },
+   {
+    "w": "to",
+    "start": 21.86,
+    "end": 21.96,
+    "p": 1.0
+   },
+   {
+    "w": "fix.",
+    "start": 21.96,
+    "end": 22.2,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "Then it'll start rebuilding it one screen at a time, solving those problems along as it goes.",
+  "start": 22.36,
+  "end": 26.42,
+  "words": [
+   {
+    "w": "Then",
+    "start": 22.36,
+    "end": 22.58,
+    "p": 1.0
+   },
+   {
+    "w": "it'll",
+    "start": 22.58,
+    "end": 22.82,
+    "p": 1.0
+   },
+   {
+    "w": "start",
+    "start": 22.82,
+    "end": 23.02,
+    "p": 1.0
+   },
+   {
+    "w": "rebuilding",
+    "start": 23.02,
+    "end": 23.38,
+    "p": 1.0
+   },
+   {
+    "w": "it",
+    "start": 23.38,
+    "end": 23.6,
+    "p": 1.0
+   },
+   {
+    "w": "one",
+    "start": 23.6,
+    "end": 23.8,
+    "p": 1.0
+   },
+   {
+    "w": "screen",
+    "start": 23.8,
+    "end": 24.08,
+    "p": 1.0
+   },
+   {
+    "w": "at",
+    "start": 24.08,
+    "end": 24.28,
+    "p": 1.0
+   },
+   {
+    "w": "a",
+    "start": 24.28,
+    "end": 24.38,
+    "p": 1.0
+   },
+   {
+    "w": "time,",
+    "start": 24.38,
+    "end": 24.62,
+    "p": 1.0
+   },
+   {
+    "w": "solving",
+    "start": 24.68,
+    "end": 25.0,
+    "p": 1.0
+   },
+   {
+    "w": "those",
+    "start": 25.0,
+    "end": 25.24,
+    "p": 1.0
+   },
+   {
+    "w": "problems",
+    "start": 25.24,
+    "end": 25.64,
+    "p": 1.0
+   },
+   {
+    "w": "along",
+    "start": 25.64,
+    "end": 25.88,
+    "p": 0.94
+   },
+   {
+    "w": "as",
+    "start": 25.88,
+    "end": 26.1,
+    "p": 1.0
+   },
+   {
+    "w": "it",
+    "start": 26.1,
+    "end": 26.18,
+    "p": 1.0
+   },
+   {
+    "w": "goes.",
+    "start": 26.18,
+    "end": 26.42,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "Plus it adds the backend and tests every flow and screen for bugs.",
+  "start": 26.56,
+  "end": 29.26,
+  "words": [
+   {
+    "w": "Plus",
+    "start": 26.56,
+    "end": 26.74,
+    "p": 1.0
+   },
+   {
+    "w": "it",
+    "start": 26.74,
+    "end": 26.88,
+    "p": 0.75
+   },
+   {
+    "w": "adds",
+    "start": 26.88,
+    "end": 27.02,
+    "p": 0.84
+   },
+   {
+    "w": "the",
+    "start": 27.02,
+    "end": 27.2,
+    "p": 1.0
+   },
+   {
+    "w": "backend",
+    "start": 27.2,
+    "end": 27.5,
+    "p": 0.79
+   },
+   {
+    "w": "and",
+    "start": 27.5,
+    "end": 27.7,
+    "p": 1.0
+   },
+   {
+    "w": "tests",
+    "start": 27.7,
+    "end": 27.86,
+    "p": 0.98
+   },
+   {
+    "w": "every",
+    "start": 27.86,
+    "end": 28.1,
+    "p": 1.0
+   },
+   {
+    "w": "flow",
+    "start": 28.1,
+    "end": 28.36,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 28.36,
+    "end": 28.54,
+    "p": 1.0
+   },
+   {
+    "w": "screen",
+    "start": 28.54,
+    "end": 28.8,
+    "p": 1.0
+   },
+   {
+    "w": "for",
+    "start": 28.8,
+    "end": 29.04,
+    "p": 1.0
+   },
+   {
+    "w": "bugs.",
+    "start": 29.04,
+    "end": 29.26,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "Finally, it'll even give it its own branding and package it up for you, so you end up with a better app that looks completely yours.",
+  "start": 29.26,
+  "end": 34.66,
+  "words": [
+   {
+    "w": "Finally,",
+    "start": 29.26,
+    "end": 29.8,
+    "p": 0.86
+   },
+   {
+    "w": "it'll",
+    "start": 29.8,
+    "end": 29.98,
+    "p": 0.9
+   },
+   {
+    "w": "even",
+    "start": 29.98,
+    "end": 30.1,
+    "p": 0.99
+   },
+   {
+    "w": "give",
+    "start": 30.1,
+    "end": 30.32,
+    "p": 0.98
+   },
+   {
+    "w": "it",
+    "start": 30.32,
+    "end": 30.4,
+    "p": 0.97
+   },
+   {
+    "w": "its",
+    "start": 30.4,
+    "end": 30.54,
+    "p": 0.87
+   },
+   {
+    "w": "own",
+    "start": 30.54,
+    "end": 30.68,
+    "p": 1.0
+   },
+   {
+    "w": "branding",
+    "start": 30.68,
+    "end": 31.06,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 31.06,
+    "end": 31.2,
+    "p": 0.98
+   },
+   {
+    "w": "package",
+    "start": 31.2,
+    "end": 31.52,
+    "p": 0.99
+   },
+   {
+    "w": "it",
+    "start": 31.52,
+    "end": 31.68,
+    "p": 0.99
+   },
+   {
+    "w": "up",
+    "start": 31.68,
+    "end": 31.82,
+    "p": 0.98
+   },
+   {
+    "w": "for",
+    "start": 31.82,
+    "end": 32.02,
+    "p": 0.99
+   },
+   {
+    "w": "you,",
+    "start": 32.02,
+    "end": 32.22,
+    "p": 1.0
+   },
+   {
+    "w": "so",
+    "start": 32.26,
+    "end": 32.38,
+    "p": 0.98
+   },
+   {
+    "w": "you",
+    "start": 32.38,
+    "end": 32.52,
+    "p": 0.99
+   },
+   {
+    "w": "end",
+    "start": 32.52,
+    "end": 32.66,
+    "p": 0.97
+   },
+   {
+    "w": "up",
+    "start": 32.66,
+    "end": 32.76,
+    "p": 1.0
+   },
+   {
+    "w": "with",
+    "start": 32.76,
+    "end": 32.86,
+    "p": 1.0
+   },
+   {
+    "w": "a",
+    "start": 32.86,
+    "end": 32.98,
+    "p": 1.0
+   },
+   {
+    "w": "better",
+    "start": 32.98,
+    "end": 33.2,
+    "p": 0.99
+   },
+   {
+    "w": "app",
+    "start": 33.2,
+    "end": 33.5,
+    "p": 0.99
+   },
+   {
+    "w": "that",
+    "start": 33.5,
+    "end": 33.72,
+    "p": 0.99
+   },
+   {
+    "w": "looks",
+    "start": 33.72,
+    "end": 33.92,
+    "p": 0.99
+   },
+   {
+    "w": "completely",
+    "start": 33.92,
+    "end": 34.26,
+    "p": 0.99
+   },
+   {
+    "w": "yours.",
+    "start": 34.26,
+    "end": 34.66,
+    "p": 0.99
+   }
+  ]
+ },
+ {
+  "text": "So if you want to try it, just comment clone down below and I'll send you the link directly.",
+  "start": 34.88,
+  "end": 38.02,
+  "words": [
+   {
+    "w": "So",
+    "start": 34.88,
+    "end": 35.06,
+    "p": 0.98
+   },
+   {
+    "w": "if",
+    "start": 35.06,
+    "end": 35.12,
+    "p": 0.92
+   },
+   {
+    "w": "you",
+    "start": 35.12,
+    "end": 35.18,
+    "p": 1.0
+   },
+   {
+    "w": "want",
+    "start": 35.18,
+    "end": 35.28,
+    "p": 0.77
+   },
+   {
+    "w": "to",
+    "start": 35.28,
+    "end": 35.36,
+    "p": 1.0
+   },
+   {
+    "w": "try",
+    "start": 35.36,
+    "end": 35.56,
+    "p": 1.0
+   },
+   {
+    "w": "it,",
+    "start": 35.56,
+    "end": 35.7,
+    "p": 0.99
+   },
+   {
+    "w": "just",
+    "start": 35.72,
+    "end": 35.82,
+    "p": 0.99
+   },
+   {
+    "w": "comment",
+    "start": 35.82,
+    "end": 36.04,
+    "p": 0.99
+   },
+   {
+    "w": "clone",
+    "start": 36.04,
+    "end": 36.38,
+    "p": 0.23
+   },
+   {
+    "w": "down",
+    "start": 36.38,
+    "end": 36.64,
+    "p": 1.0
+   },
+   {
+    "w": "below",
+    "start": 36.64,
+    "end": 36.94,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 36.94,
+    "end": 37.18,
+    "p": 0.61
+   },
+   {
+    "w": "I'll",
+    "start": 37.18,
+    "end": 37.32,
+    "p": 1.0
+   },
+   {
+    "w": "send",
+    "start": 37.32,
+    "end": 37.48,
+    "p": 1.0
+   },
+   {
+    "w": "you",
+    "start": 37.48,
+    "end": 37.58,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 37.58,
+    "end": 37.68,
+    "p": 1.0
+   },
+   {
+    "w": "link",
+    "start": 37.68,
+    "end": 37.8,
+    "p": 1.0
+   },
+   {
+    "w": "directly.",
+    "start": 37.8,
+    "end": 38.02,
+    "p": 1.0
+   }
+  ]
+ }
+]

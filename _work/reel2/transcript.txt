@@ -1,0 +1,123 @@
+# forced alignment: torchaudio MMS_FA, text from gemini.json
+
+## [0:00.10–0:02.48] Endi siz Claude kodni tekinga ishlatsangiz boʻladi.
+[0:00.10–0:00.28] Endi
+[0:00.34–0:00.48] siz
+[0:00.52–0:00.82] Claude
+[0:00.82–0:01.14] kodni
+[0:01.30–0:01.64] tekinga
+[0:01.66–0:02.08] ishlatsangiz
+[0:02.14–0:02.48] boʻladi.
+
+## [0:02.80–0:04.26] Ha, toʻgʻri eshitdingiz, tekinga.
+[0:02.80–0:02.90] Ha,
+[0:03.08–0:03.34] toʻgʻri
+[0:03.38–0:03.68] eshitdingiz,
+[0:03.84–0:04.26] tekinga.
+
+## [0:04.56–0:07.10] Uning uchun sizga OmniRoute degan plagin kerak boʻladi.
+[0:04.56–0:04.72] Uning
+[0:04.74–0:04.94] uchun
+[0:04.98–0:05.26] sizga
+[0:05.40–0:05.86] OmniRoute
+[0:05.90–0:06.12] degan
+[0:06.14–0:06.48] plagin
+[0:06.54–0:06.76] kerak
+[0:06.80–0:07.10] boʻladi.
+
+## [0:07.24–0:12.72] Chunki bu plagin sizni Claude kodingizni ikki yuzdan ortiq eng zoʻr sunʼiy intellekt modellariga ulab qoʻyadi.
+[0:07.24–0:07.46] Chunki
+[0:07.52–0:07.58] bu
+[0:07.66–0:08.06] plagin
+[0:08.14–0:08.36] sizni
+[0:08.40–0:08.66] Claude
+[0:08.70–0:09.10] kodingizni
+[0:09.26–0:09.46] ikki
+[0:09.48–0:09.72] yuzdan
+[0:09.80–0:10.10] ortiq
+[0:10.22–0:10.38] eng
+[0:10.44–0:10.64] zoʻr
+[0:10.70–0:10.94] sunʼiy
+[0:10.94–0:11.26] intellekt
+[0:11.28–0:11.92] modellariga
+[0:12.06–0:12.28] ulab
+[0:12.36–0:12.72] qoʻyadi.
+
+## [0:12.94–0:15.58] Va sizga har oy bir yarim milliard bepul token beradi.
+[0:12.94–0:12.98] Va
+[0:13.04–0:13.28] sizga
+[0:13.36–0:13.56] har
+[0:13.60–0:13.70] oy
+[0:13.78–0:13.88] bir
+[0:13.92–0:14.14] yarim
+[0:14.16–0:14.44] milliard
+[0:14.52–0:14.80] bepul
+[0:14.86–0:15.16] token
+[0:15.22–0:15.58] beradi.
+
+## [0:15.74–0:23.05] Bu degani Claudeni limiti qachonki tugab qolsa, plagin avtomatik tarzda Claudeni boshqa keyingi eng zoʻr boʻlgan sunʼiy intellekt modeliga ulab qoʻyadi.
+[0:15.74–0:15.80] Bu
+[0:15.86–0:16.18] degani
+[0:16.28–0:16.62] Claudeni
+[0:16.66–0:16.90] limiti
+[0:16.92–0:17.26] qachonki
+[0:17.32–0:17.59] tugab
+[0:17.62–0:17.91] qolsa,
+[0:18.05–0:18.43] plagin
+[0:18.55–0:19.05] avtomatik
+[0:19.09–0:19.39] tarzda
+[0:19.46–0:19.84] Claudeni
+[0:19.91–0:20.23] boshqa
+[0:20.32–0:20.64] keyingi
+[0:20.79–0:20.91] eng
+[0:20.95–0:21.07] zoʻr
+[0:21.11–0:21.30] boʻlgan
+[0:21.36–0:21.63] sunʼiy
+[0:21.63–0:21.93] intellekt
+[0:21.95–0:22.31] modeliga
+[0:22.41–0:22.63] ulab
+[0:22.69–0:23.05] qoʻyadi.
+
+## [0:23.19–0:25.79] Va shu orqali siz sessiyani oʻrtasida toʻxtab qolmaysiz.
+[0:23.19–0:23.25] Va
+[0:23.31–0:23.39] shu
+[0:23.47–0:23.77] orqali
+[0:23.83–0:23.95] siz
+[0:24.01–0:24.39] sessiyani
+[0:24.47–0:24.93] oʻrtasida
+[0:24.97–0:25.29] toʻxtab
+[0:25.33–0:25.79] qolmaysiz.
+
+## [0:25.93–0:31.01] Eng qizigʻi esa bu plagin sizni promptlaringizni qisqartirib, tokenlarni tejashga ham harakat qiladi.
+[0:25.93–0:26.03] Eng
+[0:26.07–0:26.35] qizigʻi
+[0:26.41–0:26.57] esa
+[0:26.65–0:26.73] bu
+[0:26.81–0:27.23] plagin
+[0:27.31–0:27.53] sizni
+[0:27.59–0:28.21] promptlaringizni
+[0:28.27–0:28.85] qisqartirib,
+[0:28.95–0:29.49] tokenlarni
+[0:29.57–0:29.97] tejashga
+[0:30.03–0:30.19] ham
+[0:30.23–0:30.59] harakat
+[0:30.67–0:31.01] qiladi.
+
+## [0:31.15–0:32.83] Claudeni bepul ishlatib koʻrmoqchimisiz?
+[0:31.15–0:31.53] Claudeni
+[0:31.59–0:31.83] bepul
+[0:31.85–0:32.15] ishlatib
+[0:32.15–0:32.83] koʻrmoqchimisiz
+
+## [0:32.91–0:36.21] Kommentga plyus qoldiring va men sizga shu plagin linkini tashlab beraman.
+[0:32.91–0:33.27] Kommentga
+[0:33.33–0:33.53] plyus
+[0:33.59–0:33.97] qoldiring
+[0:34.01–0:34.07] va
+[0:34.13–0:34.27] men
+[0:34.31–0:34.55] sizga
+[0:34.61–0:34.71] shu
+[0:34.77–0:35.11] plagin
+[0:35.19–0:35.49] linkini
+[0:35.53–0:35.83] tashlab
+[0:35.87–0:36.21] beraman

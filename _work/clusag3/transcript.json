@@ -1,0 +1,1895 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Xoʻp, keyingi degan lifehackimni koʻpchilik foydasini bilmaydi, lekin bu sizga anchagina ish samaradorligini oshirishi mumkin.",
+   "start": 0.02,
+   "end": 6.841,
+   "words": [
+    {
+     "w": "Xoʻp,",
+     "start": 0.02,
+     "end": 0.16
+    },
+    {
+     "w": "keyingi",
+     "start": 0.22,
+     "end": 0.62
+    },
+    {
+     "w": "degan",
+     "start": 0.66,
+     "end": 0.86
+    },
+    {
+     "w": "lifehackimni",
+     "start": 0.9,
+     "end": 1.5
+    },
+    {
+     "w": "koʻpchilik",
+     "start": 1.62,
+     "end": 2.02
+    },
+    {
+     "w": "foydasini",
+     "start": 2.04,
+     "end": 2.48
+    },
+    {
+     "w": "bilmaydi,",
+     "start": 2.52,
+     "end": 2.92
+    },
+    {
+     "w": "lekin",
+     "start": 3.121,
+     "end": 3.401
+    },
+    {
+     "w": "bu",
+     "start": 3.541,
+     "end": 3.641
+    },
+    {
+     "w": "sizga",
+     "start": 3.861,
+     "end": 4.101
+    },
+    {
+     "w": "anchagina",
+     "start": 4.321,
+     "end": 4.681
+    },
+    {
+     "w": "ish",
+     "start": 4.721,
+     "end": 4.841
+    },
+    {
+     "w": "samaradorligini",
+     "start": 5.301,
+     "end": 6.041
+    },
+    {
+     "w": "oshirishi",
+     "start": 6.141,
+     "end": 6.501
+    },
+    {
+     "w": "mumkin.",
+     "start": 6.521,
+     "end": 6.841
+    }
+   ]
+  },
+  {
+   "text": "Beshinchi lifehack, bu Claudeʼga ertalabdan salom berish.",
+   "start": 7.041,
+   "end": 10.182,
+   "words": [
+    {
+     "w": "Beshinchi",
+     "start": 7.041,
+     "end": 7.401
+    },
+    {
+     "w": "lifehack,",
+     "start": 7.441,
+     "end": 7.841
+    },
+    {
+     "w": "bu",
+     "start": 8.041,
+     "end": 8.121
+    },
+    {
+     "w": "Claudeʼga",
+     "start": 8.401,
+     "end": 8.781
+    },
+    {
+     "w": "ertalabdan",
+     "start": 8.841,
+     "end": 9.422
+    },
+    {
+     "w": "salom",
+     "start": 9.522,
+     "end": 9.822
+    },
+    {
+     "w": "berish.",
+     "start": 9.882,
+     "end": 10.182
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, bu nima degani, ertalabdan siz Claudeʼga salom berasiz, yoki qanaqadir bitta message berasiz.",
+   "start": 10.302,
+   "end": 15.222,
+   "words": [
+    {
+     "w": "Xoʻp,",
+     "start": 10.302,
+     "end": 10.442
+    },
+    {
+     "w": "bu",
+     "start": 10.482,
+     "end": 10.562
+    },
+    {
+     "w": "nima",
+     "start": 10.622,
+     "end": 10.762
+    },
+    {
+     "w": "degani,",
+     "start": 10.822,
+     "end": 11.082
+    },
+    {
+     "w": "ertalabdan",
+     "start": 11.142,
+     "end": 11.802
+    },
+    {
+     "w": "siz",
+     "start": 11.882,
+     "end": 12.062
+    },
+    {
+     "w": "Claudeʼga",
+     "start": 12.122,
+     "end": 12.642
+    },
+    {
+     "w": "salom",
+     "start": 12.762,
+     "end": 13.062
+    },
+    {
+     "w": "berasiz,",
+     "start": 13.122,
+     "end": 13.482
+    },
+    {
+     "w": "yoki",
+     "start": 13.522,
+     "end": 13.702
+    },
+    {
+     "w": "qanaqadir",
+     "start": 13.742,
+     "end": 14.142
+    },
+    {
+     "w": "bitta",
+     "start": 14.182,
+     "end": 14.402
+    },
+    {
+     "w": "message",
+     "start": 14.482,
+     "end": 14.822
+    },
+    {
+     "w": "berasiz.",
+     "start": 14.842,
+     "end": 15.222
+    }
+   ]
+  },
+  {
+   "text": "Bu sizga besh soatlik limitingizni boshlash, startini bosib beradi.",
+   "start": 15.543,
+   "end": 19.523,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 15.543,
+     "end": 15.603
+    },
+    {
+     "w": "sizga",
+     "start": 15.723,
+     "end": 16.083
+    },
+    {
+     "w": "besh",
+     "start": 16.323,
+     "end": 16.503
+    },
+    {
+     "w": "soatlik",
+     "start": 16.523,
+     "end": 16.903
+    },
+    {
+     "w": "limitingizni",
+     "start": 16.963,
+     "end": 17.523
+    },
+    {
+     "w": "boshlash,",
+     "start": 17.903,
+     "end": 18.343
+    },
+    {
+     "w": "startini",
+     "start": 18.443,
+     "end": 18.883
+    },
+    {
+     "w": "bosib",
+     "start": 18.923,
+     "end": 19.203
+    },
+    {
+     "w": "beradi.",
+     "start": 19.223,
+     "end": 19.523
+    }
+   ]
+  },
+  {
+   "text": "Besh soatlik limitingizning starti boshlanganidan soʻng, siz ertalabdan hali ishingizni qilib, zavtrakingizni qilib, qaytib ishga kelguningizcha, sizga besh soatlik limitingizdan allaqachon uch soat yoki ikki soat qoladi.",
+   "start": 19.843,
+   "end": 29.845,
+   "words": [
+    {
+     "w": "Besh",
+     "start": 19.843,
+     "end": 19.983
+    },
+    {
+     "w": "soatlik",
+     "start": 19.983,
+     "end": 20.283
+    },
+    {
+     "w": "limitingizning",
+     "start": 20.323,
+     "end": 20.783
+    },
+    {
+     "w": "starti",
+     "start": 20.823,
+     "end": 21.123
+    },
+    {
+     "w": "boshlanganidan",
+     "start": 21.163,
+     "end": 21.784
+    },
+    {
+     "w": "soʻng,",
+     "start": 21.864,
+     "end": 22.164
+    },
+    {
+     "w": "siz",
+     "start": 22.444,
+     "end": 22.584
+    },
+    {
+     "w": "ertalabdan",
+     "start": 22.644,
+     "end": 23.244
+    },
+    {
+     "w": "hali",
+     "start": 23.584,
+     "end": 23.784
+    },
+    {
+     "w": "ishingizni",
+     "start": 23.844,
+     "end": 24.124
+    },
+    {
+     "w": "qilib,",
+     "start": 24.184,
+     "end": 24.484
+    },
+    {
+     "w": "zavtrakingizni",
+     "start": 24.624,
+     "end": 25.124
+    },
+    {
+     "w": "qilib,",
+     "start": 25.184,
+     "end": 25.424
+    },
+    {
+     "w": "qaytib",
+     "start": 25.484,
+     "end": 25.764
+    },
+    {
+     "w": "ishga",
+     "start": 25.784,
+     "end": 25.964
+    },
+    {
+     "w": "kelguningizcha,",
+     "start": 26.024,
+     "end": 26.544
+    },
+    {
+     "w": "sizga",
+     "start": 26.884,
+     "end": 27.084
+    },
+    {
+     "w": "besh",
+     "start": 27.144,
+     "end": 27.284
+    },
+    {
+     "w": "soatlik",
+     "start": 27.304,
+     "end": 27.564
+    },
+    {
+     "w": "limitingizdan",
+     "start": 27.584,
+     "end": 28.085
+    },
+    {
+     "w": "allaqachon",
+     "start": 28.185,
+     "end": 28.485
+    },
+    {
+     "w": "uch",
+     "start": 28.525,
+     "end": 28.625
+    },
+    {
+     "w": "soat",
+     "start": 28.665,
+     "end": 28.865
+    },
+    {
+     "w": "yoki",
+     "start": 28.905,
+     "end": 29.105
+    },
+    {
+     "w": "ikki",
+     "start": 29.125,
+     "end": 29.285
+    },
+    {
+     "w": "soat",
+     "start": 29.305,
+     "end": 29.465
+    },
+    {
+     "w": "qoladi.",
+     "start": 29.525,
+     "end": 29.845
+    }
+   ]
+  },
+  {
+   "text": "Va soʻng, siz oʻsha ikki soat, uch soat ichida bemalol Opus yoki Fable modellarini tanlab, qoʻyib ishlashingiz boʻladi.",
+   "start": 30.185,
+   "end": 36.766,
+   "words": [
+    {
+     "w": "Va",
+     "start": 30.185,
+     "end": 30.225
+    },
+    {
+     "w": "soʻng,",
+     "start": 30.325,
+     "end": 30.565
+    },
+    {
+     "w": "siz",
+     "start": 30.605,
+     "end": 30.745
+    },
+    {
+     "w": "oʻsha",
+     "start": 30.785,
+     "end": 30.945
+    },
+    {
+     "w": "ikki",
+     "start": 31.025,
+     "end": 31.205
+    },
+    {
+     "w": "soat,",
+     "start": 31.225,
+     "end": 31.385
+    },
+    {
+     "w": "uch",
+     "start": 31.445,
+     "end": 31.545
+    },
+    {
+     "w": "soat",
+     "start": 31.565,
+     "end": 31.765
+    },
+    {
+     "w": "ichida",
+     "start": 31.805,
+     "end": 32.085
+    },
+    {
+     "w": "bemalol",
+     "start": 32.485,
+     "end": 32.945
+    },
+    {
+     "w": "Opus",
+     "start": 33.065,
+     "end": 33.425
+    },
+    {
+     "w": "yoki",
+     "start": 33.525,
+     "end": 33.766
+    },
+    {
+     "w": "Fable",
+     "start": 33.946,
+     "end": 34.266
+    },
+    {
+     "w": "modellarini",
+     "start": 34.286,
+     "end": 35.006
+    },
+    {
+     "w": "tanlab,",
+     "start": 35.106,
+     "end": 35.646
+    },
+    {
+     "w": "qoʻyib",
+     "start": 35.746,
+     "end": 35.986
+    },
+    {
+     "w": "ishlashingiz",
+     "start": 36.026,
+     "end": 36.406
+    },
+    {
+     "w": "boʻladi.",
+     "start": 36.446,
+     "end": 36.766
+    }
+   ]
+  },
+  {
+   "text": "Va shu orqali, siz produktivroq boʻlasiz.",
+   "start": 36.846,
+   "end": 39.326,
+   "words": [
+    {
+     "w": "Va",
+     "start": 36.846,
+     "end": 36.906
+    },
+    {
+     "w": "shu",
+     "start": 36.986,
+     "end": 37.066
+    },
+    {
+     "w": "orqali,",
+     "start": 37.146,
+     "end": 37.486
+    },
+    {
+     "w": "siz",
+     "start": 37.546,
+     "end": 37.706
+    },
+    {
+     "w": "produktivroq",
+     "start": 38.066,
+     "end": 38.886
+    },
+    {
+     "w": "boʻlasiz.",
+     "start": 38.946,
+     "end": 39.326
+    }
+   ]
+  },
+  {
+   "text": "Lekin, deylik, siz keldingiz, soat oʻnda ishga kelib, oʻsha Claudeʼingizga qanaqadir bitta vazifalarni berib boshladingiz.",
+   "start": 39.386,
+   "end": 45.547,
+   "words": [
+    {
+     "w": "Lekin,",
+     "start": 39.386,
+     "end": 39.726
+    },
+    {
+     "w": "deylik,",
+     "start": 39.886,
+     "end": 40.127
+    },
+    {
+     "w": "siz",
+     "start": 40.187,
+     "end": 40.347
+    },
+    {
+     "w": "keldingiz,",
+     "start": 40.807,
+     "end": 41.327
+    },
+    {
+     "w": "soat",
+     "start": 41.407,
+     "end": 41.607
+    },
+    {
+     "w": "oʻnda",
+     "start": 41.707,
+     "end": 41.907
+    },
+    {
+     "w": "ishga",
+     "start": 41.947,
+     "end": 42.127
+    },
+    {
+     "w": "kelib,",
+     "start": 42.187,
+     "end": 42.427
+    },
+    {
+     "w": "oʻsha",
+     "start": 42.767,
+     "end": 42.927
+    },
+    {
+     "w": "Claudeʼingizga",
+     "start": 42.987,
+     "end": 43.527
+    },
+    {
+     "w": "qanaqadir",
+     "start": 43.647,
+     "end": 44.027
+    },
+    {
+     "w": "bitta",
+     "start": 44.067,
+     "end": 44.247
+    },
+    {
+     "w": "vazifalarni",
+     "start": 44.307,
+     "end": 44.787
+    },
+    {
+     "w": "berib",
+     "start": 44.827,
+     "end": 45.047
+    },
+    {
+     "w": "boshladingiz.",
+     "start": 45.087,
+     "end": 45.547
+    }
+   ]
+  },
+  {
+   "text": "Va shunaqa vazifalarni berib boshlaganingizdan soʻng, sizga besh soatlik limitingiz oʻshanda boshlanadi.",
+   "start": 45.887,
+   "end": 50.108,
+   "words": [
+    {
+     "w": "Va",
+     "start": 45.887,
+     "end": 45.947
+    },
+    {
+     "w": "shunaqa",
+     "start": 46.027,
+     "end": 46.288
+    },
+    {
+     "w": "vazifalarni",
+     "start": 46.328,
+     "end": 46.808
+    },
+    {
+     "w": "berib",
+     "start": 46.828,
+     "end": 47.008
+    },
+    {
+     "w": "boshlaganingizdan",
+     "start": 47.028,
+     "end": 47.648
+    },
+    {
+     "w": "soʻng,",
+     "start": 47.708,
+     "end": 47.928
+    },
+    {
+     "w": "sizga",
+     "start": 48.188,
+     "end": 48.388
+    },
+    {
+     "w": "besh",
+     "start": 48.428,
+     "end": 48.588
+    },
+    {
+     "w": "soatlik",
+     "start": 48.608,
+     "end": 48.888
+    },
+    {
+     "w": "limitingiz",
+     "start": 48.908,
+     "end": 49.268
+    },
+    {
+     "w": "oʻshanda",
+     "start": 49.428,
+     "end": 49.748
+    },
+    {
+     "w": "boshlanadi.",
+     "start": 49.788,
+     "end": 50.108
+    }
+   ]
+  },
+  {
+   "text": "Yaʼni, siz ish boshlaganingizda, sizga besh soatlik limitingizning starti beriladi.",
+   "start": 50.128,
+   "end": 53.949,
+   "words": [
+    {
+     "w": "Yaʼni,",
+     "start": 50.128,
+     "end": 50.288
+    },
+    {
+     "w": "siz",
+     "start": 50.368,
+     "end": 50.508
+    },
+    {
+     "w": "ish",
+     "start": 50.828,
+     "end": 50.948
+    },
+    {
+     "w": "boshlaganingizda,",
+     "start": 51.088,
+     "end": 51.808
+    },
+    {
+     "w": "sizga",
+     "start": 52.108,
+     "end": 52.329
+    },
+    {
+     "w": "besh",
+     "start": 52.369,
+     "end": 52.529
+    },
+    {
+     "w": "soatlik",
+     "start": 52.529,
+     "end": 52.789
+    },
+    {
+     "w": "limitingizning",
+     "start": 52.829,
+     "end": 53.269
+    },
+    {
+     "w": "starti",
+     "start": 53.269,
+     "end": 53.549
+    },
+    {
+     "w": "beriladi.",
+     "start": 53.569,
+     "end": 53.949
+    }
+   ]
+  },
+  {
+   "text": "Soʻngra, siz Claude limitini allaqachon ikki uch soatda yeb qoʻyasiz, keyin qolgan ikki soat ichida nima qilishni bilmay oʻtirasiz.",
+   "start": 54.069,
+   "end": 60.51,
+   "words": [
+    {
+     "w": "Soʻngra,",
+     "start": 54.069,
+     "end": 54.369
+    },
+    {
+     "w": "siz",
+     "start": 54.449,
+     "end": 54.569
+    },
+    {
+     "w": "Claude",
+     "start": 54.629,
+     "end": 54.929
+    },
+    {
+     "w": "limitini",
+     "start": 54.929,
+     "end": 55.309
+    },
+    {
+     "w": "allaqachon",
+     "start": 55.329,
+     "end": 55.709
+    },
+    {
+     "w": "ikki",
+     "start": 55.729,
+     "end": 55.969
+    },
+    {
+     "w": "uch",
+     "start": 56.009,
+     "end": 56.129
+    },
+    {
+     "w": "soatda",
+     "start": 56.149,
+     "end": 56.409
+    },
+    {
+     "w": "yeb",
+     "start": 56.449,
+     "end": 56.589
+    },
+    {
+     "w": "qoʻyasiz,",
+     "start": 56.649,
+     "end": 57.149
+    },
+    {
+     "w": "keyin",
+     "start": 57.769,
+     "end": 57.989
+    },
+    {
+     "w": "qolgan",
+     "start": 58.049,
+     "end": 58.33
+    },
+    {
+     "w": "ikki",
+     "start": 58.39,
+     "end": 58.53
+    },
+    {
+     "w": "soat",
+     "start": 58.55,
+     "end": 58.77
+    },
+    {
+     "w": "ichida",
+     "start": 58.79,
+     "end": 59.05
+    },
+    {
+     "w": "nima",
+     "start": 59.13,
+     "end": 59.29
+    },
+    {
+     "w": "qilishni",
+     "start": 59.35,
+     "end": 59.65
+    },
+    {
+     "w": "bilmay",
+     "start": 59.71,
+     "end": 59.97
+    },
+    {
+     "w": "oʻtirasiz.",
+     "start": 60.05,
+     "end": 60.51
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun, agar ertalabdan birdan koʻzingizni ochganingizda, Claudeʼga salom deb prosto yozib qoʻysangiz, oddiy modelni tanlab, bemalol ishga kelguningizcha Claudeʼingizda ikki uch soat vaqt boʻladi, keyin esa qimmatroq modelni qoʻyib, yaxshigina ishlatsangiz boʻladi.",
+   "start": 60.59,
+   "end": 74.552,
+   "words": [
+    {
+     "w": "Shuning",
+     "start": 60.59,
+     "end": 60.81
+    },
+    {
+     "w": "uchun,",
+     "start": 60.83,
+     "end": 61.11
+    },
+    {
+     "w": "agar",
+     "start": 61.23,
+     "end": 61.47
+    },
+    {
+     "w": "ertalabdan",
+     "start": 61.57,
+     "end": 62.23
+    },
+    {
+     "w": "birdan",
+     "start": 62.27,
+     "end": 62.49
+    },
+    {
+     "w": "koʻzingizni",
+     "start": 62.55,
+     "end": 62.89
+    },
+    {
+     "w": "ochganingizda,",
+     "start": 62.99,
+     "end": 63.59
+    },
+    {
+     "w": "Claudeʼga",
+     "start": 63.97,
+     "end": 64.471
+    },
+    {
+     "w": "salom",
+     "start": 64.571,
+     "end": 64.851
+    },
+    {
+     "w": "deb",
+     "start": 64.891,
+     "end": 64.991
+    },
+    {
+     "w": "prosto",
+     "start": 65.011,
+     "end": 65.311
+    },
+    {
+     "w": "yozib",
+     "start": 65.351,
+     "end": 65.551
+    },
+    {
+     "w": "qoʻysangiz,",
+     "start": 65.551,
+     "end": 66.011
+    },
+    {
+     "w": "oddiy",
+     "start": 66.171,
+     "end": 66.371
+    },
+    {
+     "w": "modelni",
+     "start": 66.411,
+     "end": 66.771
+    },
+    {
+     "w": "tanlab,",
+     "start": 66.811,
+     "end": 67.151
+    },
+    {
+     "w": "bemalol",
+     "start": 67.531,
+     "end": 68.191
+    },
+    {
+     "w": "ishga",
+     "start": 68.291,
+     "end": 68.551
+    },
+    {
+     "w": "kelguningizcha",
+     "start": 69.031,
+     "end": 69.591
+    },
+    {
+     "w": "Claudeʼingizda",
+     "start": 69.711,
+     "end": 70.231
+    },
+    {
+     "w": "ikki",
+     "start": 70.311,
+     "end": 70.471
+    },
+    {
+     "w": "uch",
+     "start": 70.491,
+     "end": 70.612
+    },
+    {
+     "w": "soat",
+     "start": 70.632,
+     "end": 70.792
+    },
+    {
+     "w": "vaqt",
+     "start": 70.832,
+     "end": 71.032
+    },
+    {
+     "w": "boʻladi,",
+     "start": 71.112,
+     "end": 71.452
+    },
+    {
+     "w": "keyin",
+     "start": 71.712,
+     "end": 71.912
+    },
+    {
+     "w": "esa",
+     "start": 71.932,
+     "end": 72.072
+    },
+    {
+     "w": "qimmatroq",
+     "start": 72.152,
+     "end": 72.532
+    },
+    {
+     "w": "modelni",
+     "start": 72.572,
+     "end": 72.872
+    },
+    {
+     "w": "qoʻyib,",
+     "start": 72.932,
+     "end": 73.192
+    },
+    {
+     "w": "yaxshigina",
+     "start": 73.352,
+     "end": 73.772
+    },
+    {
+     "w": "ishlatsangiz",
+     "start": 73.812,
+     "end": 74.232
+    },
+    {
+     "w": "boʻladi.",
+     "start": 74.252,
+     "end": 74.552
+    }
+   ]
+  },
+  {
+   "text": "Uning zoʻr varianti, bu cron jobs qoʻyish, agar Claudeʼning oʻzida automation degan joyga oʻtib, cron jobsini tanlasangiz va ertalab soat oltini yoki yettini tanlab qoʻysangiz, va oddiy bitta vazifani qilsin deb yozib qoʻysangiz.",
+   "start": 74.892,
+   "end": 87.034,
+   "words": [
+    {
+     "w": "Uning",
+     "start": 74.892,
+     "end": 75.152
+    },
+    {
+     "w": "zoʻr",
+     "start": 75.292,
+     "end": 75.472
+    },
+    {
+     "w": "varianti,",
+     "start": 75.512,
+     "end": 75.972
+    },
+    {
+     "w": "bu",
+     "start": 76.152,
+     "end": 76.232
+    },
+    {
+     "w": "cron",
+     "start": 76.452,
+     "end": 76.692
+    },
+    {
+     "w": "jobs",
+     "start": 76.732,
+     "end": 76.993
+    },
+    {
+     "w": "qoʻyish,",
+     "start": 77.033,
+     "end": 77.373
+    },
+    {
+     "w": "agar",
+     "start": 77.493,
+     "end": 77.713
+    },
+    {
+     "w": "Claudeʼning",
+     "start": 77.793,
+     "end": 78.213
+    },
+    {
+     "w": "oʻzida",
+     "start": 78.253,
+     "end": 78.593
+    },
+    {
+     "w": "automation",
+     "start": 78.773,
+     "end": 79.253
+    },
+    {
+     "w": "degan",
+     "start": 79.273,
+     "end": 79.473
+    },
+    {
+     "w": "joyga",
+     "start": 79.513,
+     "end": 79.793
+    },
+    {
+     "w": "oʻtib,",
+     "start": 79.893,
+     "end": 80.193
+    },
+    {
+     "w": "cron",
+     "start": 80.533,
+     "end": 80.733
+    },
+    {
+     "w": "jobsini",
+     "start": 80.773,
+     "end": 81.113
+    },
+    {
+     "w": "tanlasangiz",
+     "start": 81.153,
+     "end": 81.653
+    },
+    {
+     "w": "va",
+     "start": 81.733,
+     "end": 81.793
+    },
+    {
+     "w": "ertalab",
+     "start": 81.953,
+     "end": 82.333
+    },
+    {
+     "w": "soat",
+     "start": 82.373,
+     "end": 82.573
+    },
+    {
+     "w": "oltini",
+     "start": 82.713,
+     "end": 83.014
+    },
+    {
+     "w": "yoki",
+     "start": 83.014,
+     "end": 83.194
+    },
+    {
+     "w": "yettini",
+     "start": 83.234,
+     "end": 83.574
+    },
+    {
+     "w": "tanlab",
+     "start": 83.614,
+     "end": 83.874
+    },
+    {
+     "w": "qoʻysangiz,",
+     "start": 83.894,
+     "end": 84.314
+    },
+    {
+     "w": "va",
+     "start": 84.754,
+     "end": 84.834
+    },
+    {
+     "w": "oddiy",
+     "start": 85.014,
+     "end": 85.214
+    },
+    {
+     "w": "bitta",
+     "start": 85.254,
+     "end": 85.494
+    },
+    {
+     "w": "vazifani",
+     "start": 85.594,
+     "end": 85.994
+    },
+    {
+     "w": "qilsin",
+     "start": 86.014,
+     "end": 86.534
+    },
+    {
+     "w": "deb",
+     "start": 86.554,
+     "end": 86.614
+    },
+    {
+     "w": "yozib",
+     "start": 86.614,
+     "end": 86.794
+    },
+    {
+     "w": "qoʻysangiz.",
+     "start": 86.814,
+     "end": 87.034
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun, ertalab har doim qanaqadir kalendarni tekshirsin deb.",
+   "start": 87.034,
+   "end": 90.275,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 87.034,
+     "end": 87.274
+    },
+    {
+     "w": "uchun,",
+     "start": 87.314,
+     "end": 87.494
+    },
+    {
+     "w": "ertalab",
+     "start": 87.634,
+     "end": 88.014
+    },
+    {
+     "w": "har",
+     "start": 88.054,
+     "end": 88.214
+    },
+    {
+     "w": "doim",
+     "start": 88.274,
+     "end": 88.494
+    },
+    {
+     "w": "qanaqadir",
+     "start": 88.794,
+     "end": 89.175
+    },
+    {
+     "w": "kalendarni",
+     "start": 89.235,
+     "end": 89.695
+    },
+    {
+     "w": "tekshirsin",
+     "start": 89.735,
+     "end": 90.175
+    },
+    {
+     "w": "deb.",
+     "start": 90.175,
+     "end": 90.275
+    }
+   ]
+  },
+  {
+   "text": "Va bu Claudeʼga ertalabdan qanaqadir bitta vazifa beradi, va vazifa berilgandan soʻng bizning besh soatlik sessiyamizni start beriladi.",
+   "start": 90.555,
+   "end": 97.736,
+   "words": [
+    {
+     "w": "Va",
+     "start": 90.555,
+     "end": 90.595
+    },
+    {
+     "w": "bu",
+     "start": 90.675,
+     "end": 90.755
+    },
+    {
+     "w": "Claudeʼga",
+     "start": 91.215,
+     "end": 91.595
+    },
+    {
+     "w": "ertalabdan",
+     "start": 91.655,
+     "end": 92.095
+    },
+    {
+     "w": "qanaqadir",
+     "start": 92.135,
+     "end": 92.455
+    },
+    {
+     "w": "bitta",
+     "start": 92.475,
+     "end": 92.635
+    },
+    {
+     "w": "vazifa",
+     "start": 92.675,
+     "end": 92.955
+    },
+    {
+     "w": "beradi,",
+     "start": 93.035,
+     "end": 93.355
+    },
+    {
+     "w": "va",
+     "start": 93.655,
+     "end": 93.715
+    },
+    {
+     "w": "vazifa",
+     "start": 93.775,
+     "end": 94.055
+    },
+    {
+     "w": "berilgandan",
+     "start": 94.115,
+     "end": 94.595
+    },
+    {
+     "w": "soʻng",
+     "start": 94.635,
+     "end": 94.795
+    },
+    {
+     "w": "bizning",
+     "start": 94.835,
+     "end": 95.115
+    },
+    {
+     "w": "besh",
+     "start": 95.115,
+     "end": 95.276
+    },
+    {
+     "w": "soatlik",
+     "start": 95.276,
+     "end": 95.636
+    },
+    {
+     "w": "sessiyamizni",
+     "start": 96.056,
+     "end": 96.656
+    },
+    {
+     "w": "start",
+     "start": 96.996,
+     "end": 97.256
+    },
+    {
+     "w": "beriladi.",
+     "start": 97.296,
+     "end": 97.736
+    }
+   ]
+  },
+  {
+   "text": "Toki siz ishga kelguningizcha, yana bemalol sizda ikki uch soatlik vaqt boʻladi ishlay olishga.",
+   "start": 97.976,
+   "end": 102.837,
+   "words": [
+    {
+     "w": "Toki",
+     "start": 97.976,
+     "end": 98.196
+    },
+    {
+     "w": "siz",
+     "start": 98.196,
+     "end": 98.316
+    },
+    {
+     "w": "ishga",
+     "start": 98.376,
+     "end": 98.536
+    },
+    {
+     "w": "kelguningizcha,",
+     "start": 98.576,
+     "end": 99.096
+    },
+    {
+     "w": "yana",
+     "start": 99.236,
+     "end": 99.396
+    },
+    {
+     "w": "bemalol",
+     "start": 99.476,
+     "end": 99.896
+    },
+    {
+     "w": "sizda",
+     "start": 99.956,
+     "end": 100.236
+    },
+    {
+     "w": "ikki",
+     "start": 100.356,
+     "end": 100.516
+    },
+    {
+     "w": "uch",
+     "start": 100.536,
+     "end": 100.636
+    },
+    {
+     "w": "soatlik",
+     "start": 100.656,
+     "end": 101.056
+    },
+    {
+     "w": "vaqt",
+     "start": 101.737,
+     "end": 101.957
+    },
+    {
+     "w": "boʻladi",
+     "start": 101.977,
+     "end": 102.257
+    },
+    {
+     "w": "ishlay",
+     "start": 102.317,
+     "end": 102.537
+    },
+    {
+     "w": "olishga.",
+     "start": 102.577,
+     "end": 102.837
+    }
+   ]
+  },
+  {
+   "text": "Oltinchi lifehack, connector va plaginlar.",
+   "start": 103.177,
+   "end": 105.397,
+   "words": [
+    {
+     "w": "Oltinchi",
+     "start": 103.177,
+     "end": 103.497
+    },
+    {
+     "w": "lifehack,",
+     "start": 103.537,
+     "end": 103.917
+    },
+    {
+     "w": "connector",
+     "start": 104.057,
+     "end": 104.557
+    },
+    {
+     "w": "va",
+     "start": 104.657,
+     "end": 104.737
+    },
+    {
+     "w": "plaginlar.",
+     "start": 104.857,
+     "end": 105.397
+    }
+   ]
+  },
+  {
+   "text": "Koʻpchilik bunga eʼtibor qilmaydi, lekin Claudeʼingizda agar mana bu plus tugmasini bosib connectors qismiga oʻtsangiz, sizda har xil MCPʼli connectorlar mana shunaqa yoniq turgan boʻladi.",
+   "start": 105.577,
+   "end": 114.819,
+   "words": [
+    {
+     "w": "Koʻpchilik",
+     "start": 105.577,
+     "end": 105.917
+    },
+    {
+     "w": "bunga",
+     "start": 105.937,
+     "end": 106.137
+    },
+    {
+     "w": "eʼtibor",
+     "start": 106.197,
+     "end": 106.517
+    },
+    {
+     "w": "qilmaydi,",
+     "start": 106.577,
+     "end": 106.937
+    },
+    {
+     "w": "lekin",
+     "start": 107.117,
+     "end": 107.417
+    },
+    {
+     "w": "Claudeʼingizda",
+     "start": 107.518,
+     "end": 108.098
+    },
+    {
+     "w": "agar",
+     "start": 108.238,
+     "end": 108.458
+    },
+    {
+     "w": "mana",
+     "start": 108.498,
+     "end": 108.638
+    },
+    {
+     "w": "bu",
+     "start": 108.658,
+     "end": 108.718
+    },
+    {
+     "w": "plus",
+     "start": 108.778,
+     "end": 108.978
+    },
+    {
+     "w": "tugmasini",
+     "start": 109.018,
+     "end": 109.438
+    },
+    {
+     "w": "bosib",
+     "start": 109.478,
+     "end": 109.758
+    },
+    {
+     "w": "connectors",
+     "start": 109.818,
+     "end": 110.278
+    },
+    {
+     "w": "qismiga",
+     "start": 110.318,
+     "end": 110.618
+    },
+    {
+     "w": "oʻtsangiz,",
+     "start": 110.678,
+     "end": 111.058
+    },
+    {
+     "w": "sizda",
+     "start": 111.158,
+     "end": 111.418
+    },
+    {
+     "w": "har",
+     "start": 111.498,
+     "end": 111.678
+    },
+    {
+     "w": "xil",
+     "start": 111.738,
+     "end": 111.878
+    },
+    {
+     "w": "MCPʼli",
+     "start": 112.078,
+     "end": 112.518
+    },
+    {
+     "w": "connectorlar",
+     "start": 112.618,
+     "end": 113.218
+    },
+    {
+     "w": "mana",
+     "start": 113.478,
+     "end": 113.659
+    },
+    {
+     "w": "shunaqa",
+     "start": 113.679,
+     "end": 113.859
+    },
+    {
+     "w": "yoniq",
+     "start": 113.919,
+     "end": 114.179
+    },
+    {
+     "w": "turgan",
+     "start": 114.219,
+     "end": 114.479
+    },
+    {
+     "w": "boʻladi.",
+     "start": 114.519,
+     "end": 114.819
+    }
+   ]
+  },
+  {
+   "text": "Va buni yoniq turishining oʻziyam sizning anchagina limitingizni sarflab qoʻyadi, sababi ularning ichida oʻzining kodlari va vazifalari bor, prompt yozilgan boʻladi, har bitta yozgan xabaringizda Claude oʻzi borib har bitta toolning ichiga kirib oʻqib chiqadi, kerakmas maʼlumot boʻlsa ham.",
+   "start": 115.139,
+   "end": 130.041,
+   "words": [
+    {
+     "w": "Va",
+     "start": 115.139,
+     "end": 115.199
+    },
+    {
+     "w": "buni",
+     "start": 115.279,
+     "end": 115.459
+    },
+    {
+     "w": "yoniq",
+     "start": 115.519,
+     "end": 115.759
+    },
+    {
+     "w": "turishining",
+     "start": 115.839,
+     "end": 116.239
+    },
+    {
+     "w": "oʻziyam",
+     "start": 116.299,
+     "end": 116.759
+    },
+    {
+     "w": "sizning",
+     "start": 117.099,
+     "end": 117.439
+    },
+    {
+     "w": "anchagina",
+     "start": 117.619,
+     "end": 117.959
+    },
+    {
+     "w": "limitingizni",
+     "start": 117.959,
+     "end": 118.399
+    },
+    {
+     "w": "sarflab",
+     "start": 118.399,
+     "end": 118.739
+    },
+    {
+     "w": "qoʻyadi,",
+     "start": 118.799,
+     "end": 119.179
+    },
+    {
+     "w": "sababi",
+     "start": 119.319,
+     "end": 119.679
+    },
+    {
+     "w": "ularning",
+     "start": 119.88,
+     "end": 120.24
+    },
+    {
+     "w": "ichida",
+     "start": 120.26,
+     "end": 120.48
+    },
+    {
+     "w": "oʻzining",
+     "start": 120.64,
+     "end": 120.94
+    },
+    {
+     "w": "kodlari",
+     "start": 120.96,
+     "end": 121.42
+    },
+    {
+     "w": "va",
+     "start": 121.64,
+     "end": 121.72
+    },
+    {
+     "w": "vazifalari",
+     "start": 121.98,
+     "end": 122.54
+    },
+    {
+     "w": "bor,",
+     "start": 122.58,
+     "end": 122.78
+    },
+    {
+     "w": "prompt",
+     "start": 122.86,
+     "end": 123.14
+    },
+    {
+     "w": "yozilgan",
+     "start": 123.18,
+     "end": 123.54
+    },
+    {
+     "w": "boʻladi,",
+     "start": 123.58,
+     "end": 123.86
+    },
+    {
+     "w": "har",
+     "start": 124.16,
+     "end": 124.28
+    },
+    {
+     "w": "bitta",
+     "start": 124.32,
+     "end": 124.48
+    },
+    {
+     "w": "yozgan",
+     "start": 124.52,
+     "end": 124.74
+    },
+    {
+     "w": "xabaringizda",
+     "start": 124.8,
+     "end": 125.32
+    },
+    {
+     "w": "Claude",
+     "start": 125.64,
+     "end": 125.981
+    },
+    {
+     "w": "oʻzi",
+     "start": 126.041,
+     "end": 126.241
+    },
+    {
+     "w": "borib",
+     "start": 126.301,
+     "end": 126.521
+    },
+    {
+     "w": "har",
+     "start": 126.561,
+     "end": 126.761
+    },
+    {
+     "w": "bitta",
+     "start": 126.821,
+     "end": 127.021
+    },
+    {
+     "w": "toolning",
+     "start": 127.101,
+     "end": 127.441
+    },
+    {
+     "w": "ichiga",
+     "start": 127.501,
+     "end": 127.761
+    },
+    {
+     "w": "kirib",
+     "start": 127.821,
+     "end": 128.061
+    },
+    {
+     "w": "oʻqib",
+     "start": 128.141,
+     "end": 128.321
+    },
+    {
+     "w": "chiqadi,",
+     "start": 128.341,
+     "end": 128.661
+    },
+    {
+     "w": "kerakmas",
+     "start": 128.761,
+     "end": 129.221
+    },
+    {
+     "w": "maʼlumot",
+     "start": 129.261,
+     "end": 129.541
+    },
+    {
+     "w": "boʻlsa",
+     "start": 129.681,
+     "end": 129.881
+    },
+    {
+     "w": "ham.",
+     "start": 129.921,
+     "end": 130.041
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun, agar sizga oʻsha toolni ishlatmayotgan boʻlsangiz, connectorni ishlatmayotgan boʻlsangiz, oʻchirib qoʻying, bemalol sizning Claudeʼingiz unchalik koʻp tokenini behudaga sarflab bermaydi.",
+   "start": 130.381,
+   "end": 140.303,
+   "words": [
+    {
+     "w": "Shuning",
+     "start": 130.381,
+     "end": 130.601
+    },
+    {
+     "w": "uchun,",
+     "start": 130.621,
+     "end": 130.821
+    },
+    {
+     "w": "agar",
+     "start": 130.881,
+     "end": 131.081
+    },
+    {
+     "w": "sizga",
+     "start": 131.141,
+     "end": 131.421
+    },
+    {
+     "w": "oʻsha",
+     "start": 131.861,
+     "end": 132.022
+    },
+    {
+     "w": "toolni",
+     "start": 132.082,
+     "end": 132.282
+    },
+    {
+     "w": "ishlatmayotgan",
+     "start": 132.322,
+     "end": 132.862
+    },
+    {
+     "w": "boʻlsangiz,",
+     "start": 132.882,
+     "end": 133.202
+    },
+    {
+     "w": "connectorni",
+     "start": 133.522,
+     "end": 134.042
+    },
+    {
+     "w": "ishlatmayotgan",
+     "start": 134.102,
+     "end": 134.622
+    },
+    {
+     "w": "boʻlsangiz,",
+     "start": 134.662,
+     "end": 134.982
+    },
+    {
+     "w": "oʻchirib",
+     "start": 135.622,
+     "end": 135.922
+    },
+    {
+     "w": "qoʻying,",
+     "start": 135.962,
+     "end": 136.382
+    },
+    {
+     "w": "bemalol",
+     "start": 136.562,
+     "end": 137.042
+    },
+    {
+     "w": "sizning",
+     "start": 137.222,
+     "end": 137.422
+    },
+    {
+     "w": "Claudeʼingiz",
+     "start": 137.442,
+     "end": 137.922
+    },
+    {
+     "w": "unchalik",
+     "start": 138.042,
+     "end": 138.283
+    },
+    {
+     "w": "koʻp",
+     "start": 138.303,
+     "end": 138.423
+    },
+    {
+     "w": "tokenini",
+     "start": 138.463,
+     "end": 138.903
+    },
+    {
+     "w": "behudaga",
+     "start": 139.143,
+     "end": 139.563
+    },
+    {
+     "w": "sarflab",
+     "start": 139.603,
+     "end": 139.923
+    },
+    {
+     "w": "bermaydi.",
+     "start": 139.943,
+     "end": 140.303
+    }
+   ]
+  }
+ ]
+}

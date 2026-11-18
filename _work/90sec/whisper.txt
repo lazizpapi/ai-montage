@@ -1,0 +1,78 @@
+[0.00-4.54]  Baryoghi tuqsan suikun uchidi suni inciliktiki tuğri pront yazusini organip alasiz.
+    Baryoghi(0.00, p=0.39) tuqsan(0.54, p=0.46) suikun(0.92, p=0.39) uchidi(1.30, p=0.48) suni(1.52, p=0.56) inciliktiki(2.08, p=0.64) tuğri(2.52, p=0.48) pront(2.86, p=0.48) yazusini(3.16, p=0.52) organip(3.56, p=0.42) alasiz.(4.12, p=0.71)
+[4.66-8.20]  Suni inciliktini tuqsan fayozadan huddu gugulun ishlatkani da ishlatadi.
+    Suni(4.66, p=0.99) inciliktini(4.96, p=0.84) tuqsan(5.44, p=0.93) fayozadan(5.78, p=0.46) huddu(6.22, p=0.39) gugulun(6.70, p=0.67) ishlatkani(7.22, p=0.67) da(7.66, p=0.54) ishlatadi.(7.80, p=0.88)
+[8.34-10.74]  Va o, sizgi, siz xalagan jawabi bermidi.
+    Va(8.34, p=0.49) o,(8.56, p=0.43) sizgi,(8.78, p=0.80) siz(9.20, p=0.91) xalagan(9.42, p=0.67) jawabi(9.88, p=0.58) bermidi.(10.34, p=0.60)
+[10.94-15.92]  Sababi, siz bergan korsatma, undan anig nimani xalotkanizi toglu gachi bermasligi.
+    Sababi,(10.94, p=0.89) siz(11.52, p=0.59) bergan(11.66, p=0.74) korsatma,(11.98, p=0.64) undan(12.64, p=0.89) anig(13.12, p=0.73) nimani(13.54, p=0.58) xalotkanizi(13.92, p=0.55) toglu(14.58, p=0.38) gachi(15.16, p=0.22) bermasligi.(15.34, p=0.87)
+[16.04-20.24]  Tugri korsatma, yani pront beris chun, siz fakat kini bitti sozi esabgaseyiz boladi.
+    Tugri(16.04, p=0.72) korsatma,(16.36, p=0.98) yani(16.96, p=0.29) pront(17.14, p=0.95) beris(17.48, p=0.49) chun,(17.74, p=0.55) siz(18.00, p=0.96) fakat(18.16, p=0.71) kini(18.48, p=0.58) bitti(18.66, p=0.52) sozi(18.92, p=0.77) esabgaseyiz(19.22, p=0.68) boladi.(19.90, p=0.80)
+[20.38-22.92]  Bu sozi isa fikir. F-I-Q-R.
+    Bu(20.38, p=0.78) sozi(20.50, p=0.98) isa(20.88, p=0.73) fikir.(21.06, p=0.75) F(21.58, p=0.87) -I(22.06, p=0.82) -Q(22.44, p=0.69) -R.(22.58, p=0.99)
+[23.16-25.44]  Kelin bu sozi akhorki xarfidan baslimiz.
+    Kelin(23.16, p=0.46) bu(23.60, p=0.98) sozi(23.70, p=0.92) akhorki(23.98, p=0.50) xarfidan(24.54, p=0.82) baslimiz.(24.88, p=0.92)
+[25.60-26.52]  R xarfi, rol.
+    R(25.60, p=0.97) xarfi,(25.84, p=0.76) rol.(26.38, p=0.81)
+[26.78-28.76]  Suni incilik, sizgi kim bolib jawab versin?
+    Suni(26.78, p=0.99) incilik,(27.10, p=0.95) sizgi(27.50, p=0.99) kim(27.68, p=0.80) bolib(27.90, p=0.83) jawab(28.18, p=0.90) versin?(28.42, p=0.88)
+[28.76-31.52]  Doktormi, uqtu uqumi esimi mutaxasi ismi yoki,
+    Doktormi,(28.76, p=0.47) uqtu(29.44, p=0.46) uqumi(29.74, p=0.65) esimi(30.12, p=0.38) mutaxasi(30.44, p=0.63) ismi(31.00, p=0.79) yoki,(31.24, p=0.46)
+[31.52-32.82]  bitdi addi ortaqizmim.
+    bitdi(31.52, p=0.47) addi(31.74, p=0.56) ortaqizmim.(32.18, p=0.75)
+[32.92-36.78]  Xu joydi suni incilik aynan siz qayz tonda gaprisizi aniqlashtirib oladi.
+    Xu(32.92, p=0.36) joydi(33.04, p=0.28) suni(33.44, p=0.67) incilik(33.86, p=0.65) aynan(34.12, p=0.76) siz(34.48, p=0.58) qayz(34.64, p=0.54) tonda(34.92, p=0.82) gaprisizi(35.18, p=0.47) aniqlashtirib(35.72, p=0.58) oladi.(36.56, p=0.39)
+[36.92-38.62]  Misal uqum, man uzmimi promptimdi,
+    Misal(36.92, p=0.53) uqum,(37.22, p=0.66) man(37.54, p=0.58) uzmimi(37.64, p=0.55) promptimdi,(38.02, p=0.79)
+[38.70-41.48]  san tazribali esimin mutaxasi isyan di biyazdim.
+    san(38.70, p=0.81) tazribali(39.00, p=0.81) esimin(39.68, p=0.73) mutaxasi(40.16, p=0.97) isyan(40.64, p=0.53) di(40.92, p=0.35) biyazdim.(41.06, p=0.70)
+[41.58-42.70]  Kengi xarfimiz bu ki,
+    Kengi(41.58, p=0.78) xarfimiz(41.88, p=0.80) bu(42.26, p=0.98) ki,(42.48, p=0.34)
+[42.78-43.38]  Context.
+    Context.(42.78, p=0.53)
+[43.58-44.90]  Bu yerdi siz kimligizi
+    Bu(43.58, p=0.92) yerdi(43.76, p=0.66) siz(44.06, p=0.99) kimligizi(44.28, p=0.93)
+[44.90-47.52]  va nima gengish topshirigini berotkenizi yazasiz.
+    va(44.90, p=0.13) nima(45.24, p=0.85) gengish(45.56, p=0.44) topshirigini(45.88, p=0.54) berotkenizi(46.40, p=0.71) yazasiz.(47.04, p=0.87)
+[47.62-49.90]  Bu joydi kupinche siz koproga malimot bersiz,
+    Bu(47.62, p=0.98) joydi(47.70, p=0.98) kupinche(47.98, p=0.46) siz(48.40, p=0.98) koproga(48.60, p=0.47) malimot(49.08, p=0.74) bersiz,(49.48, p=0.63)
+[50.00-53.02]  suni incilik unumi xala taqidi yakshi roqshon oladi.
+    suni(50.00, p=1.00) incilik(50.26, p=1.00) unumi(50.64, p=0.47) xala(51.06, p=0.69) taqidi(51.40, p=0.85) yakshi(51.80, p=0.41) roqshon(52.46, p=0.55) oladi.(52.72, p=0.94)
+[53.24-54.22]  Man isi promptimdi,
+    Man(53.24, p=0.96) isi(53.42, p=0.81) promptimdi,(53.60, p=0.99)
+[54.30-55.94]  toshkinda kichik kofi konan bor
+    toshkinda(54.30, p=0.58) kichik(54.78, p=0.68) kofi(55.16, p=0.71) konan(55.46, p=0.56) bor(55.74, p=0.52)
+[55.94-58.04]  var, va mucazlarim talabalar, deyb yazdım.
+    var,(55.94, p=0.00) va(56.08, p=0.27) mucazlarim(56.20, p=0.67) talabalar,(56.78, p=0.74) deyb(57.44, p=0.43) yazdım.(57.64, p=0.51)
+[58.10-59.90]  Uchunch xarfimiz I, instruksi.
+    Uchunch(58.10, p=0.65) xarfimiz(58.40, p=0.61) I,(58.88, p=0.42) instruksi.(59.30, p=0.64)
+[60.16-62.18]  Suni intelektki beriyotken vazifeyiz.
+    Suni(60.16, p=0.89) intelektki(60.60, p=0.76) beriyotken(61.02, p=0.52) vazifeyiz.(61.48, p=0.90)
+[62.26-64.14]  Yani, suni inteleksizgin nima qili bersin?
+    Yani,(62.26, p=0.49) suni(62.54, p=0.97) inteleksizgin(62.84, p=0.82) nima(63.40, p=0.76) qili(63.60, p=0.66) bersin?(63.80, p=0.89)
+[64.18-66.56]  Yazsin mi, chisin mi, nima durdin yasa bersin mi?
+    Yazsin(64.18, p=0.60) mi,(64.56, p=0.78) chisin(64.84, p=0.50) mi,(65.14, p=1.00) nima(65.46, p=0.98) durdin(65.56, p=0.67) yasa(65.86, p=0.91) bersin(66.06, p=0.92) mi?(66.44, p=0.99)
+[66.64-68.10]  Shunu ma su coyde yazasiz.
+    Shunu(66.64, p=0.63) ma(67.06, p=0.60) su(67.20, p=0.49) coyde(67.34, p=0.34) yazasiz.(67.62, p=0.90)
+[68.28-70.12]  Man uzumni promptimdi, yangi kofi
+    Man(68.28, p=0.86) uzumni(68.44, p=0.74) promptimdi,(68.76, p=0.77) yangi(69.38, p=0.82) kofi(69.92, p=0.85)
+[70.12-72.22]  tamu uchun Instagram post yazi berdiyb
+    tamu(70.12, p=0.70) uchun(70.52, p=0.78) Instagram(70.72, p=0.53) post(71.10, p=0.83) yazi(71.48, p=0.47) berdiyb(71.84, p=0.59)
+[72.22-73.86]  yazdım. Va oxurgi xarf, F,
+    yazdım.(72.22, p=0.85) Va(72.72, p=0.91) oxurgi(72.92, p=0.52) xarf,(73.36, p=0.95) F,(73.70, p=0.96)
+[74.02-76.00]  format. AI bera digiyan jawab
+    format.(74.02, p=0.90) AI(74.76, p=0.23) bera(75.08, p=0.41) digiyan(75.42, p=0.72) jawab(75.68, p=0.64)
+[76.00-78.34]  qanaqa qorunisdiy, va qanchi uzurlikdiy bolishib.
+    qanaqa(76.00, p=0.62) qorunisdiy,(76.34, p=0.50) va(76.94, p=0.94) qanchi(77.08, p=0.51) uzurlikdiy(77.42, p=0.75) bolishib.(77.96, p=0.78)
+[78.40-80.28]  Su coyde, agar uzi izdi qanaqadi referensli
+    Su(78.40, p=0.95) coyde,(78.52, p=0.97) agar(78.88, p=0.86) uzi(79.04, p=0.36) izdi(79.22, p=0.43) qanaqadi(79.36, p=0.80) referensli(79.70, p=0.83)
+[80.28-82.20]  bosa, o shani coylesiz, suni inteleksiz
+    bosa,(80.28, p=0.64) o(80.62, p=0.47) shani(80.74, p=0.78) coylesiz,(80.96, p=0.44) suni(81.54, p=0.99) inteleksiz(81.72, p=1.00)
+[82.20-83.84]  siz xalagin natijanich qarib beradib.
+    siz(82.20, p=0.15) xalagin(82.30, p=0.64) natijanich(82.60, p=0.59) qarib(83.16, p=0.84) beradib.(83.48, p=0.48)
+[83.90-86.44]  Suni intelektan oziz xalagin dhe javalis chun
+    Suni(83.90, p=0.79) intelektan(84.24, p=0.65) oziz(84.72, p=0.47) xalagin(85.10, p=0.90) dhe(85.60, p=0.47) javalis(85.74, p=0.38) chun(86.22, p=0.69)
+[86.44-88.12]  sizgiya aqli madel kerey maz,
+    sizgiya(86.44, p=0.57) aqli(86.82, p=0.87) madel(87.20, p=0.58) kerey(87.52, p=0.64) maz,(87.78, p=0.87)
+[88.12-90.50]  balkin ongi tor korsatma bersiz kerey.
+    balkin(88.12, p=0.80) ongi(88.66, p=0.61) tor(88.86, p=0.63) korsatma(89.08, p=0.65) bersiz(89.74, p=0.29) kerey.(90.16, p=0.93)

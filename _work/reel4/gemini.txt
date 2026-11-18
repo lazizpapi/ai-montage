@@ -1,0 +1,124 @@
+# gemini model=gemini-3.1-pro-preview duration=40.61 chunks=[0.0, 28.93, 40.61]
+
+## [0:00.00–0:03.28] Endi siz har qanaqa dasturni Claude Code bilan nusxalay olasiz.
+[0:00.00–0:00.28] Endi
+[0:00.28–0:00.48] siz
+[0:00.48–0:00.68] har
+[0:00.68–0:01.04] qanaqa
+[0:01.04–0:01.52] dasturni
+[0:01.52–0:01.84] Claude
+[0:01.84–0:02.12] Code
+[0:02.12–0:02.36] bilan
+[0:02.36–0:02.88] nusxalay
+[0:02.88–0:03.28] olasiz.
+
+## [0:03.28–0:06.32] Shtobi keyingi oy unga oylik obuna toʻlamaslik uchun.
+[0:03.28–0:03.64] Shtobi
+[0:03.64–0:04.00] keyingi
+[0:04.00–0:04.20] oy
+[0:04.20–0:04.52] unga
+[0:04.52–0:04.92] oylik
+[0:04.92–0:05.32] obuna
+[0:05.32–0:05.96] toʻlamaslik
+[0:05.96–0:06.32] uchun.
+
+## [0:06.32–0:09.20] Uning uchun sizga Replika degan skill kerak boʻladi.
+[0:06.32–0:06.68] Uning
+[0:06.68–0:06.96] uchun
+[0:06.96–0:07.28] sizga
+[0:07.28–0:07.80] Replika
+[0:07.80–0:08.12] degan
+[0:08.12–0:08.48] skill
+[0:08.48–0:08.80] kerak
+[0:08.80–0:09.20] boʻladi.
+
+## [0:09.20–0:12.48] Bu skill siz biladigan boshqa skilllarga umuman oʻxshamaydi.
+[0:09.20–0:09.40] Bu
+[0:09.40–0:09.80] skill
+[0:09.80–0:10.00] siz
+[0:10.00–0:10.48] biladigan
+[0:10.48–0:10.80] boshqa
+[0:10.80–0:11.40] skilllarga
+[0:11.40–0:11.80] umuman
+[0:11.80–0:12.48] oʻxshamaydi.
+
+## [0:12.48–0:17.28] Sababi buni ichida oʻn bir xil siz xohlagan dasturni yaratadigan skilllar turibdi.
+[0:12.48–0:13.00] Sababi
+[0:13.00–0:13.32] buni
+[0:13.32–0:13.68] ichida
+[0:13.68–0:14.00] oʻn
+[0:14.00–0:14.20] bir
+[0:14.20–0:14.48] xil
+[0:14.48–0:14.68] siz
+[0:14.68–0:15.20] xohlagan
+[0:15.20–0:15.68] dasturni
+[0:15.68–0:16.40] yaratadigan
+[0:16.40–0:16.80] skilllar
+[0:16.80–0:17.28] turibdi.
+
+## [0:17.28–0:28.93] Siz buni Claude Codega oʻrnatib, prompt sifatida qanaqadir bitta dasturni nomini yozsangiz, Claude Code oʻsha dasturni toʻliq analiz qilib chiqib, userlarni xulosasini koʻrib, oʻsha dasturni sizga nusxalab beradi.
+[0:17.28–0:17.48] Siz
+[0:17.48–0:17.80] buni
+[0:17.80–0:18.20] Claude
+[0:18.20–0:18.68] Codega
+[0:18.68–0:19.28] oʻrnatib,
+[0:19.28–0:19.68] prompt
+[0:19.68–0:20.20] sifatida
+[0:20.20–0:20.68] qanaqadir
+[0:20.68–0:21.00] bitta
+[0:21.00–0:21.48] dasturni
+[0:21.48–0:21.88] nomini
+[0:21.88–0:22.48] yozsangiz,
+[0:22.48–0:22.80] Claude
+[0:22.80–0:23.12] Code
+[0:23.12–0:23.40] oʻsha
+[0:23.40–0:23.88] dasturni
+[0:23.88–0:24.28] toʻliq
+[0:24.28–0:24.68] analiz
+[0:24.68–0:25.00] qilib
+[0:25.00–0:25.40] chiqib,
+[0:25.40–0:26.00] userlarni
+[0:26.00–0:26.60] xulosasini
+[0:26.60–0:27.00] koʻrib,
+[0:27.00–0:27.32] oʻsha
+[0:27.32–0:27.80] dasturni
+[0:27.80–0:28.12] sizga
+[0:28.12–0:28.60] nusxalab
+[0:28.60–0:28.93] beradi.
+
+## [0:28.93–0:35.05] Va oxirida xohlasangiz dasturni dizaynini oʻzgartirib, nusxalangan dasturni xuddi oʻzingizniki qilib oʻzlashtirib olsangiz ham boʻladi.
+[0:28.93–0:29.05] Va
+[0:29.05–0:29.46] oxirida
+[0:29.46–0:30.01] xohlasangiz
+[0:30.01–0:30.41] dasturni
+[0:30.41–0:30.84] dizaynini
+[0:30.84–0:31.39] oʻzgartirib
+[0:31.39–0:31.98] nusxalangan
+[0:31.98–0:32.34] dasturni
+[0:32.34–0:32.59] xuddi
+[0:32.59–0:33.19] oʻzingizniki
+[0:33.19–0:33.42] qilib
+[0:33.42–0:34.02] oʻzlashtirib
+[0:34.02–0:34.45] olsangiz
+[0:34.45–0:34.62] ham
+[0:34.62–0:35.05] boʻladi
+
+## [0:35.05–0:40.61] Xuddi shu skillni test qilib koʻrmoqchi boʻlsangiz, kommentga plyus deb yozib qoldiring va men sizga skillni joʻnatib qoʻyaman.
+[0:35.05–0:35.34] Xuddi
+[0:35.34–0:35.52] shu
+[0:35.52–0:35.95] skillni
+[0:35.95–0:36.25] test
+[0:36.25–0:36.48] qilib
+[0:36.48–0:36.97] koʻrmoqchi
+[0:36.97–0:37.39] boʻlsangiz
+[0:37.39–0:37.87] kommentga
+[0:37.87–0:38.16] plyus
+[0:38.16–0:38.34] deb
+[0:38.34–0:38.65] yozib
+[0:38.65–0:39.06] qoldiring
+[0:39.06–0:39.19] va
+[0:39.19–0:39.37] men
+[0:39.37–0:39.61] sizga
+[0:39.61–0:39.91] skillni
+[0:39.91–0:40.27] joʻnatib
+[0:40.27–0:40.61] qoʻyaman

@@ -1,0 +1,374 @@
+   0.00-   2.34 Bilarimdi siz Cloud ki ozgan 10-nchi xabar,
+   2.34-   5.52 1-nchi ozgan xabarizdan 11 marti qimbat ki tushinib.
+   5.54-   6.54 Yok, gap promptamaz.
+   6.76-   9.04 Balkim, Cloud yanki xabarini oxsu uchun,
+   9.04-  12.26 boshdi ozgan xar bitdi xabarini qaytaddan oxu chikadi
+  12.26-  14.22 va shu orqali sizi limit diz,
+  14.34-  16.44 yani 100-ciz cüdeyam diz kitib qoladi.
+  16.64-  19.60 Maul dillari Cloud limitimi xar kun tukat qoyardim,
+  19.60-  22.70 lekin keyin ayram bir amali qoydalan orginganimdan son,
+  22.84-  24.96 Clouddan soadla foydalan omanma.
+  25.10-  27.98 Bugun man sizgi orgetadigan 8-si life hakimdan keyin,
+  27.98-  30.28 siz 20-dollarli Cloud abunasidan,
+  30.44-  33.40 xutu 100-dollarli abunadan foydalan gandi, foydalanaz.
+  33.52-  35.98 Sababi shu life haklani siz tohru foydalansiz,
+  36.10-  38.88 Cloud limitizi siz unchi-munchi ge urub qoymisiz.
+  39.00-  40.86 Videonu boshlasda olun, siz videoga like
+  40.86-  43.10 va mangi abunub qoyin, va bize boshladik.
+  43.66-  44.94 Okey, kelin, birinchi nabatdi,
+  45.02-  47.72 Cloud ozu qanayxib limitini kitqis chini chualamiz.
+  47.78-  48.78 Chuki sun incilikdi,
+  48.92-  50.10 soz digan tushunca yok.
+  50.28-  51.84 Balkim, uledi token digiladi.
+  52.00-  54.70 Musal uchun, man bugun darski bardim digan gap,
+  54.86-  56.14 tord da sozdan ibarat.
+  56.14-  58.70 Likin, Cloud uchun bu ultite token xosoblanadi.
+  58.82-  60.90 Umumi qilib etkendi, bizani unti sozimiz,
+  61.04-  62.80 Cloud uchun 10-15-te token,
+  62.98-  65.72 va aynan shu asoside Cloud ozanin limitini yidi.
+  65.92-  68.04 Xar doyimsiz, Cloudke xaber yozganizdi,
+  68.12-  70.98 Cloud boshida bogin xar bitdi xabarini uxub chikib,
+  70.98-  72.56 chungi yarashi tokeni sarflad,
+  72.58-  73.66 sizgi jawabini beradi.
+  73.88-  75.68 Shuni uchun, xamsizdi birinchi xaberizgi
+  75.68-  76.78 300-te token ketsi,
+  76.94-  80.02 kengi xaberlarizgi tur 5-mi ilad tokenla sarflanadi.
+  80.18-  82.94 Agar token uzu nimalgini chumagyan boshiz judeyam zor,
+  82.94-  85.66 endi ese mansizgi xamma kursladigin lifelikelarim
+  85.66-  87.24 xud dushun arsi asoside boladi.
+  87.38-  89.74 Birinchi lifelike, ket maket xabarilani yozish.
+  89.90-  91.60 Kopchili qiladigin en katta xato,
+  91.76-  95.10 bu sunin chilek qa chungi xato jawab bersayoy ki xato qolisi,
+  95.16-  97.02 unu uxani qaytadan toqorilab,
+  97.06-  98.16 yanan xabarli yozishi.
+  98.38- 100.14 Yo, ma unu qil demadim, bunu qil,
+ 100.20- 101.74 bu man qolagin narsil maz,
+ 101.78- 102.86 boshka fail nislad,
+ 102.94- 104.24 manu bu failni uzgertir,
+ 104.36- 106.78 bizi ket maket xabarilani doam etiramiz.
+ 106.78- 107.92 Sunin chilek xato yozadi,
+ 107.92- 109.92 va bizi o xato onu toqorilasi maksadidi,
+ 110.00- 111.92 yanan ket maket xabarilani veri oramiz,
+ 111.92- 113.20 o xato onu toqorilasi uchun.
+ 113.20- 115.20 Shukaba, bizani veri otgan xabarilamizi
+ 115.20- 116.36 judeyam kopayib getadi,
+ 116.46- 117.52 va xarbitda xabarimizdi,
+ 117.60- 120.10 cloud boshidan qaytattan oxu chigali gi tufayli,
+ 120.16- 122.64 bizani limitimizi judeyam tezgitib qoladi.
+ 122.82- 124.44 Buna qa xolati en zor yechen,
+ 124.56- 126.10 bu bize yozgan xabarimizani,
+ 126.20- 128.24 qaytattan o xe edit tugmasi,
+ 128.26- 129.76 qalamcha tugmasini basish orqali,
+ 129.90- 132.22 uzgertirib, takhililab qaytattan jonatish.
+ 132.22- 134.10 Sho orqali, bize ongi cloudki
+ 134.10- 135.52 kuprog prompt vermimizadi,
+ 135.64- 137.94 ushi uzuniz vergan promptini takhililab,
+ 137.94- 139.58 qayta ushi promptig varamizi,
+ 139.66- 142.22 va sho orqali cloud uzun toqillarini tecab qoladi.
+ 142.34- 144.02 Kengi lifehack bu kuprog
+ 144.02- 145.54 yangi chat otishilash.
+ 145.68- 147.48 Xar 20-30 xabardan ken,
+ 147.64- 150.00 bize cloudki yangi chat otishimiz zarur.
+ 150.10- 151.20 Cuki tasaur qilay,
+ 151.20- 152.24 sisi 100-ci xabariz,
+ 152.32- 155.06 pashdi 2-3 milyon toqin da sarfla varadi.
+ 155.18- 157.10 Bu digani, sisi 5 saatli limitizi,
+ 157.20- 158.22 pashdi yarimi digani,
+ 158.32- 160.16 agar sisi oddi planda boshiyiz.
+ 160.26- 162.14 Shuniyonchun, agar sisi chatyiz,
+ 162.22- 165.26 20-30 xabardan uzun bok qagyan boshiyiz,
+ 165.26- 166.88 sisi new chat tugmasini basib,
+ 166.90- 167.92 yangi chat otib,
+ 168.00- 170.12 ushi erdi davamittir shiz kerey boladib.
+ 170.12- 171.72 Agar sisi da ushi chatta
+ 171.72- 173.62 qanakadur ishi yakullanmagyan boshiyiz,
+ 173.62- 176.64 yuki xali ishi davamittir shiz kerey boladigyan boshiyiz,
+ 176.68- 178.92 clouddan ushi bogyan chat xaqidi
+ 178.92- 180.36 xolosi yozberdib sorisiz,
+ 180.52- 182.34 yozbergan xolosani kopi qilib,
+ 182.34- 183.62 yangi chatki jahilisiz.
+ 183.72- 186.00 Sho orqali, sisi yangi chatizdaki cloud,
+ 186.24- 187.88 nima xaqidi gap getiyotganini
+ 187.88- 188.88 birdangi bilbaradi.
+ 189.00- 189.98 Va shu bilan,
+ 189.98- 192.50 sisi uzuzi tokenizi anchi tecaq qolasiz.
+ 192.60- 193.34 Uchunchi layof xaq,
+ 193.42- 195.44 bitti prompti kopiroq vazifa bering.
+ 195.58- 197.88 Bileslam, 90% odamge keladigan xayol,
+ 198.00- 198.82 bu cloudki,
+ 198.88- 201.72 man agar bolib-bolib uzumla vazifamni bersam,
+ 201.78- 203.30 cloud sho orqali teziroq
+ 203.30- 204.88 va yaxshiroq ishliyidib oyliyidib.
+ 204.88- 205.86 Lekin yo, unagamaz,
+ 206.08- 207.80 sisi cloudki buyuroq verganizdi,
+ 207.84- 208.64 iloji borichi,
+ 208.72- 209.76 xama vazifalanini,
+ 209.80- 211.28 toluq konteksti birdan bersiz,
+ 211.44- 213.24 cloud umumi konteksti qarab,
+ 213.24- 215.52 sisi niman xoloyotganizi birdan chongoladib,
+ 215.80- 217.54 va kembiroq tokenizlatib,
+ 217.54- 220.84 sisi xoloygan natijani teziroq irshishki ordan beradi.
+ 220.98- 221.70 Xunyunchun,
+ 221.70- 223.24 agar sisi qanaqadur prompt versiz,
+ 223.42- 224.56 xama vazifalanini,
+ 224.58- 226.88 bitti prompti xige sxidirishki xarakat qiling.
+ 227.06- 227.84 Shubilan cloud,
+ 228.10- 229.12 konteksti reloadini,
+ 229.18- 230.56 iki uch barabarga kemadiradi.
+ 230.68- 232.00 Yani, sisi kontekstizi,
+ 232.18- 233.68 iki uch barada kembiroq,
+ 233.70- 234.88 xaytadan uqvi chikadi,
+ 234.98- 236.06 va bu bilan,
+ 236.06- 238.72 sisi cloudis anchi limitizi tecaq qoladi.
+ 238.86- 241.52 Faillani cloud projects digan qisimga yuklash.
+ 241.68- 243.12 Xub, sisi student bolasimi yo,
+ 243.20- 244.78 ki qanaqadur kampanidi ishlasiz,
+ 244.78- 247.48 sisi, albatda sisi dhe faillla bilan ishlas boladi,
+ 247.60- 250.54 va sisi xardoyin faillani taxrilla ushchun,
+ 250.54- 252.26 yo, ki qanaqadur malimodni olushchun,
+ 252.26- 253.92 u faillani sisi cloudki yuklisis.
+ 254.12- 257.58 Va cloud, uxe faillani toluq uquchkishki xarakat qiladi.
+ 257.78- 258.72 Uquchqan nakin,
+ 258.92- 260.76 uxe faillani umumi manosini,
+ 260.82- 262.70 uzgi kech sifatidi ovaladi.
+ 262.82- 265.44 Va bu, sisi xardoyin xabar yozganizdi,
+ 265.52- 267.12 uxe kechini qaytiddan uqidi.
+ 267.28- 268.30 Qub qolatiladi,
+ 268.36- 270.68 odemli, uxe faillani uchdurmati yuklidi,
+ 270.68- 272.14 yangi chat ochib, yani yuklidi,
+ 272.30- 274.08 misalishun, qanaqadur bitti kitab bariyo,
+ 274.08- 276.06 ki faill bari torunin qaytiddan uqushkiri.
+ 276.18- 279.24 Va bu, judeyam sisi Qub tokenisi sarfla varadi.
+ 279.40- 281.44 Agar sisi dhe qanaqadur bitti faill bosi,
+ 281.58- 282.72 Qub inci faillani
+ 282.72- 285.20 projects qismi bilan ishlasiz, judeyam zor.
+ 285.32- 286.98 Chunki projectske, sisi
+ 286.98- 289.50 yigirmatachi faillini, bimolini yukli olasiz,
+ 289.62- 292.02 va u faillini cloud bariyogu birmat toqiydi,
+ 292.14- 293.34 birmat toqigan nakin,
+ 293.44- 294.94 xamma failldaki malimodlani
+ 294.94- 297.60 uzgi kech sifatidi urgani ovaladi.
+ 297.60- 299.28 Va sisi qachonki pron diyosiz,
+ 299.40- 300.70 yuki qanaqadur buyrug versiz,
+ 300.84- 302.22 ushi failldaki malimodlani
+ 302.22- 304.42 umumi limitlizdan ket qizmastan
+ 304.42- 306.16 uqup, sizgi jawabbi veradi.
+ 306.28- 307.90 Xunin uchun, agar faill bilan ishlasiz,
+ 308.00- 310.44 unu projectske yukilagani judeyam zor.
+ 310.62- 312.12 Xob, qozeta digan lifehackimi
+ 312.12- 313.52 Qubchilik faydasini bilmidi,
+ 313.70- 315.84 likin bu, sizgi anchi ishizi
+ 315.84- 317.56 samarodorligini oshirish munkun.
+ 317.64- 318.86 Bishinci lifehack, bu,
+ 318.98- 320.86 cloudki irtalabdurub salon berish.
+ 320.98- 322.52 Xob, bunuma digan, irtalabdurub
+ 322.52- 324.22 siz cloudki salon berasiz,
+ 324.22- 325.94 yuki qanaqadur butdi mesiji berasiz.
+ 326.00- 328.16 Bu, sizgi 5 soot limitlizi
+ 328.16- 330.18 boshlash, startini boshli beradi.
+ 330.30- 332.68 5 soot limitlizi starti boshlaynginna song,
+ 332.96- 335.20 siz irtalabdurub hali ishizi qilib,
+ 335.20- 337.22 zaftarigizi qilib, qaytib ishki 2 gunus chi,
+ 337.32- 338.76 sizgi 5 soot limitlizdan
+ 338.76- 340.48 baruygu 3 soot, yuki 2 soot qoladi.
+ 340.62- 342.74 Va song, siz ushi 2 soot, 3 soot icidi,
+ 342.86- 345.64 BMRL, Opus, yuki Fable modelarini
+ 345.64- 347.40 chan gitib, qoyib ishlasiz boladi.
+ 347.52- 348.36 Va shu orqali, siz
+ 348.36- 350.02 produktivni roq bolasiz.
+ 350.08- 352.04 Likin, digilik, siz keldizdi,
+ 352.04- 353.14 soot 10 da ishki kelib,
+ 353.16- 354.96 ushi qlaudizdan qanaqadur butdi
+ 354.96- 356.26 wazifalani berib boshladiz.
+ 356.32- 358.56 Va sunaq, wazifalani berib boshlaganizdan song,
+ 358.72- 360.82 sizgi 5 soot limitliz ushanda boshlaydi.
+ 360.84- 362.54 Yani, siz ishi boshlaganizdi,
+ 362.58- 364.66 sizgi 5 soot limitlizi starti beriladi.
+ 364.74- 366.00 Songri, siz qlaud limitlini
+ 366.00- 367.82 baruygu 2-3 sootda yeb qoyasiz,
+ 367.96- 369.72 ki qoygan 2 soot icidi
+ 369.72- 371.20 nima qilisi bilmiye otirasiz.
+ 371.30- 372.94 Suni uchun, agar irtalabdurub
+ 372.94- 374.26 birdan kuziz ochganizdi,
+ 374.36- 376.74 qlaudgi salamda prosto yos qoysisiz,
+ 376.74- 377.84 oddii madilini tallab,
+ 377.90- 380.26 behi manolxal ishki 2 gunuschi
+ 380.26- 382.10 qlaudizda 2-3 soot voxti boladi,
+ 382.22- 383.92 ki yanisi qimadro madilini qoyab,
+ 383.92- 385.20 yaxsi ginay ishslatsiz boladi.
+ 385.36- 386.58 Unisi zor varyanti,
+ 386.74- 388.10 bu cronjobs qoyish,
+ 388.10- 389.22 agar qlaudin uzige
+ 389.22- 390.86 automation digan joygu utib,
+ 390.90- 392.30 cronjobsini tallasiz
+ 392.30- 393.90 va irtalab soot ol diyo ki
+ 393.90- 395.04 7-tani tallab qoysisiz,
+ 395.06- 396.84 va oddii bitdi mamni qiqili
+ 396.84- 397.68 besiz yos payaz.
+ 397.76- 399.22 Misal uchun, irtalab hardoyim
+ 399.22- 401.00 qanaqadur kalendar tikshirsindib.
+ 401.04- 402.80 Va bu, qlaudki irtalabdan
+ 402.80- 404.02 qanaqadur butta wazifa beradi,
+ 404.12- 405.46 va wazifa berligandan song
+ 405.46- 407.30 bizani 5 sootli session-imizi
+ 407.30- 408.38 start beriladi.
+ 408.50- 409.72 To usiz 3-2 gunuschi,
+ 409.84- 410.90 yana behi manolxizda
+ 410.90- 412.92 2-3 sootli vaxt boladi
+ 412.92- 413.50 ishli olishki.
+ 413.64- 414.56 Ultinchi layfrak,
+ 414.70- 415.98 connector va plug-illi.
+ 416.12- 417.56 Kobchili mungi eti var qimidi,
+ 417.70- 418.84 lekin qlaudizda,
+ 418.88- 420.42 agar ma bu plus duymasini bosib
+ 420.42- 421.60 connectors qismigi otzi,
+ 421.72- 423.94 sisi xarkil MCP-li connectorli
+ 423.94- 425.44 mamniqi yonuk turgen boladi.
+ 425.58- 427.46 Va buni yonuk turusini uziyam,
+ 427.50- 429.84 sisi anti-limitizi sarflab qoyadi,
+ 429.84- 432.14 sababi ulanisci da uzini kodlari
+ 432.14- 433.38 va wazifalar bor,
+ 433.52- 434.54 prompt yozilgen boladi,
+ 434.62- 436.06 harbitda yozgan xaberizdi,
+ 436.08- 437.12 qlaud uzu bor,
+ 437.16- 438.74 xarbitda tulni ichigi kirib
+ 438.74- 439.32 uxib chikadi,
+ 439.40- 440.74 kireymas malimotli bosiyam.
+ 440.80- 442.14 Shuniy uchun, agar sizgi
+ 442.14- 443.90 ushi tulni ishlatmi otgin bosiyiz,
+ 443.96- 445.74 connectorni ishlatmi otgin bosiyiz,
+ 445.76- 446.88 uchirib qoysis,
+ 447.16- 448.60 behi malol sisi qlaudiz
+ 448.60- 449.60 unchi kub tokenini
+ 449.60- 450.92 bilxudagi sarflab vormidi.
+ 451.12- 451.94 Yittinchi layfrak,
+ 452.10- 453.22 togri madilini talash.
+ 453.36- 455.10 Man judeyim kobchili qodamni kuzetaman,
+ 455.10- 456.66 ula oddi ishlak yaxam
+ 456.66- 458.40 opus, yuki fable madilani
+ 458.40- 459.40 qoyib qilishadi.
+ 459.48- 461.26 Va bu ula judeyim kob
+ 461.26- 462.64 tokenini sarflashki
+ 462.64- 463.94 togri keterib qoyadi.
+ 464.02- 465.22 Chunki judeyim kob adam
+ 465.22- 466.42 uzu qaisi madilini
+ 466.42- 467.22 qanaqi effort,
+ 467.40- 468.92 yani kuchu bilan ishlatishi bilmidib.
+ 469.02- 470.18 Kili oziman sizgi
+ 470.18- 471.62 oddi biti jadval orqali,
+ 471.78- 473.82 qaisi madilini qaisi kuchu orqali,
+ 473.98- 475.94 kanday sharoyotligi ishlatishizi
+ 475.94- 476.64 chuntira bereman.
+ 476.80- 478.36 Qob, uzu siz agar qlaudini
+ 478.36- 480.32 Bipul Tekin versiyasidi bosiyiz,
+ 480.36- 481.86 sizda fakat gini ikita madil bar.
+ 481.86- 484.16 Birincisi bu xaiku, ikincisi bu sonit.
+ 484.24- 485.68 Xaiku madili bu judeyim arzon
+ 485.68- 487.78 va qlaudini enk tez madilidan biri.
+ 487.88- 489.26 A sonit madili isi
+ 489.26- 491.26 xaiku madilidan aqili rog
+ 491.26- 493.20 va undan sal siki rog.
+ 493.20- 494.44 Lekin xaikudan kore
+ 494.44- 496.30 anchi aqili rog bogayalligi tifayli
+ 496.30- 498.90 siz sonitdan kobrog foydalani shiz kerey.
+ 499.00- 499.98 Lekin agar siz
+ 499.98- 502.00 qlaudini yigirma dolarili planini
+ 502.00- 503.06 sotvogyan bosiyiz,
+ 503.08- 504.90 sizgi yana biti yingi madili koshiladi.
+ 505.00- 507.06 Va bu madilini nomi opus madili.
+ 507.16- 509.62 Opus madili torri seni qibetkanda
+ 509.62- 511.60 xozurki aynan bugunki kundaki
+ 511.60- 513.22 opus 505 madili
+ 513.22- 516.04 duniyodaki enk zor top madillardan biri.
+ 516.18- 518.18 U madil xaiku sonitdan
+ 518.18- 519.36 anchi aqili rog
+ 519.36- 521.00 lekin ishla shiqam judeqam siki.
+ 521.14- 521.88 Undan ki yenisi
+ 521.88- 524.40 agar siz maxiyoki ultra plandi bosiyiz,
+ 524.42- 526.00 sizgi yana biti yingi madil
+ 526.00- 527.28 fable madili koshiladi.
+ 527.38- 529.12 Bu qlaudini enk kushli suni intilik
+ 529.12- 530.28 madil oylasi bolib,
+ 530.30- 531.18 unda xar doyan
+ 531.18- 532.30 agar yingi madil xixse
+ 532.30- 533.84 xamma qoygan madillladan
+ 533.84- 535.02 judeqam zor bolib xikadi
+ 535.02- 536.94 va narxiyom judeyom qimat
+ 536.94- 539.24 va unu ishla shiqam judeqam siki.
+ 539.38- 540.34 Ho, biza bilboldik
+ 540.34- 541.56 biza di turxil madil bar.
+ 541.70- 543.56 Va endi olaani uzini effort xam var.
+ 543.66- 545.52 Effort digani bu ushe madil
+ 545.52- 547.14 qanchi bar kuchi bilan ishlasib.
+ 547.22- 549.00 Qlaudda biza di bishqil effort bar.
+ 549.14- 550.26 Lo bu enk fasi,
+ 550.40- 552.38 yani siz xaragadur lo ni tallab,
+ 552.40- 554.18 misal chung sonit madilini tallasiz,
+ 554.32- 555.64 sonit madili judeyom ki
+ 555.64- 556.96 uzini xaragit qimaslan
+ 556.96- 558.54 siz bergan vazifani bacaradi.
+ 558.66- 560.70 Agar siz opus madilini tallab,
+ 560.70- 562.62 xay, yoki, maxigi qoyvasiz,
+ 562.72- 565.22 opus madili kov vaqtini sariflab,
+ 565.34- 567.14 ushe mauzun ichigi kopiroq kirib,
+ 567.14- 569.44 vazifani yaksiroq bacarsiki xaragit qiladi,
+ 569.44- 571.16 va judeyom kop oylidi.
+ 571.30- 573.94 Shuniyon shun, agar sizda beruotgan vazifeyiz,
+ 573.98- 576.02 qar odibiddi dokumenti ukib chigayish,
+ 576.02- 577.10 yoki odibiddi narsani,
+ 577.22- 578.12 prosta rangini,
+ 578.22- 580.24 yoki shaklini uzgaterish kerey boladygan bose,
+ 580.38- 583.02 sonit madilini xay efforti gi qoyib,
+ 583.02- 584.10 slatsini maslangan bereman,
+ 584.24- 585.82 chunki bu sudun judeyom tokeni
+ 585.82- 586.48 kam sariflidi,
+ 586.60- 587.76 va uzu judeyom tez.
+ 587.86- 590.32 Agar sizda qanagadur qiroq vazifa bose,
+ 590.48- 591.56 umumi plant uzish,
+ 591.64- 593.64 arkitektura qilish kerey boladygan bose,
+ 593.84- 595.84 fable, yoki opus madillarini
+ 595.84- 597.16 ekstra gi qoyib,
+ 597.16- 599.72 yoki da xay efforti gi qoyib islatish,
+ 599.78- 600.94 judexamsizgi zor tushadi,
+ 601.04- 603.28 chunki u madilli uzu kopro oylashki,
+ 603.40- 603.98 maslashki,
+ 604.10- 604.74 likin siz,
+ 604.96- 606.08 umumi urtache,
+ 606.26- 607.38 agar vazifali bose,
+ 607.54- 610.16 opus 5.5 madilini medium efforti,
+ 610.18- 612.68 90% tasklani bemolol bacar olady.
+ 612.80- 614.82 Va okhurgi life hackimizda bu cloudini
+ 614.82- 615.88 pick soatlari.
+ 615.92- 616.52 Xob cloud,
+ 616.74- 617.54 airim kullardi,
+ 617.70- 619.36 va kunning airim soatlaridi,
+ 619.50- 622.12 unzini limitini judexam tez kit qiz varady.
+ 622.28- 625.52 Bu xangida cloud twitterdi uzu afisyenli post joylaygan,
+ 625.62- 627.14 yanyi manushi-manushi vaqtlari,
+ 627.14- 629.58 cloud di limiti judexam tez kit adadi.
+ 629.74- 630.78 Bu vaqli uzu qachon,
+ 630.84- 633.06 agar bizi toshgin vaqti bilan ola digan bosek,
+ 633.06- 634.00 dusanbak kurnan,
+ 634.02- 634.76 jumay kun gechi,
+ 634.86- 636.44 soat 17.00 dan,
+ 636.56- 638.76 kishgunun soat 21.00 gechi,
+ 638.80- 641.62 sizi limitiz qismat tez roh kit adi.
+ 641.68- 642.28 Xuniz,
+ 642.28- 643.40 siz isizdi op koyin,
+ 643.46- 646.14 agar siz xanagadur bonanta vazifali bacar vatgan boseyizdi,
+ 646.18- 647.24 sizi cloudiz,
+ 647.28- 649.86 xar doyumkidan tez roh limitizi yeb koyisi,
+ 649.94- 653.34 bu siz xato vaqti islatotganizdan bolishqan mumkun.
+ 653.50- 654.42 Uyliyima ki indi,
+ 654.42- 656.64 siz manshiz haqisi dala yaxaktan faydalanib,
+ 656.64- 659.32 cloud limitizi unchi-unchigi yeb koymisiz.
+ 659.44- 659.78 Tohri,
+ 659.84- 661.60 uzu bundaqa murakka bragu yorlar bar,
+ 661.84- 663.48 musaali chun cloud emzi bilansilash,
+ 663.60- 664.76 skill-la bilansilash,
+ 664.78- 666.22 man bu xaqida xan video qilaman,
+ 666.38- 667.70 agar sizgi bu qizil bose,
+ 667.80- 669.26 kamentarida yazib qoldirin.
+ 669.40- 671.10 Videon oaxar gechi korganishi cho rakhbat,
+ 671.24- 672.98 gengi videolada korushkunchi xayir,
+ 672.98- 673.50 soq bolin.

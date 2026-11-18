@@ -1,0 +1,1389 @@
+{
+ "model": "whisper large-v3, corrected by hand",
+ "sentences": [
+  {
+   "text": "Keyingi lifehack bu koʻproq yangi chat ochish.",
+   "words": [
+    {
+     "w": "Keyingi"
+    },
+    {
+     "w": "lifehack"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "koʻproq"
+    },
+    {
+     "w": "yangi"
+    },
+    {
+     "w": "chat"
+    },
+    {
+     "w": "ochish."
+    }
+   ]
+  },
+  {
+   "text": "Har yigirma oʻttizta xabardan keyin, biz Claudeʼga yangi chat ochishimiz zarur.",
+   "words": [
+    {
+     "w": "Har"
+    },
+    {
+     "w": "yigirma"
+    },
+    {
+     "w": "oʻttizta"
+    },
+    {
+     "w": "xabardan"
+    },
+    {
+     "w": "keyin,"
+    },
+    {
+     "w": "biz"
+    },
+    {
+     "w": "Claudeʼga"
+    },
+    {
+     "w": "yangi"
+    },
+    {
+     "w": "chat"
+    },
+    {
+     "w": "ochishimiz"
+    },
+    {
+     "w": "zarur."
+    }
+   ]
+  },
+  {
+   "text": "Chunki tasavvur qiling, sizning yuzinchi xabaringiz pochti ikki uch million tokenni sarflab yuboradi.",
+   "words": [
+    {
+     "w": "Chunki"
+    },
+    {
+     "w": "tasavvur"
+    },
+    {
+     "w": "qiling,"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "yuzinchi"
+    },
+    {
+     "w": "xabaringiz"
+    },
+    {
+     "w": "pochti"
+    },
+    {
+     "w": "ikki"
+    },
+    {
+     "w": "uch"
+    },
+    {
+     "w": "million"
+    },
+    {
+     "w": "tokenni"
+    },
+    {
+     "w": "sarflab"
+    },
+    {
+     "w": "yuboradi."
+    }
+   ]
+  },
+  {
+   "text": "Bu degani, sizning besh soatlik limitingizning pochti yarmi degani, agar siz oddiy planda boʻlsangiz.",
+   "words": [
+    {
+     "w": "Bu"
+    },
+    {
+     "w": "degani,"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "besh"
+    },
+    {
+     "w": "soatlik"
+    },
+    {
+     "w": "limitingizning"
+    },
+    {
+     "w": "pochti"
+    },
+    {
+     "w": "yarmi"
+    },
+    {
+     "w": "degani,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "oddiy"
+    },
+    {
+     "w": "planda"
+    },
+    {
+     "w": "boʻlsangiz."
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun, agar sizning chatingiz yigirma oʻttiz xabardan uzun boʻlib ketgan boʻlsa, siz new chat tugmasini bosib, yangi chat ochib, oʻsha yerda davom ettirishingiz kerak boʻladi.",
+   "words": [
+    {
+     "w": "Shuning"
+    },
+    {
+     "w": "uchun,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "chatingiz"
+    },
+    {
+     "w": "yigirma"
+    },
+    {
+     "w": "oʻttiz"
+    },
+    {
+     "w": "xabardan"
+    },
+    {
+     "w": "uzun"
+    },
+    {
+     "w": "boʻlib"
+    },
+    {
+     "w": "ketgan"
+    },
+    {
+     "w": "boʻlsa,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "new"
+    },
+    {
+     "w": "chat"
+    },
+    {
+     "w": "tugmasini"
+    },
+    {
+     "w": "bosib,"
+    },
+    {
+     "w": "yangi"
+    },
+    {
+     "w": "chat"
+    },
+    {
+     "w": "ochib,"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "yerda"
+    },
+    {
+     "w": "davom"
+    },
+    {
+     "w": "ettirishingiz"
+    },
+    {
+     "w": "kerak"
+    },
+    {
+     "w": "boʻladi."
+    }
+   ]
+  },
+  {
+   "text": "Agar sizda oʻsha chatda qandaydir ish yakunlanmagan boʻlsa, yoki hali ishni davom ettirishingiz kerak boʻladigan boʻlsa, Claudeʼdan oʻsha boʻlgan chat haqida xulosa yozib berishini soʻraysiz, yozib bergan xulosani copy qilib, yangi chatga joylaysiz.",
+   "words": [
+    {
+     "w": "Agar"
+    },
+    {
+     "w": "sizda"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "chatda"
+    },
+    {
+     "w": "qandaydir"
+    },
+    {
+     "w": "ish"
+    },
+    {
+     "w": "yakunlanmagan"
+    },
+    {
+     "w": "boʻlsa,"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "hali"
+    },
+    {
+     "w": "ishni"
+    },
+    {
+     "w": "davom"
+    },
+    {
+     "w": "ettirishingiz"
+    },
+    {
+     "w": "kerak"
+    },
+    {
+     "w": "boʻladigan"
+    },
+    {
+     "w": "boʻlsa,"
+    },
+    {
+     "w": "Claudeʼdan"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "boʻlgan"
+    },
+    {
+     "w": "chat"
+    },
+    {
+     "w": "haqida"
+    },
+    {
+     "w": "xulosa"
+    },
+    {
+     "w": "yozib"
+    },
+    {
+     "w": "berishini"
+    },
+    {
+     "w": "soʻraysiz,"
+    },
+    {
+     "w": "yozib"
+    },
+    {
+     "w": "bergan"
+    },
+    {
+     "w": "xulosani"
+    },
+    {
+     "w": "copy"
+    },
+    {
+     "w": "qilib,"
+    },
+    {
+     "w": "yangi"
+    },
+    {
+     "w": "chatga"
+    },
+    {
+     "w": "joylaysiz."
+    }
+   ]
+  },
+  {
+   "text": "Shu orqali, sizning yangi chatingizdagi Claude nima haqida gap ketayotganini birdaniga bilib oladi.",
+   "words": [
+    {
+     "w": "Shu"
+    },
+    {
+     "w": "orqali,"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "yangi"
+    },
+    {
+     "w": "chatingizdagi"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "nima"
+    },
+    {
+     "w": "haqida"
+    },
+    {
+     "w": "gap"
+    },
+    {
+     "w": "ketayotganini"
+    },
+    {
+     "w": "birdaniga"
+    },
+    {
+     "w": "bilib"
+    },
+    {
+     "w": "oladi."
+    }
+   ]
+  },
+  {
+   "text": "Va shu bilan, siz oʻzingizning tokeningizni ancha tejab qolasiz.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "shu"
+    },
+    {
+     "w": "bilan,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "oʻzingizning"
+    },
+    {
+     "w": "tokeningizni"
+    },
+    {
+     "w": "ancha"
+    },
+    {
+     "w": "tejab"
+    },
+    {
+     "w": "qolasiz."
+    }
+   ]
+  },
+  {
+   "text": "Uchinchi lifehack, bitta promptga koʻproq vazifa bering.",
+   "words": [
+    {
+     "w": "Uchinchi"
+    },
+    {
+     "w": "lifehack,"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "promptga"
+    },
+    {
+     "w": "koʻproq"
+    },
+    {
+     "w": "vazifa"
+    },
+    {
+     "w": "bering."
+    }
+   ]
+  },
+  {
+   "text": "Bilasizmi, toʻqson foiz odamga keladigan xayol, bu Claudeʼga, men agar boʻlib boʻlib oʻzimning vazifamni bersam, Claude shu orqali tezroq va yaxshiroq ishlaydi deb oʻylaydi.",
+   "words": [
+    {
+     "w": "Bilasizmi,"
+    },
+    {
+     "w": "toʻqson"
+    },
+    {
+     "w": "foiz"
+    },
+    {
+     "w": "odamga"
+    },
+    {
+     "w": "keladigan"
+    },
+    {
+     "w": "xayol,"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "Claudeʼga,"
+    },
+    {
+     "w": "men"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "boʻlib"
+    },
+    {
+     "w": "boʻlib"
+    },
+    {
+     "w": "oʻzimning"
+    },
+    {
+     "w": "vazifamni"
+    },
+    {
+     "w": "bersam,"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "shu"
+    },
+    {
+     "w": "orqali"
+    },
+    {
+     "w": "tezroq"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "yaxshiroq"
+    },
+    {
+     "w": "ishlaydi"
+    },
+    {
+     "w": "deb"
+    },
+    {
+     "w": "oʻylaydi."
+    }
+   ]
+  },
+  {
+   "text": "Lekin yoʻq, unaqa emas.",
+   "words": [
+    {
+     "w": "Lekin"
+    },
+    {
+     "w": "yoʻq,"
+    },
+    {
+     "w": "unaqa"
+    },
+    {
+     "w": "emas."
+    }
+   ]
+  },
+  {
+   "text": "Siz Claudeʼga buyruq berganingizda, iloji boricha, hamma vazifalarni, toʻliq kontekstni birdan bersangiz, Claude umumiy kontekstga qarab, siz nimani xohlayotganingizni birdan tushunib oladi, va kamroq token ishlatib, siz xohlagan natijani tezroq ishlab chiqarib beradi.",
+   "words": [
+    {
+     "w": "Siz"
+    },
+    {
+     "w": "Claudeʼga"
+    },
+    {
+     "w": "buyruq"
+    },
+    {
+     "w": "berganingizda,"
+    },
+    {
+     "w": "iloji"
+    },
+    {
+     "w": "boricha,"
+    },
+    {
+     "w": "hamma"
+    },
+    {
+     "w": "vazifalarni,"
+    },
+    {
+     "w": "toʻliq"
+    },
+    {
+     "w": "kontekstni"
+    },
+    {
+     "w": "birdan"
+    },
+    {
+     "w": "bersangiz,"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "umumiy"
+    },
+    {
+     "w": "kontekstga"
+    },
+    {
+     "w": "qarab,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "nimani"
+    },
+    {
+     "w": "xohlayotganingizni"
+    },
+    {
+     "w": "birdan"
+    },
+    {
+     "w": "tushunib"
+    },
+    {
+     "w": "oladi,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "kamroq"
+    },
+    {
+     "w": "token"
+    },
+    {
+     "w": "ishlatib,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "xohlagan"
+    },
+    {
+     "w": "natijani"
+    },
+    {
+     "w": "tezroq"
+    },
+    {
+     "w": "ishlab"
+    },
+    {
+     "w": "chiqarib"
+    },
+    {
+     "w": "beradi."
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun, agar siz qandaydir prompt bersangiz, hamma vazifalarni bitta promptga sigʻdirishga harakat qiling.",
+   "words": [
+    {
+     "w": "Shuning"
+    },
+    {
+     "w": "uchun,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "qandaydir"
+    },
+    {
+     "w": "prompt"
+    },
+    {
+     "w": "bersangiz,"
+    },
+    {
+     "w": "hamma"
+    },
+    {
+     "w": "vazifalarni"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "promptga"
+    },
+    {
+     "w": "sigʻdirishga"
+    },
+    {
+     "w": "harakat"
+    },
+    {
+     "w": "qiling."
+    }
+   ]
+  },
+  {
+   "text": "Shu bilan Claude kontekst reloadini ikki uch barobarga kamaytiradi.",
+   "words": [
+    {
+     "w": "Shu"
+    },
+    {
+     "w": "bilan"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "kontekst"
+    },
+    {
+     "w": "reloadini"
+    },
+    {
+     "w": "ikki"
+    },
+    {
+     "w": "uch"
+    },
+    {
+     "w": "barobarga"
+    },
+    {
+     "w": "kamaytiradi."
+    }
+   ]
+  },
+  {
+   "text": "Yaʼni, sizning kontekstingizni ikki uch barobar kamroq qaytadan oʻqib chiqadi, va bu bilan, sizning Claudeʼingiz ancha limitingizni tejab qoladi.",
+   "words": [
+    {
+     "w": "Yaʼni,"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "kontekstingizni"
+    },
+    {
+     "w": "ikki"
+    },
+    {
+     "w": "uch"
+    },
+    {
+     "w": "barobar"
+    },
+    {
+     "w": "kamroq"
+    },
+    {
+     "w": "qaytadan"
+    },
+    {
+     "w": "oʻqib"
+    },
+    {
+     "w": "chiqadi,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "bilan,"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "Claudeʼingiz"
+    },
+    {
+     "w": "ancha"
+    },
+    {
+     "w": "limitingizni"
+    },
+    {
+     "w": "tejab"
+    },
+    {
+     "w": "qoladi."
+    }
+   ]
+  },
+  {
+   "text": "Fayllarni Claude Projects degan qismga yuklash.",
+   "words": [
+    {
+     "w": "Fayllarni"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "Projects"
+    },
+    {
+     "w": "degan"
+    },
+    {
+     "w": "qismga"
+    },
+    {
+     "w": "yuklash."
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, siz student boʻlasizmi yoki qandaydir kompaniyada ishlaysizmi, siz albatta siz ham fayllar bilan ishlashingiz boʻladi, va siz har doim fayllarni tahrirlash uchun, yoki qandaydir maʼlumotni olish uchun, u fayllarni siz Claudeʼga yuklaysiz.",
+   "words": [
+    {
+     "w": "Xoʻp,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "student"
+    },
+    {
+     "w": "boʻlasizmi"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "qandaydir"
+    },
+    {
+     "w": "kompaniyada"
+    },
+    {
+     "w": "ishlaysizmi,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "albatta"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "fayllar"
+    },
+    {
+     "w": "bilan"
+    },
+    {
+     "w": "ishlashingiz"
+    },
+    {
+     "w": "boʻladi,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "doim"
+    },
+    {
+     "w": "fayllarni"
+    },
+    {
+     "w": "tahrirlash"
+    },
+    {
+     "w": "uchun,"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "qandaydir"
+    },
+    {
+     "w": "maʼlumotni"
+    },
+    {
+     "w": "olish"
+    },
+    {
+     "w": "uchun,"
+    },
+    {
+     "w": "u"
+    },
+    {
+     "w": "fayllarni"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "Claudeʼga"
+    },
+    {
+     "w": "yuklaysiz."
+    }
+   ]
+  },
+  {
+   "text": "Va Claude oʻsha fayllarni toʻliq oʻqib chiqishga harakat qiladi.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "fayllarni"
+    },
+    {
+     "w": "toʻliq"
+    },
+    {
+     "w": "oʻqib"
+    },
+    {
+     "w": "chiqishga"
+    },
+    {
+     "w": "harakat"
+    },
+    {
+     "w": "qiladi."
+    }
+   ]
+  },
+  {
+   "text": "Oʻqib chiqqanidan keyin, oʻsha fayllarning umumiy maʼnosini oʻziga kesh sifatida olib qoladi.",
+   "words": [
+    {
+     "w": "Oʻqib"
+    },
+    {
+     "w": "chiqqanidan"
+    },
+    {
+     "w": "keyin,"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "fayllarning"
+    },
+    {
+     "w": "umumiy"
+    },
+    {
+     "w": "maʼnosini"
+    },
+    {
+     "w": "oʻziga"
+    },
+    {
+     "w": "kesh"
+    },
+    {
+     "w": "sifatida"
+    },
+    {
+     "w": "olib"
+    },
+    {
+     "w": "qoladi."
+    }
+   ]
+  },
+  {
+   "text": "Va bu, siz har doim xabar yozganingizda, oʻsha keshni qaytadan oʻqiydi.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "bu,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "doim"
+    },
+    {
+     "w": "xabar"
+    },
+    {
+     "w": "yozganingizda,"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "keshni"
+    },
+    {
+     "w": "qaytadan"
+    },
+    {
+     "w": "oʻqiydi."
+    }
+   ]
+  },
+  {
+   "text": "Koʻp holatlarda, odamlar oʻsha fayllarni uch toʻrt marta yuklaydi, yangi chat ochib, yana yuklaydi, misol uchun, qandaydir bitta kitob bormi, yoki fayl bormi, toʻliqligicha qaytadan oʻqishga beradi.",
+   "words": [
+    {
+     "w": "Koʻp"
+    },
+    {
+     "w": "holatlarda,"
+    },
+    {
+     "w": "odamlar"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "fayllarni"
+    },
+    {
+     "w": "uch"
+    },
+    {
+     "w": "toʻrt"
+    },
+    {
+     "w": "marta"
+    },
+    {
+     "w": "yuklaydi,"
+    },
+    {
+     "w": "yangi"
+    },
+    {
+     "w": "chat"
+    },
+    {
+     "w": "ochib,"
+    },
+    {
+     "w": "yana"
+    },
+    {
+     "w": "yuklaydi,"
+    },
+    {
+     "w": "misol"
+    },
+    {
+     "w": "uchun,"
+    },
+    {
+     "w": "qandaydir"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "kitob"
+    },
+    {
+     "w": "bormi,"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "fayl"
+    },
+    {
+     "w": "bormi,"
+    },
+    {
+     "w": "toʻliqligicha"
+    },
+    {
+     "w": "qaytadan"
+    },
+    {
+     "w": "oʻqishga"
+    },
+    {
+     "w": "beradi."
+    }
+   ]
+  },
+  {
+   "text": "Va bu, juda ham sizning koʻp tokeningizni sarflab yuboradi.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "bu,"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "koʻp"
+    },
+    {
+     "w": "tokeningizni"
+    },
+    {
+     "w": "sarflab"
+    },
+    {
+     "w": "yuboradi."
+    }
+   ]
+  },
+  {
+   "text": "Agar sizda ham qandaydir bitta fayl boʻlsa, koʻp fayllarni Projects qismi bilan ishlasangiz, juda ham zoʻr.",
+   "words": [
+    {
+     "w": "Agar"
+    },
+    {
+     "w": "sizda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "qandaydir"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "fayl"
+    },
+    {
+     "w": "boʻlsa,"
+    },
+    {
+     "w": "koʻp"
+    },
+    {
+     "w": "fayllarni"
+    },
+    {
+     "w": "Projects"
+    },
+    {
+     "w": "qismi"
+    },
+    {
+     "w": "bilan"
+    },
+    {
+     "w": "ishlasangiz,"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "zoʻr."
+    }
+   ]
+  },
+  {
+   "text": "Chunki Projectsga siz yigirmatacha faylni bemalol yuklay olasiz, va u fayllarni Claude barini bir marta oʻqiydi, bir marta oʻqiganidan keyin, hamma fayllardagi maʼlumotlarni oʻziga kesh sifatida oʻrganib oladi.",
+   "words": [
+    {
+     "w": "Chunki"
+    },
+    {
+     "w": "Projectsga"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "yigirmatacha"
+    },
+    {
+     "w": "faylni"
+    },
+    {
+     "w": "bemalol"
+    },
+    {
+     "w": "yuklay"
+    },
+    {
+     "w": "olasiz,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "u"
+    },
+    {
+     "w": "fayllarni"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "barini"
+    },
+    {
+     "w": "bir"
+    },
+    {
+     "w": "marta"
+    },
+    {
+     "w": "oʻqiydi,"
+    },
+    {
+     "w": "bir"
+    },
+    {
+     "w": "marta"
+    },
+    {
+     "w": "oʻqiganidan"
+    },
+    {
+     "w": "keyin,"
+    },
+    {
+     "w": "hamma"
+    },
+    {
+     "w": "fayllardagi"
+    },
+    {
+     "w": "maʼlumotlarni"
+    },
+    {
+     "w": "oʻziga"
+    },
+    {
+     "w": "kesh"
+    },
+    {
+     "w": "sifatida"
+    },
+    {
+     "w": "oʻrganib"
+    },
+    {
+     "w": "oladi."
+    }
+   ]
+  },
+  {
+   "text": "Va siz qachonki prompt berasiz, yoki qandaydir buyruq berasiz, oʻsha fayllardagi maʼlumotlarni umumiy limitingizdan ketkizmasdan oʻqib, sizga javobini beradi.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "qachonki"
+    },
+    {
+     "w": "prompt"
+    },
+    {
+     "w": "berasiz,"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "qandaydir"
+    },
+    {
+     "w": "buyruq"
+    },
+    {
+     "w": "berasiz,"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "fayllardagi"
+    },
+    {
+     "w": "maʼlumotlarni"
+    },
+    {
+     "w": "umumiy"
+    },
+    {
+     "w": "limitingizdan"
+    },
+    {
+     "w": "ketkizmasdan"
+    },
+    {
+     "w": "oʻqib,"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "javobini"
+    },
+    {
+     "w": "beradi."
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun, agar fayl bilan ishlasangiz, uni Projectsga yuklaganingiz juda ham zoʻr.",
+   "words": [
+    {
+     "w": "Shuning"
+    },
+    {
+     "w": "uchun,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "fayl"
+    },
+    {
+     "w": "bilan"
+    },
+    {
+     "w": "ishlasangiz,"
+    },
+    {
+     "w": "uni"
+    },
+    {
+     "w": "Projectsga"
+    },
+    {
+     "w": "yuklaganingiz"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "zoʻr."
+    }
+   ]
+  }
+ ]
+}

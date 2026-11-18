@@ -1,0 +1,682 @@
+{
+ "model": "gemini-3.1-pro-preview",
+ "chunks": [
+  0.0,
+  33.625,
+  45.2266875
+ ],
+ "sentences": [
+  {
+   "text": "Veb koderlar ishlatishi shart boʻlgan uchta plagin.",
+   "start": 0.0,
+   "end": 2.5,
+   "words": [
+    {
+     "w": "Veb",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "w": "koderlar",
+     "start": 0.4,
+     "end": 0.8
+    },
+    {
+     "w": "ishlatishi",
+     "start": 0.8,
+     "end": 1.2
+    },
+    {
+     "w": "shart",
+     "start": 1.2,
+     "end": 1.4
+    },
+    {
+     "w": "boʻlgan",
+     "start": 1.4,
+     "end": 1.7
+    },
+    {
+     "w": "uchta",
+     "start": 1.7,
+     "end": 2.0
+    },
+    {
+     "w": "plagin.",
+     "start": 2.0,
+     "end": 2.5
+    }
+   ]
+  },
+  {
+   "text": "Yoʻqotib qoʻymaslik uchun videoni saqlab qoʻying.",
+   "start": 2.5,
+   "end": 4.8,
+   "words": [
+    {
+     "w": "Yoʻqotib",
+     "start": 2.5,
+     "end": 3.0
+    },
+    {
+     "w": "qoʻymaslik",
+     "start": 3.0,
+     "end": 3.4
+    },
+    {
+     "w": "uchun",
+     "start": 3.4,
+     "end": 3.7
+    },
+    {
+     "w": "videoni",
+     "start": 3.7,
+     "end": 4.1
+    },
+    {
+     "w": "saqlab",
+     "start": 4.1,
+     "end": 4.5
+    },
+    {
+     "w": "qoʻying.",
+     "start": 4.5,
+     "end": 4.8
+    }
+   ]
+  },
+  {
+   "text": "Birinchisi bu Claude Code Setup.",
+   "start": 4.8,
+   "end": 6.8,
+   "words": [
+    {
+     "w": "Birinchisi",
+     "start": 4.8,
+     "end": 5.4
+    },
+    {
+     "w": "bu",
+     "start": 5.4,
+     "end": 5.6
+    },
+    {
+     "w": "Claude",
+     "start": 5.6,
+     "end": 6.0
+    },
+    {
+     "w": "Code",
+     "start": 6.0,
+     "end": 6.3
+    },
+    {
+     "w": "Setup.",
+     "start": 6.3,
+     "end": 6.8
+    }
+   ]
+  },
+  {
+   "text": "Bu plagin Anthropicning rasmiy plagini boʻlib, bu yordamida Claude Code avtomatik tarzda oʻziga kerakli boʻladigan MCP, skilllar, subagentlarni topib tanlaydi.",
+   "start": 6.8,
+   "end": 15.2,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 6.8,
+     "end": 7.0
+    },
+    {
+     "w": "plagin",
+     "start": 7.0,
+     "end": 7.4
+    },
+    {
+     "w": "Anthropicning",
+     "start": 7.4,
+     "end": 8.0
+    },
+    {
+     "w": "rasmiy",
+     "start": 8.0,
+     "end": 8.4
+    },
+    {
+     "w": "plagini",
+     "start": 8.4,
+     "end": 8.8
+    },
+    {
+     "w": "boʻlib,",
+     "start": 8.8,
+     "end": 9.1
+    },
+    {
+     "w": "bu",
+     "start": 9.1,
+     "end": 9.3
+    },
+    {
+     "w": "yordamida",
+     "start": 9.3,
+     "end": 9.8
+    },
+    {
+     "w": "Claude",
+     "start": 9.8,
+     "end": 10.2
+    },
+    {
+     "w": "Code",
+     "start": 10.2,
+     "end": 10.5
+    },
+    {
+     "w": "avtomatik",
+     "start": 10.5,
+     "end": 11.1
+    },
+    {
+     "w": "tarzda",
+     "start": 11.1,
+     "end": 11.5
+    },
+    {
+     "w": "oʻziga",
+     "start": 11.5,
+     "end": 11.9
+    },
+    {
+     "w": "kerakli",
+     "start": 11.9,
+     "end": 12.3
+    },
+    {
+     "w": "boʻladigan",
+     "start": 12.3,
+     "end": 12.7
+    },
+    {
+     "w": "MCP,",
+     "start": 12.7,
+     "end": 13.2
+    },
+    {
+     "w": "skilllar,",
+     "start": 13.2,
+     "end": 13.6
+    },
+    {
+     "w": "subagentlarni",
+     "start": 13.6,
+     "end": 14.3
+    },
+    {
+     "w": "topib",
+     "start": 14.3,
+     "end": 14.7
+    },
+    {
+     "w": "tanlaydi.",
+     "start": 14.7,
+     "end": 15.2
+    }
+   ]
+  },
+  {
+   "text": "Ikkinchisi bu Task Observer.",
+   "start": 15.2,
+   "end": 17.0,
+   "words": [
+    {
+     "w": "Ikkinchisi",
+     "start": 15.2,
+     "end": 15.8
+    },
+    {
+     "w": "bu",
+     "start": 15.8,
+     "end": 16.0
+    },
+    {
+     "w": "Task",
+     "start": 16.0,
+     "end": 16.4
+    },
+    {
+     "w": "Observer.",
+     "start": 16.4,
+     "end": 17.0
+    }
+   ]
+  },
+  {
+   "text": "Bu yordamida Claude siz qanaqa ishlaysiz, qachon va qaysi tonda gapirishingizni toʻliq oʻrganib olib, sizda boʻlgan skilllarni har doim oʻzgartirib yaxshilab boradi.",
+   "start": 17.0,
+   "end": 25.4,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 17.0,
+     "end": 17.2
+    },
+    {
+     "w": "yordamida",
+     "start": 17.2,
+     "end": 17.7
+    },
+    {
+     "w": "Claude",
+     "start": 17.7,
+     "end": 18.1
+    },
+    {
+     "w": "siz",
+     "start": 18.1,
+     "end": 18.3
+    },
+    {
+     "w": "qanaqa",
+     "start": 18.3,
+     "end": 18.7
+    },
+    {
+     "w": "ishlaysiz,",
+     "start": 18.7,
+     "end": 19.2
+    },
+    {
+     "w": "qachon",
+     "start": 19.2,
+     "end": 19.6
+    },
+    {
+     "w": "va",
+     "start": 19.6,
+     "end": 19.8
+    },
+    {
+     "w": "qaysi",
+     "start": 19.8,
+     "end": 20.1
+    },
+    {
+     "w": "tonda",
+     "start": 20.1,
+     "end": 20.4
+    },
+    {
+     "w": "gapirishingizni",
+     "start": 20.4,
+     "end": 20.9
+    },
+    {
+     "w": "toʻliq",
+     "start": 20.9,
+     "end": 21.3
+    },
+    {
+     "w": "oʻrganib",
+     "start": 21.3,
+     "end": 21.7
+    },
+    {
+     "w": "olib,",
+     "start": 21.7,
+     "end": 22.0
+    },
+    {
+     "w": "sizda",
+     "start": 22.0,
+     "end": 22.3
+    },
+    {
+     "w": "boʻlgan",
+     "start": 22.3,
+     "end": 22.7
+    },
+    {
+     "w": "skilllarni",
+     "start": 22.7,
+     "end": 23.2
+    },
+    {
+     "w": "har",
+     "start": 23.2,
+     "end": 23.5
+    },
+    {
+     "w": "doim",
+     "start": 23.5,
+     "end": 23.8
+    },
+    {
+     "w": "oʻzgartirib",
+     "start": 23.8,
+     "end": 24.4
+    },
+    {
+     "w": "yaxshilab",
+     "start": 24.4,
+     "end": 24.9
+    },
+    {
+     "w": "boradi.",
+     "start": 24.9,
+     "end": 25.4
+    }
+   ]
+  },
+  {
+   "text": "Uchinchisi bu Graphify, mana shu listdagi eng zoʻr plagin.",
+   "start": 25.4,
+   "end": 28.8,
+   "words": [
+    {
+     "w": "Uchinchisi",
+     "start": 25.4,
+     "end": 26.0
+    },
+    {
+     "w": "bu",
+     "start": 26.0,
+     "end": 26.2
+    },
+    {
+     "w": "Graphify,",
+     "start": 26.2,
+     "end": 26.8
+    },
+    {
+     "w": "mana",
+     "start": 26.8,
+     "end": 27.1
+    },
+    {
+     "w": "shu",
+     "start": 27.1,
+     "end": 27.3
+    },
+    {
+     "w": "listdagi",
+     "start": 27.3,
+     "end": 27.8
+    },
+    {
+     "w": "eng",
+     "start": 27.8,
+     "end": 28.0
+    },
+    {
+     "w": "zoʻr",
+     "start": 28.0,
+     "end": 28.3
+    },
+    {
+     "w": "plagin.",
+     "start": 28.3,
+     "end": 28.8
+    }
+   ]
+  },
+  {
+   "text": "Bu plagin kod bazasidagi hamma narsani oʻziga maʼlumot sifatida shakllantirib oladi.",
+   "start": 28.8,
+   "end": 33.62,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 28.8,
+     "end": 29.0
+    },
+    {
+     "w": "plagin",
+     "start": 29.0,
+     "end": 29.4
+    },
+    {
+     "w": "kod",
+     "start": 29.4,
+     "end": 29.7
+    },
+    {
+     "w": "bazasidagi",
+     "start": 29.7,
+     "end": 30.4
+    },
+    {
+     "w": "hamma",
+     "start": 30.4,
+     "end": 30.7
+    },
+    {
+     "w": "narsani",
+     "start": 30.7,
+     "end": 31.2
+    },
+    {
+     "w": "oʻziga",
+     "start": 31.2,
+     "end": 31.6
+    },
+    {
+     "w": "maʼlumot",
+     "start": 31.6,
+     "end": 32.2
+    },
+    {
+     "w": "sifatida",
+     "start": 32.2,
+     "end": 32.7
+    },
+    {
+     "w": "shakllantirib",
+     "start": 32.7,
+     "end": 33.4
+    },
+    {
+     "w": "oladi.",
+     "start": 33.4,
+     "end": 33.62
+    }
+   ]
+  },
+  {
+   "text": "Shu yordamida Claude hamma fayllarni oʻqib emas, balki oʻziga kerak boʻladiganni tez topib oladi.",
+   "start": 33.62,
+   "end": 38.33,
+   "words": [
+    {
+     "w": "Shu",
+     "start": 33.62,
+     "end": 33.83
+    },
+    {
+     "w": "yordamida",
+     "start": 33.83,
+     "end": 34.23
+    },
+    {
+     "w": "Claude",
+     "start": 34.23,
+     "end": 34.62
+    },
+    {
+     "w": "hamma",
+     "start": 34.62,
+     "end": 34.92
+    },
+    {
+     "w": "fayllarni",
+     "start": 34.92,
+     "end": 35.33
+    },
+    {
+     "w": "oʻqib",
+     "start": 35.33,
+     "end": 35.62
+    },
+    {
+     "w": "emas,",
+     "start": 35.62,
+     "end": 35.92
+    },
+    {
+     "w": "balki",
+     "start": 35.92,
+     "end": 36.23
+    },
+    {
+     "w": "oʻziga",
+     "start": 36.23,
+     "end": 36.62
+    },
+    {
+     "w": "kerak",
+     "start": 36.62,
+     "end": 36.92
+    },
+    {
+     "w": "boʻladiganni",
+     "start": 36.92,
+     "end": 37.33
+    },
+    {
+     "w": "tez",
+     "start": 37.33,
+     "end": 37.62
+    },
+    {
+     "w": "topib",
+     "start": 37.62,
+     "end": 37.92
+    },
+    {
+     "w": "oladi.",
+     "start": 37.92,
+     "end": 38.33
+    }
+   ]
+  },
+  {
+   "text": "Bu uchta plaginni siz mening telegram kanalimdan bepulga olishingiz mumkin.",
+   "start": 38.33,
+   "end": 42.12,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 38.33,
+     "end": 38.52
+    },
+    {
+     "w": "uchta",
+     "start": 38.52,
+     "end": 38.83
+    },
+    {
+     "w": "plaginni",
+     "start": 38.83,
+     "end": 39.33
+    },
+    {
+     "w": "siz",
+     "start": 39.33,
+     "end": 39.52
+    },
+    {
+     "w": "mening",
+     "start": 39.52,
+     "end": 39.73
+    },
+    {
+     "w": "telegram",
+     "start": 39.73,
+     "end": 40.23
+    },
+    {
+     "w": "kanalimdan",
+     "start": 40.23,
+     "end": 40.73
+    },
+    {
+     "w": "bepulga",
+     "start": 40.73,
+     "end": 41.23
+    },
+    {
+     "w": "olishingiz",
+     "start": 41.23,
+     "end": 41.73
+    },
+    {
+     "w": "mumkin.",
+     "start": 41.73,
+     "end": 42.12
+    }
+   ]
+  },
+  {
+   "text": "Kommentga uch soʻzini qoldiring va men sizga shu linkni tashlab beraman.",
+   "start": 42.12,
+   "end": 45.23,
+   "words": [
+    {
+     "w": "Kommentga",
+     "start": 42.12,
+     "end": 42.62
+    },
+    {
+     "w": "uch",
+     "start": 42.62,
+     "end": 42.92
+    },
+    {
+     "w": "soʻzini",
+     "start": 42.92,
+     "end": 43.33
+    },
+    {
+     "w": "qoldiring",
+     "start": 43.33,
+     "end": 43.73
+    },
+    {
+     "w": "va",
+     "start": 43.73,
+     "end": 43.92
+    },
+    {
+     "w": "men",
+     "start": 43.92,
+     "end": 44.12
+    },
+    {
+     "w": "sizga",
+     "start": 44.12,
+     "end": 44.33
+    },
+    {
+     "w": "shu",
+     "start": 44.33,
+     "end": 44.52
+    },
+    {
+     "w": "linkni",
+     "start": 44.52,
+     "end": 44.83
+    },
+    {
+     "w": "tashlab",
+     "start": 44.83,
+     "end": 45.12
+    },
+    {
+     "w": "beraman.",
+     "start": 45.12,
+     "end": 45.23
+    }
+   ]
+  }
+ ]
+}

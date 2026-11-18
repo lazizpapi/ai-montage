@@ -1,0 +1,98 @@
+# clusag reel cut (cut.py): MMS word times from clusag1-5, remapped onto the cut
+
+## [0:00.08–0:06.22] Xoʻp, Claude ayrim kunlarda va kunning ayrim soatlarida oʻzining limitini juda ham tez ketkazib yuboradi.
+[0:00.08–0:00.24] Xoʻp,
+[0:00.34–0:00.72] Claude
+[0:00.96–0:01.18] ayrim
+[0:01.26–0:01.68] kunlarda
+[0:01.88–0:01.94] va
+[0:02.04–0:02.34] kunning
+[0:02.50–0:02.74] ayrim
+[0:02.82–0:03.48] soatlarida
+[0:03.90–0:04.30] oʻzining
+[0:04.32–0:04.76] limitini
+[0:04.84–0:05.02] juda
+[0:05.08–0:05.24] ham
+[0:05.32–0:05.52] tez
+[0:05.58–0:05.90] ketkazib
+[0:05.90–0:06.22] yuboradi.
+
+## [0:06.58–0:13.72] Bu haqida Claude Twitterda oʻzi ofitsial post joylagan, yaʼni mana shu mana shu vaqtlarida Claudeʼning limiti juda ham tez ketadi.
+[0:06.58–0:06.64] Bu
+[0:06.74–0:07.06] haqida
+[0:07.14–0:07.50] Claude
+[0:07.58–0:08.06] Twitterda
+[0:08.18–0:08.34] oʻzi
+[0:08.42–0:08.86] ofitsial
+[0:08.92–0:09.10] post
+[0:09.14–0:09.60] joylagan,
+[0:09.88–0:10.06] yaʼni
+[0:10.14–0:10.32] mana
+[0:10.36–0:10.44] shu
+[0:10.46–0:10.62] mana
+[0:10.68–0:10.76] shu
+[0:10.80–0:11.30] vaqtlarida
+[0:11.46–0:11.88] Claudeʼning
+[0:11.88–0:12.22] limiti
+[0:12.52–0:12.70] juda
+[0:12.74–0:12.88] ham
+[0:12.94–0:13.12] tez
+[0:13.20–0:13.72] ketadi.
+
+## [0:13.98–0:25.65] Bu vaqtlar oʻzi qachon, agar biz Toshkent vaqti bilan oladigan boʻlsak, dushanba kunidan juma kunigacha, soat oʻn yettidan kechqurun soat yigirma birgacha, sizning limitingiz ancha tezroq ketadi.
+[0:13.98–0:14.04] Bu
+[0:14.06–0:14.30] vaqtlar
+[0:14.30–0:14.44] oʻzi
+[0:14.48–0:14.84] qachon,
+[0:15.04–0:15.28] agar
+[0:15.32–0:15.42] biz
+[0:15.50–0:15.80] Toshkent
+[0:15.80–0:16.02] vaqti
+[0:16.04–0:16.20] bilan
+[0:16.24–0:16.62] oladigan
+[0:16.66–0:17.04] boʻlsak,
+[0:17.36–0:17.68] dushanba
+[0:17.75–0:18.06] kunidan
+[0:18.13–0:18.32] juma
+[0:18.41–0:18.86] kunigacha,
+[0:19.04–0:19.32] soat
+[0:19.43–0:19.52] oʻn
+[0:19.56–0:20.59] yettidan
+[0:20.88–0:21.25] kechqurun
+[0:21.31–0:21.52] soat
+[0:21.56–0:21.83] yigirma
+[0:21.83–0:22.79] birgacha,
+[0:23.15–0:23.41] sizning
+[0:23.41–0:24.49] limitingiz
+[0:24.59–0:24.77] ancha
+[0:24.77–0:25.17] tezroq
+[0:25.25–0:25.65] ketadi.
+
+## [0:25.96–0:37.23] Shuni siz esingizga olib qoʻying, agar siz qanaqadir bunaqa vazifalarni bajarayotgan boʻlsangizda, sizning Claudeʼingiz har doimgidan tezroq limitingizni yeb qoʻysa, bu siz xato vaqtda ishlatayotganingizdan boʻlishi mumkin.
+[0:25.96–0:26.14] Shuni
+[0:26.20–0:26.36] siz
+[0:26.46–0:26.78] esingizga
+[0:26.86–0:26.96] olib
+[0:27.04–0:27.34] qoʻying,
+[0:27.42–0:27.66] agar
+[0:27.72–0:27.84] siz
+[0:27.88–0:28.24] qanaqadir
+[0:28.28–0:28.56] bunaqa
+[0:28.60–0:29.00] vazifalarni
+[0:29.00–0:29.56] bajarayotgan
+[0:29.58–0:30.02] boʻlsangizda,
+[0:30.34–0:30.56] sizning
+[0:30.58–0:31.14] Claudeʼingiz
+[0:31.71–0:31.89] har
+[0:31.93–0:32.35] doimgidan
+[0:32.39–0:32.69] tezroq
+[0:32.85–0:33.23] limitingizni
+[0:33.25–0:33.37] yeb
+[0:33.41–0:33.73] qoʻysa,
+[0:34.09–0:34.17] bu
+[0:34.33–0:34.53] siz
+[0:34.65–0:34.89] xato
+[0:34.95–0:35.19] vaqtda
+[0:35.27–0:36.17] ishlatayotganingizdan
+[0:36.27–0:36.59] boʻlishi
+[0:36.89–0:37.23] mumkin.

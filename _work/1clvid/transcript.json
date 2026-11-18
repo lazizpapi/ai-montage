@@ -1,0 +1,77 @@
+{
+ "model": "mms_fa (text from whisper large-v3 + hand fix (unconfirmed by ear))",
+ "sentences": [
+  {
+   "text": "Hozir sila koʻrib turgan videola Instagram va YouTubeʼda juda koʻp prosmotrlani yigʻib oldi.",
+   "start": 0.04,
+   "end": 4.875,
+   "words": [
+    {
+     "w": "Hozir",
+     "start": 0.04,
+     "end": 0.321
+    },
+    {
+     "w": "sila",
+     "start": 0.361,
+     "end": 0.522
+    },
+    {
+     "w": "koʻrib",
+     "start": 0.562,
+     "end": 0.742
+    },
+    {
+     "w": "turgan",
+     "start": 0.762,
+     "end": 1.003
+    },
+    {
+     "w": "videola",
+     "start": 1.043,
+     "end": 1.565
+    },
+    {
+     "w": "Instagram",
+     "start": 1.725,
+     "end": 2.227
+    },
+    {
+     "w": "va",
+     "start": 2.307,
+     "end": 2.367
+    },
+    {
+     "w": "YouTubeʼda",
+     "start": 2.468,
+     "end": 2.849
+    },
+    {
+     "w": "juda",
+     "start": 2.969,
+     "end": 3.17
+    },
+    {
+     "w": "koʻp",
+     "start": 3.391,
+     "end": 3.591
+    },
+    {
+     "w": "prosmotrlani",
+     "start": 3.631,
+     "end": 4.374
+    },
+    {
+     "w": "yigʻib",
+     "start": 4.414,
+     "end": 4.615
+    },
+    {
+     "w": "oldi",
+     "start": 4.655,
+     "end": 4.875
+    }
+   ]
+  }
+ ]
+}

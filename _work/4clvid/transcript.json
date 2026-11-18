@@ -1,0 +1,661 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "AIʼda looping degan termin bor, yaʼni har bitta AI oʻzini ishini qaytib koʻrib chiqadi, yoqmagan joyini yana qaytib ustida ishlaydi.",
+   "start": 0.18,
+   "end": 6.382,
+   "words": [
+    {
+     "w": "AIʼda",
+     "start": 0.18,
+     "end": 0.4
+    },
+    {
+     "w": "looping",
+     "start": 0.52,
+     "end": 0.8
+    },
+    {
+     "w": "degan",
+     "start": 0.82,
+     "end": 1.04
+    },
+    {
+     "w": "termin",
+     "start": 1.1,
+     "end": 1.42
+    },
+    {
+     "w": "bor",
+     "start": 1.46,
+     "end": 1.681
+    },
+    {
+     "w": "yaʼni",
+     "start": 1.741,
+     "end": 1.901
+    },
+    {
+     "w": "har",
+     "start": 1.981,
+     "end": 2.141
+    },
+    {
+     "w": "bitta",
+     "start": 2.181,
+     "end": 2.401
+    },
+    {
+     "w": "AI",
+     "start": 2.641,
+     "end": 2.741
+    },
+    {
+     "w": "oʻzini",
+     "start": 3.041,
+     "end": 3.221
+    },
+    {
+     "w": "ishini",
+     "start": 3.241,
+     "end": 3.421
+    },
+    {
+     "w": "qaytib",
+     "start": 3.441,
+     "end": 3.661
+    },
+    {
+     "w": "koʻrib",
+     "start": 3.681,
+     "end": 3.861
+    },
+    {
+     "w": "chiqadi",
+     "start": 3.861,
+     "end": 4.141
+    },
+    {
+     "w": "yoqmagan",
+     "start": 4.641,
+     "end": 5.042
+    },
+    {
+     "w": "joyini",
+     "start": 5.082,
+     "end": 5.322
+    },
+    {
+     "w": "yana",
+     "start": 5.382,
+     "end": 5.522
+    },
+    {
+     "w": "qaytib",
+     "start": 5.562,
+     "end": 5.802
+    },
+    {
+     "w": "ustida",
+     "start": 5.822,
+     "end": 6.022
+    },
+    {
+     "w": "ishlaydi",
+     "start": 6.062,
+     "end": 6.382
+    }
+   ]
+  },
+  {
+   "text": "Bu nima degani, agar sizga birinchi rezultati juda ham yoqib chiqmasa, uni siz looping qilishingiz kerak boʻladi.",
+   "start": 6.622,
+   "end": 11.884,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 6.622,
+     "end": 6.682
+    },
+    {
+     "w": "nima",
+     "start": 6.802,
+     "end": 6.942
+    },
+    {
+     "w": "degani",
+     "start": 7.002,
+     "end": 7.282
+    },
+    {
+     "w": "agar",
+     "start": 7.322,
+     "end": 7.542
+    },
+    {
+     "w": "sizga",
+     "start": 7.582,
+     "end": 7.842
+    },
+    {
+     "w": "birinchi",
+     "start": 8.043,
+     "end": 8.363
+    },
+    {
+     "w": "rezultati",
+     "start": 8.443,
+     "end": 8.923
+    },
+    {
+     "w": "juda",
+     "start": 9.023,
+     "end": 9.183
+    },
+    {
+     "w": "ham",
+     "start": 9.223,
+     "end": 9.283
+    },
+    {
+     "w": "yoqib",
+     "start": 9.323,
+     "end": 9.523
+    },
+    {
+     "w": "chiqmasa",
+     "start": 9.543,
+     "end": 9.963
+    },
+    {
+     "w": "uni",
+     "start": 10.383,
+     "end": 10.503
+    },
+    {
+     "w": "siz",
+     "start": 10.543,
+     "end": 10.683
+    },
+    {
+     "w": "looping",
+     "start": 10.783,
+     "end": 11.064
+    },
+    {
+     "w": "qilishingiz",
+     "start": 11.084,
+     "end": 11.364
+    },
+    {
+     "w": "kerak",
+     "start": 11.404,
+     "end": 11.604
+    },
+    {
+     "w": "boʻladi",
+     "start": 11.624,
+     "end": 11.884
+    }
+   ]
+  },
+  {
+   "text": "Yaʼni Claudeʼga aytasiz, mana shunaqa shunaqa kamchiligi bor, uni ustida yana ishla deb prompt berasiz.",
+   "start": 11.944,
+   "end": 17.265,
+   "words": [
+    {
+     "w": "Yaʼni",
+     "start": 11.944,
+     "end": 12.144
+    },
+    {
+     "w": "Claudeʼga",
+     "start": 12.904,
+     "end": 13.244
+    },
+    {
+     "w": "aytasiz",
+     "start": 13.264,
+     "end": 13.644
+    },
+    {
+     "w": "mana",
+     "start": 13.684,
+     "end": 13.804
+    },
+    {
+     "w": "shunaqa",
+     "start": 13.844,
+     "end": 14.064
+    },
+    {
+     "w": "shunaqa",
+     "start": 14.104,
+     "end": 14.345
+    },
+    {
+     "w": "kamchiligi",
+     "start": 14.405,
+     "end": 14.845
+    },
+    {
+     "w": "bor",
+     "start": 14.885,
+     "end": 15.065
+    },
+    {
+     "w": "uni",
+     "start": 15.345,
+     "end": 15.465
+    },
+    {
+     "w": "ustida",
+     "start": 15.505,
+     "end": 15.805
+    },
+    {
+     "w": "yana",
+     "start": 15.865,
+     "end": 16.005
+    },
+    {
+     "w": "ishla",
+     "start": 16.085,
+     "end": 16.325
+    },
+    {
+     "w": "deb",
+     "start": 16.525,
+     "end": 16.645
+    },
+    {
+     "w": "prompt",
+     "start": 16.685,
+     "end": 16.945
+    },
+    {
+     "w": "berasiz",
+     "start": 16.945,
+     "end": 17.265
+    }
+   ]
+  },
+  {
+   "text": "Va yana videoni koʻrasiz, yana kamchiligini koʻrib, yana prompt berasiz.",
+   "start": 17.506,
+   "end": 20.867,
+   "words": [
+    {
+     "w": "Va",
+     "start": 17.506,
+     "end": 17.566
+    },
+    {
+     "w": "yana",
+     "start": 17.606,
+     "end": 17.746
+    },
+    {
+     "w": "videoni",
+     "start": 17.786,
+     "end": 18.106
+    },
+    {
+     "w": "koʻrasiz",
+     "start": 18.126,
+     "end": 18.586
+    },
+    {
+     "w": "yana",
+     "start": 18.806,
+     "end": 18.946
+    },
+    {
+     "w": "kamchiligini",
+     "start": 18.986,
+     "end": 19.566
+    },
+    {
+     "w": "koʻrib",
+     "start": 19.566,
+     "end": 19.826
+    },
+    {
+     "w": "yana",
+     "start": 20.146,
+     "end": 20.306
+    },
+    {
+     "w": "prompt",
+     "start": 20.346,
+     "end": 20.587
+    },
+    {
+     "w": "berasiz",
+     "start": 20.587,
+     "end": 20.867
+    }
+   ]
+  },
+  {
+   "text": "Va shunaqa qilib, toʻrt besh martada oʻzingiz xohlagan darajaga chiqib oladi.",
+   "start": 20.887,
+   "end": 24.808,
+   "words": [
+    {
+     "w": "Va",
+     "start": 20.887,
+     "end": 20.947
+    },
+    {
+     "w": "shunaqa",
+     "start": 21.007,
+     "end": 21.267
+    },
+    {
+     "w": "qilib",
+     "start": 21.307,
+     "end": 21.527
+    },
+    {
+     "w": "toʻrt",
+     "start": 21.587,
+     "end": 21.807
+    },
+    {
+     "w": "besh",
+     "start": 21.867,
+     "end": 22.027
+    },
+    {
+     "w": "martada",
+     "start": 22.067,
+     "end": 22.467
+    },
+    {
+     "w": "oʻzingiz",
+     "start": 22.927,
+     "end": 23.227
+    },
+    {
+     "w": "xohlagan",
+     "start": 23.287,
+     "end": 23.808
+    },
+    {
+     "w": "darajaga",
+     "start": 23.888,
+     "end": 24.268
+    },
+    {
+     "w": "chiqib",
+     "start": 24.328,
+     "end": 24.508
+    },
+    {
+     "w": "oladi",
+     "start": 24.548,
+     "end": 24.808
+    }
+   ]
+  },
+  {
+   "text": "Toʻgʻri, video yaratganda sizning limitingizni bu narsa juda ham tez yeb qoʻyadi.",
+   "start": 25.248,
+   "end": 28.849,
+   "words": [
+    {
+     "w": "Toʻgʻri",
+     "start": 25.248,
+     "end": 25.568
+    },
+    {
+     "w": "video",
+     "start": 25.788,
+     "end": 25.968
+    },
+    {
+     "w": "yaratganda",
+     "start": 26.008,
+     "end": 26.508
+    },
+    {
+     "w": "sizning",
+     "start": 26.588,
+     "end": 26.829
+    },
+    {
+     "w": "limitingizni",
+     "start": 26.829,
+     "end": 27.229
+    },
+    {
+     "w": "bu",
+     "start": 27.229,
+     "end": 27.289
+    },
+    {
+     "w": "narsa",
+     "start": 27.349,
+     "end": 27.589
+    },
+    {
+     "w": "juda",
+     "start": 27.669,
+     "end": 27.869
+    },
+    {
+     "w": "ham",
+     "start": 27.909,
+     "end": 28.029
+    },
+    {
+     "w": "tez",
+     "start": 28.089,
+     "end": 28.269
+    },
+    {
+     "w": "yeb",
+     "start": 28.289,
+     "end": 28.389
+    },
+    {
+     "w": "qoʻyadi",
+     "start": 28.449,
+     "end": 28.849
+    }
+   ]
+  },
+  {
+   "text": "Bitta video yaratishga sizning besh soatlik limitingiz balkim yetishi mumkin, videongizning qiyinligiga qarab, yoki yetmasligi mumkin.",
+   "start": 28.989,
+   "end": 35.631,
+   "words": [
+    {
+     "w": "Bitta",
+     "start": 28.989,
+     "end": 29.229
+    },
+    {
+     "w": "video",
+     "start": 29.289,
+     "end": 29.489
+    },
+    {
+     "w": "yaratishga",
+     "start": 29.529,
+     "end": 29.97
+    },
+    {
+     "w": "sizning",
+     "start": 30.35,
+     "end": 30.55
+    },
+    {
+     "w": "besh",
+     "start": 30.55,
+     "end": 30.73
+    },
+    {
+     "w": "soatlik",
+     "start": 30.75,
+     "end": 31.05
+    },
+    {
+     "w": "limitingiz",
+     "start": 31.09,
+     "end": 31.47
+    },
+    {
+     "w": "balkim",
+     "start": 31.51,
+     "end": 31.83
+    },
+    {
+     "w": "yetishi",
+     "start": 31.87,
+     "end": 32.15
+    },
+    {
+     "w": "mumkin",
+     "start": 32.19,
+     "end": 32.57
+    },
+    {
+     "w": "videongizning",
+     "start": 33.151,
+     "end": 33.551
+    },
+    {
+     "w": "qiyinligiga",
+     "start": 33.551,
+     "end": 34.071
+    },
+    {
+     "w": "qarab",
+     "start": 34.131,
+     "end": 34.411
+    },
+    {
+     "w": "yoki",
+     "start": 34.451,
+     "end": 34.651
+    },
+    {
+     "w": "yetmasligi",
+     "start": 34.711,
+     "end": 35.251
+    },
+    {
+     "w": "mumkin",
+     "start": 35.251,
+     "end": 35.631
+    }
+   ]
+  },
+  {
+   "text": "Lekin agar siz albatta sifatli boʻlsin desangiz, xuddi Claude Maxʼga oʻxshab, siz koʻp limit bilan yaxshiroq video yarata olasiz.",
+   "start": 35.971,
+   "end": 41.793,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 35.971,
+     "end": 36.332
+    },
+    {
+     "w": "agar",
+     "start": 36.392,
+     "end": 36.612
+    },
+    {
+     "w": "siz",
+     "start": 36.672,
+     "end": 36.792
+    },
+    {
+     "w": "albatta",
+     "start": 36.852,
+     "end": 37.152
+    },
+    {
+     "w": "sifatli",
+     "start": 37.212,
+     "end": 37.492
+    },
+    {
+     "w": "boʻlsin",
+     "start": 37.492,
+     "end": 37.712
+    },
+    {
+     "w": "desangiz",
+     "start": 37.712,
+     "end": 38.292
+    },
+    {
+     "w": "xuddi",
+     "start": 38.332,
+     "end": 38.472
+    },
+    {
+     "w": "Claude",
+     "start": 38.512,
+     "end": 38.792
+    },
+    {
+     "w": "Maxʼga",
+     "start": 38.792,
+     "end": 38.992
+    },
+    {
+     "w": "oʻxshab",
+     "start": 39.052,
+     "end": 39.333
+    },
+    {
+     "w": "siz",
+     "start": 39.533,
+     "end": 39.793
+    },
+    {
+     "w": "koʻp",
+     "start": 39.873,
+     "end": 40.033
+    },
+    {
+     "w": "limit",
+     "start": 40.093,
+     "end": 40.353
+    },
+    {
+     "w": "bilan",
+     "start": 40.353,
+     "end": 40.593
+    },
+    {
+     "w": "yaxshiroq",
+     "start": 40.633,
+     "end": 40.993
+    },
+    {
+     "w": "video",
+     "start": 41.013,
+     "end": 41.193
+    },
+    {
+     "w": "yarata",
+     "start": 41.233,
+     "end": 41.453
+    },
+    {
+     "w": "olasiz",
+     "start": 41.493,
+     "end": 41.793
+    }
+   ]
+  }
+ ]
+}

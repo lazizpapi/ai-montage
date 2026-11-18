@@ -1,0 +1,467 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.04–0:02.12] Yettinchi lifehack, toʻgʻri modelni tanlash.
+[0:00.04–0:00.40] Yettinchi
+[0:00.44–0:00.86] lifehack,
+[0:01.00–0:01.30] toʻgʻri
+[0:01.36–0:01.72] modelni
+[0:01.78–0:02.12] tanlash.
+
+## [0:02.32–0:08.26] Men juda ham koʻpchilik odamni kuzataman, ular oddiy ishlarni ham Opus yoki Fable modellarni qoʻyib qilishadi.
+[0:02.32–0:02.42] Men
+[0:02.46–0:02.64] juda
+[0:02.66–0:02.74] ham
+[0:02.80–0:03.14] koʻpchilik
+[0:03.20–0:03.48] odamni
+[0:03.54–0:04.10] kuzataman,
+[0:04.26–0:04.44] ular
+[0:04.52–0:04.78] oddiy
+[0:04.84–0:05.20] ishlarni
+[0:05.28–0:05.52] ham
+[0:05.76–0:06.14] Opus
+[0:06.24–0:06.44] yoki
+[0:06.52–0:06.82] Fable
+[0:06.84–0:07.32] modellarni
+[0:07.38–0:07.72] qoʻyib
+[0:07.84–0:08.26] qilishadi.
+
+## [0:08.44–0:12.82] Va bu ularning juda ham koʻp tokenini sarflashiga toʻgʻri kelib qoladi.
+[0:08.44–0:08.50] Va
+[0:08.64–0:08.72] bu
+[0:08.98–0:09.30] ularning
+[0:09.38–0:09.66] juda
+[0:09.72–0:09.86] ham
+[0:09.96–0:10.16] koʻp
+[0:10.50–0:10.88] tokenini
+[0:10.96–0:11.56] sarflashiga
+[0:11.88–0:12.12] toʻgʻri
+[0:12.18–0:12.46] kelib
+[0:12.50–0:12.82] qoladi.
+
+## [0:13.00–0:17.72] Chunki juda ham koʻp odam oʻzi qaysi modelni qanaqa effort, yaʼni kuchi bilan ishlatishni bilmaydi.
+[0:13.00–0:13.20] Chunki
+[0:13.26–0:13.46] juda
+[0:13.48–0:13.60] ham
+[0:13.64–0:13.82] koʻp
+[0:13.88–0:14.16] odam
+[0:14.26–0:14.42] oʻzi
+[0:14.48–0:14.80] qaysi
+[0:14.86–0:15.28] modelni
+[0:15.38–0:15.72] qanaqa
+[0:15.84–0:16.20] effort,
+[0:16.26–0:16.42] yaʼni
+[0:16.50–0:16.70] kuchi
+[0:16.72–0:16.90] bilan
+[0:16.94–0:17.36] ishlatishni
+[0:17.40–0:17.72] bilmaydi.
+
+## [0:18.08–0:25.56] Keling, men sizga oddiy bitta jadval orqali, qaysi modelni qaysi kuchi orqali, qanday sharoitlarda ishlatishingizni tushuntirib beraman.
+[0:18.08–0:18.34] Keling,
+[0:18.60–0:18.74] men
+[0:18.80–0:19.06] sizga
+[0:19.22–0:19.44] oddiy
+[0:19.48–0:19.70] bitta
+[0:19.76–0:20.14] jadval
+[0:20.20–0:20.56] orqali,
+[0:20.94–0:21.22] qaysi
+[0:21.26–0:21.62] modelni
+[0:21.72–0:22.02] qaysi
+[0:22.08–0:22.26] kuchi
+[0:22.34–0:22.74] orqali,
+[0:23.44–0:23.66] qanday
+[0:23.68–0:24.16] sharoitlarda
+[0:24.24–0:24.82] ishlatishingizni
+[0:24.86–0:25.22] tushuntirib
+[0:25.24–0:25.56] beraman.
+
+## [0:25.70–0:30.78] Xoʻp, oʻzi siz agar Claudeʼning bepul tekin versiyasida boʻlsangiz, sizda faqat ikkita model bor.
+[0:25.70–0:25.88] Xoʻp,
+[0:25.98–0:26.14] oʻzi
+[0:26.22–0:26.40] siz
+[0:26.48–0:26.68] agar
+[0:26.74–0:27.58] Claudeʼning
+[0:27.60–0:27.92] bepul
+[0:27.98–0:28.24] tekin
+[0:28.30–0:28.76] versiyasida
+[0:28.78–0:29.14] boʻlsangiz,
+[0:29.22–0:29.44] sizda
+[0:29.48–0:29.72] faqat
+[0:29.80–0:30.22] ikkita
+[0:30.28–0:30.54] model
+[0:30.60–0:30.78] bor.
+
+## [0:30.86–0:33.04] Birinchisi bu Haiku, ikkinchisi bu Sonnet.
+[0:30.86–0:31.26] Birinchisi
+[0:31.30–0:31.36] bu
+[0:31.44–0:31.82] Haiku,
+[0:32.08–0:32.48] ikkinchisi
+[0:32.52–0:32.60] bu
+[0:32.70–0:33.04] Sonnet.
+
+## [0:33.14–0:36.66] Haiku modeli bu juda ham arzon va Claudeʼning eng tez modelidan biri.
+[0:33.14–0:33.36] Haiku
+[0:33.44–0:33.72] modeli
+[0:33.76–0:33.82] bu
+[0:33.87–0:34.02] juda
+[0:34.06–0:34.16] ham
+[0:34.27–0:34.62] arzon
+[0:34.74–0:34.80] va
+[0:34.88–0:35.41] Claudeʼning
+[0:35.59–0:35.74] eng
+[0:35.80–0:35.97] tez
+[0:36.02–0:36.48] modelidan
+[0:36.51–0:36.66] biri.
+
+## [0:37.09–0:41.97] A Sonnet modeli esa Haiku modelidan aqlliroq va undan sal sekinroq.
+[0:37.09–0:37.10] A
+[0:37.20–0:37.52] Sonnet
+[0:37.56–0:37.88] modeli
+[0:37.92–0:38.12] esa
+[0:38.27–0:38.59] Haiku
+[0:38.65–0:39.16] modelidan
+[0:39.33–0:40.12] aqlliroq
+[0:40.59–0:40.66] va
+[0:40.84–0:41.10] undan
+[0:41.19–0:41.39] sal
+[0:41.49–0:41.97] sekinroq.
+
+## [0:42.23–0:47.81] Lekin Haikudan koʻra ancha aqlliroq boʻlganligi tufayli siz Sonnetdan koʻproq foydalanishingiz kerak.
+[0:42.23–0:42.47] Lekin
+[0:42.53–0:43.01] Haikudan
+[0:43.09–0:43.29] koʻra
+[0:43.45–0:43.71] ancha
+[0:43.79–0:44.27] aqlliroq
+[0:44.33–0:44.79] boʻlganligi
+[0:44.83–0:45.21] tufayli
+[0:45.63–0:45.77] siz
+[0:45.87–0:46.43] Sonnetdan
+[0:46.53–0:46.87] koʻproq
+[0:46.93–0:47.51] foydalanishingiz
+[0:47.53–0:47.81] kerak.
+
+## [0:48.05–0:53.79] Lekin agar siz Claudeʼning yigirma dollarlik planini sotib olgan boʻlsangiz, sizga yana bitta yangi model qoʻshiladi.
+[0:48.05–0:48.29] Lekin
+[0:48.35–0:48.59] agar
+[0:48.69–0:48.99] siz
+[0:49.11–0:49.61] Claudeʼning
+[0:49.65–0:49.95] yigirma
+[0:50.01–0:50.45] dollarlik
+[0:50.49–0:50.85] planini
+[0:50.91–0:51.17] sotib
+[0:51.17–0:51.39] olgan
+[0:51.43–0:51.89] boʻlsangiz,
+[0:52.05–0:52.29] sizga
+[0:52.33–0:52.49] yana
+[0:52.51–0:52.69] bitta
+[0:52.77–0:53.03] yangi
+[0:53.07–0:53.31] model
+[0:53.35–0:53.79] qoʻshiladi.
+
+## [0:54.15–0:55.95] Va bu modelning nomi Opus modeli.
+[0:54.15–0:54.21] Va
+[0:54.29–0:54.35] bu
+[0:54.43–0:54.85] modelning
+[0:54.87–0:55.11] nomi
+[0:55.29–0:55.57] Opus
+[0:55.65–0:55.95] modeli.
+
+## [0:56.41–1:04.93] Opus modeli toʻgʻrisini aytganda, hozirgi aynan bugungi kundagi Opus besh besh modeli dunyodagi eng zoʻr top modellardan biri.
+[0:56.41–0:56.69] Opus
+[0:56.77–0:57.13] modeli
+[0:57.43–0:57.93] toʻgʻrisini
+[0:58.05–0:58.55] aytganda,
+[0:58.65–0:59.15] hozirgi
+[0:59.31–0:59.59] aynan
+[0:59.69–1:00.05] bugungi
+[1:00.11–1:00.53] kundagi
+[1:00.95–1:01.23] Opus
+[1:01.33–1:01.49] besh
+[1:01.59–1:01.77] besh
+[1:01.81–1:02.17] modeli
+[1:02.51–1:03.01] dunyodagi
+[1:03.17–1:03.35] eng
+[1:03.47–1:03.69] zoʻr
+[1:03.83–1:04.01] top
+[1:04.11–1:04.73] modellardan
+[1:04.77–1:04.93] biri.
+
+## [1:05.23–1:09.97] U model Haiku Sonnetdan ancha aqlliroq, lekin ishlashi ham juda ham sekin.
+[1:05.23–1:05.25] U
+[1:05.33–1:05.75] model
+[1:05.97–1:06.29] Haiku
+[1:06.51–1:07.05] Sonnetdan
+[1:07.23–1:07.51] ancha
+[1:07.59–1:08.25] aqlliroq,
+[1:08.33–1:08.55] lekin
+[1:08.63–1:09.01] ishlashi
+[1:09.03–1:09.19] ham
+[1:09.25–1:09.43] juda
+[1:09.49–1:09.63] ham
+[1:09.67–1:09.97] sekin.
+
+## [1:10.17–1:16.15] Undan keyingisi, agar siz Max yoki Ultra planda boʻlsangiz, sizga yana bitta yangi model Fable modeli qoʻshiladi.
+[1:10.17–1:10.37] Undan
+[1:10.43–1:10.83] keyingisi,
+[1:10.91–1:11.15] agar
+[1:11.21–1:11.35] siz
+[1:11.43–1:11.63] Max
+[1:11.77–1:11.99] yoki
+[1:12.09–1:12.35] Ultra
+[1:12.41–1:12.75] planda
+[1:12.81–1:13.19] boʻlsangiz,
+[1:13.47–1:13.67] sizga
+[1:13.75–1:13.95] yana
+[1:13.99–1:14.21] bitta
+[1:14.29–1:14.53] yangi
+[1:14.57–1:14.89] model
+[1:15.03–1:15.39] Fable
+[1:15.43–1:15.71] modeli
+[1:15.73–1:16.15] qoʻshiladi.
+
+## [1:16.29–1:28.19] Bu Claudeʼning eng kuchli sunʼiy intellekt model oilasi boʻlib, unda har doim agar yangi model chiqsa, hamma qolgan modellardan juda ham zoʻr boʻlib chiqadi va narxi ham juda ham qimmat va uni ishlashi ham juda ham sekin.
+[1:16.29–1:16.35] Bu
+[1:16.47–1:16.93] Claudeʼning
+[1:17.01–1:17.15] eng
+[1:17.19–1:17.45] kuchli
+[1:17.51–1:17.71] sunʼiy
+[1:17.71–1:18.09] intellekt
+[1:18.11–1:18.39] model
+[1:18.51–1:18.85] oilasi
+[1:18.89–1:19.15] boʻlib,
+[1:19.25–1:19.45] unda
+[1:19.51–1:19.73] har
+[1:19.79–1:20.03] doim
+[1:20.11–1:20.31] agar
+[1:20.35–1:20.57] yangi
+[1:20.61–1:20.85] model
+[1:20.89–1:21.15] chiqsa,
+[1:21.51–1:21.75] hamma
+[1:21.79–1:22.05] qolgan
+[1:22.09–1:22.67] modellardan
+[1:22.73–1:22.91] juda
+[1:22.97–1:23.11] ham
+[1:23.19–1:23.37] zoʻr
+[1:23.41–1:23.57] boʻlib
+[1:23.61–1:23.89] chiqadi
+[1:24.35–1:24.43] va
+[1:24.67–1:25.03] narxi
+[1:25.07–1:25.21] ham
+[1:25.27–1:25.43] juda
+[1:25.47–1:25.55] ham
+[1:25.61–1:25.93] qimmat
+[1:26.13–1:26.19] va
+[1:26.27–1:26.39] uni
+[1:26.45–1:27.17] ishlashi
+[1:27.25–1:27.45] ham
+[1:27.51–1:27.69] juda
+[1:27.73–1:27.87] ham
+[1:27.93–1:28.19] sekin.
+
+## [1:28.35–1:30.47] Xoʻp, biz bilib oldik, bizda uch xil model bor.
+[1:28.35–1:28.51] Xoʻp,
+[1:28.55–1:28.65] biz
+[1:28.75–1:28.91] bilib
+[1:28.95–1:29.21] oldik,
+[1:29.25–1:29.53] bizda
+[1:29.65–1:29.75] uch
+[1:29.79–1:29.91] xil
+[1:29.97–1:30.25] model
+[1:30.31–1:30.47] bor.
+
+## [1:30.61–1:32.45] Va endi ularning oʻzining effort ham bor.
+[1:30.61–1:30.65] Va
+[1:30.77–1:30.95] endi
+[1:31.01–1:31.29] ularning
+[1:31.37–1:31.67] oʻzining
+[1:31.77–1:32.09] effort
+[1:32.15–1:32.29] ham
+[1:32.33–1:32.45] bor.
+
+## [1:32.59–1:35.95] Effort degani bu oʻsha model qancha bor kuchi bilan ishlashi.
+[1:32.59–1:32.93] Effort
+[1:32.93–1:33.25] degani
+[1:33.35–1:33.45] bu
+[1:33.87–1:34.05] oʻsha
+[1:34.09–1:34.37] model
+[1:34.47–1:34.77] qancha
+[1:34.85–1:35.03] bor
+[1:35.11–1:35.31] kuchi
+[1:35.35–1:35.55] bilan
+[1:35.61–1:35.95] ishlashi.
+
+## [1:36.15–1:37.93] Claudeʼda bizda besh xil effort bor.
+[1:36.15–1:36.55] Claudeʼda
+[1:36.61–1:36.87] bizda
+[1:36.93–1:37.11] besh
+[1:37.15–1:37.27] xil
+[1:37.35–1:37.69] effort
+[1:37.73–1:37.93] bor.
+
+## [1:38.19–1:47.45] Low bu eng pasti, yaʼni siz qachonki Lowni tanlab, misol uchun Sonnet modelini tanlaysiz, Sonnet modeli juda ham koʻp oʻzini harakat qilmasdan siz bergan vazifani bajaradi.
+[1:38.19–1:38.37] Low
+[1:38.45–1:38.53] bu
+[1:38.73–1:38.87] eng
+[1:38.91–1:39.19] pasti,
+[1:39.41–1:39.59] yaʼni
+[1:39.65–1:39.79] siz
+[1:39.83–1:40.19] qachonki
+[1:40.55–1:40.83] Lowni
+[1:40.89–1:41.29] tanlab,
+[1:41.31–1:41.53] misol
+[1:41.55–1:41.71] uchun
+[1:41.75–1:42.07] Sonnet
+[1:42.11–1:42.55] modelini
+[1:42.61–1:43.11] tanlaysiz,
+[1:43.41–1:43.69] Sonnet
+[1:43.73–1:44.03] modeli
+[1:44.09–1:44.27] juda
+[1:44.31–1:44.39] ham
+[1:44.45–1:44.59] koʻp
+[1:44.69–1:44.93] oʻzini
+[1:44.99–1:45.35] harakat
+[1:45.41–1:45.89] qilmasdan
+[1:46.15–1:46.29] siz
+[1:46.33–1:46.59] bergan
+[1:46.61–1:46.99] vazifani
+[1:47.03–1:47.45] bajaradi.
+
+## [1:47.77–2:00.10] Agar siz Opus modelini tanlab, High yoki Maxga qoʻyib qoʻysangiz, Opus modeli koʻp vaqtini sarflab, oʻsha mavzuning ichiga koʻproq kirib, vazifani yaxshiroq bajarishga harakat qiladi, va juda ham koʻp oʻylaydi.
+[1:47.77–1:48.01] Agar
+[1:48.09–1:48.31] siz
+[1:48.43–1:48.69] Opus
+[1:48.75–1:49.14] modelini
+[1:49.17–1:49.56] tanlab,
+[1:49.67–1:49.95] High
+[1:50.00–1:50.25] yoki
+[1:50.56–1:50.95] Maxga
+[1:51.02–1:51.17] qoʻyib
+[1:51.17–1:51.50] qoʻysangiz,
+[1:52.19–1:52.44] Opus
+[1:52.50–1:52.78] modeli
+[1:52.95–1:53.17] koʻp
+[1:53.23–1:53.59] vaqtini
+[1:53.64–1:54.14] sarflab,
+[1:54.23–1:54.42] oʻsha
+[1:54.66–1:54.97] mavzuning
+[1:54.97–1:55.22] ichiga
+[1:55.28–1:55.67] koʻproq
+[1:55.73–1:55.94] kirib,
+[1:56.25–1:56.72] vazifani
+[1:56.80–1:57.20] yaxshiroq
+[1:57.24–1:57.60] bajarishga
+[1:57.66–1:57.98] harakat
+[1:58.02–1:58.30] qiladi,
+[1:58.62–1:58.68] va
+[1:58.78–1:59.04] juda
+[1:59.10–1:59.26] ham
+[1:59.34–1:59.54] koʻp
+[1:59.72–2:00.10] oʻylaydi.
+
+## [2:00.28–2:16.64] Shuning uchun, agar sizda berayotgan vazifangiz, qandaydir oddiy bitta dokumentni oʻqib chiqish, yoki oddiy bitta narsani, prosto rangini, yoki shaklini oʻzgartirish kerak boʻladigan boʻlsa, Sonnet modelini High effortga qoʻyib ishlatishni maslahat beraman, chunki bu sizning juda ham tokeningizni kam sarflaydi, va oʻzi juda ham tez.
+[2:00.28–2:00.52] Shuning
+[2:00.52–2:00.74] uchun,
+[2:00.84–2:01.08] agar
+[2:01.12–2:01.44] sizda
+[2:01.70–2:02.16] berayotgan
+[2:02.22–2:02.80] vazifangiz,
+[2:03.00–2:03.32] qandaydir
+[2:03.34–2:03.54] oddiy
+[2:03.56–2:03.74] bitta
+[2:03.80–2:04.24] dokumentni
+[2:04.32–2:04.50] oʻqib
+[2:04.54–2:04.86] chiqish,
+[2:04.88–2:05.06] yoki
+[2:05.16–2:05.34] oddiy
+[2:05.36–2:05.54] bitta
+[2:05.60–2:06.02] narsani,
+[2:06.26–2:06.54] prosto
+[2:06.62–2:07.02] rangini,
+[2:07.08–2:07.28] yoki
+[2:07.32–2:07.72] shaklini
+[2:07.78–2:08.26] oʻzgartirish
+[2:08.30–2:08.50] kerak
+[2:08.54–2:08.94] boʻladigan
+[2:08.96–2:09.18] boʻlsa,
+[2:09.56–2:09.84] Sonnet
+[2:09.88–2:10.34] modelini
+[2:10.50–2:10.78] High
+[2:11.04–2:11.48] effortga
+[2:11.56–2:11.84] qoʻyib
+[2:11.88–2:12.28] ishlatishni
+[2:12.32–2:12.68] maslahat
+[2:12.70–2:13.04] beraman,
+[2:13.30–2:13.52] chunki
+[2:13.58–2:13.64] bu
+[2:13.72–2:13.98] sizning
+[2:14.02–2:14.20] juda
+[2:14.24–2:14.32] ham
+[2:14.36–2:14.74] tokeningizni
+[2:14.74–2:14.90] kam
+[2:14.94–2:15.44] sarflaydi,
+[2:15.60–2:15.68] va
+[2:15.86–2:16.02] oʻzi
+[2:16.08–2:16.24] juda
+[2:16.30–2:16.40] ham
+[2:16.48–2:16.64] tez.
+
+## [2:17.08–2:33.00] Agar sizda qandaydir qiyinroq vazifa boʻlsa, umumiy plan tuzish, arxitektura qilish kerak boʻladigan boʻlsa, Fable yoki Opus modellarini Extraga qoʻyib, yoki da High effortga qoʻyib ishlatish, juda ham sizga zoʻr tushadi, chunki u modellar oʻzi koʻproq oʻylashga moslashgan.
+[2:17.08–2:17.30] Agar
+[2:17.36–2:17.54] sizda
+[2:17.58–2:17.94] qandaydir
+[2:18.02–2:18.42] qiyinroq
+[2:18.62–2:18.96] vazifa
+[2:19.02–2:19.30] boʻlsa,
+[2:19.46–2:19.74] umumiy
+[2:19.84–2:20.08] plan
+[2:20.12–2:20.44] tuzish,
+[2:20.82–2:21.42] arxitektura
+[2:21.48–2:21.68] qilish
+[2:21.72–2:21.92] kerak
+[2:21.96–2:22.34] boʻladigan
+[2:22.38–2:22.58] boʻlsa,
+[2:22.96–2:23.32] Fable
+[2:23.36–2:23.56] yoki
+[2:23.68–2:23.92] Opus
+[2:23.98–2:24.66] modellarini
+[2:25.12–2:25.64] Extraga
+[2:25.70–2:26.00] qoʻyib,
+[2:26.06–2:26.30] yoki
+[2:26.36–2:26.42] da
+[2:27.04–2:27.30] High
+[2:27.40–2:27.80] effortga
+[2:27.88–2:28.08] qoʻyib
+[2:28.14–2:28.58] ishlatish,
+[2:28.66–2:28.82] juda
+[2:28.84–2:28.98] ham
+[2:29.02–2:29.22] sizga
+[2:29.30–2:29.46] zoʻr
+[2:29.52–2:29.84] tushadi,
+[2:30.14–2:30.34] chunki
+[2:30.40–2:30.42] u
+[2:30.48–2:30.90] modellar
+[2:31.04–2:31.20] oʻzi
+[2:31.26–2:31.62] koʻproq
+[2:31.72–2:32.20] oʻylashga
+[2:32.38–2:33.00] moslashgan.
+
+## [2:33.16–2:41.58] Lekin siz umumiy oʻrtacha, agar vazifalar boʻlsa, Opus besh besh modelini Medium effortga qoʻyib, toʻqson foiz tasklarni bemalol bajara oladi.
+[2:33.16–2:33.40] Lekin
+[2:33.46–2:33.74] siz
+[2:34.24–2:34.58] umumiy
+[2:34.70–2:35.08] oʻrtacha,
+[2:35.36–2:35.58] agar
+[2:35.62–2:36.06] vazifalar
+[2:36.08–2:36.32] boʻlsa,
+[2:36.68–2:36.94] Opus
+[2:37.02–2:37.18] besh
+[2:37.26–2:37.42] besh
+[2:37.46–2:37.86] modelini
+[2:37.96–2:38.38] Medium
+[2:38.52–2:38.92] effortga
+[2:38.92–2:39.06] qoʻyib,
+[2:39.22–2:39.52] toʻqson
+[2:39.58–2:39.80] foiz
+[2:39.86–2:40.36] tasklarni
+[2:40.50–2:40.94] bemalol
+[2:40.98–2:41.28] bajara
+[2:41.34–2:41.58] oladi.

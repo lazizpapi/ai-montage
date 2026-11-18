@@ -1,0 +1,986 @@
+[
+ {
+  "text": "Quad has now become insanely good at motion graphics and video editing, but the sound",
+  "start": 0.0,
+  "end": 3.68,
+  "words": [
+   {
+    "w": "Quad",
+    "start": 0.0,
+    "end": 0.18,
+    "p": 0.06
+   },
+   {
+    "w": "has",
+    "start": 0.18,
+    "end": 0.32,
+    "p": 0.99
+   },
+   {
+    "w": "now",
+    "start": 0.32,
+    "end": 0.5,
+    "p": 0.99
+   },
+   {
+    "w": "become",
+    "start": 0.5,
+    "end": 0.72,
+    "p": 1.0
+   },
+   {
+    "w": "insanely",
+    "start": 0.72,
+    "end": 1.2,
+    "p": 1.0
+   },
+   {
+    "w": "good",
+    "start": 1.2,
+    "end": 1.64,
+    "p": 1.0
+   },
+   {
+    "w": "at",
+    "start": 1.64,
+    "end": 1.82,
+    "p": 1.0
+   },
+   {
+    "w": "motion",
+    "start": 1.82,
+    "end": 2.04,
+    "p": 1.0
+   },
+   {
+    "w": "graphics",
+    "start": 2.04,
+    "end": 2.38,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 2.38,
+    "end": 2.64,
+    "p": 1.0
+   },
+   {
+    "w": "video",
+    "start": 2.64,
+    "end": 2.84,
+    "p": 1.0
+   },
+   {
+    "w": "editing,",
+    "start": 2.84,
+    "end": 3.14,
+    "p": 1.0
+   },
+   {
+    "w": "but",
+    "start": 3.22,
+    "end": 3.34,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 3.34,
+    "end": 3.42,
+    "p": 1.0
+   },
+   {
+    "w": "sound",
+    "start": 3.42,
+    "end": 3.68,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "effects it adds still suck.",
+  "start": 3.68,
+  "end": 4.82,
+  "words": [
+   {
+    "w": "effects",
+    "start": 3.68,
+    "end": 3.92,
+    "p": 1.0
+   },
+   {
+    "w": "it",
+    "start": 3.92,
+    "end": 4.14,
+    "p": 0.9
+   },
+   {
+    "w": "adds",
+    "start": 4.14,
+    "end": 4.32,
+    "p": 1.0
+   },
+   {
+    "w": "still",
+    "start": 4.32,
+    "end": 4.56,
+    "p": 1.0
+   },
+   {
+    "w": "suck.",
+    "start": 4.56,
+    "end": 4.82,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "To fix that, use these three free tools that add professional sounds to your timeline at",
+  "start": 4.98,
+  "end": 9.18,
+  "words": [
+   {
+    "w": "To",
+    "start": 4.98,
+    "end": 5.08,
+    "p": 1.0
+   },
+   {
+    "w": "fix",
+    "start": 5.08,
+    "end": 5.28,
+    "p": 1.0
+   },
+   {
+    "w": "that,",
+    "start": 5.28,
+    "end": 5.48,
+    "p": 1.0
+   },
+   {
+    "w": "use",
+    "start": 5.54,
+    "end": 5.7,
+    "p": 1.0
+   },
+   {
+    "w": "these",
+    "start": 5.7,
+    "end": 5.92,
+    "p": 0.99
+   },
+   {
+    "w": "three",
+    "start": 5.92,
+    "end": 6.28,
+    "p": 0.87
+   },
+   {
+    "w": "free",
+    "start": 6.28,
+    "end": 6.56,
+    "p": 0.99
+   },
+   {
+    "w": "tools",
+    "start": 6.56,
+    "end": 6.94,
+    "p": 1.0
+   },
+   {
+    "w": "that",
+    "start": 6.94,
+    "end": 7.18,
+    "p": 0.99
+   },
+   {
+    "w": "add",
+    "start": 7.18,
+    "end": 7.34,
+    "p": 1.0
+   },
+   {
+    "w": "professional",
+    "start": 7.34,
+    "end": 7.74,
+    "p": 1.0
+   },
+   {
+    "w": "sounds",
+    "start": 7.74,
+    "end": 8.08,
+    "p": 1.0
+   },
+   {
+    "w": "to",
+    "start": 8.08,
+    "end": 8.38,
+    "p": 1.0
+   },
+   {
+    "w": "your",
+    "start": 8.38,
+    "end": 8.42,
+    "p": 1.0
+   },
+   {
+    "w": "timeline",
+    "start": 8.42,
+    "end": 8.8,
+    "p": 0.99
+   },
+   {
+    "w": "at",
+    "start": 8.8,
+    "end": 9.18,
+    "p": 0.95
+   }
+  ]
+ },
+ {
+  "text": "the right place and the right level, just like a pro editor would.",
+  "start": 9.18,
+  "end": 11.66,
+  "words": [
+   {
+    "w": "the",
+    "start": 9.18,
+    "end": 9.28,
+    "p": 1.0
+   },
+   {
+    "w": "right",
+    "start": 9.28,
+    "end": 9.46,
+    "p": 1.0
+   },
+   {
+    "w": "place",
+    "start": 9.46,
+    "end": 9.76,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 9.76,
+    "end": 9.94,
+    "p": 0.99
+   },
+   {
+    "w": "the",
+    "start": 9.94,
+    "end": 10.06,
+    "p": 0.99
+   },
+   {
+    "w": "right",
+    "start": 10.06,
+    "end": 10.22,
+    "p": 1.0
+   },
+   {
+    "w": "level,",
+    "start": 10.22,
+    "end": 10.5,
+    "p": 1.0
+   },
+   {
+    "w": "just",
+    "start": 10.54,
+    "end": 10.74,
+    "p": 1.0
+   },
+   {
+    "w": "like",
+    "start": 10.74,
+    "end": 10.94,
+    "p": 1.0
+   },
+   {
+    "w": "a",
+    "start": 10.94,
+    "end": 11.06,
+    "p": 1.0
+   },
+   {
+    "w": "pro",
+    "start": 11.06,
+    "end": 11.18,
+    "p": 0.85
+   },
+   {
+    "w": "editor",
+    "start": 11.18,
+    "end": 11.42,
+    "p": 0.93
+   },
+   {
+    "w": "would.",
+    "start": 11.42,
+    "end": 11.66,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "The first is OpenVerse API, which gives your AI agent access to over 5 million high-quality",
+  "start": 11.78,
+  "end": 16.18,
+  "words": [
+   {
+    "w": "The",
+    "start": 11.78,
+    "end": 11.88,
+    "p": 1.0
+   },
+   {
+    "w": "first",
+    "start": 11.88,
+    "end": 12.02,
+    "p": 1.0
+   },
+   {
+    "w": "is",
+    "start": 12.02,
+    "end": 12.18,
+    "p": 1.0
+   },
+   {
+    "w": "OpenVerse",
+    "start": 12.18,
+    "end": 12.82,
+    "p": 0.81
+   },
+   {
+    "w": "API,",
+    "start": 12.82,
+    "end": 13.08,
+    "p": 0.98
+   },
+   {
+    "w": "which",
+    "start": 13.46,
+    "end": 13.64,
+    "p": 1.0
+   },
+   {
+    "w": "gives",
+    "start": 13.64,
+    "end": 13.82,
+    "p": 1.0
+   },
+   {
+    "w": "your",
+    "start": 13.82,
+    "end": 13.98,
+    "p": 1.0
+   },
+   {
+    "w": "AI",
+    "start": 13.98,
+    "end": 14.16,
+    "p": 1.0
+   },
+   {
+    "w": "agent",
+    "start": 14.16,
+    "end": 14.4,
+    "p": 0.99
+   },
+   {
+    "w": "access",
+    "start": 14.4,
+    "end": 14.7,
+    "p": 1.0
+   },
+   {
+    "w": "to",
+    "start": 14.7,
+    "end": 14.9,
+    "p": 1.0
+   },
+   {
+    "w": "over",
+    "start": 14.9,
+    "end": 15.0,
+    "p": 1.0
+   },
+   {
+    "w": "5",
+    "start": 15.0,
+    "end": 15.3,
+    "p": 0.93
+   },
+   {
+    "w": "million",
+    "start": 15.3,
+    "end": 15.62,
+    "p": 1.0
+   },
+   {
+    "w": "high",
+    "start": 15.62,
+    "end": 15.9,
+    "p": 1.0
+   },
+   {
+    "w": "-quality",
+    "start": 15.9,
+    "end": 16.18,
+    "p": 0.9
+   }
+  ]
+ },
+ {
+  "text": "sound effects that it can search and download on its own.",
+  "start": 16.18,
+  "end": 18.28,
+  "words": [
+   {
+    "w": "sound",
+    "start": 16.18,
+    "end": 16.46,
+    "p": 1.0
+   },
+   {
+    "w": "effects",
+    "start": 16.46,
+    "end": 16.72,
+    "p": 1.0
+   },
+   {
+    "w": "that",
+    "start": 16.72,
+    "end": 16.96,
+    "p": 1.0
+   },
+   {
+    "w": "it",
+    "start": 16.96,
+    "end": 17.06,
+    "p": 1.0
+   },
+   {
+    "w": "can",
+    "start": 17.06,
+    "end": 17.1,
+    "p": 1.0
+   },
+   {
+    "w": "search",
+    "start": 17.1,
+    "end": 17.34,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 17.34,
+    "end": 17.48,
+    "p": 1.0
+   },
+   {
+    "w": "download",
+    "start": 17.48,
+    "end": 17.76,
+    "p": 1.0
+   },
+   {
+    "w": "on",
+    "start": 17.76,
+    "end": 17.96,
+    "p": 1.0
+   },
+   {
+    "w": "its",
+    "start": 17.96,
+    "end": 18.08,
+    "p": 1.0
+   },
+   {
+    "w": "own.",
+    "start": 18.08,
+    "end": 18.28,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "The second is RealSFX, which studies your timeline, finds each moment that needs a sound,",
+  "start": 18.34,
+  "end": 22.84,
+  "words": [
+   {
+    "w": "The",
+    "start": 18.34,
+    "end": 18.46,
+    "p": 1.0
+   },
+   {
+    "w": "second",
+    "start": 18.46,
+    "end": 18.7,
+    "p": 1.0
+   },
+   {
+    "w": "is",
+    "start": 18.7,
+    "end": 18.86,
+    "p": 1.0
+   },
+   {
+    "w": "RealSFX,",
+    "start": 18.86,
+    "end": 19.6,
+    "p": 0.92
+   },
+   {
+    "w": "which",
+    "start": 19.88,
+    "end": 20.04,
+    "p": 1.0
+   },
+   {
+    "w": "studies",
+    "start": 20.04,
+    "end": 20.32,
+    "p": 1.0
+   },
+   {
+    "w": "your",
+    "start": 20.32,
+    "end": 20.54,
+    "p": 1.0
+   },
+   {
+    "w": "timeline,",
+    "start": 20.54,
+    "end": 20.94,
+    "p": 1.0
+   },
+   {
+    "w": "finds",
+    "start": 21.14,
+    "end": 21.32,
+    "p": 1.0
+   },
+   {
+    "w": "each",
+    "start": 21.32,
+    "end": 21.66,
+    "p": 1.0
+   },
+   {
+    "w": "moment",
+    "start": 21.66,
+    "end": 21.98,
+    "p": 1.0
+   },
+   {
+    "w": "that",
+    "start": 21.98,
+    "end": 22.16,
+    "p": 1.0
+   },
+   {
+    "w": "needs",
+    "start": 22.16,
+    "end": 22.34,
+    "p": 1.0
+   },
+   {
+    "w": "a",
+    "start": 22.34,
+    "end": 22.5,
+    "p": 1.0
+   },
+   {
+    "w": "sound,",
+    "start": 22.5,
+    "end": 22.84,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "and adds one at the exact frame.",
+  "start": 22.86,
+  "end": 24.36,
+  "words": [
+   {
+    "w": "and",
+    "start": 22.86,
+    "end": 23.02,
+    "p": 1.0
+   },
+   {
+    "w": "adds",
+    "start": 23.02,
+    "end": 23.32,
+    "p": 1.0
+   },
+   {
+    "w": "one",
+    "start": 23.32,
+    "end": 23.48,
+    "p": 1.0
+   },
+   {
+    "w": "at",
+    "start": 23.48,
+    "end": 23.66,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 23.66,
+    "end": 23.7,
+    "p": 1.0
+   },
+   {
+    "w": "exact",
+    "start": 23.7,
+    "end": 23.98,
+    "p": 1.0
+   },
+   {
+    "w": "frame.",
+    "start": 23.98,
+    "end": 24.36,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "And finally, if it still can't find the right sound effect, use Earshot to generate a brand",
+  "start": 24.5,
+  "end": 28.32,
+  "words": [
+   {
+    "w": "And",
+    "start": 24.5,
+    "end": 24.6,
+    "p": 1.0
+   },
+   {
+    "w": "finally,",
+    "start": 24.6,
+    "end": 24.92,
+    "p": 1.0
+   },
+   {
+    "w": "if",
+    "start": 24.98,
+    "end": 25.08,
+    "p": 1.0
+   },
+   {
+    "w": "it",
+    "start": 25.08,
+    "end": 25.14,
+    "p": 1.0
+   },
+   {
+    "w": "still",
+    "start": 25.14,
+    "end": 25.34,
+    "p": 1.0
+   },
+   {
+    "w": "can't",
+    "start": 25.34,
+    "end": 25.6,
+    "p": 1.0
+   },
+   {
+    "w": "find",
+    "start": 25.6,
+    "end": 25.8,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 25.8,
+    "end": 25.92,
+    "p": 1.0
+   },
+   {
+    "w": "right",
+    "start": 25.92,
+    "end": 26.02,
+    "p": 1.0
+   },
+   {
+    "w": "sound",
+    "start": 26.02,
+    "end": 26.24,
+    "p": 1.0
+   },
+   {
+    "w": "effect,",
+    "start": 26.24,
+    "end": 26.5,
+    "p": 1.0
+   },
+   {
+    "w": "use",
+    "start": 26.62,
+    "end": 26.8,
+    "p": 1.0
+   },
+   {
+    "w": "Earshot",
+    "start": 26.8,
+    "end": 27.46,
+    "p": 0.95
+   },
+   {
+    "w": "to",
+    "start": 27.46,
+    "end": 27.6,
+    "p": 1.0
+   },
+   {
+    "w": "generate",
+    "start": 27.6,
+    "end": 27.88,
+    "p": 1.0
+   },
+   {
+    "w": "a",
+    "start": 27.88,
+    "end": 28.1,
+    "p": 1.0
+   },
+   {
+    "w": "brand",
+    "start": 28.1,
+    "end": 28.32,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "new one in code, or even a whole sound kit that fits your project.",
+  "start": 28.32,
+  "end": 31.26,
+  "words": [
+   {
+    "w": "new",
+    "start": 28.32,
+    "end": 28.62,
+    "p": 0.17
+   },
+   {
+    "w": "one",
+    "start": 28.62,
+    "end": 28.86,
+    "p": 0.98
+   },
+   {
+    "w": "in",
+    "start": 28.86,
+    "end": 29.08,
+    "p": 0.97
+   },
+   {
+    "w": "code,",
+    "start": 29.08,
+    "end": 29.38,
+    "p": 0.98
+   },
+   {
+    "w": "or",
+    "start": 29.48,
+    "end": 29.62,
+    "p": 1.0
+   },
+   {
+    "w": "even",
+    "start": 29.62,
+    "end": 29.76,
+    "p": 0.99
+   },
+   {
+    "w": "a",
+    "start": 29.76,
+    "end": 29.86,
+    "p": 1.0
+   },
+   {
+    "w": "whole",
+    "start": 29.86,
+    "end": 29.96,
+    "p": 1.0
+   },
+   {
+    "w": "sound",
+    "start": 29.96,
+    "end": 30.22,
+    "p": 0.99
+   },
+   {
+    "w": "kit",
+    "start": 30.22,
+    "end": 30.42,
+    "p": 0.97
+   },
+   {
+    "w": "that",
+    "start": 30.42,
+    "end": 30.6,
+    "p": 1.0
+   },
+   {
+    "w": "fits",
+    "start": 30.6,
+    "end": 30.78,
+    "p": 1.0
+   },
+   {
+    "w": "your",
+    "start": 30.78,
+    "end": 30.94,
+    "p": 1.0
+   },
+   {
+    "w": "project.",
+    "start": 30.94,
+    "end": 31.26,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "So if you want all three of these, just comment sound down below and I'll send you the links",
+  "start": 31.46,
+  "end": 34.54,
+  "words": [
+   {
+    "w": "So",
+    "start": 31.46,
+    "end": 31.54,
+    "p": 0.99
+   },
+   {
+    "w": "if",
+    "start": 31.54,
+    "end": 31.66,
+    "p": 0.97
+   },
+   {
+    "w": "you",
+    "start": 31.66,
+    "end": 31.66,
+    "p": 1.0
+   },
+   {
+    "w": "want",
+    "start": 31.66,
+    "end": 31.82,
+    "p": 1.0
+   },
+   {
+    "w": "all",
+    "start": 31.82,
+    "end": 31.94,
+    "p": 1.0
+   },
+   {
+    "w": "three",
+    "start": 31.94,
+    "end": 32.18,
+    "p": 0.98
+   },
+   {
+    "w": "of",
+    "start": 32.18,
+    "end": 32.28,
+    "p": 1.0
+   },
+   {
+    "w": "these,",
+    "start": 32.28,
+    "end": 32.42,
+    "p": 1.0
+   },
+   {
+    "w": "just",
+    "start": 32.46,
+    "end": 32.62,
+    "p": 1.0
+   },
+   {
+    "w": "comment",
+    "start": 32.62,
+    "end": 32.88,
+    "p": 1.0
+   },
+   {
+    "w": "sound",
+    "start": 32.88,
+    "end": 33.16,
+    "p": 0.86
+   },
+   {
+    "w": "down",
+    "start": 33.16,
+    "end": 33.38,
+    "p": 1.0
+   },
+   {
+    "w": "below",
+    "start": 33.38,
+    "end": 33.7,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 33.7,
+    "end": 33.94,
+    "p": 0.76
+   },
+   {
+    "w": "I'll",
+    "start": 33.94,
+    "end": 34.04,
+    "p": 1.0
+   },
+   {
+    "w": "send",
+    "start": 34.04,
+    "end": 34.2,
+    "p": 1.0
+   },
+   {
+    "w": "you",
+    "start": 34.2,
+    "end": 34.3,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 34.3,
+    "end": 34.38,
+    "p": 1.0
+   },
+   {
+    "w": "links",
+    "start": 34.38,
+    "end": 34.54,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "directly.",
+  "start": 34.54,
+  "end": 34.76,
+  "words": [
+   {
+    "w": "directly.",
+    "start": 34.54,
+    "end": 34.76,
+    "p": 1.0
+   }
+  ]
+ }
+]

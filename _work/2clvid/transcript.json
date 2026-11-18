@@ -1,0 +1,831 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Eng qizigʻi bunaqa videolarni hech qanaqa Veo, Seedance yoki oʻsha AI video modellari yaratmagan,",
+   "start": 0.22,
+   "end": 5.341,
+   "words": [
+    {
+     "w": "Eng",
+     "start": 0.22,
+     "end": 0.34
+    },
+    {
+     "w": "qizigʻi",
+     "start": 0.38,
+     "end": 0.64
+    },
+    {
+     "w": "bunaqa",
+     "start": 0.74,
+     "end": 1.0
+    },
+    {
+     "w": "videolarni",
+     "start": 1.04,
+     "end": 1.54
+    },
+    {
+     "w": "hech",
+     "start": 1.64,
+     "end": 1.78
+    },
+    {
+     "w": "qanaqa",
+     "start": 1.8,
+     "end": 2.1
+    },
+    {
+     "w": "Veo",
+     "start": 2.16,
+     "end": 2.441
+    },
+    {
+     "w": "Seedance",
+     "start": 2.581,
+     "end": 3.061
+    },
+    {
+     "w": "yoki",
+     "start": 3.081,
+     "end": 3.281
+    },
+    {
+     "w": "oʻsha",
+     "start": 3.401,
+     "end": 3.621
+    },
+    {
+     "w": "AI",
+     "start": 3.941,
+     "end": 4.061
+    },
+    {
+     "w": "video",
+     "start": 4.121,
+     "end": 4.341
+    },
+    {
+     "w": "modellari",
+     "start": 4.381,
+     "end": 4.781
+    },
+    {
+     "w": "yaratmagan",
+     "start": 4.821,
+     "end": 5.341
+    }
+   ]
+  },
+  {
+   "text": "balki biz biladigan, oʻzimizning AI agentlar, balki Claude yoki ChatGPT yaratgan.",
+   "start": 5.401,
+   "end": 10.362,
+   "words": [
+    {
+     "w": "balki",
+     "start": 5.401,
+     "end": 5.721
+    },
+    {
+     "w": "biz",
+     "start": 5.881,
+     "end": 6.001
+    },
+    {
+     "w": "biladigan",
+     "start": 6.101,
+     "end": 6.581
+    },
+    {
+     "w": "oʻzimizning",
+     "start": 6.961,
+     "end": 7.622
+    },
+    {
+     "w": "AI",
+     "start": 7.642,
+     "end": 7.722
+    },
+    {
+     "w": "agentlar",
+     "start": 7.762,
+     "end": 8.162
+    },
+    {
+     "w": "balki",
+     "start": 8.202,
+     "end": 8.502
+    },
+    {
+     "w": "Claude",
+     "start": 8.642,
+     "end": 9.162
+    },
+    {
+     "w": "yoki",
+     "start": 9.162,
+     "end": 9.342
+    },
+    {
+     "w": "ChatGPT",
+     "start": 9.402,
+     "end": 9.842
+    },
+    {
+     "w": "yaratgan",
+     "start": 9.962,
+     "end": 10.362
+    }
+   ]
+  },
+  {
+   "text": "Bu videoda man sizga xuddi mana shunaqa AI videolarni yaratishni oʻrgataman.",
+   "start": 10.622,
+   "end": 14.363,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 10.622,
+     "end": 10.682
+    },
+    {
+     "w": "videoda",
+     "start": 10.762,
+     "end": 11.122
+    },
+    {
+     "w": "man",
+     "start": 11.222,
+     "end": 11.382
+    },
+    {
+     "w": "sizga",
+     "start": 11.422,
+     "end": 11.682
+    },
+    {
+     "w": "xuddi",
+     "start": 11.783,
+     "end": 11.983
+    },
+    {
+     "w": "mana",
+     "start": 12.003,
+     "end": 12.143
+    },
+    {
+     "w": "shunaqa",
+     "start": 12.163,
+     "end": 12.443
+    },
+    {
+     "w": "AI",
+     "start": 12.723,
+     "end": 12.803
+    },
+    {
+     "w": "videolarni",
+     "start": 12.863,
+     "end": 13.363
+    },
+    {
+     "w": "yaratishni",
+     "start": 13.403,
+     "end": 13.823
+    },
+    {
+     "w": "oʻrgataman",
+     "start": 13.883,
+     "end": 14.363
+    }
+   ]
+  },
+  {
+   "text": "Eng qizigʻi bu narsa sizga toʻliq tekinga tushadi.",
+   "start": 14.543,
+   "end": 16.804,
+   "words": [
+    {
+     "w": "Eng",
+     "start": 14.543,
+     "end": 14.663
+    },
+    {
+     "w": "qizigʻi",
+     "start": 14.703,
+     "end": 15.003
+    },
+    {
+     "w": "bu",
+     "start": 15.083,
+     "end": 15.163
+    },
+    {
+     "w": "narsa",
+     "start": 15.203,
+     "end": 15.443
+    },
+    {
+     "w": "sizga",
+     "start": 15.483,
+     "end": 15.683
+    },
+    {
+     "w": "toʻliq",
+     "start": 15.763,
+     "end": 16.063
+    },
+    {
+     "w": "tekinga",
+     "start": 16.123,
+     "end": 16.464
+    },
+    {
+     "w": "tushadi",
+     "start": 16.504,
+     "end": 16.804
+    }
+   ]
+  },
+  {
+   "text": "Chunki bu narsani biz Claude yordamida yaratamiz.",
+   "start": 17.124,
+   "end": 19.484,
+   "words": [
+    {
+     "w": "Chunki",
+     "start": 17.124,
+     "end": 17.324
+    },
+    {
+     "w": "bu",
+     "start": 17.364,
+     "end": 17.424
+    },
+    {
+     "w": "narsani",
+     "start": 17.484,
+     "end": 17.844
+    },
+    {
+     "w": "biz",
+     "start": 17.884,
+     "end": 17.984
+    },
+    {
+     "w": "Claude",
+     "start": 18.124,
+     "end": 18.444
+    },
+    {
+     "w": "yordamida",
+     "start": 18.444,
+     "end": 18.904
+    },
+    {
+     "w": "yaratamiz",
+     "start": 18.984,
+     "end": 19.484
+    }
+   ]
+  },
+  {
+   "text": "OK, bunaqa videolar oʻzi sizga Claude yordamida yaratiladi, va sizga Claudeʼning oʻzi kerak boʻladi xolos.",
+   "start": 19.624,
+   "end": 24.865,
+   "words": [
+    {
+     "w": "OK",
+     "start": 19.624,
+     "end": 19.724
+    },
+    {
+     "w": "bunaqa",
+     "start": 19.864,
+     "end": 20.104
+    },
+    {
+     "w": "videolar",
+     "start": 20.144,
+     "end": 20.544
+    },
+    {
+     "w": "oʻzi",
+     "start": 20.664,
+     "end": 20.824
+    },
+    {
+     "w": "sizga",
+     "start": 20.884,
+     "end": 21.145
+    },
+    {
+     "w": "Claude",
+     "start": 21.245,
+     "end": 21.545
+    },
+    {
+     "w": "yordamida",
+     "start": 21.545,
+     "end": 21.905
+    },
+    {
+     "w": "yaratiladi",
+     "start": 21.965,
+     "end": 22.485
+    },
+    {
+     "w": "va",
+     "start": 22.665,
+     "end": 22.725
+    },
+    {
+     "w": "sizga",
+     "start": 22.785,
+     "end": 23.025
+    },
+    {
+     "w": "Claudeʼning",
+     "start": 23.105,
+     "end": 23.565
+    },
+    {
+     "w": "oʻzi",
+     "start": 23.665,
+     "end": 23.885
+    },
+    {
+     "w": "kerak",
+     "start": 23.985,
+     "end": 24.225
+    },
+    {
+     "w": "boʻladi",
+     "start": 24.245,
+     "end": 24.505
+    },
+    {
+     "w": "xolos",
+     "start": 24.525,
+     "end": 24.865
+    }
+   ]
+  },
+  {
+   "text": "Agar sizda Pro planingiz boʻlsa, albatta bu juda ham zoʻr, chunki siz Opus modelidan foydalana olasiz,",
+   "start": 25.225,
+   "end": 30.607,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 25.225,
+     "end": 25.445
+    },
+    {
+     "w": "sizda",
+     "start": 25.465,
+     "end": 25.665
+    },
+    {
+     "w": "Pro",
+     "start": 25.725,
+     "end": 25.866
+    },
+    {
+     "w": "planingiz",
+     "start": 25.926,
+     "end": 26.246
+    },
+    {
+     "w": "boʻlsa",
+     "start": 26.266,
+     "end": 26.466
+    },
+    {
+     "w": "albatta",
+     "start": 26.526,
+     "end": 26.846
+    },
+    {
+     "w": "bu",
+     "start": 27.006,
+     "end": 27.066
+    },
+    {
+     "w": "juda",
+     "start": 27.126,
+     "end": 27.306
+    },
+    {
+     "w": "ham",
+     "start": 27.346,
+     "end": 27.446
+    },
+    {
+     "w": "zoʻr",
+     "start": 27.506,
+     "end": 27.686
+    },
+    {
+     "w": "chunki",
+     "start": 27.746,
+     "end": 27.966
+    },
+    {
+     "w": "siz",
+     "start": 27.986,
+     "end": 28.126
+    },
+    {
+     "w": "Opus",
+     "start": 28.486,
+     "end": 28.786
+    },
+    {
+     "w": "modelidan",
+     "start": 29.286,
+     "end": 29.726
+    },
+    {
+     "w": "foydalana",
+     "start": 29.746,
+     "end": 30.186
+    },
+    {
+     "w": "olasiz",
+     "start": 30.246,
+     "end": 30.607
+    }
+   ]
+  },
+  {
+   "text": "va yaxshiroq sifatli videolar qila olasiz.",
+   "start": 30.667,
+   "end": 32.887,
+   "words": [
+    {
+     "w": "va",
+     "start": 30.667,
+     "end": 30.767
+    },
+    {
+     "w": "yaxshiroq",
+     "start": 31.147,
+     "end": 31.547
+    },
+    {
+     "w": "sifatli",
+     "start": 31.587,
+     "end": 32.027
+    },
+    {
+     "w": "videolar",
+     "start": 32.107,
+     "end": 32.407
+    },
+    {
+     "w": "qila",
+     "start": 32.427,
+     "end": 32.547
+    },
+    {
+     "w": "olasiz",
+     "start": 32.587,
+     "end": 32.887
+    }
+   ]
+  },
+  {
+   "text": "Birinchidan, albatta, biz oʻzimizning Claude ilovasini yuklab olamiz, chunki buni biz hech qanaqa brauzer orqali yaratmaymiz.",
+   "start": 32.927,
+   "end": 38.528,
+   "words": [
+    {
+     "w": "Birinchidan",
+     "start": 32.927,
+     "end": 33.227
+    },
+    {
+     "w": "albatta",
+     "start": 33.227,
+     "end": 33.507
+    },
+    {
+     "w": "biz",
+     "start": 33.567,
+     "end": 33.667
+    },
+    {
+     "w": "oʻzimizning",
+     "start": 33.867,
+     "end": 34.267
+    },
+    {
+     "w": "Claude",
+     "start": 34.307,
+     "end": 34.567
+    },
+    {
+     "w": "ilovasini",
+     "start": 34.567,
+     "end": 34.967
+    },
+    {
+     "w": "yuklab",
+     "start": 35.007,
+     "end": 35.268
+    },
+    {
+     "w": "olamiz",
+     "start": 35.308,
+     "end": 35.608
+    },
+    {
+     "w": "chunki",
+     "start": 35.728,
+     "end": 35.968
+    },
+    {
+     "w": "buni",
+     "start": 36.028,
+     "end": 36.188
+    },
+    {
+     "w": "biz",
+     "start": 36.248,
+     "end": 36.368
+    },
+    {
+     "w": "hech",
+     "start": 36.728,
+     "end": 36.868
+    },
+    {
+     "w": "qanaqa",
+     "start": 36.888,
+     "end": 37.108
+    },
+    {
+     "w": "brauzer",
+     "start": 37.148,
+     "end": 37.488
+    },
+    {
+     "w": "orqali",
+     "start": 37.548,
+     "end": 37.888
+    },
+    {
+     "w": "yaratmaymiz",
+     "start": 37.968,
+     "end": 38.528
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, Claude ilovasini yuklab olganimizdan soʻng, siz oʻshanaqa videolarni yaratishingiz uchun, albatta, sizga juda zoʻr prompt berishingiz kerak.",
+   "start": 38.948,
+   "end": 46.47,
+   "words": [
+    {
+     "w": "Xoʻp",
+     "start": 38.948,
+     "end": 39.148
+    },
+    {
+     "w": "Claude",
+     "start": 39.228,
+     "end": 39.508
+    },
+    {
+     "w": "ilovasini",
+     "start": 39.508,
+     "end": 39.909
+    },
+    {
+     "w": "yuklab",
+     "start": 39.949,
+     "end": 40.209
+    },
+    {
+     "w": "olganimizdan",
+     "start": 40.229,
+     "end": 40.789
+    },
+    {
+     "w": "soʻng",
+     "start": 40.869,
+     "end": 41.129
+    },
+    {
+     "w": "siz",
+     "start": 41.469,
+     "end": 41.789
+    },
+    {
+     "w": "oʻshanaqa",
+     "start": 42.169,
+     "end": 42.489
+    },
+    {
+     "w": "videolarni",
+     "start": 42.529,
+     "end": 42.849
+    },
+    {
+     "w": "yaratishingiz",
+     "start": 42.849,
+     "end": 43.329
+    },
+    {
+     "w": "uchun",
+     "start": 43.329,
+     "end": 43.569
+    },
+    {
+     "w": "albatta",
+     "start": 43.729,
+     "end": 44.129
+    },
+    {
+     "w": "sizga",
+     "start": 44.369,
+     "end": 44.59
+    },
+    {
+     "w": "juda",
+     "start": 44.63,
+     "end": 44.81
+    },
+    {
+     "w": "zoʻr",
+     "start": 45.25,
+     "end": 45.47
+    },
+    {
+     "w": "prompt",
+     "start": 45.55,
+     "end": 45.79
+    },
+    {
+     "w": "berishingiz",
+     "start": 45.83,
+     "end": 46.19
+    },
+    {
+     "w": "kerak",
+     "start": 46.23,
+     "end": 46.47
+    }
+   ]
+  },
+  {
+   "text": "Oʻzi prompt yozishning har xil yoʻllari bor, lekin bu qanchalik detalli boʻlsa,",
+   "start": 46.87,
+   "end": 50.871,
+   "words": [
+    {
+     "w": "Oʻzi",
+     "start": 46.87,
+     "end": 47.03
+    },
+    {
+     "w": "prompt",
+     "start": 47.09,
+     "end": 47.37
+    },
+    {
+     "w": "yozishning",
+     "start": 47.47,
+     "end": 47.89
+    },
+    {
+     "w": "har",
+     "start": 47.91,
+     "end": 48.07
+    },
+    {
+     "w": "xil",
+     "start": 48.13,
+     "end": 48.25
+    },
+    {
+     "w": "yoʻllari",
+     "start": 48.31,
+     "end": 48.65
+    },
+    {
+     "w": "bor",
+     "start": 48.71,
+     "end": 48.93
+    },
+    {
+     "w": "lekin",
+     "start": 49.07,
+     "end": 49.331
+    },
+    {
+     "w": "bu",
+     "start": 49.391,
+     "end": 49.451
+    },
+    {
+     "w": "qanchalik",
+     "start": 49.531,
+     "end": 50.071
+    },
+    {
+     "w": "detalli",
+     "start": 50.151,
+     "end": 50.551
+    },
+    {
+     "w": "boʻlsa",
+     "start": 50.591,
+     "end": 50.871
+    }
+   ]
+  },
+  {
+   "text": "va juda ham har bitta qoidalari toʻliq koʻrsatilgan boʻlsa,",
+   "start": 51.051,
+   "end": 54.512,
+   "words": [
+    {
+     "w": "va",
+     "start": 51.051,
+     "end": 51.131
+    },
+    {
+     "w": "juda",
+     "start": 51.231,
+     "end": 51.411
+    },
+    {
+     "w": "ham",
+     "start": 51.451,
+     "end": 51.571
+    },
+    {
+     "w": "har",
+     "start": 51.911,
+     "end": 52.071
+    },
+    {
+     "w": "bitta",
+     "start": 52.111,
+     "end": 52.411
+    },
+    {
+     "w": "qoidalari",
+     "start": 52.931,
+     "end": 53.431
+    },
+    {
+     "w": "toʻliq",
+     "start": 53.471,
+     "end": 53.711
+    },
+    {
+     "w": "koʻrsatilgan",
+     "start": 53.751,
+     "end": 54.252
+    },
+    {
+     "w": "boʻlsa",
+     "start": 54.292,
+     "end": 54.512
+    }
+   ]
+  },
+  {
+   "text": "sizning videongiz yaxshi chiqadi.",
+   "start": 54.872,
+   "end": 56.052,
+   "words": [
+    {
+     "w": "sizning",
+     "start": 54.872,
+     "end": 55.112
+    },
+    {
+     "w": "videongiz",
+     "start": 55.112,
+     "end": 55.412
+    },
+    {
+     "w": "yaxshi",
+     "start": 55.452,
+     "end": 55.672
+    },
+    {
+     "w": "chiqadi",
+     "start": 55.712,
+     "end": 56.052
+    }
+   ]
+  }
+ ]
+}

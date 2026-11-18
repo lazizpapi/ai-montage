@@ -1,0 +1,708 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Yaʼni ChatPlace, agar bilsangiz, qanaqadir reels joylaganingizdan soʻng, oʻsha reelsga qanaqadir bitta kalit soʻz aytib qoldirasiz.",
+   "start": 0.06,
+   "end": 6.663,
+   "words": [
+    {
+     "w": "Yaʼni",
+     "start": 0.06,
+     "end": 0.28
+    },
+    {
+     "w": "chatpleys",
+     "start": 0.92,
+     "end": 1.401
+    },
+    {
+     "w": "agar",
+     "start": 1.461,
+     "end": 1.661
+    },
+    {
+     "w": "bilsangiz",
+     "start": 1.721,
+     "end": 2.141
+    },
+    {
+     "w": "qanaqadir",
+     "start": 2.681,
+     "end": 3.021
+    },
+    {
+     "w": "rils",
+     "start": 3.041,
+     "end": 3.241
+    },
+    {
+     "w": "joylaganingizdan",
+     "start": 3.301,
+     "end": 3.882
+    },
+    {
+     "w": "soʻng",
+     "start": 3.962,
+     "end": 4.142
+    },
+    {
+     "w": "oʻsha",
+     "start": 4.222,
+     "end": 4.382
+    },
+    {
+     "w": "rilsga",
+     "start": 4.422,
+     "end": 4.782
+    },
+    {
+     "w": "qanaqadir",
+     "start": 4.902,
+     "end": 5.242
+    },
+    {
+     "w": "bitta",
+     "start": 5.282,
+     "end": 5.462
+    },
+    {
+     "w": "kalit",
+     "start": 5.542,
+     "end": 5.823
+    },
+    {
+     "w": "soʻz",
+     "start": 5.863,
+     "end": 5.943
+    },
+    {
+     "w": "aytib",
+     "start": 5.943,
+     "end": 6.103
+    },
+    {
+     "w": "qoldirasiz",
+     "start": 6.123,
+     "end": 6.663
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun, mana shu kommentga plus yozib qoldirsangiz, mana shu sizga mana shu linkni tashlab beraman deb, biz koʻpincha kontent qilamiz.",
+   "start": 6.703,
+   "end": 13.546,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 6.703,
+     "end": 6.943
+    },
+    {
+     "w": "uchun",
+     "start": 6.983,
+     "end": 7.163
+    },
+    {
+     "w": "mana",
+     "start": 7.763,
+     "end": 7.943
+    },
+    {
+     "w": "shu",
+     "start": 7.983,
+     "end": 8.084
+    },
+    {
+     "w": "kommentga",
+     "start": 8.704,
+     "end": 9.044
+    },
+    {
+     "w": "plyus",
+     "start": 9.104,
+     "end": 9.304
+    },
+    {
+     "w": "yozib",
+     "start": 9.364,
+     "end": 9.544
+    },
+    {
+     "w": "qoldirsangiz",
+     "start": 9.584,
+     "end": 10.144
+    },
+    {
+     "w": "mana",
+     "start": 10.204,
+     "end": 10.364
+    },
+    {
+     "w": "shu",
+     "start": 10.364,
+     "end": 10.425
+    },
+    {
+     "w": "sizga",
+     "start": 10.425,
+     "end": 10.605
+    },
+    {
+     "w": "mana",
+     "start": 10.665,
+     "end": 10.825
+    },
+    {
+     "w": "shu",
+     "start": 10.825,
+     "end": 10.905
+    },
+    {
+     "w": "linkni",
+     "start": 10.925,
+     "end": 11.085
+    },
+    {
+     "w": "tashlab",
+     "start": 11.085,
+     "end": 11.285
+    },
+    {
+     "w": "beraman",
+     "start": 11.305,
+     "end": 11.625
+    },
+    {
+     "w": "deb",
+     "start": 11.665,
+     "end": 11.785
+    },
+    {
+     "w": "biz",
+     "start": 12.185,
+     "end": 12.285
+    },
+    {
+     "w": "koʻpincha",
+     "start": 12.365,
+     "end": 12.746
+    },
+    {
+     "w": "kontent",
+     "start": 12.866,
+     "end": 13.206
+    },
+    {
+     "w": "qilamiz",
+     "start": 13.226,
+     "end": 13.546
+    }
+   ]
+  },
+  {
+   "text": "Va oʻsha, misol uchun, plus soʻzini qoldiradimi yoki kalit degan soʻz yozib qoldirganmi, biz avtomatik tarzda oʻsha linkni joʻnatamiz.",
+   "start": 14.146,
+   "end": 20.329,
+   "words": [
+    {
+     "w": "Va",
+     "start": 14.146,
+     "end": 14.226
+    },
+    {
+     "w": "oʻsha",
+     "start": 14.386,
+     "end": 14.566
+    },
+    {
+     "w": "misol",
+     "start": 14.646,
+     "end": 14.886
+    },
+    {
+     "w": "uchun",
+     "start": 14.886,
+     "end": 15.027
+    },
+    {
+     "w": "plyus",
+     "start": 15.087,
+     "end": 15.307
+    },
+    {
+     "w": "soʻzini",
+     "start": 15.327,
+     "end": 15.487
+    },
+    {
+     "w": "qoldiradimi",
+     "start": 15.487,
+     "end": 15.987
+    },
+    {
+     "w": "yoki",
+     "start": 16.027,
+     "end": 16.207
+    },
+    {
+     "w": "kalit",
+     "start": 16.267,
+     "end": 16.547
+    },
+    {
+     "w": "degan",
+     "start": 16.567,
+     "end": 16.747
+    },
+    {
+     "w": "soʻz",
+     "start": 16.787,
+     "end": 16.947
+    },
+    {
+     "w": "yozib",
+     "start": 17.027,
+     "end": 17.207
+    },
+    {
+     "w": "qoldirganmi",
+     "start": 17.207,
+     "end": 17.888
+    },
+    {
+     "w": "biz",
+     "start": 18.168,
+     "end": 18.248
+    },
+    {
+     "w": "avtomatik",
+     "start": 18.348,
+     "end": 18.788
+    },
+    {
+     "w": "tarzda",
+     "start": 18.828,
+     "end": 19.168
+    },
+    {
+     "w": "oʻsha",
+     "start": 19.388,
+     "end": 19.528
+    },
+    {
+     "w": "linkni",
+     "start": 19.588,
+     "end": 19.809
+    },
+    {
+     "w": "joʻnatamiz",
+     "start": 19.849,
+     "end": 20.329
+    }
+   ]
+  },
+  {
+   "text": "Unaqa holatda bizga sunʼiy intellekt kerak boʻlmaydi.",
+   "start": 21.029,
+   "end": 23.01,
+   "words": [
+    {
+     "w": "Unaqa",
+     "start": 21.029,
+     "end": 21.249
+    },
+    {
+     "w": "holatda",
+     "start": 21.309,
+     "end": 21.689
+    },
+    {
+     "w": "bizga",
+     "start": 21.709,
+     "end": 21.909
+    },
+    {
+     "w": "sunʼiy",
+     "start": 21.95,
+     "end": 22.11
+    },
+    {
+     "w": "intellekt",
+     "start": 22.11,
+     "end": 22.39
+    },
+    {
+     "w": "kerak",
+     "start": 22.39,
+     "end": 22.63
+    },
+    {
+     "w": "boʻlmaydi",
+     "start": 22.67,
+     "end": 23.01
+    }
+   ]
+  },
+  {
+   "text": "Lekin agar shaxsiy chat qilish kerak boʻladigan boʻlsa, misol uchun men [kovrashla] [geyasa] berganman, bunda sizni oʻzingizni shaxsiy profilingizga odam yozadi.",
+   "start": 23.33,
+   "end": 30.213,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 23.33,
+     "end": 23.73
+    },
+    {
+     "w": "agar",
+     "start": 23.83,
+     "end": 24.07
+    },
+    {
+     "w": "shaxsiy",
+     "start": 24.13,
+     "end": 24.431
+    },
+    {
+     "w": "chat",
+     "start": 24.591,
+     "end": 24.791
+    },
+    {
+     "w": "qilish",
+     "start": 24.831,
+     "end": 25.031
+    },
+    {
+     "w": "kerak",
+     "start": 25.071,
+     "end": 25.271
+    },
+    {
+     "w": "boʻladigan",
+     "start": 25.311,
+     "end": 25.711
+    },
+    {
+     "w": "boʻlsa",
+     "start": 25.751,
+     "end": 25.871
+    },
+    {
+     "w": "misol",
+     "start": 25.891,
+     "end": 26.131
+    },
+    {
+     "w": "uchun",
+     "start": 26.131,
+     "end": 26.251
+    },
+    {
+     "w": "men",
+     "start": 26.271,
+     "end": 26.371
+    },
+    {
+     "w": "kovrashla",
+     "start": 26.411,
+     "end": 26.852
+    },
+    {
+     "w": "geyasa",
+     "start": 26.892,
+     "end": 27.152
+    },
+    {
+     "w": "berganman",
+     "start": 27.192,
+     "end": 27.592
+    },
+    {
+     "w": "bunda",
+     "start": 27.612,
+     "end": 27.792
+    },
+    {
+     "w": "sizni",
+     "start": 27.892,
+     "end": 28.092
+    },
+    {
+     "w": "oʻzingizni",
+     "start": 28.272,
+     "end": 28.612
+    },
+    {
+     "w": "shaxsiy",
+     "start": 28.612,
+     "end": 28.893
+    },
+    {
+     "w": "profilingizga",
+     "start": 28.933,
+     "end": 29.513
+    },
+    {
+     "w": "odam",
+     "start": 29.553,
+     "end": 29.753
+    },
+    {
+     "w": "yozadi",
+     "start": 29.893,
+     "end": 30.213
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun, [mahmutum] [oru] [atdi], uni qanaqa qilib tuzatsa boʻladi, nima maslahat berasiz deb soʻraydi.",
+   "start": 30.273,
+   "end": 34.395,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 30.273,
+     "end": 30.493
+    },
+    {
+     "w": "uchun",
+     "start": 30.513,
+     "end": 30.613
+    },
+    {
+     "w": "mahmutum",
+     "start": 30.633,
+     "end": 30.973
+    },
+    {
+     "w": "oru",
+     "start": 31.013,
+     "end": 31.153
+    },
+    {
+     "w": "atdi",
+     "start": 31.234,
+     "end": 31.474
+    },
+    {
+     "w": "uni",
+     "start": 31.834,
+     "end": 31.934
+    },
+    {
+     "w": "qanaqa",
+     "start": 31.974,
+     "end": 32.174
+    },
+    {
+     "w": "qilib",
+     "start": 32.174,
+     "end": 32.314
+    },
+    {
+     "w": "tuzatsa",
+     "start": 32.314,
+     "end": 32.634
+    },
+    {
+     "w": "boʻladi",
+     "start": 32.714,
+     "end": 32.954
+    },
+    {
+     "w": "nima",
+     "start": 32.994,
+     "end": 33.134
+    },
+    {
+     "w": "maslahat",
+     "start": 33.194,
+     "end": 33.535
+    },
+    {
+     "w": "berasiz",
+     "start": 33.575,
+     "end": 33.895
+    },
+    {
+     "w": "deb",
+     "start": 33.895,
+     "end": 33.995
+    },
+    {
+     "w": "soʻraydi",
+     "start": 34.035,
+     "end": 34.395
+    }
+   ]
+  },
+  {
+   "text": "Yoki ularni uslugalarini soʻraydi.",
+   "start": 34.795,
+   "end": 36.516,
+   "words": [
+    {
+     "w": "Yoki",
+     "start": 34.795,
+     "end": 34.995
+    },
+    {
+     "w": "ularni",
+     "start": 35.135,
+     "end": 35.415
+    },
+    {
+     "w": "uslugalarini",
+     "start": 35.575,
+     "end": 36.176
+    },
+    {
+     "w": "soʻraydi",
+     "start": 36.216,
+     "end": 36.516
+    }
+   ]
+  },
+  {
+   "text": "Oʻshanaqa holatda siz AI-ni ulab qoʻysangiz, AI shaxsiyning oʻzida bemalol uslugani aytadi, nima qilish kerakligini aytadi, manzilni tashlab beradi.",
+   "start": 36.856,
+   "end": 44.659,
+   "words": [
+    {
+     "w": "Oʻshanaqa",
+     "start": 36.856,
+     "end": 37.216
+    },
+    {
+     "w": "holatda",
+     "start": 37.276,
+     "end": 37.696
+    },
+    {
+     "w": "siz",
+     "start": 37.876,
+     "end": 38.036
+    },
+    {
+     "w": "eyayni",
+     "start": 38.277,
+     "end": 38.537
+    },
+    {
+     "w": "ulab",
+     "start": 38.557,
+     "end": 38.737
+    },
+    {
+     "w": "qoʻysangiz",
+     "start": 38.777,
+     "end": 39.177
+    },
+    {
+     "w": "eyay",
+     "start": 39.397,
+     "end": 39.657
+    },
+    {
+     "w": "shaxsiyning",
+     "start": 40.017,
+     "end": 40.418
+    },
+    {
+     "w": "oʻzida",
+     "start": 40.438,
+     "end": 40.718
+    },
+    {
+     "w": "bemalol",
+     "start": 41.078,
+     "end": 41.458
+    },
+    {
+     "w": "uslugani",
+     "start": 41.718,
+     "end": 42.138
+    },
+    {
+     "w": "aytadi",
+     "start": 42.178,
+     "end": 42.458
+    },
+    {
+     "w": "nima",
+     "start": 42.538,
+     "end": 42.678
+    },
+    {
+     "w": "qilish",
+     "start": 42.719,
+     "end": 42.899
+    },
+    {
+     "w": "kerakligini",
+     "start": 42.919,
+     "end": 43.359
+    },
+    {
+     "w": "aytadi",
+     "start": 43.379,
+     "end": 43.659
+    },
+    {
+     "w": "manzilni",
+     "start": 43.719,
+     "end": 44.079
+    },
+    {
+     "w": "tashlab",
+     "start": 44.119,
+     "end": 44.339
+    },
+    {
+     "w": "beradi",
+     "start": 44.359,
+     "end": 44.659
+    }
+   ]
+  },
+  {
+   "text": "Oʻshanaqa holatda bizga AI kerak boʻladi.",
+   "start": 45.3,
+   "end": 47.02,
+   "words": [
+    {
+     "w": "Oʻshanaqa",
+     "start": 45.3,
+     "end": 45.6
+    },
+    {
+     "w": "holatda",
+     "start": 45.62,
+     "end": 45.9
+    },
+    {
+     "w": "bizga",
+     "start": 45.92,
+     "end": 46.16
+    },
+    {
+     "w": "eyay",
+     "start": 46.2,
+     "end": 46.4
+    },
+    {
+     "w": "kerak",
+     "start": 46.44,
+     "end": 46.68
+    },
+    {
+     "w": "boʻladi",
+     "start": 46.7,
+     "end": 47.02
+    }
+   ]
+  }
+ ]
+}

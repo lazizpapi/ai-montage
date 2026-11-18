@@ -1,0 +1,129 @@
+{
+ "music": {
+  "present": true,
+  "style": "Trap / Hip-hop instrumental",
+  "mood": "Energetic, modern, driving",
+  "instruments": "808 bass, hi-hats, snare, synth",
+  "bpm": 135,
+  "level_vs_voice": "About 15-20 dB under the voice",
+  "ducking": "No obvious ducking, mixed consistently low",
+  "changes": "Consistent loop throughout, no major drops or stingers",
+  "start_end": "Starts immediately at 0:00, fades out quickly at the end"
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "A clean, mid-frequency swoosh",
+   "loudness": "quieter",
+   "on_screen": "First UI card slides in"
+  },
+  {
+   "t": 0.02,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "A clean, mid-frequency swoosh",
+   "loudness": "quieter",
+   "on_screen": "UI card expands to show multiple models"
+  },
+  {
+   "t": 0.07,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "A clean, mid-frequency swoosh",
+   "loudness": "quieter",
+   "on_screen": "UI card shrinks"
+  },
+  {
+   "t": 0.08,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "A clean, mid-frequency swoosh",
+   "loudness": "quieter",
+   "on_screen": "UI card changes to code view"
+  },
+  {
+   "t": 0.09,
+   "dur": 0.1,
+   "type": "mouse click",
+   "sound": "A sharp, realistic mouse click",
+   "loudness": "quieter",
+   "on_screen": "Cursor clicks 'Copy agent prompt'"
+  },
+  {
+   "t": 0.1,
+   "dur": 1.5,
+   "type": "keyboard typing",
+   "sound": "Fast, mechanical keyboard typing sounds",
+   "loudness": "quieter",
+   "on_screen": "Text appears in the terminal window"
+  },
+  {
+   "t": 0.13,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "A clean, mid-frequency swoosh",
+   "loudness": "quieter",
+   "on_screen": "UI card changes back to model list"
+  },
+  {
+   "t": 0.14,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "A clean, mid-frequency swoosh",
+   "loudness": "quieter",
+   "on_screen": "UI card changes to video generation view"
+  },
+  {
+   "t": 0.16,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "A clean, mid-frequency swoosh",
+   "loudness": "quieter",
+   "on_screen": "UI card changes to start/middle/end view"
+  },
+  {
+   "t": 0.17,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "A clean, mid-frequency swoosh",
+   "loudness": "quieter",
+   "on_screen": "UI card changes to reference view"
+  },
+  {
+   "t": 0.19,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "A clean, mid-frequency swoosh",
+   "loudness": "quieter",
+   "on_screen": "UI card changes to content pipeline view"
+  },
+  {
+   "t": 0.21,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "A clean, mid-frequency swoosh",
+   "loudness": "quieter",
+   "on_screen": "UI card changes to prompt view"
+  },
+  {
+   "t": 0.23,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "A clean, mid-frequency swoosh",
+   "loudness": "quieter",
+   "on_screen": "UI card changes to 'One Place' view"
+  },
+  {
+   "t": 0.25,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "A clean, mid-frequency swoosh",
+   "loudness": "quieter",
+   "on_screen": "UI card changes to processing view"
+  }
+ ],
+ "voice": "The voice is recorded clearly with a close microphone, featuring a balanced EQ and moderate compression to maintain a consistent level. There is no noticeable room tone or noise floor. The editing is tight, with jump cuts removing most of the natural pauses and breaths between phrases to keep a fast pace.",
+ "overall": "The mix strategy is highly voice-centric, ensuring the spoken information is always the primary focus. The background music provides a constant, energetic bed but is mixed low enough not to interfere with the dialogue. Sound effects are used systematically to highlight visual transitions, with a consistent swoosh sound accompanying almost every change in the UI card. Specific actions like clicking and typing also receive corresponding literal sound effects, adding a layer of interactivity to the visual presentation."
+}

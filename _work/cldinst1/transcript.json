@@ -1,0 +1,1246 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Bu video oʻzi kim uchun?",
+   "start": 0.1,
+   "end": 1.02,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 0.1,
+     "end": 0.16
+    },
+    {
+     "w": "video",
+     "start": 0.24,
+     "end": 0.44
+    },
+    {
+     "w": "oʻzi",
+     "start": 0.48,
+     "end": 0.6
+    },
+    {
+     "w": "kim",
+     "start": 0.64,
+     "end": 0.76
+    },
+    {
+     "w": "uchun",
+     "start": 0.8,
+     "end": 1.02
+    }
+   ]
+  },
+  {
+   "text": "Agar siz frilanser boʻlib, Instagramda AI botlar qurib berib sotmoqchi boʻlsangiz,",
+   "start": 1.24,
+   "end": 5.261,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 1.24,
+     "end": 1.48
+    },
+    {
+     "w": "siz",
+     "start": 1.54,
+     "end": 1.66
+    },
+    {
+     "w": "frilanser",
+     "start": 1.7,
+     "end": 2.18
+    },
+    {
+     "w": "boʻlib",
+     "start": 2.18,
+     "end": 2.44
+    },
+    {
+     "w": "Instagramda",
+     "start": 2.54,
+     "end": 3.22
+    },
+    {
+     "w": "eyay",
+     "start": 3.52,
+     "end": 3.72
+    },
+    {
+     "w": "botlar",
+     "start": 3.78,
+     "end": 4.06
+    },
+    {
+     "w": "qurib",
+     "start": 4.08,
+     "end": 4.24
+    },
+    {
+     "w": "berib",
+     "start": 4.26,
+     "end": 4.42
+    },
+    {
+     "w": "sotmoqchi",
+     "start": 4.44,
+     "end": 4.861
+    },
+    {
+     "w": "boʻlsangiz",
+     "start": 4.881,
+     "end": 5.261
+    }
+   ]
+  },
+  {
+   "text": "yoki oʻzingizni blogingizni, kompaniyangizni Instagram akkauntini sunʼiy intellektga ulab qoʻymoqchi boʻlsangiz,",
+   "start": 5.341,
+   "end": 10.701,
+   "words": [
+    {
+     "w": "yoki",
+     "start": 5.341,
+     "end": 5.621
+    },
+    {
+     "w": "oʻzingizni",
+     "start": 6.081,
+     "end": 6.381
+    },
+    {
+     "w": "blogingizni",
+     "start": 6.421,
+     "end": 7.001
+    },
+    {
+     "w": "kompaniyangizni",
+     "start": 7.141,
+     "end": 7.741
+    },
+    {
+     "w": "Instagram",
+     "start": 7.761,
+     "end": 8.161
+    },
+    {
+     "w": "akkauntini",
+     "start": 8.221,
+     "end": 8.781
+    },
+    {
+     "w": "sunʼiy",
+     "start": 8.981,
+     "end": 9.181
+    },
+    {
+     "w": "intellektga",
+     "start": 9.201,
+     "end": 9.641
+    },
+    {
+     "w": "ulab",
+     "start": 9.701,
+     "end": 9.881
+    },
+    {
+     "w": "qoʻymoqchi",
+     "start": 9.921,
+     "end": 10.301
+    },
+    {
+     "w": "boʻlsangiz",
+     "start": 10.321,
+     "end": 10.701
+    }
+   ]
+  },
+  {
+   "text": "mana bu video aynan siz uchun.",
+   "start": 10.781,
+   "end": 12.041,
+   "words": [
+    {
+     "w": "mana",
+     "start": 10.781,
+     "end": 10.941
+    },
+    {
+     "w": "bu",
+     "start": 10.961,
+     "end": 11.041
+    },
+    {
+     "w": "video",
+     "start": 11.121,
+     "end": 11.301
+    },
+    {
+     "w": "aynan",
+     "start": 11.361,
+     "end": 11.601
+    },
+    {
+     "w": "siz",
+     "start": 11.641,
+     "end": 11.781
+    },
+    {
+     "w": "uchun",
+     "start": 11.821,
+     "end": 12.041
+    }
+   ]
+  },
+  {
+   "text": "Chunki bu videoda men sizga qanaqa qilib Claude, GPT yoki Gemini, boshqa sunʼiy intellektlarni Instagramga qadam-baqadam ulashni koʻrsatib beraman.",
+   "start": 12.161,
+   "end": 19.422,
+   "words": [
+    {
+     "w": "Chunki",
+     "start": 12.161,
+     "end": 12.361
+    },
+    {
+     "w": "bu",
+     "start": 12.421,
+     "end": 12.481
+    },
+    {
+     "w": "videoda",
+     "start": 12.561,
+     "end": 12.881
+    },
+    {
+     "w": "men",
+     "start": 12.941,
+     "end": 13.061
+    },
+    {
+     "w": "sizga",
+     "start": 13.101,
+     "end": 13.361
+    },
+    {
+     "w": "qanaqa",
+     "start": 13.481,
+     "end": 13.782
+    },
+    {
+     "w": "qilib",
+     "start": 13.822,
+     "end": 14.062
+    },
+    {
+     "w": "klod",
+     "start": 14.142,
+     "end": 14.462
+    },
+    {
+     "w": "jipiti",
+     "start": 14.542,
+     "end": 14.942
+    },
+    {
+     "w": "yoki",
+     "start": 15.122,
+     "end": 15.362
+    },
+    {
+     "w": "jemini",
+     "start": 15.462,
+     "end": 15.862
+    },
+    {
+     "w": "boshqa",
+     "start": 15.902,
+     "end": 16.142
+    },
+    {
+     "w": "sunʼiy",
+     "start": 16.182,
+     "end": 16.362
+    },
+    {
+     "w": "intellektlarni",
+     "start": 16.382,
+     "end": 17.022
+    },
+    {
+     "w": "Instagramga",
+     "start": 17.282,
+     "end": 17.822
+    },
+    {
+     "w": "qadam-baqadam",
+     "start": 17.882,
+     "end": 18.422
+    },
+    {
+     "w": "ulashni",
+     "start": 18.462,
+     "end": 18.742
+    },
+    {
+     "w": "koʻrsatib",
+     "start": 18.802,
+     "end": 19.082
+    },
+    {
+     "w": "beraman",
+     "start": 19.102,
+     "end": 19.422
+    }
+   ]
+  },
+  {
+   "text": "Ha, aytgancha, bu videodan keyin sizga hech qanaqa ChatPlace, ManyChat yoki boshqa shunaqa platformalar kerak boʻlmaydi.",
+   "start": 19.602,
+   "end": 24.543,
+   "words": [
+    {
+     "w": "Ha",
+     "start": 19.602,
+     "end": 19.662
+    },
+    {
+     "w": "aytgancha",
+     "start": 19.762,
+     "end": 20.082
+    },
+    {
+     "w": "bu",
+     "start": 20.142,
+     "end": 20.202
+    },
+    {
+     "w": "videodan",
+     "start": 20.262,
+     "end": 20.582
+    },
+    {
+     "w": "keyin",
+     "start": 20.622,
+     "end": 20.802
+    },
+    {
+     "w": "sizga",
+     "start": 20.842,
+     "end": 21.022
+    },
+    {
+     "w": "hech",
+     "start": 21.042,
+     "end": 21.122
+    },
+    {
+     "w": "qanaqa",
+     "start": 21.142,
+     "end": 21.402
+    },
+    {
+     "w": "chatpleys",
+     "start": 21.462,
+     "end": 22.022
+    },
+    {
+     "w": "menichat",
+     "start": 22.102,
+     "end": 22.522
+    },
+    {
+     "w": "yoki",
+     "start": 22.542,
+     "end": 22.702
+    },
+    {
+     "w": "boshqa",
+     "start": 22.742,
+     "end": 22.983
+    },
+    {
+     "w": "shunaqa",
+     "start": 23.023,
+     "end": 23.303
+    },
+    {
+     "w": "platformalar",
+     "start": 23.343,
+     "end": 23.883
+    },
+    {
+     "w": "kerak",
+     "start": 23.903,
+     "end": 24.143
+    },
+    {
+     "w": "boʻlmaydi",
+     "start": 24.183,
+     "end": 24.543
+    }
+   ]
+  },
+  {
+   "text": "Chunki ular qiladigan ishni endi bizning AI agent botimiz Instagramda bemalol qila oladi.",
+   "start": 24.843,
+   "end": 30.263,
+   "words": [
+    {
+     "w": "Chunki",
+     "start": 24.843,
+     "end": 25.043
+    },
+    {
+     "w": "ular",
+     "start": 25.143,
+     "end": 25.303
+    },
+    {
+     "w": "qiladigan",
+     "start": 25.303,
+     "end": 25.723
+    },
+    {
+     "w": "ishni",
+     "start": 25.783,
+     "end": 26.003
+    },
+    {
+     "w": "endi",
+     "start": 26.223,
+     "end": 26.383
+    },
+    {
+     "w": "bizning",
+     "start": 26.443,
+     "end": 26.823
+    },
+    {
+     "w": "eyay",
+     "start": 26.943,
+     "end": 27.223
+    },
+    {
+     "w": "agent",
+     "start": 27.383,
+     "end": 27.643
+    },
+    {
+     "w": "botimiz",
+     "start": 27.703,
+     "end": 28.083
+    },
+    {
+     "w": "Instagramda",
+     "start": 28.503,
+     "end": 29.203
+    },
+    {
+     "w": "bemalol",
+     "start": 29.363,
+     "end": 29.763
+    },
+    {
+     "w": "qila",
+     "start": 29.823,
+     "end": 29.963
+    },
+    {
+     "w": "oladi",
+     "start": 29.963,
+     "end": 30.263
+    }
+   ]
+  },
+  {
+   "text": "Va bu sizga toʻliq tekinga tushadi.",
+   "start": 30.463,
+   "end": 32.164,
+   "words": [
+    {
+     "w": "Va",
+     "start": 30.463,
+     "end": 30.523
+    },
+    {
+     "w": "bu",
+     "start": 30.603,
+     "end": 30.663
+    },
+    {
+     "w": "sizga",
+     "start": 30.763,
+     "end": 31.003
+    },
+    {
+     "w": "toʻliq",
+     "start": 31.103,
+     "end": 31.383
+    },
+    {
+     "w": "tekinga",
+     "start": 31.423,
+     "end": 31.763
+    },
+    {
+     "w": "tushadi",
+     "start": 31.883,
+     "end": 32.164
+    }
+   ]
+  },
+  {
+   "text": "Videoni boshlashdan oldin videoga layk va menga obuna boʻlishni unutmang va biz boshladik.",
+   "start": 32.344,
+   "end": 36.144,
+   "words": [
+    {
+     "w": "Videoni",
+     "start": 32.344,
+     "end": 32.604
+    },
+    {
+     "w": "boshlashdan",
+     "start": 32.624,
+     "end": 33.024
+    },
+    {
+     "w": "oldin",
+     "start": 33.044,
+     "end": 33.224
+    },
+    {
+     "w": "videoga",
+     "start": 33.284,
+     "end": 33.564
+    },
+    {
+     "w": "layk",
+     "start": 33.624,
+     "end": 33.764
+    },
+    {
+     "w": "va",
+     "start": 33.824,
+     "end": 33.884
+    },
+    {
+     "w": "menga",
+     "start": 33.924,
+     "end": 34.144
+    },
+    {
+     "w": "obuna",
+     "start": 34.284,
+     "end": 34.504
+    },
+    {
+     "w": "boʻlishni",
+     "start": 34.544,
+     "end": 34.804
+    },
+    {
+     "w": "unutmang",
+     "start": 34.824,
+     "end": 35.224
+    },
+    {
+     "w": "va",
+     "start": 35.224,
+     "end": 35.284
+    },
+    {
+     "w": "biz",
+     "start": 35.344,
+     "end": 35.464
+    },
+    {
+     "w": "boshladik",
+     "start": 35.684,
+     "end": 36.144
+    }
+   ]
+  },
+  {
+   "text": "Men bundan oldingi videoda qanaqa qilib Claude sunʼiy intellektini Telegramdagi oʻzingizni shaxsiy profilingizga ulashni koʻrsatib bergandim",
+   "start": 36.264,
+   "end": 42.645,
+   "words": [
+    {
+     "w": "Men",
+     "start": 36.264,
+     "end": 36.404
+    },
+    {
+     "w": "bundan",
+     "start": 36.444,
+     "end": 36.744
+    },
+    {
+     "w": "oldingi",
+     "start": 36.744,
+     "end": 36.924
+    },
+    {
+     "w": "videoda",
+     "start": 36.924,
+     "end": 37.204
+    },
+    {
+     "w": "qanaqa",
+     "start": 37.364,
+     "end": 37.644
+    },
+    {
+     "w": "qilib",
+     "start": 37.684,
+     "end": 37.944
+    },
+    {
+     "w": "klod",
+     "start": 38.004,
+     "end": 38.264
+    },
+    {
+     "w": "sunʼiy",
+     "start": 38.304,
+     "end": 38.484
+    },
+    {
+     "w": "intellektini",
+     "start": 38.504,
+     "end": 39.044
+    },
+    {
+     "w": "Telegramdagi",
+     "start": 39.164,
+     "end": 39.784
+    },
+    {
+     "w": "oʻzingizni",
+     "start": 39.864,
+     "end": 40.164
+    },
+    {
+     "w": "shaxsiy",
+     "start": 40.224,
+     "end": 40.584
+    },
+    {
+     "w": "profilingizga",
+     "start": 40.644,
+     "end": 41.165
+    },
+    {
+     "w": "ulashni",
+     "start": 41.525,
+     "end": 41.785
+    },
+    {
+     "w": "koʻrsatib",
+     "start": 41.805,
+     "end": 42.085
+    },
+    {
+     "w": "bergandim",
+     "start": 42.105,
+     "end": 42.645
+    }
+   ]
+  },
+  {
+   "text": "va koʻpchilik oʻsha 20 minutlik darsni koʻrib, oʻzlarining Telegram akkauntiga Claude sunʼiy intellektini ulab, bemalol ishlatishyapti.",
+   "start": 42.805,
+   "end": 49.005,
+   "words": [
+    {
+     "w": "va",
+     "start": 42.805,
+     "end": 42.905
+    },
+    {
+     "w": "koʻpchilik",
+     "start": 43.105,
+     "end": 43.565
+    },
+    {
+     "w": "oʻsha",
+     "start": 43.585,
+     "end": 43.765
+    },
+    {
+     "w": "yigirma",
+     "start": 43.825,
+     "end": 44.085
+    },
+    {
+     "w": "minutlik",
+     "start": 44.125,
+     "end": 44.385
+    },
+    {
+     "w": "darsni",
+     "start": 44.405,
+     "end": 44.685
+    },
+    {
+     "w": "koʻrib",
+     "start": 44.725,
+     "end": 44.985
+    },
+    {
+     "w": "oʻzlarining",
+     "start": 45.145,
+     "end": 45.525
+    },
+    {
+     "w": "Telegram",
+     "start": 45.525,
+     "end": 45.885
+    },
+    {
+     "w": "akkauntiga",
+     "start": 45.945,
+     "end": 46.425
+    },
+    {
+     "w": "klod",
+     "start": 46.525,
+     "end": 46.765
+    },
+    {
+     "w": "sunʼiy",
+     "start": 46.785,
+     "end": 46.965
+    },
+    {
+     "w": "intellektini",
+     "start": 46.985,
+     "end": 47.425
+    },
+    {
+     "w": "ulab",
+     "start": 47.485,
+     "end": 47.765
+    },
+    {
+     "w": "bemalol",
+     "start": 48.105,
+     "end": 48.385
+    },
+    {
+     "w": "ishlatishyapti",
+     "start": 48.425,
+     "end": 49.005
+    }
+   ]
+  },
+  {
+   "text": "Lekin bu video sal qiyinroq boʻladi, chunki Instagram akkauntni sunʼiy intellektga ulash uchun biz Meta platformasidan ruxsat olishimiz kerak.",
+   "start": 49.205,
+   "end": 55.986,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 49.205,
+     "end": 49.405
+    },
+    {
+     "w": "bu",
+     "start": 49.445,
+     "end": 49.505
+    },
+    {
+     "w": "video",
+     "start": 49.585,
+     "end": 49.805
+    },
+    {
+     "w": "sal",
+     "start": 49.845,
+     "end": 50.005
+    },
+    {
+     "w": "qiyinroq",
+     "start": 50.105,
+     "end": 50.406
+    },
+    {
+     "w": "boʻladi",
+     "start": 50.426,
+     "end": 50.726
+    },
+    {
+     "w": "chunki",
+     "start": 50.806,
+     "end": 51.106
+    },
+    {
+     "w": "Instagram",
+     "start": 51.206,
+     "end": 51.626
+    },
+    {
+     "w": "akkauntni",
+     "start": 51.686,
+     "end": 52.146
+    },
+    {
+     "w": "sunʼiy",
+     "start": 52.226,
+     "end": 52.426
+    },
+    {
+     "w": "intellektga",
+     "start": 52.426,
+     "end": 52.846
+    },
+    {
+     "w": "ulash",
+     "start": 52.946,
+     "end": 53.166
+    },
+    {
+     "w": "uchun",
+     "start": 53.206,
+     "end": 53.466
+    },
+    {
+     "w": "biz",
+     "start": 53.586,
+     "end": 53.726
+    },
+    {
+     "w": "Meta",
+     "start": 53.946,
+     "end": 54.146
+    },
+    {
+     "w": "platformasidan",
+     "start": 54.186,
+     "end": 54.906
+    },
+    {
+     "w": "ruxsat",
+     "start": 54.986,
+     "end": 55.286
+    },
+    {
+     "w": "olishimiz",
+     "start": 55.366,
+     "end": 55.666
+    },
+    {
+     "w": "kerak",
+     "start": 55.766,
+     "end": 55.986
+    }
+   ]
+  },
+  {
+   "text": "U ruxsat olish salgina qiyinroq jarayon boʻladi.",
+   "start": 56.386,
+   "end": 59.126,
+   "words": [
+    {
+     "w": "U",
+     "start": 56.386,
+     "end": 56.406
+    },
+    {
+     "w": "ruxsat",
+     "start": 56.486,
+     "end": 56.746
+    },
+    {
+     "w": "olish",
+     "start": 56.806,
+     "end": 57.006
+    },
+    {
+     "w": "salgina",
+     "start": 57.866,
+     "end": 58.286
+    },
+    {
+     "w": "qiyinroq",
+     "start": 58.286,
+     "end": 58.606
+    },
+    {
+     "w": "jarayon",
+     "start": 58.626,
+     "end": 58.826
+    },
+    {
+     "w": "boʻladi",
+     "start": 58.846,
+     "end": 59.126
+    }
+   ]
+  },
+  {
+   "text": "Lekin u ruxsatni biz bittama-bitta knopkalarni bosib chiqib oʻtirmaymiz,",
+   "start": 59.427,
+   "end": 63.427,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 59.427,
+     "end": 59.627
+    },
+    {
+     "w": "u",
+     "start": 59.707,
+     "end": 59.727
+    },
+    {
+     "w": "ruxsatni",
+     "start": 59.807,
+     "end": 60.267
+    },
+    {
+     "w": "biz",
+     "start": 60.347,
+     "end": 60.447
+    },
+    {
+     "w": "bittama-bitta",
+     "start": 60.587,
+     "end": 61.207
+    },
+    {
+     "w": "knopkalarni",
+     "start": 61.387,
+     "end": 62.007
+    },
+    {
+     "w": "bosib",
+     "start": 62.087,
+     "end": 62.507
+    },
+    {
+     "w": "chiqib",
+     "start": 62.547,
+     "end": 62.887
+    },
+    {
+     "w": "oʻtirmaymiz",
+     "start": 62.927,
+     "end": 63.427
+    }
+   ]
+  },
+  {
+   "text": "va ularni hammasini bizning ChatGPT yoki Claude sunʼiy intellektimiz remote control degan funksiyasi orqali qiladi.",
+   "start": 63.787,
+   "end": 70.188,
+   "words": [
+    {
+     "w": "va",
+     "start": 63.787,
+     "end": 63.867
+    },
+    {
+     "w": "ularni",
+     "start": 64.047,
+     "end": 64.267
+    },
+    {
+     "w": "hammasini",
+     "start": 64.307,
+     "end": 64.807
+    },
+    {
+     "w": "bizning",
+     "start": 65.247,
+     "end": 65.607
+    },
+    {
+     "w": "chatjipiti",
+     "start": 65.647,
+     "end": 66.127
+    },
+    {
+     "w": "yoki",
+     "start": 66.207,
+     "end": 66.427
+    },
+    {
+     "w": "klod",
+     "start": 66.507,
+     "end": 66.727
+    },
+    {
+     "w": "sunʼiy",
+     "start": 66.767,
+     "end": 66.947
+    },
+    {
+     "w": "intellektimiz",
+     "start": 66.947,
+     "end": 67.467
+    },
+    {
+     "w": "rimout",
+     "start": 67.987,
+     "end": 68.267
+    },
+    {
+     "w": "kontrol",
+     "start": 68.348,
+     "end": 68.748
+    },
+    {
+     "w": "degan",
+     "start": 68.848,
+     "end": 69.108
+    },
+    {
+     "w": "funksiyasi",
+     "start": 69.208,
+     "end": 69.548
+    },
+    {
+     "w": "orqali",
+     "start": 69.588,
+     "end": 69.868
+    },
+    {
+     "w": "qiladi",
+     "start": 69.928,
+     "end": 70.188
+    }
+   ]
+  },
+  {
+   "text": "Remote control funksiyasi oʻzi nima desangiz,",
+   "start": 70.308,
+   "end": 72.328,
+   "words": [
+    {
+     "w": "rimout",
+     "start": 70.308,
+     "end": 70.528
+    },
+    {
+     "w": "kontrol",
+     "start": 70.588,
+     "end": 70.888
+    },
+    {
+     "w": "funksiyasi",
+     "start": 70.928,
+     "end": 71.388
+    },
+    {
+     "w": "oʻzi",
+     "start": 71.448,
+     "end": 71.588
+    },
+    {
+     "w": "nima",
+     "start": 71.768,
+     "end": 71.928
+    },
+    {
+     "w": "desangiz",
+     "start": 71.988,
+     "end": 72.328
+    }
+   ]
+  },
+  {
+   "text": "remote control funksiyasi orqali sizning sunʼiy intellektingiz bemalol kompyuteringizni, brauzeringizni, lyuboy bitta ilovalaringizni boshqara oladi.",
+   "start": 72.408,
+   "end": 81.089,
+   "words": [
+    {
+     "w": "rimout",
+     "start": 72.408,
+     "end": 72.648
+    },
+    {
+     "w": "kontrol",
+     "start": 72.688,
+     "end": 73.028
+    },
+    {
+     "w": "funksiyasi",
+     "start": 73.068,
+     "end": 73.488
+    },
+    {
+     "w": "orqali",
+     "start": 73.608,
+     "end": 74.008
+    },
+    {
+     "w": "sizning",
+     "start": 74.208,
+     "end": 74.548
+    },
+    {
+     "w": "sunʼiy",
+     "start": 74.608,
+     "end": 74.848
+    },
+    {
+     "w": "intellektingiz",
+     "start": 74.888,
+     "end": 75.468
+    },
+    {
+     "w": "bemalol",
+     "start": 75.808,
+     "end": 76.208
+    },
+    {
+     "w": "kompyuteringizni",
+     "start": 76.268,
+     "end": 76.948
+    },
+    {
+     "w": "brauzeringizni",
+     "start": 77.208,
+     "end": 77.809
+    },
+    {
+     "w": "lyuboy",
+     "start": 77.929,
+     "end": 78.169
+    },
+    {
+     "w": "bitta",
+     "start": 78.189,
+     "end": 78.449
+    },
+    {
+     "w": "ilovalaringizni",
+     "start": 79.449,
+     "end": 80.129
+    },
+    {
+     "w": "boshqara",
+     "start": 80.269,
+     "end": 80.689
+    },
+    {
+     "w": "oladi",
+     "start": 80.809,
+     "end": 81.089
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun biz remote control funksiyasini yoqamiz va sunʼiy intellektga oʻzi toʻliq Meta akkaunt yaratishni, Instagramni ulashni oʻziga qoʻyib beramiz.",
+   "start": 81.389,
+   "end": 89.87,
+   "words": [
+    {
+     "w": "Shuning",
+     "start": 81.389,
+     "end": 81.589
+    },
+    {
+     "w": "uchun",
+     "start": 81.589,
+     "end": 81.769
+    },
+    {
+     "w": "biz",
+     "start": 81.809,
+     "end": 81.909
+    },
+    {
+     "w": "rimout",
+     "start": 82.109,
+     "end": 82.369
+    },
+    {
+     "w": "kontrol",
+     "start": 82.409,
+     "end": 82.729
+    },
+    {
+     "w": "funksiyasini",
+     "start": 82.749,
+     "end": 83.249
+    },
+    {
+     "w": "yoqamiz",
+     "start": 83.309,
+     "end": 83.749
+    },
+    {
+     "w": "va",
+     "start": 83.969,
+     "end": 84.069
+    },
+    {
+     "w": "sunʼiy",
+     "start": 85.069,
+     "end": 85.269
+    },
+    {
+     "w": "intellektga",
+     "start": 85.269,
+     "end": 85.689
+    },
+    {
+     "w": "oʻzi",
+     "start": 85.809,
+     "end": 85.969
+    },
+    {
+     "w": "toʻliq",
+     "start": 86.029,
+     "end": 86.389
+    },
+    {
+     "w": "Meta",
+     "start": 86.75,
+     "end": 86.95
+    },
+    {
+     "w": "akkaunt",
+     "start": 87.01,
+     "end": 87.29
+    },
+    {
+     "w": "yaratishni",
+     "start": 87.35,
+     "end": 87.83
+    },
+    {
+     "w": "Instagramni",
+     "start": 88.01,
+     "end": 88.43
+    },
+    {
+     "w": "ulashni",
+     "start": 88.51,
+     "end": 88.85
+    },
+    {
+     "w": "oʻziga",
+     "start": 89.07,
+     "end": 89.31
+    },
+    {
+     "w": "qoʻyib",
+     "start": 89.35,
+     "end": 89.55
+    },
+    {
+     "w": "beramiz",
+     "start": 89.57,
+     "end": 89.87
+    }
+   ]
+  }
+ ]
+}

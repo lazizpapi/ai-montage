@@ -1,0 +1,365 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Bu sizga qanaqa foyda beradi?",
+   "start": 0.12,
+   "end": 1.361,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 0.12,
+     "end": 0.18
+    },
+    {
+     "w": "sizga",
+     "start": 0.3,
+     "end": 0.5
+    },
+    {
+     "w": "qanaqa",
+     "start": 0.52,
+     "end": 0.761
+    },
+    {
+     "w": "foyda",
+     "start": 0.801,
+     "end": 1.021
+    },
+    {
+     "w": "beradi",
+     "start": 1.061,
+     "end": 1.361
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun, hozir bizning botimiz faqat kompyuterimiz ichida yashab oʻtiribdi, va qachonki mening kompyuterim yoniq boʻlsa, oʻsha bot ishlaydi.",
+   "start": 1.461,
+   "end": 7.505,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 1.461,
+     "end": 1.721
+    },
+    {
+     "w": "uchun",
+     "start": 1.761,
+     "end": 1.961
+    },
+    {
+     "w": "hozir",
+     "start": 2.282,
+     "end": 2.522
+    },
+    {
+     "w": "bizni",
+     "start": 2.522,
+     "end": 2.802
+    },
+    {
+     "w": "botimiz",
+     "start": 2.822,
+     "end": 3.142
+    },
+    {
+     "w": "faqat",
+     "start": 3.242,
+     "end": 3.462
+    },
+    {
+     "w": "kompyuterimizni",
+     "start": 3.503,
+     "end": 3.983
+    },
+    {
+     "w": "ichida",
+     "start": 4.003,
+     "end": 4.203
+    },
+    {
+     "w": "yashab",
+     "start": 4.243,
+     "end": 4.483
+    },
+    {
+     "w": "otdi",
+     "start": 4.503,
+     "end": 4.743
+    },
+    {
+     "w": "va",
+     "start": 4.864,
+     "end": 4.924
+    },
+    {
+     "w": "qachonki",
+     "start": 5.264,
+     "end": 5.604
+    },
+    {
+     "w": "meni",
+     "start": 5.664,
+     "end": 5.844
+    },
+    {
+     "w": "kompyuterim",
+     "start": 5.884,
+     "end": 6.265
+    },
+    {
+     "w": "yoniq",
+     "start": 6.325,
+     "end": 6.525
+    },
+    {
+     "w": "boʻlsa",
+     "start": 6.565,
+     "end": 6.745
+    },
+    {
+     "w": "oʻsha",
+     "start": 6.785,
+     "end": 6.925
+    },
+    {
+     "w": "bot",
+     "start": 6.965,
+     "end": 7.085
+    },
+    {
+     "w": "ishlaydi",
+     "start": 7.165,
+     "end": 7.505
+    }
+   ]
+  },
+  {
+   "text": "Ammo qachonki kompyuterimni oʻchirsam, u bot ham oʻchib qoladi.",
+   "start": 8.026,
+   "end": 10.227,
+   "words": [
+    {
+     "w": "Ammo",
+     "start": 8.026,
+     "end": 8.166
+    },
+    {
+     "w": "qachonki",
+     "start": 8.226,
+     "end": 8.526
+    },
+    {
+     "w": "kompyuterimni",
+     "start": 8.566,
+     "end": 8.906
+    },
+    {
+     "w": "oʻchirsam",
+     "start": 8.906,
+     "end": 9.267
+    },
+    {
+     "w": "u",
+     "start": 9.367,
+     "end": 9.387
+    },
+    {
+     "w": "bot",
+     "start": 9.427,
+     "end": 9.587
+    },
+    {
+     "w": "ham",
+     "start": 9.587,
+     "end": 9.687
+    },
+    {
+     "w": "oʻchib",
+     "start": 9.727,
+     "end": 9.907
+    },
+    {
+     "w": "qoladi",
+     "start": 9.907,
+     "end": 10.227
+    }
+   ]
+  },
+  {
+   "text": "Agar biz mana shu Railwayga oʻxshagan hosting platformalarida host qilsak, u bot biz kompyuterimizni oʻchirsak ham, bemalol ishlayveradi.",
+   "start": 10.608,
+   "end": 17.733,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 10.608,
+     "end": 10.828
+    },
+    {
+     "w": "biz",
+     "start": 10.868,
+     "end": 10.988
+    },
+    {
+     "w": "mana",
+     "start": 11.088,
+     "end": 11.208
+    },
+    {
+     "w": "shu",
+     "start": 11.228,
+     "end": 11.308
+    },
+    {
+     "w": "reylveyga",
+     "start": 11.388,
+     "end": 11.788
+    },
+    {
+     "w": "oʻxshagan",
+     "start": 11.829,
+     "end": 12.169
+    },
+    {
+     "w": "hosting",
+     "start": 12.729,
+     "end": 13.089
+    },
+    {
+     "w": "platformalarida",
+     "start": 13.109,
+     "end": 13.83
+    },
+    {
+     "w": "xost",
+     "start": 13.87,
+     "end": 14.09
+    },
+    {
+     "w": "qilsak",
+     "start": 14.13,
+     "end": 14.45
+    },
+    {
+     "w": "u",
+     "start": 15.051,
+     "end": 15.071
+    },
+    {
+     "w": "bot",
+     "start": 15.151,
+     "end": 15.371
+    },
+    {
+     "w": "biz",
+     "start": 15.471,
+     "end": 15.571
+    },
+    {
+     "w": "kompyuterimizni",
+     "start": 15.751,
+     "end": 16.292
+    },
+    {
+     "w": "oʻchirsak",
+     "start": 16.352,
+     "end": 16.752
+    },
+    {
+     "w": "ham",
+     "start": 16.772,
+     "end": 16.872
+    },
+    {
+     "w": "bemalol",
+     "start": 16.932,
+     "end": 17.272
+    },
+    {
+     "w": "ishlayveradi",
+     "start": 17.312,
+     "end": 17.733
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun, mana shu railway.com degan websaytga oʻtasiz, oʻzingizni Google akkauntingiz bilan roʻyxatdan oʻtvolasiz,",
+   "start": 18.073,
+   "end": 23.477,
+   "words": [
+    {
+     "w": "Shuning",
+     "start": 18.073,
+     "end": 18.253
+    },
+    {
+     "w": "uchun",
+     "start": 18.273,
+     "end": 18.433
+    },
+    {
+     "w": "mana",
+     "start": 18.453,
+     "end": 18.593
+    },
+    {
+     "w": "shu",
+     "start": 18.593,
+     "end": 18.673
+    },
+    {
+     "w": "reylveydotkom",
+     "start": 18.713,
+     "end": 19.514
+    },
+    {
+     "w": "degan",
+     "start": 19.554,
+     "end": 19.794
+    },
+    {
+     "w": "vebsaytga",
+     "start": 19.854,
+     "end": 20.195
+    },
+    {
+     "w": "oʻtasiz",
+     "start": 20.235,
+     "end": 20.695
+    },
+    {
+     "w": "oʻzingizni",
+     "start": 21.235,
+     "end": 21.536
+    },
+    {
+     "w": "gugl",
+     "start": 21.576,
+     "end": 21.836
+    },
+    {
+     "w": "akkauntingiz",
+     "start": 21.876,
+     "end": 22.276
+    },
+    {
+     "w": "bilan",
+     "start": 22.276,
+     "end": 22.416
+    },
+    {
+     "w": "roʻyxatdan",
+     "start": 22.456,
+     "end": 22.816
+    },
+    {
+     "w": "oʻtvolasiz",
+     "start": 22.896,
+     "end": 23.477
+    }
+   ]
+  }
+ ]
+}

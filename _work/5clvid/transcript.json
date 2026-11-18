@@ -1,0 +1,360 @@
+{
+ "model": "mms_fa (text from gemini)",
+ "sentences": [
+  {
+   "text": "Bu haqida oʻzi video qilishim kerak emasdi, lekin koʻpchilik orasida trendda boʻlganligi uchun silarga oʻsha skillni berdim.",
+   "start": 0.42,
+   "end": 6.345,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 0.42,
+     "end": 0.48
+    },
+    {
+     "w": "haqida",
+     "start": 0.56,
+     "end": 0.841
+    },
+    {
+     "w": "oʻzi",
+     "start": 0.881,
+     "end": 1.001
+    },
+    {
+     "w": "video",
+     "start": 1.081,
+     "end": 1.341
+    },
+    {
+     "w": "qilishim",
+     "start": 1.441,
+     "end": 1.701
+    },
+    {
+     "w": "kerak",
+     "start": 1.761,
+     "end": 1.921
+    },
+    {
+     "w": "emasdi",
+     "start": 1.921,
+     "end": 2.242
+    },
+    {
+     "w": "lekin",
+     "start": 2.302,
+     "end": 2.502
+    },
+    {
+     "w": "koʻpchilik",
+     "start": 2.542,
+     "end": 2.902
+    },
+    {
+     "w": "orasida",
+     "start": 3.022,
+     "end": 3.362
+    },
+    {
+     "w": "trendda",
+     "start": 3.442,
+     "end": 3.763
+    },
+    {
+     "w": "boʻlganligi",
+     "start": 3.803,
+     "end": 4.223
+    },
+    {
+     "w": "uchun",
+     "start": 4.263,
+     "end": 4.503
+    },
+    {
+     "w": "silarga",
+     "start": 4.843,
+     "end": 5.204
+    },
+    {
+     "w": "oʻsha",
+     "start": 5.304,
+     "end": 5.464
+    },
+    {
+     "w": "skillni",
+     "start": 5.564,
+     "end": 5.924
+    },
+    {
+     "w": "berdim",
+     "start": 5.964,
+     "end": 6.345
+    }
+   ]
+  },
+  {
+   "text": "Chunki skill bu silarga eng kerakli boʻladigan narsa, sababi u oʻzi sizga prompt yozib beradi.",
+   "start": 7.005,
+   "end": 12.349,
+   "words": [
+    {
+     "w": "Chunki",
+     "start": 7.005,
+     "end": 7.225
+    },
+    {
+     "w": "skill",
+     "start": 7.305,
+     "end": 7.605
+    },
+    {
+     "w": "bu",
+     "start": 7.665,
+     "end": 7.726
+    },
+    {
+     "w": "silarga",
+     "start": 7.946,
+     "end": 8.226
+    },
+    {
+     "w": "eng",
+     "start": 8.446,
+     "end": 8.566
+    },
+    {
+     "w": "kerakli",
+     "start": 8.586,
+     "end": 8.886
+    },
+    {
+     "w": "boʻladigan",
+     "start": 8.906,
+     "end": 9.307
+    },
+    {
+     "w": "narsa",
+     "start": 9.347,
+     "end": 9.627
+    },
+    {
+     "w": "sababi",
+     "start": 9.707,
+     "end": 10.027
+    },
+    {
+     "w": "u",
+     "start": 10.668,
+     "end": 10.688
+    },
+    {
+     "w": "oʻzi",
+     "start": 10.868,
+     "end": 11.028
+    },
+    {
+     "w": "sizga",
+     "start": 11.088,
+     "end": 11.308
+    },
+    {
+     "w": "prompt",
+     "start": 11.388,
+     "end": 11.648
+    },
+    {
+     "w": "yozib",
+     "start": 11.708,
+     "end": 11.888
+    },
+    {
+     "w": "beradi",
+     "start": 11.908,
+     "end": 12.349
+    }
+   ]
+  },
+  {
+   "text": "U prompt sizni toʻliq, oxirigacha oʻzi siz xohlagan video chiqarishga yordam beradigan yagona narsa.",
+   "start": 12.669,
+   "end": 18.593,
+   "words": [
+    {
+     "w": "U",
+     "start": 12.669,
+     "end": 12.689
+    },
+    {
+     "w": "prompt",
+     "start": 12.769,
+     "end": 13.049
+    },
+    {
+     "w": "sizni",
+     "start": 13.069,
+     "end": 13.269
+    },
+    {
+     "w": "toʻliq",
+     "start": 13.39,
+     "end": 13.73
+    },
+    {
+     "w": "oxirigacha",
+     "start": 13.83,
+     "end": 14.37
+    },
+    {
+     "w": "oʻzi",
+     "start": 14.51,
+     "end": 14.731
+    },
+    {
+     "w": "siz",
+     "start": 15.051,
+     "end": 15.171
+    },
+    {
+     "w": "xohlagan",
+     "start": 15.211,
+     "end": 15.551
+    },
+    {
+     "w": "video",
+     "start": 15.671,
+     "end": 15.871
+    },
+    {
+     "w": "chiqarishga",
+     "start": 15.911,
+     "end": 16.432
+    },
+    {
+     "w": "yordam",
+     "start": 16.812,
+     "end": 17.092
+    },
+    {
+     "w": "beradigan",
+     "start": 17.132,
+     "end": 17.613
+    },
+    {
+     "w": "yagona",
+     "start": 17.913,
+     "end": 18.253
+    },
+    {
+     "w": "narsa",
+     "start": 18.313,
+     "end": 18.593
+    }
+   ]
+  },
+  {
+   "text": "Agar sizga video yoqqan boʻlsa, videoga like va menga obuna boʻlib qoʻying.",
+   "start": 18.753,
+   "end": 21.796,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 18.753,
+     "end": 18.954
+    },
+    {
+     "w": "sizga",
+     "start": 18.974,
+     "end": 19.174
+    },
+    {
+     "w": "video",
+     "start": 19.214,
+     "end": 19.414
+    },
+    {
+     "w": "yoqqan",
+     "start": 19.414,
+     "end": 19.674
+    },
+    {
+     "w": "boʻlsa",
+     "start": 19.694,
+     "end": 19.894
+    },
+    {
+     "w": "videoga",
+     "start": 19.954,
+     "end": 20.254
+    },
+    {
+     "w": "like",
+     "start": 20.335,
+     "end": 20.575
+    },
+    {
+     "w": "va",
+     "start": 20.595,
+     "end": 20.635
+    },
+    {
+     "w": "menga",
+     "start": 20.695,
+     "end": 20.915
+    },
+    {
+     "w": "obuna",
+     "start": 21.015,
+     "end": 21.255
+    },
+    {
+     "w": "boʻlib",
+     "start": 21.295,
+     "end": 21.495
+    },
+    {
+     "w": "qoʻying",
+     "start": 21.515,
+     "end": 21.796
+    }
+   ]
+  },
+  {
+   "text": "Keyingi videolarda koʻrishguncha, xayr, salomat boʻling.",
+   "start": 22.076,
+   "end": 24.257,
+   "words": [
+    {
+     "w": "Keyingi",
+     "start": 22.076,
+     "end": 22.316
+    },
+    {
+     "w": "videolarda",
+     "start": 22.336,
+     "end": 22.696
+    },
+    {
+     "w": "koʻrishguncha",
+     "start": 22.756,
+     "end": 23.197
+    },
+    {
+     "w": "xayr",
+     "start": 23.257,
+     "end": 23.597
+    },
+    {
+     "w": "salomat",
+     "start": 23.657,
+     "end": 23.997
+    },
+    {
+     "w": "boʻling",
+     "start": 24.057,
+     "end": 24.257
+    }
+   ]
+  }
+ ]
+}

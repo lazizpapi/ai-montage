@@ -1,0 +1,76 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.12–0:01.36] Bu sizga qanaqa foyda beradi?
+[0:00.12–0:00.18] Bu
+[0:00.30–0:00.50] sizga
+[0:00.52–0:00.76] qanaqa
+[0:00.80–0:01.02] foyda
+[0:01.06–0:01.36] beradi
+
+## [0:01.46–0:07.50] Misol uchun, hozir bizning botimiz faqat kompyuterimiz ichida yashab oʻtiribdi, va qachonki mening kompyuterim yoniq boʻlsa, oʻsha bot ishlaydi.
+[0:01.46–0:01.72] Misol
+[0:01.76–0:01.96] uchun
+[0:02.28–0:02.52] hozir
+[0:02.52–0:02.80] bizni
+[0:02.82–0:03.14] botimiz
+[0:03.24–0:03.46] faqat
+[0:03.50–0:03.98] kompyuterimizni
+[0:04.00–0:04.20] ichida
+[0:04.24–0:04.48] yashab
+[0:04.50–0:04.74] otdi
+[0:04.86–0:04.92] va
+[0:05.26–0:05.60] qachonki
+[0:05.66–0:05.84] meni
+[0:05.88–0:06.26] kompyuterim
+[0:06.33–0:06.53] yoniq
+[0:06.57–0:06.75] boʻlsa
+[0:06.79–0:06.92] oʻsha
+[0:06.96–0:07.08] bot
+[0:07.17–0:07.50] ishlaydi
+
+## [0:08.03–0:10.23] Ammo qachonki kompyuterimni oʻchirsam, u bot ham oʻchib qoladi.
+[0:08.03–0:08.17] Ammo
+[0:08.23–0:08.53] qachonki
+[0:08.57–0:08.91] kompyuterimni
+[0:08.91–0:09.27] oʻchirsam
+[0:09.37–0:09.39] u
+[0:09.43–0:09.59] bot
+[0:09.59–0:09.69] ham
+[0:09.73–0:09.91] oʻchib
+[0:09.91–0:10.23] qoladi
+
+## [0:10.61–0:17.73] Agar biz mana shu Railwayga oʻxshagan hosting platformalarida host qilsak, u bot biz kompyuterimizni oʻchirsak ham, bemalol ishlayveradi.
+[0:10.61–0:10.83] Agar
+[0:10.87–0:10.99] biz
+[0:11.09–0:11.21] mana
+[0:11.23–0:11.31] shu
+[0:11.39–0:11.79] reylveyga
+[0:11.83–0:12.17] oʻxshagan
+[0:12.73–0:13.09] hosting
+[0:13.11–0:13.83] platformalarida
+[0:13.87–0:14.09] xost
+[0:14.13–0:14.45] qilsak
+[0:15.05–0:15.07] u
+[0:15.15–0:15.37] bot
+[0:15.47–0:15.57] biz
+[0:15.75–0:16.29] kompyuterimizni
+[0:16.35–0:16.75] oʻchirsak
+[0:16.77–0:16.87] ham
+[0:16.93–0:17.27] bemalol
+[0:17.31–0:17.73] ishlayveradi
+
+## [0:18.07–0:23.48] Shuning uchun, mana shu railway.com degan websaytga oʻtasiz, oʻzingizni Google akkauntingiz bilan roʻyxatdan oʻtvolasiz,
+[0:18.07–0:18.25] Shuning
+[0:18.27–0:18.43] uchun
+[0:18.45–0:18.59] mana
+[0:18.59–0:18.67] shu
+[0:18.71–0:19.51] reylveydotkom
+[0:19.55–0:19.79] degan
+[0:19.85–0:20.20] vebsaytga
+[0:20.23–0:20.70] oʻtasiz
+[0:21.23–0:21.54] oʻzingizni
+[0:21.58–0:21.84] gugl
+[0:21.88–0:22.28] akkauntingiz
+[0:22.28–0:22.42] bilan
+[0:22.46–0:22.82] roʻyxatdan
+[0:22.90–0:23.48] oʻtvolasiz

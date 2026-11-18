@@ -1,0 +1,777 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Hammaga assalomu alaykum, bu kursda siz Claude sunʼiy intellektini oʻzingizning sferangizda toʻgʻri ishlatishni oʻrganib olasiz.",
+"words": [
+{
+"w": "hammaga",
+"shown": "Hammaga"
+},
+{
+"w": "assalomu",
+"shown": "assalomu"
+},
+{
+"w": "alaykum",
+"shown": "alaykum"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "kursda",
+"shown": "kursda"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektini",
+"shown": "intellektini"
+},
+{
+"w": "oʻzingizning",
+"shown": "oʻzingizning"
+},
+{
+"w": "sferangizda",
+"shown": "sferangizda"
+},
+{
+"w": "toʻgʻri",
+"shown": "toʻgʻri"
+},
+{
+"w": "ishlatishni",
+"shown": "ishlatishni"
+},
+{
+"w": "oʻrganib",
+"shown": "oʻrganib"
+},
+{
+"w": "olasiz",
+"shown": "olasiz"
+}
+]
+},
+{
+"text": "Xohlaysiz siz vrach boʻling, xohlaysiz oʻqituvchi, targetolog, SMMchik, umuman farqi yoʻq, arxitektor boʻlasizmi, har qanaqa sohada, mana shu kurs davomida oʻqib chiqib, siz Claude'ni oʻzingizning sohangizda toʻgʻri ishlatishni oʻrganib olasiz.",
+"words": [
+{
+"w": "Xohlaysiz",
+"shown": "Xohlaysiz"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "vrach",
+"shown": "vrach"
+},
+{
+"w": "boʻling",
+"shown": "boʻling"
+},
+{
+"w": "xohlaysiz",
+"shown": "xohlaysiz"
+},
+{
+"w": "oʻqituvchi",
+"shown": "oʻqituvchi"
+},
+{
+"w": "targetolog",
+"shown": "targetolog"
+},
+{
+"w": "esememchik",
+"shown": "SMMchik"
+},
+{
+"w": "umuman",
+"shown": "umuman"
+},
+{
+"w": "farqi",
+"shown": "farqi"
+},
+{
+"w": "yoʻq",
+"shown": "yoʻq"
+},
+{
+"w": "arxitektor",
+"shown": "arxitektor"
+},
+{
+"w": "boʻlasizmi",
+"shown": "boʻlasizmi"
+},
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "sohada",
+"shown": "sohada"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "kurs",
+"shown": "kurs"
+},
+{
+"w": "davomida",
+"shown": "davomida"
+},
+{
+"w": "oʻqib",
+"shown": "oʻqib"
+},
+{
+"w": "chiqib",
+"shown": "chiqib"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "klodni",
+"shown": "Claude'ni"
+},
+{
+"w": "oʻzingizning",
+"shown": "oʻzingizning"
+},
+{
+"w": "sohangizda",
+"shown": "sohangizda"
+},
+{
+"w": "toʻgʻri",
+"shown": "toʻgʻri"
+},
+{
+"w": "ishlatishni",
+"shown": "ishlatishni"
+},
+{
+"w": "oʻrganib",
+"shown": "oʻrganib"
+},
+{
+"w": "olasiz",
+"shown": "olasiz"
+}
+]
+},
+{
+"text": "Nima uchun aynan bu kurs faqat Claude sunʼiy intellekti haqida, deb siz agar savol qoʻysangiz,",
+"words": [
+{
+"w": "Nima",
+"shown": "Nima"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "aynan",
+"shown": "aynan"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "kurs",
+"shown": "kurs"
+},
+{
+"w": "faqat",
+"shown": "faqat"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekti",
+"shown": "intellekti"
+},
+{
+"w": "haqida",
+"shown": "haqida"
+},
+{
+"w": "deb",
+"shown": "deb"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "agar",
+"shown": "agar"
+},
+{
+"w": "savol",
+"shown": "savol"
+},
+{
+"w": "qoʻysangiz",
+"shown": "qoʻysangiz"
+}
+]
+},
+{
+"text": "sababi, hozirgi kunda Claude chiqaradigan sunʼiy intellekt modellari bugungi kundagi eng zoʻr va top modellardan biri.",
+"words": [
+{
+"w": "sababi",
+"shown": "sababi"
+},
+{
+"w": "hozirgi",
+"shown": "hozirgi"
+},
+{
+"w": "kunda",
+"shown": "kunda"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "chiqaradigan",
+"shown": "chiqaradigan"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekt",
+"shown": "intellekt"
+},
+{
+"w": "modellari",
+"shown": "modellari"
+},
+{
+"w": "bugungi",
+"shown": "bugungi"
+},
+{
+"w": "kundagi",
+"shown": "kundagi"
+},
+{
+"w": "eng",
+"shown": "eng"
+},
+{
+"w": "zoʻr",
+"shown": "zoʻr"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "top",
+"shown": "top"
+},
+{
+"w": "modellardan",
+"shown": "modellardan"
+},
+{
+"w": "biri",
+"shown": "biri"
+}
+]
+},
+{
+"text": "Va uning agentlik qismi, yaʼni sizga assistent boʻlish yoki agent boʻlib sizga yordam berish qismi, juda ham zoʻr ishlaydi, chem boshqa sunʼiy intellektlar, misol uchun ChatGPT yoki Gemini'ga qaraganda.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "uning",
+"shown": "uning"
+},
+{
+"w": "agentlik",
+"shown": "agentlik"
+},
+{
+"w": "qismi",
+"shown": "qismi"
+},
+{
+"w": "yaʼni",
+"shown": "yaʼni"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "asistent",
+"shown": "assistent"
+},
+{
+"w": "boʻlish",
+"shown": "boʻlish"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "agent",
+"shown": "agent"
+},
+{
+"w": "boʻlib",
+"shown": "boʻlib"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "yordam",
+"shown": "yordam"
+},
+{
+"w": "berish",
+"shown": "berish"
+},
+{
+"w": "qismi",
+"shown": "qismi"
+},
+{
+"w": "juda",
+"shown": "juda"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "zoʻr",
+"shown": "zoʻr"
+},
+{
+"w": "ishlaydi",
+"shown": "ishlaydi"
+},
+{
+"w": "chem",
+"shown": "chem"
+},
+{
+"w": "boshqa",
+"shown": "boshqa"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektlar",
+"shown": "intellektlar"
+},
+{
+"w": "misol",
+"shown": "misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "chatjipiti",
+"shown": "ChatGPT"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "geminiga",
+"shown": "Gemini'ga"
+},
+{
+"w": "qaraganda",
+"shown": "qaraganda"
+}
+]
+},
+{
+"text": "Va Claude sunʼiy intellekti bu prosto oddiy chat qiladigan sunʼiy intellekt emas, biz uni qanaqa qilib lyuboy sohangizga toʻgʻri keladigan darajaga keltirishni mana shu kurs davomida oʻrganib chiqamiz.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekti",
+"shown": "intellekti"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "prosto",
+"shown": "prosto"
+},
+{
+"w": "oddiy",
+"shown": "oddiy"
+},
+{
+"w": "chat",
+"shown": "chat"
+},
+{
+"w": "qiladigan",
+"shown": "qiladigan"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekt",
+"shown": "intellekt"
+},
+{
+"w": "emas",
+"shown": "emas"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "uni",
+"shown": "uni"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "lyuboy",
+"shown": "lyuboy"
+},
+{
+"w": "sohangizga",
+"shown": "sohangizga"
+},
+{
+"w": "toʻgʻri",
+"shown": "toʻgʻri"
+},
+{
+"w": "keladigan",
+"shown": "keladigan"
+},
+{
+"w": "darajaga",
+"shown": "darajaga"
+},
+{
+"w": "keltirishni",
+"shown": "keltirishni"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "kurs",
+"shown": "kurs"
+},
+{
+"w": "davomida",
+"shown": "davomida"
+},
+{
+"w": "oʻrganib",
+"shown": "oʻrganib"
+},
+{
+"w": "chiqamiz",
+"shown": "chiqamiz"
+}
+]
+},
+{
+"text": "Xoʻp, keling, oʻzi Claude sunʼiy intellekti nima va uni siz qanaqa qilib ishlatishingiz mumkin, shuni gaplashaylik.",
+"words": [
+{
+"w": "Xoʻp",
+"shown": "Xoʻp"
+},
+{
+"w": "keling",
+"shown": "keling"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekti",
+"shown": "intellekti"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "uni",
+"shown": "uni"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "ishlatishingiz",
+"shown": "ishlatishingiz"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+},
+{
+"w": "shuni",
+"shown": "shuni"
+},
+{
+"w": "gaplashaylik",
+"shown": "gaplashaylik"
+}
+]
+},
+{
+"text": "Claude sunʼiy intellekti bu Anthropic tomonidan chiqarilgan sunʼiy intellekt modeli, bu ChatGPT, Gemini'dan keyin chiqqan sunʼiy intellekt boʻlib, uni Anthropic birinchi boʻlib chiqardi, va Claude sunʼiy intellektini siz uch xil yoʻl yordamida ishlatsangiz boʻladi.",
+"words": [
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekti",
+"shown": "intellekti"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "antropik",
+"shown": "Anthropic"
+},
+{
+"w": "tomonidan",
+"shown": "tomonidan"
+},
+{
+"w": "chiqarilgan",
+"shown": "chiqarilgan"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekt",
+"shown": "intellekt"
+},
+{
+"w": "modeli",
+"shown": "modeli"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "chatjipiti",
+"shown": "ChatGPT"
+},
+{
+"w": "geminidan",
+"shown": "Gemini'dan"
+},
+{
+"w": "kin",
+"shown": "keyin"
+},
+{
+"w": "chiqqan",
+"shown": "chiqqan"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekt",
+"shown": "intellekt"
+},
+{
+"w": "boʻlib",
+"shown": "boʻlib"
+},
+{
+"w": "uni",
+"shown": "uni"
+},
+{
+"w": "antropik",
+"shown": "Anthropic"
+},
+{
+"w": "birinchi",
+"shown": "birinchi"
+},
+{
+"w": "boʻlib",
+"shown": "boʻlib"
+},
+{
+"w": "chiqardi",
+"shown": "chiqardi"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektini",
+"shown": "intellektini"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "uch",
+"shown": "uch"
+},
+{
+"w": "xil",
+"shown": "xil"
+},
+{
+"w": "yoʻl",
+"shown": "yoʻl"
+},
+{
+"w": "yordamida",
+"shown": "yordamida"
+},
+{
+"w": "ishlatsangiz",
+"shown": "ishlatsangiz"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+}
+]
+}

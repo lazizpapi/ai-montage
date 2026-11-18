@@ -1,0 +1,562 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Yaʼni ChatPlace, agar bilsangiz, qanaqadir reels joylaganingizdan soʻng, oʻsha reelsga qanaqadir bitta kalit soʻz aytib qoldirasiz.",
+"words": [
+{
+"w": "Yaʼni",
+"shown": "Yaʼni"
+},
+{
+"w": "chatpleys",
+"shown": "ChatPlace"
+},
+{
+"w": "agar",
+"shown": "agar"
+},
+{
+"w": "bilsangiz",
+"shown": "bilsangiz"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "rils",
+"shown": "reels"
+},
+{
+"w": "joylaganingizdan",
+"shown": "joylaganingizdan"
+},
+{
+"w": "soʻng",
+"shown": "soʻng"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "rilsga",
+"shown": "reelsga"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "kalit",
+"shown": "kalit"
+},
+{
+"w": "soʻz",
+"shown": "soʻz"
+},
+{
+"w": "aytib",
+"shown": "aytib"
+},
+{
+"w": "qoldirasiz",
+"shown": "qoldirasiz"
+}
+]
+},
+{
+"text": "Misol uchun, mana shu kommentga plus yozib qoldirsangiz, mana shu sizga mana shu linkni tashlab beraman deb, biz koʻpincha kontent qilamiz.",
+"words": [
+{
+"w": "Misol",
+"shown": "Misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "kommentga",
+"shown": "kommentga"
+},
+{
+"w": "plyus",
+"shown": "plus"
+},
+{
+"w": "yozib",
+"shown": "yozib"
+},
+{
+"w": "qoldirsangiz",
+"shown": "qoldirsangiz"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "linkni",
+"shown": "linkni"
+},
+{
+"w": "tashlab",
+"shown": "tashlab"
+},
+{
+"w": "beraman",
+"shown": "beraman"
+},
+{
+"w": "deb",
+"shown": "deb"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "koʻpincha",
+"shown": "koʻpincha"
+},
+{
+"w": "kontent",
+"shown": "kontent"
+},
+{
+"w": "qilamiz",
+"shown": "qilamiz"
+}
+]
+},
+{
+"text": "Va oʻsha, misol uchun, plus soʻzini qoldiradimi yoki kalit degan soʻz yozib qoldirganmi, biz avtomatik tarzda oʻsha linkni joʻnatamiz.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "misol",
+"shown": "misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "plyus",
+"shown": "plus"
+},
+{
+"w": "soʻzini",
+"shown": "soʻzini"
+},
+{
+"w": "qoldiradimi",
+"shown": "qoldiradimi"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "kalit",
+"shown": "kalit"
+},
+{
+"w": "degan",
+"shown": "degan"
+},
+{
+"w": "soʻz",
+"shown": "soʻz"
+},
+{
+"w": "yozib",
+"shown": "yozib"
+},
+{
+"w": "qoldirganmi",
+"shown": "qoldirganmi"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "avtomatik",
+"shown": "avtomatik"
+},
+{
+"w": "tarzda",
+"shown": "tarzda"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "linkni",
+"shown": "linkni"
+},
+{
+"w": "joʻnatamiz",
+"shown": "joʻnatamiz"
+}
+]
+},
+{
+"text": "Unaqa holatda bizga sunʼiy intellekt kerak boʻlmaydi.",
+"words": [
+{
+"w": "Unaqa",
+"shown": "Unaqa"
+},
+{
+"w": "holatda",
+"shown": "holatda"
+},
+{
+"w": "bizga",
+"shown": "bizga"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekt",
+"shown": "intellekt"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "boʻlmaydi",
+"shown": "boʻlmaydi"
+}
+]
+},
+{
+"text": "Lekin agar shaxsiy chat qilish kerak boʻladigan boʻlsa, misol uchun men [kovrashla] [geyasa] berganman, bunda sizni oʻzingizni shaxsiy profilingizga odam yozadi.",
+"words": [
+{
+"w": "Lekin",
+"shown": "Lekin"
+},
+{
+"w": "agar",
+"shown": "agar"
+},
+{
+"w": "shaxsiy",
+"shown": "shaxsiy"
+},
+{
+"w": "chat",
+"shown": "chat"
+},
+{
+"w": "qilish",
+"shown": "qilish"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "boʻladigan",
+"shown": "boʻladigan"
+},
+{
+"w": "boʻlsa",
+"shown": "boʻlsa"
+},
+{
+"w": "misol",
+"shown": "misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "men",
+"shown": "men"
+},
+{
+"w": "kovrashla",
+"shown": "kovrashla"
+},
+{
+"w": "geyasa",
+"shown": "geyasa"
+},
+{
+"w": "berganman",
+"shown": "berganman"
+},
+{
+"w": "bunda",
+"shown": "bunda"
+},
+{
+"w": "sizni",
+"shown": "sizni"
+},
+{
+"w": "oʻzingizni",
+"shown": "oʻzingizni"
+},
+{
+"w": "shaxsiy",
+"shown": "shaxsiy"
+},
+{
+"w": "profilingizga",
+"shown": "profilingizga"
+},
+{
+"w": "odam",
+"shown": "odam"
+},
+{
+"w": "yozadi",
+"shown": "yozadi"
+}
+]
+},
+{
+"text": "Misol uchun, [mahmutum] [oru] [atdi], uni qanaqa qilib tuzatsa boʻladi, nima maslahat berasiz deb soʻraydi.",
+"words": [
+{
+"w": "Misol",
+"shown": "Misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "mahmutum",
+"shown": "mahmutum"
+},
+{
+"w": "oru",
+"shown": "oru"
+},
+{
+"w": "atdi",
+"shown": "atdi"
+},
+{
+"w": "uni",
+"shown": "uni"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "tuzatsa",
+"shown": "tuzatsa"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "maslahat",
+"shown": "maslahat"
+},
+{
+"w": "berasiz",
+"shown": "berasiz"
+},
+{
+"w": "deb",
+"shown": "deb"
+},
+{
+"w": "soʻraydi",
+"shown": "soʻraydi"
+}
+]
+},
+{
+"text": "Yoki ularni uslugalarini soʻraydi.",
+"words": [
+{
+"w": "Yoki",
+"shown": "Yoki"
+},
+{
+"w": "ularni",
+"shown": "ularni"
+},
+{
+"w": "uslugalarini",
+"shown": "uslugalarini"
+},
+{
+"w": "soʻraydi",
+"shown": "soʻraydi"
+}
+]
+},
+{
+"text": "Oʻshanaqa holatda siz AI-ni ulab qoʻysangiz, AI shaxsiyning oʻzida bemalol uslugani aytadi, nima qilish kerakligini aytadi, manzilni tashlab beradi.",
+"words": [
+{
+"w": "Oʻshanaqa",
+"shown": "Oʻshanaqa"
+},
+{
+"w": "holatda",
+"shown": "holatda"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "eyayni",
+"shown": "AI-ni"
+},
+{
+"w": "ulab",
+"shown": "ulab"
+},
+{
+"w": "qoʻysangiz",
+"shown": "qoʻysangiz"
+},
+{
+"w": "eyay",
+"shown": "AI"
+},
+{
+"w": "shaxsiyning",
+"shown": "shaxsiyning"
+},
+{
+"w": "oʻzida",
+"shown": "oʻzida"
+},
+{
+"w": "bemalol",
+"shown": "bemalol"
+},
+{
+"w": "uslugani",
+"shown": "uslugani"
+},
+{
+"w": "aytadi",
+"shown": "aytadi"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "qilish",
+"shown": "qilish"
+},
+{
+"w": "kerakligini",
+"shown": "kerakligini"
+},
+{
+"w": "aytadi",
+"shown": "aytadi"
+},
+{
+"w": "manzilni",
+"shown": "manzilni"
+},
+{
+"w": "tashlab",
+"shown": "tashlab"
+},
+{
+"w": "beradi",
+"shown": "beradi"
+}
+]
+},
+{
+"text": "Oʻshanaqa holatda bizga AI kerak boʻladi.",
+"words": [
+{
+"w": "Oʻshanaqa",
+"shown": "Oʻshanaqa"
+},
+{
+"w": "holatda",
+"shown": "holatda"
+},
+{
+"w": "bizga",
+"shown": "bizga"
+},
+{
+"w": "eyay",
+"shown": "AI"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+}
+]
+}

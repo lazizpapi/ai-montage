@@ -1,0 +1,9 @@
+[  0.00-  6.32] Cloud da kachonun kaysi modelini ishlasitini bilmiyotken boses, man bu video siz usun. Video ni okot koymasik usun, bunu saklap koyin.
+[  6.42- 12.28] Sonit modelin kharkun ishlatatigan kundalik modelimiz bu modeli judakam tez va umimi mavzulagi yaxsi jawab beroladi.
+[ 12.46- 17.76] Oddi savalbami yuki kanakadur bitti ilogada ki bag netik shirishkeremi bu modeli judakam zor eplidi.
+[ 17.92- 22.28] Liken kachonun ki cloud gen ishimiz sal ciddilisi, opus modelini ishlasitini tavsiye kilemen.
+[ 22.38- 28.46] Bu modelini kachon ki bag errorlan topishte yuki kanakadur bitti qiyin masala yuki dizenlan yaratishte ishlataman.
+[ 28.46- 33.64] Kengisi isi bu Fable, bugun kukundagi en kucliy va en qamat bogin sonitilek modeli.
+[ 33.66- 39.64] Kachon ki siz kataketli proyektlani, arhitekturasini tuzmokchi boses, man usun modelin dan faydalanisini maslakat bereman.
+[ 39.76- 43.12] Man uzumisi, değerli xar doyun plantiz otkende Fable dan faydalanaman.
+[ 43.22- 46.14] Cloud uchun, shunaki kizik videola uchun, mangi abunib olup koyin.

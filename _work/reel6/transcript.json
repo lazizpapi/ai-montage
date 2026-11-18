@@ -1,0 +1,590 @@
+{
+ "model": "mms_fa (text from gemini-3.1-pro-preview)",
+ "sentences": [
+  {
+   "text": "Claude kodga mana bu buyruqni yozish orqali siz limitingizni ancha tejab qolasiz.",
+   "start": 0.06,
+   "end": 4.023,
+   "words": [
+    {
+     "w": "Claude",
+     "start": 0.06,
+     "end": 0.38
+    },
+    {
+     "w": "kodga",
+     "start": 0.38,
+     "end": 0.64
+    },
+    {
+     "w": "mana",
+     "start": 0.72,
+     "end": 0.921
+    },
+    {
+     "w": "bu",
+     "start": 0.961,
+     "end": 1.021
+    },
+    {
+     "w": "buyruqni",
+     "start": 1.081,
+     "end": 1.421
+    },
+    {
+     "w": "yozish",
+     "start": 1.461,
+     "end": 1.741
+    },
+    {
+     "w": "orqali",
+     "start": 1.781,
+     "end": 2.141
+    },
+    {
+     "w": "siz",
+     "start": 2.261,
+     "end": 2.422
+    },
+    {
+     "w": "limitingizni",
+     "start": 2.482,
+     "end": 2.902
+    },
+    {
+     "w": "ancha",
+     "start": 3.022,
+     "end": 3.282
+    },
+    {
+     "w": "tejab",
+     "start": 3.302,
+     "end": 3.542
+    },
+    {
+     "w": "qolasiz.",
+     "start": 3.582,
+     "end": 4.023
+    }
+   ]
+  },
+  {
+   "text": "Uni nomi slash advisor.",
+   "start": 4.203,
+   "end": 5.424,
+   "words": [
+    {
+     "w": "Uni",
+     "start": 4.203,
+     "end": 4.343
+    },
+    {
+     "w": "nomi",
+     "start": 4.403,
+     "end": 4.603
+    },
+    {
+     "w": "slash",
+     "start": 4.663,
+     "end": 4.923
+    },
+    {
+     "w": "advisor.",
+     "start": 5.003,
+     "end": 5.424
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, bu oʻzi qanaqa ishlaydi?",
+   "start": 5.544,
+   "end": 6.664,
+   "words": [
+    {
+     "w": "Xoʻp,",
+     "start": 5.544,
+     "end": 5.664
+    },
+    {
+     "w": "bu",
+     "start": 5.724,
+     "end": 5.784
+    },
+    {
+     "w": "oʻzi",
+     "start": 5.864,
+     "end": 5.984
+    },
+    {
+     "w": "qanaqa",
+     "start": 6.004,
+     "end": 6.264
+    },
+    {
+     "w": "ishlaydi?",
+     "start": 6.304,
+     "end": 6.664
+    }
+   ]
+  },
+  {
+   "text": "Arzon model, misol uchun Sonnet, oʻzi oson vazifalarni bajaradi.",
+   "start": 6.884,
+   "end": 10.507,
+   "words": [
+    {
+     "w": "Arzon",
+     "start": 6.884,
+     "end": 7.145
+    },
+    {
+     "w": "model,",
+     "start": 7.185,
+     "end": 7.485
+    },
+    {
+     "w": "misol",
+     "start": 7.525,
+     "end": 7.785
+    },
+    {
+     "w": "uchun",
+     "start": 7.825,
+     "end": 8.005
+    },
+    {
+     "w": "Sonnet,",
+     "start": 8.065,
+     "end": 8.486
+    },
+    {
+     "w": "oʻzi",
+     "start": 8.666,
+     "end": 8.826
+    },
+    {
+     "w": "oson",
+     "start": 8.966,
+     "end": 9.386
+    },
+    {
+     "w": "vazifalarni",
+     "start": 9.546,
+     "end": 10.067
+    },
+    {
+     "w": "bajaradi.",
+     "start": 10.107,
+     "end": 10.507
+    }
+   ]
+  },
+  {
+   "text": "Fayllar nomini oʻzgartirish, faylni oʻqish, qanaqadir tugmani rangini oʻzgartirish.",
+   "start": 10.587,
+   "end": 15.01,
+   "words": [
+    {
+     "w": "Fayllar",
+     "start": 10.587,
+     "end": 11.047
+    },
+    {
+     "w": "nomini",
+     "start": 11.107,
+     "end": 11.367
+    },
+    {
+     "w": "oʻzgartirish,",
+     "start": 11.407,
+     "end": 11.968
+    },
+    {
+     "w": "faylni",
+     "start": 12.028,
+     "end": 12.308
+    },
+    {
+     "w": "oʻqish,",
+     "start": 12.368,
+     "end": 12.708
+    },
+    {
+     "w": "qanaqadir",
+     "start": 12.968,
+     "end": 13.349
+    },
+    {
+     "w": "tugmani",
+     "start": 13.729,
+     "end": 14.089
+    },
+    {
+     "w": "rangini",
+     "start": 14.169,
+     "end": 14.469
+    },
+    {
+     "w": "oʻzgartirish.",
+     "start": 14.509,
+     "end": 15.01
+    }
+   ]
+  },
+  {
+   "text": "Va qachonki qiyin vazifa kelsa, u avtomatik tarzda Opus modelini chaqiradi.",
+   "start": 15.17,
+   "end": 19.132,
+   "words": [
+    {
+     "w": "Va",
+     "start": 15.17,
+     "end": 15.23
+    },
+    {
+     "w": "qachonki",
+     "start": 15.29,
+     "end": 15.67
+    },
+    {
+     "w": "qiyin",
+     "start": 15.73,
+     "end": 15.99
+    },
+    {
+     "w": "vazifa",
+     "start": 16.01,
+     "end": 16.331
+    },
+    {
+     "w": "kelsa,",
+     "start": 16.411,
+     "end": 16.691
+    },
+    {
+     "w": "u",
+     "start": 16.851,
+     "end": 16.871
+    },
+    {
+     "w": "avtomatik",
+     "start": 17.071,
+     "end": 17.531
+    },
+    {
+     "w": "tarzda",
+     "start": 17.571,
+     "end": 17.872
+    },
+    {
+     "w": "Opus",
+     "start": 18.012,
+     "end": 18.252
+    },
+    {
+     "w": "modelini",
+     "start": 18.312,
+     "end": 18.672
+    },
+    {
+     "w": "chaqiradi.",
+     "start": 18.692,
+     "end": 19.132
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun database qanaqa ishlashi kerak, yangi funksiyani siz qanaqa qoʻshmoqchisiz, hammasini planlashtiradi.",
+   "start": 19.253,
+   "end": 23.996,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 19.253,
+     "end": 19.493
+    },
+    {
+     "w": "uchun",
+     "start": 19.533,
+     "end": 19.653
+    },
+    {
+     "w": "database",
+     "start": 19.693,
+     "end": 20.053
+    },
+    {
+     "w": "qanaqa",
+     "start": 20.053,
+     "end": 20.313
+    },
+    {
+     "w": "ishlashi",
+     "start": 20.353,
+     "end": 20.653
+    },
+    {
+     "w": "kerak,",
+     "start": 20.693,
+     "end": 21.014
+    },
+    {
+     "w": "yangi",
+     "start": 21.054,
+     "end": 21.274
+    },
+    {
+     "w": "funksiyani",
+     "start": 21.294,
+     "end": 21.654
+    },
+    {
+     "w": "siz",
+     "start": 21.694,
+     "end": 21.814
+    },
+    {
+     "w": "qanaqa",
+     "start": 21.894,
+     "end": 22.134
+    },
+    {
+     "w": "qoʻshmoqchisiz,",
+     "start": 22.134,
+     "end": 22.695
+    },
+    {
+     "w": "hammasini",
+     "start": 22.735,
+     "end": 23.215
+    },
+    {
+     "w": "planlashtiradi.",
+     "start": 23.275,
+     "end": 23.996
+    }
+   ]
+  },
+  {
+   "text": "Va bu yerda Opus modeli xuddi menejer sifatida ishlaydi.",
+   "start": 24.076,
+   "end": 26.998,
+   "words": [
+    {
+     "w": "Va",
+     "start": 24.076,
+     "end": 24.136
+    },
+    {
+     "w": "bu",
+     "start": 24.216,
+     "end": 24.296
+    },
+    {
+     "w": "yerda",
+     "start": 24.376,
+     "end": 24.636
+    },
+    {
+     "w": "Opus",
+     "start": 24.796,
+     "end": 25.016
+    },
+    {
+     "w": "modeli",
+     "start": 25.076,
+     "end": 25.336
+    },
+    {
+     "w": "xuddi",
+     "start": 25.376,
+     "end": 25.637
+    },
+    {
+     "w": "menejer",
+     "start": 25.757,
+     "end": 26.157
+    },
+    {
+     "w": "sifatida",
+     "start": 26.197,
+     "end": 26.597
+    },
+    {
+     "w": "ishlaydi.",
+     "start": 26.657,
+     "end": 26.998
+    }
+   ]
+  },
+  {
+   "text": "Shu orqali siz muhim vazifalar va savollardan Opusdan, a oddiy ishlovchilar uchun esa Sonnetdan foydalanasiz.",
+   "start": 27.158,
+   "end": 32.501,
+   "words": [
+    {
+     "w": "Shu",
+     "start": 27.158,
+     "end": 27.258
+    },
+    {
+     "w": "orqali",
+     "start": 27.358,
+     "end": 27.658
+    },
+    {
+     "w": "siz",
+     "start": 27.698,
+     "end": 27.838
+    },
+    {
+     "w": "muhim",
+     "start": 27.898,
+     "end": 28.118
+    },
+    {
+     "w": "vazifalar",
+     "start": 28.158,
+     "end": 28.659
+    },
+    {
+     "w": "va",
+     "start": 28.739,
+     "end": 28.799
+    },
+    {
+     "w": "savollardan",
+     "start": 28.859,
+     "end": 29.419
+    },
+    {
+     "w": "Opusdan,",
+     "start": 29.559,
+     "end": 30.08
+    },
+    {
+     "w": "a",
+     "start": 30.24,
+     "end": 30.26
+    },
+    {
+     "w": "oddiy",
+     "start": 30.4,
+     "end": 30.58
+    },
+    {
+     "w": "ishlovchilar",
+     "start": 30.58,
+     "end": 30.84
+    },
+    {
+     "w": "uchun",
+     "start": 30.86,
+     "end": 31.02
+    },
+    {
+     "w": "esa",
+     "start": 31.06,
+     "end": 31.2
+    },
+    {
+     "w": "Sonnetdan",
+     "start": 31.3,
+     "end": 31.761
+    },
+    {
+     "w": "foydalanasiz.",
+     "start": 31.801,
+     "end": 32.501
+    }
+   ]
+  },
+  {
+   "text": "Ishlatish uchun esa siz Claude ga oʻtib, slash advisor deb yozasiz va Opus modelini tanlaysiz boʻldi.",
+   "start": 32.641,
+   "end": 37.965,
+   "words": [
+    {
+     "w": "Ishlatish",
+     "start": 32.641,
+     "end": 33.041
+    },
+    {
+     "w": "uchun",
+     "start": 33.041,
+     "end": 33.202
+    },
+    {
+     "w": "esa",
+     "start": 33.262,
+     "end": 33.442
+    },
+    {
+     "w": "siz",
+     "start": 33.542,
+     "end": 33.702
+    },
+    {
+     "w": "Claude",
+     "start": 33.762,
+     "end": 34.142
+    },
+    {
+     "w": "ga",
+     "start": 34.282,
+     "end": 34.342
+    },
+    {
+     "w": "oʻtib",
+     "start": 34.442,
+     "end": 34.843
+    },
+    {
+     "w": "slash",
+     "start": 34.943,
+     "end": 35.203
+    },
+    {
+     "w": "advisor",
+     "start": 35.283,
+     "end": 35.663
+    },
+    {
+     "w": "deb",
+     "start": 35.683,
+     "end": 35.803
+    },
+    {
+     "w": "yozasiz",
+     "start": 35.843,
+     "end": 36.284
+    },
+    {
+     "w": "va",
+     "start": 36.324,
+     "end": 36.384
+    },
+    {
+     "w": "Opus",
+     "start": 36.524,
+     "end": 36.764
+    },
+    {
+     "w": "modelini",
+     "start": 36.804,
+     "end": 37.124
+    },
+    {
+     "w": "tanlaysiz",
+     "start": 37.164,
+     "end": 37.624
+    },
+    {
+     "w": "boʻldi",
+     "start": 37.684,
+     "end": 37.965
+    }
+   ]
+  }
+ ]
+}

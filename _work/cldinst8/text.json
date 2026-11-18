@@ -1,0 +1,319 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Xoʻp, botga keladigan boʻlsak, bizning botimiz oʻzi toʻliq tayyor.",
+"words": [
+{
+"w": "xop",
+"shown": "Xoʻp"
+},
+{
+"w": "botga",
+"shown": "botga"
+},
+{
+"w": "keladigan",
+"shown": "keladigan"
+},
+{
+"w": "boʻlsak",
+"shown": "boʻlsak"
+},
+{
+"w": "bizning",
+"shown": "bizning"
+},
+{
+"w": "botimiz",
+"shown": "botimiz"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "toʻliq",
+"shown": "toʻliq"
+},
+{
+"w": "tayyor",
+"shown": "tayyor"
+}
+]
+},
+{
+"text": "Prosto siz Claude'ga yozasiz: mening botim tayyor, uni online qilishni qanaqa qilsa boʻladi, deysiz.",
+"words": [
+{
+"w": "prosto",
+"shown": "Prosto"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "klodga",
+"shown": "Claude'ga"
+},
+{
+"w": "yozasiz",
+"shown": "yozasiz"
+},
+{
+"w": "mening",
+"shown": "mening"
+},
+{
+"w": "botim",
+"shown": "botim"
+},
+{
+"w": "tayyor",
+"shown": "tayyor"
+},
+{
+"w": "uni",
+"shown": "uni"
+},
+{
+"w": "onlayn",
+"shown": "online"
+},
+{
+"w": "qilishni",
+"shown": "qilishni"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "qilsa",
+"shown": "qilsa"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+},
+{
+"w": "deysiz",
+"shown": "deysiz"
+}
+]
+},
+{
+"text": "Bizning promptimizni berganligimiz sababli, prompt sizga qadam-baqadam oʻzi tushuntirib beradi, qanaqa online qilishingiz mumkin, nimalarni bosishingiz kerak.",
+"words": [
+{
+"w": "Bizning",
+"shown": "Bizning"
+},
+{
+"w": "promptimizni",
+"shown": "promptimizni"
+},
+{
+"w": "berganligimiz",
+"shown": "berganligimiz"
+},
+{
+"w": "sababli",
+"shown": "sababli"
+},
+{
+"w": "prompt",
+"shown": "prompt"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "qadam-baqadam",
+"shown": "qadam-baqadam"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "tushuntirib",
+"shown": "tushuntirib"
+},
+{
+"w": "beradi",
+"shown": "beradi"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "onlayn",
+"shown": "online"
+},
+{
+"w": "qilishingiz",
+"shown": "qilishingiz"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+},
+{
+"w": "nimalarni",
+"shown": "nimalarni"
+},
+{
+"w": "bosishingiz",
+"shown": "bosishingiz"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+}
+]
+},
+{
+"text": "Agar siz nimadir qiyinchilik boʻladigan boʻlsa, Claude'ning oʻziga aytasiz, brauzer funksiyasidan foydalanib, oʻzingiz oʻsha ishniyam bajara olasizmi,",
+"words": [
+{
+"w": "Agar",
+"shown": "Agar"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "nimadir",
+"shown": "nimadir"
+},
+{
+"w": "qiyinchilik",
+"shown": "qiyinchilik"
+},
+{
+"w": "boʻladigan",
+"shown": "boʻladigan"
+},
+{
+"w": "boʻlsa",
+"shown": "boʻlsa"
+},
+{
+"w": "klodning",
+"shown": "Claude'ning"
+},
+{
+"w": "oʻziga",
+"shown": "oʻziga"
+},
+{
+"w": "aytasiz",
+"shown": "aytasiz"
+},
+{
+"w": "brauzer",
+"shown": "brauzer"
+},
+{
+"w": "funksiyasidan",
+"shown": "funksiyasidan"
+},
+{
+"w": "foydalanib",
+"shown": "foydalanib"
+},
+{
+"w": "oʻzingiz",
+"shown": "oʻzingiz"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "ishniyam",
+"shown": "ishniyam"
+},
+{
+"w": "bajara",
+"shown": "bajara"
+},
+{
+"w": "olasizmi",
+"shown": "olasizmi"
+}
+]
+},
+{
+"text": "oʻzi sizning kompyuteringizni bemalol boshqarib, oʻtib, online ham qilib beradi.",
+"words": [
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "sizning",
+"shown": "sizning"
+},
+{
+"w": "kompyuteringizni",
+"shown": "kompyuteringizni"
+},
+{
+"w": "bemalol",
+"shown": "bemalol"
+},
+{
+"w": "boshqarib",
+"shown": "boshqarib"
+},
+{
+"w": "oʻtib",
+"shown": "oʻtib"
+},
+{
+"w": "onlayn",
+"shown": "online"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "beradi",
+"shown": "beradi"
+}
+]
+},
+{
+"text": "Hech qanaqa muammosi boʻlmaydi.",
+"words": [
+{
+"w": "Hech",
+"shown": "Hech"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "muammosi",
+"shown": "muammosi"
+},
+{
+"w": "boʻlmaydi",
+"shown": "boʻlmaydi"
+}
+]
+}
+]
+}

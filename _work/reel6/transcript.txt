@@ -1,0 +1,121 @@
+# forced alignment: torchaudio MMS_FA, text from gemini.json
+
+## [0:00.06–0:04.02] Claude Code’ga mana bu buyruqni yozish orqali siz limitingizni ancha tejab qolasiz.
+[0:00.06–0:00.38] Claude
+[0:00.38–0:00.64] Code’ga
+[0:00.72–0:00.92] mana
+[0:00.96–0:01.02] bu
+[0:01.08–0:01.42] buyruqni
+[0:01.46–0:01.74] yozish
+[0:01.78–0:02.14] orqali
+[0:02.26–0:02.42] siz
+[0:02.48–0:02.90] limitingizni
+[0:03.02–0:03.28] ancha
+[0:03.30–0:03.54] tejab
+[0:03.58–0:04.02] qolasiz.
+
+## [0:04.20–0:05.42] Uni nomi /advisor.
+[0:04.20–0:04.34] Uni
+[0:04.40–0:04.60] nomi
+[0:04.66–0:05.42] /advisor.
+
+## [0:05.54–0:06.66] Xoʻp, bu oʻzi qanaqa ishlaydi?
+[0:05.54–0:05.66] Xoʻp,
+[0:05.72–0:05.78] bu
+[0:05.86–0:05.98] oʻzi
+[0:06.00–0:06.26] qanaqa
+[0:06.30–0:06.66] ishlaydi?
+
+## [0:06.88–0:10.51] Arzon model, misol uchun Sonnet, oʻzi oson vazifalarni bajaradi.
+[0:06.88–0:07.14] Arzon
+[0:07.18–0:07.49] model,
+[0:07.53–0:07.79] misol
+[0:07.83–0:08.01] uchun
+[0:08.06–0:08.49] Sonnet,
+[0:08.67–0:08.83] oʻzi
+[0:08.97–0:09.39] oson
+[0:09.55–0:10.07] vazifalarni
+[0:10.11–0:10.51] bajaradi.
+
+## [0:10.59–0:15.01] Fayllar nomini oʻzgartirish, faylni oʻqish, qanaqadir tugmani rangini oʻzgartirish.
+[0:10.59–0:11.05] Fayllar
+[0:11.11–0:11.37] nomini
+[0:11.41–0:11.97] oʻzgartirish,
+[0:12.03–0:12.31] faylni
+[0:12.37–0:12.71] oʻqish,
+[0:12.97–0:13.35] qanaqadir
+[0:13.73–0:14.09] tugmani
+[0:14.17–0:14.47] rangini
+[0:14.51–0:15.01] oʻzgartirish.
+
+## [0:15.17–0:19.13] Va qachonki qiyin vazifa kelsa, u avtomatik tarzda Opus modelini chaqiradi.
+[0:15.17–0:15.23] Va
+[0:15.29–0:15.67] qachonki
+[0:15.73–0:15.99] qiyin
+[0:16.01–0:16.33] vazifa
+[0:16.41–0:16.69] kelsa,
+[0:16.85–0:16.87] u
+[0:17.07–0:17.53] avtomatik
+[0:17.57–0:17.87] tarzda
+[0:18.01–0:18.25] Opus
+[0:18.31–0:18.67] modelini
+[0:18.69–0:19.13] chaqiradi.
+
+## [0:19.25–0:24.00] Misol uchun database qanaqa ishlashi kerak, yangi funksiyani siz qanaqa qoʻshmoqchisiz, hammasini planlashtiradi.
+[0:19.25–0:19.49] Misol
+[0:19.53–0:19.65] uchun
+[0:19.69–0:20.05] database
+[0:20.05–0:20.31] qanaqa
+[0:20.35–0:20.65] ishlashi
+[0:20.69–0:21.01] kerak,
+[0:21.05–0:21.27] yangi
+[0:21.29–0:21.65] funksiyani
+[0:21.69–0:21.81] siz
+[0:21.89–0:22.13] qanaqa
+[0:22.13–0:22.70] qoʻshmoqchisiz,
+[0:22.73–0:23.21] hammasini
+[0:23.27–0:24.00] planlashtiradi.
+
+## [0:24.08–0:27.00] Va bu yerda Opus modeli xuddi menejer sifatida ishlaydi.
+[0:24.08–0:24.14] Va
+[0:24.22–0:24.30] bu
+[0:24.38–0:24.64] yerda
+[0:24.80–0:25.02] Opus
+[0:25.08–0:25.34] modeli
+[0:25.38–0:25.64] xuddi
+[0:25.76–0:26.16] menejer
+[0:26.20–0:26.60] sifatida
+[0:26.66–0:27.00] ishlaydi.
+
+## [0:27.16–0:32.50] Shu orqali siz muhim vazifalar va savollarda Opusdan, a oddiy ishlar uchun esa Sonnetdan foydalanasiz.
+[0:27.16–0:27.26] Shu
+[0:27.36–0:27.66] orqali
+[0:27.70–0:27.84] siz
+[0:27.90–0:28.12] muhim
+[0:28.16–0:28.66] vazifalar
+[0:28.74–0:28.80] va
+[0:28.86–0:29.42] savollarda
+[0:29.56–0:30.08] Opusdan,
+[0:30.24–0:30.26] a
+[0:30.40–0:30.58] oddiy
+[0:30.58–0:30.84] ishlar
+[0:30.86–0:31.02] uchun
+[0:31.06–0:31.20] esa
+[0:31.30–0:31.76] Sonnetdan
+[0:31.80–0:32.50] foydalanasiz.
+
+## [0:32.64–0:37.97] Ishlatish uchun esa siz Claude’ga oʻtib, /advisor deb yozasiz va Opus modelini tanlaysiz, boʻldi.
+[0:32.64–0:33.04] Ishlatish
+[0:33.04–0:33.20] uchun
+[0:33.26–0:33.44] esa
+[0:33.54–0:33.70] siz
+[0:33.76–0:34.34] Claude’ga
+[0:34.44–0:34.84] oʻtib,
+[0:34.94–0:35.66] /advisor
+[0:35.68–0:35.80] deb
+[0:35.84–0:36.28] yozasiz
+[0:36.32–0:36.38] va
+[0:36.52–0:36.76] Opus
+[0:36.80–0:37.12] modelini
+[0:37.16–0:37.62] tanlaysiz,
+[0:37.68–0:37.97] boʻldi

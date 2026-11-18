@@ -1,0 +1,22 @@
+[0.00-10.24]  En qızıgı bunakı videolani hichqanaqa veyo, shiidens, yoki oshe AI video modelari yaratmagan, balkim biza beladigan, osmizani AI agentla balkim cloud, yoki cha gpc yaratgan.
+    En(0.00, p=0.12) qızıgı(0.20, p=0.55) bunakı(0.62, p=0.58) videolani(0.94, p=0.33) hichqanaqa(1.40, p=0.37) veyo,(2.06, p=0.49) shiidens,(2.46, p=0.46) yoki(2.98, p=0.54) oshe(3.18, p=0.40) AI(3.58, p=0.65) video(3.80, p=0.78) modelari(4.22, p=0.33) yaratmagan,(4.70, p=0.68) balkim(5.34, p=0.78) biza(5.72, p=0.26) beladigan,(6.02, p=0.69) osmizani(6.58, p=0.57) AI(7.34, p=0.95) agentla(7.58, p=0.64) balkim(8.06, p=0.93) cloud,(8.50, p=0.54) yoki(8.98, p=0.66) cha(9.24, p=0.68) gpc(9.44, p=0.60) yaratgan.(9.84, p=0.91)
+[10.36-16.72]  Bu videoda man sizgi hudu man sunaqa AI videolani yaratishi orga teman. En qızıgı bunarsizgi toluq tikini tushadi.
+    Bu(10.36, p=0.98) videoda(10.62, p=0.91) man(11.02, p=0.94) sizgi(11.24, p=0.84) hudu(11.66, p=0.59) man(11.88, p=0.79) sunaqa(12.06, p=0.61) AI(12.36, p=0.95) videolani(12.64, p=0.88) yaratishi(13.22, p=0.82) orga(13.72, p=0.72) teman.(13.98, p=0.60) En(14.38, p=1.00) qızıgı(14.54, p=0.97) bunarsizgi(15.00, p=0.59) toluq(15.56, p=0.63) tikini(16.02, p=0.47) tushadi.(16.34, p=0.59)
+[16.80-19.46]  Cunki bunarsani bizi cloud yordamda yaratamiz.
+    Cunki(16.80, p=0.54) bunarsani(17.24, p=0.89) bizi(17.70, p=0.43) cloud(17.90, p=0.49) yordamda(18.28, p=0.85) yaratamiz.(18.80, p=0.73)
+[19.50-24.80]  Ok, bunakı video le oz sizgi cloud yordamda yaratiladi, va sizgi cloud tu oz kere bolad xolos.
+    Ok,(19.50, p=0.28) bunakı(19.76, p=0.92) video(20.04, p=0.24) le(20.28, p=0.52) oz(20.44, p=0.56) sizgi(20.70, p=0.64) cloud(21.04, p=0.98) yordamda(21.30, p=1.00) yaratiladi,(21.82, p=0.95) va(22.46, p=0.58) sizgi(22.66, p=0.97) cloud(22.96, p=0.99) tu(23.28, p=0.27) oz(23.52, p=0.71) kere(23.72, p=0.55) bolad(24.10, p=0.30) xolos.(24.40, p=0.60)
+[24.80-30.54]  Anger sizde proplanin bose, albatdaki bu judeyam zor, chunki siz opus madallan faydalan olaysiz,
+    Anger(24.80, p=0.19) sizde(25.36, p=0.44) proplanin(25.62, p=0.33) bose,(26.20, p=0.50) albatdaki(26.44, p=0.50) bu(26.86, p=0.93) judeyam(27.00, p=0.53) zor,(27.32, p=0.93) chunki(27.72, p=0.75) siz(27.84, p=0.94) opus(28.04, p=0.68) madallan(28.66, p=0.38) faydalan(29.66, p=0.79) olaysiz,(30.02, p=0.50)
+[30.54-32.82]  va yakhchiroq sifatlari do videoli qil olaysiz.
+    va(30.54, p=0.47) yakhchiroq(30.70, p=0.63) sifatlari(31.52, p=0.58) do(31.88, p=0.20) videoli(32.00, p=0.58) qil(32.32, p=0.75) olaysiz.(32.54, p=0.80)
+[32.84-38.46]  Prinshin, albatda, bizi ozimizgi cloud ilovasini yukilab olamizdi, chunki bunu bizi kichganiga brazor orqaliye yaratamimiz.
+    Prinshin,(32.84, p=0.47) albatda,(33.22, p=0.79) bizi(33.48, p=0.48) ozimizgi(33.70, p=0.72) cloud(34.16, p=0.30) ilovasini(34.44, p=0.59) yukilab(34.90, p=0.67) olamizdi,(35.18, p=0.59) chunki(35.64, p=0.98) bunu(35.86, p=0.62) bizi(36.08, p=0.83) kichganiga(36.52, p=0.43) brazor(37.02, p=0.76) orqaliye(37.44, p=0.62) yaratamimiz.(37.88, p=0.67)
+[38.54-46.36]  Khob, cloud ilovasini yukilab olamizdi dan song, siz oshaniga videoli yaradishiz chun, albatdaki sizdunge zor prompt berishiz kerey.
+    Khob,(38.54, p=0.55) cloud(39.08, p=0.98) ilovasini(39.36, p=0.99) yukilab(39.82, p=0.96) olamizdi(40.14, p=0.49) dan(40.52, p=0.33) song,(40.68, p=0.74) siz(41.14, p=0.92) oshaniga(41.52, p=0.44) videoli(42.38, p=0.73) yaradishiz(42.72, p=0.37) chun,(43.20, p=0.84) albatdaki(43.52, p=0.98) sizdunge(44.16, p=0.48) zor(44.64, p=0.97) prompt(45.32, p=0.80) berishiz(45.70, p=0.73) kerey.(46.10, p=0.64)
+[46.46-50.70]  Ozu prompt yazishi xarkil yollari bar, lekin bu xanchalik detaynli bose,
+    Ozu(46.46, p=0.54) prompt(46.96, p=0.99) yazishi(47.24, p=0.63) xarkil(47.70, p=0.79) yollari(48.18, p=0.80) bar,(48.56, p=0.67) lekin(48.94, p=0.90) bu(49.22, p=0.99) xanchalik(49.40, p=0.53) detaynli(50.00, p=0.67) bose,(50.52, p=0.99)
+[50.70-54.40]  və cüdəyəm harbiddi qoydalari toru qorstilgan bose,
+    və(50.70, p=0.25) cüdəyəm(51.10, p=0.64) harbiddi(51.52, p=0.48) qoydalari(52.36, p=0.49) toru(53.34, p=0.40) qorstilgan(53.66, p=0.62) bose,(54.14, p=0.38)
+[54.48-55.92]  sizi videoz yaxish chikadi.
+    sizi(54.48, p=0.37) videoz(54.94, p=0.68) yaxish(55.34, p=0.59) chikadi.(55.58, p=0.61)

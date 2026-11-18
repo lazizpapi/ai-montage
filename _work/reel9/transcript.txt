@@ -1,0 +1,134 @@
+# clusag reel cut (cut.py): MMS word times from clusag1-5, remapped onto the cut
+
+## [0:00.00–0:04.34] Har yigirma oʻttizta xabardan keyin, biz Claudeʼga yangi chat ochishimiz zarur.
+[0:00.00–0:00.36] Har
+[0:00.44–0:00.78] yigirma
+[0:00.90–0:01.18] oʻttizta
+[0:01.24–0:01.66] xabardan
+[0:01.70–0:01.94] keyin,
+[0:02.02–0:02.14] biz
+[0:02.28–0:02.74] Claudeʼga
+[0:02.90–0:03.16] yangi
+[0:03.22–0:03.42] chat
+[0:03.56–0:04.00] ochishimiz
+[0:04.04–0:04.34] zarur.
+
+## [0:04.66–0:09.40] Chunki tasavvur qiling, sizning yuzinchi xabaringiz pochti ikki uch million tokenni sarflab yuboradi.
+[0:04.66–0:04.84] Chunki
+[0:04.88–0:05.22] tasavvur
+[0:05.26–0:05.50] qiling,
+[0:05.52–0:05.74] sizning
+[0:05.76–0:06.10] yuzinchi
+[0:06.14–0:06.58] xabaringiz
+[0:06.68–0:07.06] pochti
+[0:07.24–0:07.56] ikki
+[0:07.84–0:07.92] uch
+[0:07.98–0:08.18] million
+[0:08.34–0:08.70] tokenni
+[0:08.76–0:09.08] sarflab
+[0:09.08–0:09.40] yuboradi.
+
+## [0:09.70–0:14.46] Bu degani, sizning besh soatlik limitingizning pochti yarmi degani, agar siz oddiy planda boʻlsangiz.
+[0:09.70–0:09.76] Bu
+[0:09.82–0:10.18] degani,
+[0:10.26–0:10.52] sizning
+[0:10.54–0:10.70] besh
+[0:10.72–0:11.02] soatlik
+[0:11.04–0:11.52] limitingizning
+[0:11.52–0:11.80] pochti
+[0:11.90–0:12.24] yarmi
+[0:12.26–0:12.58] degani,
+[0:12.86–0:13.10] agar
+[0:13.16–0:13.30] siz
+[0:13.44–0:13.66] oddiy
+[0:13.70–0:14.04] planda
+[0:14.10–0:14.46] boʻlsangiz.
+
+## [0:14.74–0:24.34] Shuning uchun, agar sizning chatingiz yigirma oʻttiz xabardan uzun boʻlib ketgan boʻlsa, siz new chat tugmasini bosib, yangi chat ochib, oʻsha yerda davom ettirishingiz kerak boʻladi.
+[0:14.74–0:14.98] Shuning
+[0:15.02–0:15.30] uchun,
+[0:15.42–0:15.66] agar
+[0:15.72–0:16.02] sizning
+[0:16.06–0:16.42] chatingiz
+[0:16.96–0:17.26] yigirma
+[0:17.34–0:17.52] oʻttiz
+[0:17.64–0:18.08] xabardan
+[0:18.40–0:18.62] uzun
+[0:18.68–0:18.82] boʻlib
+[0:18.88–0:19.18] ketgan
+[0:19.22–0:19.46] boʻlsa,
+[0:19.86–0:20.02] siz
+[0:20.10–0:20.20] new
+[0:20.28–0:20.44] chat
+[0:20.48–0:20.92] tugmasini
+[0:20.96–0:21.20] bosib,
+[0:21.44–0:21.68] yangi
+[0:21.72–0:21.90] chat
+[0:22.02–0:22.28] ochib,
+[0:22.58–0:22.78] oʻsha
+[0:22.78–0:23.00] yerda
+[0:23.04–0:23.28] davom
+[0:23.30–0:23.74] ettirishingiz
+[0:23.78–0:24.02] kerak
+[0:24.06–0:24.34] boʻladi.
+
+## [0:24.72–0:37.96] Agar sizda oʻsha chatda qandaydir ish yakunlanmagan boʻlsa, yoki hali ishni davom ettirishingiz kerak boʻladigan boʻlsa, Claudeʼdan oʻsha boʻlgan chat haqida xulosa yozib berishini soʻraysiz, yozib bergan xulosani copy qilib, yangi chatga joylaysiz.
+[0:24.72–0:24.96] Agar
+[0:25.02–0:25.32] sizda
+[0:25.48–0:25.64] oʻsha
+[0:25.70–0:25.98] chatda
+[0:26.12–0:26.56] qandaydir
+[0:26.68–0:26.78] ish
+[0:26.84–0:27.52] yakunlanmagan
+[0:27.56–0:27.82] boʻlsa,
+[0:28.16–0:28.34] yoki
+[0:28.38–0:28.64] hali
+[0:29.30–0:29.44] ishni
+[0:29.48–0:29.70] davom
+[0:29.72–0:30.14] ettirishingiz
+[0:30.14–0:30.24] kerak
+[0:30.24–0:30.62] boʻladigan
+[0:30.66–0:30.88] boʻlsa,
+[0:31.22–0:31.88] Claudeʼdan
+[0:32.06–0:32.28] oʻsha
+[0:32.40–0:32.68] boʻlgan
+[0:32.72–0:32.90] chat
+[0:32.94–0:33.28] haqida
+[0:33.36–0:33.70] xulosa
+[0:33.74–0:33.94] yozib
+[0:33.96–0:34.18] berishini
+[0:34.20–0:34.74] soʻraysiz,
+[0:35.08–0:35.28] yozib
+[0:35.30–0:35.54] bergan
+[0:35.58–0:36.04] xulosani
+[0:36.08–0:36.32] copy
+[0:36.36–0:36.60] qilib,
+[0:36.94–0:37.18] yangi
+[0:37.22–0:37.46] chatga
+[0:37.52–0:37.96] joylaysiz.
+
+## [0:38.16–0:43.24] Shu orqali, sizning yangi chatingizdagi Claude nima haqida gap ketayotganini birdaniga bilib oladi.
+[0:38.16–0:38.24] Shu
+[0:38.34–0:38.72] orqali,
+[0:38.86–0:39.14] sizning
+[0:39.16–0:39.40] yangi
+[0:39.44–0:39.98] chatingizdagi
+[0:40.04–0:40.50] Claude
+[0:40.80–0:40.96] nima
+[0:41.02–0:41.34] haqida
+[0:41.40–0:41.56] gap
+[0:41.60–0:42.18] ketayotganini
+[0:42.28–0:42.70] birdaniga
+[0:42.76–0:42.92] bilib
+[0:42.96–0:43.24] oladi.
+
+## [0:43.54–0:46.84] Va shu bilan, siz oʻzingizning tokeningizni ancha tejab qolasiz.
+[0:43.54–0:43.60] Va
+[0:43.74–0:43.86] shu
+[0:44.00–0:44.26] bilan,
+[0:44.42–0:44.56] siz
+[0:44.70–0:45.06] oʻzingizning
+[0:45.08–0:45.56] tokeningizni
+[0:45.72–0:46.02] ancha
+[0:46.08–0:46.36] tejab
+[0:46.40–0:46.84] qolasiz.

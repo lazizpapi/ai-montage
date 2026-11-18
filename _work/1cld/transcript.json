@@ -1,0 +1,976 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Hammaga assalomu alaykum, bu kursda siz Claude sunʼiy intellektini oʻzingizning sferangizda toʻgʻri ishlatishni oʻrganib olasiz.",
+   "start": 0.14,
+   "end": 5.881,
+   "words": [
+    {
+     "w": "hammaga",
+     "start": 0.14,
+     "end": 0.44
+    },
+    {
+     "w": "assalomu",
+     "start": 0.46,
+     "end": 0.82
+    },
+    {
+     "w": "alaykum",
+     "start": 0.82,
+     "end": 1.12
+    },
+    {
+     "w": "bu",
+     "start": 1.26,
+     "end": 1.34
+    },
+    {
+     "w": "kursda",
+     "start": 1.44,
+     "end": 1.72
+    },
+    {
+     "w": "siz",
+     "start": 1.8,
+     "end": 1.96
+    },
+    {
+     "w": "klod",
+     "start": 2.04,
+     "end": 2.321
+    },
+    {
+     "w": "sunʼiy",
+     "start": 2.361,
+     "end": 2.561
+    },
+    {
+     "w": "intellektini",
+     "start": 2.561,
+     "end": 3.181
+    },
+    {
+     "w": "oʻzingizning",
+     "start": 3.381,
+     "end": 3.701
+    },
+    {
+     "w": "sferangizda",
+     "start": 3.721,
+     "end": 4.301
+    },
+    {
+     "w": "toʻgʻri",
+     "start": 4.421,
+     "end": 4.681
+    },
+    {
+     "w": "ishlatishni",
+     "start": 4.701,
+     "end": 5.061
+    },
+    {
+     "w": "oʻrganib",
+     "start": 5.121,
+     "end": 5.481
+    },
+    {
+     "w": "olasiz",
+     "start": 5.501,
+     "end": 5.881
+    }
+   ]
+  },
+  {
+   "text": "Xohlaysiz siz vrach boʻling, xohlaysiz oʻqituvchi, targetolog, SMMchik, umuman farqi yoʻq, arxitektor boʻlasizmi, har qanaqa sohada, mana shu kurs davomida oʻqib chiqib, siz Claude'ni oʻzingizning sohangizda toʻgʻri ishlatishni oʻrganib olasiz.",
+   "start": 6.221,
+   "end": 18.484,
+   "words": [
+    {
+     "w": "Xohlaysiz",
+     "start": 6.221,
+     "end": 6.521
+    },
+    {
+     "w": "siz",
+     "start": 6.521,
+     "end": 6.661
+    },
+    {
+     "w": "vrach",
+     "start": 6.721,
+     "end": 7.002
+    },
+    {
+     "w": "boʻling",
+     "start": 7.042,
+     "end": 7.342
+    },
+    {
+     "w": "xohlaysiz",
+     "start": 7.362,
+     "end": 7.722
+    },
+    {
+     "w": "oʻqituvchi",
+     "start": 7.722,
+     "end": 8.122
+    },
+    {
+     "w": "targetolog",
+     "start": 8.282,
+     "end": 8.902
+    },
+    {
+     "w": "esememchik",
+     "start": 9.002,
+     "end": 9.522
+    },
+    {
+     "w": "umuman",
+     "start": 9.622,
+     "end": 9.922
+    },
+    {
+     "w": "farqi",
+     "start": 9.942,
+     "end": 10.222
+    },
+    {
+     "w": "yoʻq",
+     "start": 10.242,
+     "end": 10.362
+    },
+    {
+     "w": "arxitektor",
+     "start": 10.782,
+     "end": 11.302
+    },
+    {
+     "w": "boʻlasizmi",
+     "start": 11.342,
+     "end": 11.663
+    },
+    {
+     "w": "har",
+     "start": 11.783,
+     "end": 11.943
+    },
+    {
+     "w": "qanaqa",
+     "start": 11.983,
+     "end": 12.243
+    },
+    {
+     "w": "sohada",
+     "start": 12.283,
+     "end": 12.663
+    },
+    {
+     "w": "mana",
+     "start": 13.103,
+     "end": 13.263
+    },
+    {
+     "w": "shu",
+     "start": 13.263,
+     "end": 13.323
+    },
+    {
+     "w": "kurs",
+     "start": 13.363,
+     "end": 13.583
+    },
+    {
+     "w": "davomida",
+     "start": 13.703,
+     "end": 14.083
+    },
+    {
+     "w": "oʻqib",
+     "start": 14.223,
+     "end": 14.403
+    },
+    {
+     "w": "chiqib",
+     "start": 14.443,
+     "end": 14.743
+    },
+    {
+     "w": "siz",
+     "start": 14.983,
+     "end": 15.123
+    },
+    {
+     "w": "klodni",
+     "start": 15.183,
+     "end": 15.583
+    },
+    {
+     "w": "oʻzingizning",
+     "start": 15.723,
+     "end": 16.063
+    },
+    {
+     "w": "sohangizda",
+     "start": 16.083,
+     "end": 16.484
+    },
+    {
+     "w": "toʻgʻri",
+     "start": 16.604,
+     "end": 16.844
+    },
+    {
+     "w": "ishlatishni",
+     "start": 16.864,
+     "end": 17.344
+    },
+    {
+     "w": "oʻrganib",
+     "start": 17.744,
+     "end": 18.084
+    },
+    {
+     "w": "olasiz",
+     "start": 18.124,
+     "end": 18.484
+    }
+   ]
+  },
+  {
+   "text": "Nima uchun aynan bu kurs faqat Claude sunʼiy intellekti haqida, deb siz agar savol qoʻysangiz,",
+   "start": 18.544,
+   "end": 22.525,
+   "words": [
+    {
+     "w": "Nima",
+     "start": 18.544,
+     "end": 18.684
+    },
+    {
+     "w": "uchun",
+     "start": 18.724,
+     "end": 18.824
+    },
+    {
+     "w": "aynan",
+     "start": 18.824,
+     "end": 19.004
+    },
+    {
+     "w": "bu",
+     "start": 19.044,
+     "end": 19.124
+    },
+    {
+     "w": "kurs",
+     "start": 19.204,
+     "end": 19.364
+    },
+    {
+     "w": "faqat",
+     "start": 19.384,
+     "end": 19.624
+    },
+    {
+     "w": "klod",
+     "start": 19.704,
+     "end": 19.944
+    },
+    {
+     "w": "sunʼiy",
+     "start": 19.984,
+     "end": 20.184
+    },
+    {
+     "w": "intellekti",
+     "start": 20.184,
+     "end": 20.544
+    },
+    {
+     "w": "haqida",
+     "start": 20.544,
+     "end": 20.925
+    },
+    {
+     "w": "deb",
+     "start": 21.225,
+     "end": 21.325
+    },
+    {
+     "w": "siz",
+     "start": 21.365,
+     "end": 21.485
+    },
+    {
+     "w": "agar",
+     "start": 21.545,
+     "end": 21.745
+    },
+    {
+     "w": "savol",
+     "start": 21.785,
+     "end": 21.965
+    },
+    {
+     "w": "qoʻysangiz",
+     "start": 22.025,
+     "end": 22.525
+    }
+   ]
+  },
+  {
+   "text": "sababi, hozirgi kunda Claude chiqaradigan sunʼiy intellekt modellari bugungi kundagi eng zoʻr va top modellardan biri.",
+   "start": 22.805,
+   "end": 29.066,
+   "words": [
+    {
+     "w": "sababi",
+     "start": 22.805,
+     "end": 23.185
+    },
+    {
+     "w": "hozirgi",
+     "start": 23.385,
+     "end": 23.805
+    },
+    {
+     "w": "kunda",
+     "start": 23.845,
+     "end": 24.085
+    },
+    {
+     "w": "klod",
+     "start": 24.185,
+     "end": 24.405
+    },
+    {
+     "w": "chiqaradigan",
+     "start": 24.425,
+     "end": 24.985
+    },
+    {
+     "w": "sunʼiy",
+     "start": 25.065,
+     "end": 25.285
+    },
+    {
+     "w": "intellekt",
+     "start": 25.285,
+     "end": 25.626
+    },
+    {
+     "w": "modellari",
+     "start": 25.646,
+     "end": 26.146
+    },
+    {
+     "w": "bugungi",
+     "start": 26.506,
+     "end": 26.826
+    },
+    {
+     "w": "kundagi",
+     "start": 26.846,
+     "end": 27.246
+    },
+    {
+     "w": "eng",
+     "start": 27.386,
+     "end": 27.546
+    },
+    {
+     "w": "zoʻr",
+     "start": 27.606,
+     "end": 27.846
+    },
+    {
+     "w": "va",
+     "start": 27.926,
+     "end": 27.986
+    },
+    {
+     "w": "top",
+     "start": 28.086,
+     "end": 28.286
+    },
+    {
+     "w": "modellardan",
+     "start": 28.326,
+     "end": 28.886
+    },
+    {
+     "w": "biri",
+     "start": 28.926,
+     "end": 29.066
+    }
+   ]
+  },
+  {
+   "text": "Va uning agentlik qismi, yaʼni sizga assistent boʻlish yoki agent boʻlib sizga yordam berish qismi, juda ham zoʻr ishlaydi, chem boshqa sunʼiy intellektlar, misol uchun ChatGPT yoki Gemini'ga qaraganda.",
+   "start": 29.446,
+   "end": 39.389,
+   "words": [
+    {
+     "w": "Va",
+     "start": 29.446,
+     "end": 29.526
+    },
+    {
+     "w": "uning",
+     "start": 29.746,
+     "end": 29.906
+    },
+    {
+     "w": "agentlik",
+     "start": 29.987,
+     "end": 30.407
+    },
+    {
+     "w": "qismi",
+     "start": 30.487,
+     "end": 30.747
+    },
+    {
+     "w": "yaʼni",
+     "start": 30.827,
+     "end": 31.007
+    },
+    {
+     "w": "sizga",
+     "start": 31.067,
+     "end": 31.267
+    },
+    {
+     "w": "asistent",
+     "start": 31.367,
+     "end": 31.827
+    },
+    {
+     "w": "boʻlish",
+     "start": 31.847,
+     "end": 32.147
+    },
+    {
+     "w": "yoki",
+     "start": 32.207,
+     "end": 32.407
+    },
+    {
+     "w": "agent",
+     "start": 32.507,
+     "end": 32.787
+    },
+    {
+     "w": "boʻlib",
+     "start": 32.807,
+     "end": 33.027
+    },
+    {
+     "w": "sizga",
+     "start": 33.067,
+     "end": 33.267
+    },
+    {
+     "w": "yordam",
+     "start": 33.327,
+     "end": 33.587
+    },
+    {
+     "w": "berish",
+     "start": 33.627,
+     "end": 33.827
+    },
+    {
+     "w": "qismi",
+     "start": 33.867,
+     "end": 34.107
+    },
+    {
+     "w": "juda",
+     "start": 34.447,
+     "end": 34.648
+    },
+    {
+     "w": "ham",
+     "start": 34.708,
+     "end": 34.908
+    },
+    {
+     "w": "zoʻr",
+     "start": 34.988,
+     "end": 35.148
+    },
+    {
+     "w": "ishlaydi",
+     "start": 35.168,
+     "end": 35.468
+    },
+    {
+     "w": "chem",
+     "start": 35.568,
+     "end": 35.748
+    },
+    {
+     "w": "boshqa",
+     "start": 35.788,
+     "end": 36.108
+    },
+    {
+     "w": "sunʼiy",
+     "start": 36.208,
+     "end": 36.428
+    },
+    {
+     "w": "intellektlar",
+     "start": 36.428,
+     "end": 36.868
+    },
+    {
+     "w": "misol",
+     "start": 37.008,
+     "end": 37.248
+    },
+    {
+     "w": "uchun",
+     "start": 37.268,
+     "end": 37.388
+    },
+    {
+     "w": "chatjipiti",
+     "start": 37.428,
+     "end": 37.928
+    },
+    {
+     "w": "yoki",
+     "start": 37.948,
+     "end": 38.168
+    },
+    {
+     "w": "geminiga",
+     "start": 38.508,
+     "end": 38.928
+    },
+    {
+     "w": "qaraganda",
+     "start": 38.968,
+     "end": 39.389
+    }
+   ]
+  },
+  {
+   "text": "Va Claude sunʼiy intellekti bu prosto oddiy chat qiladigan sunʼiy intellekt emas, biz uni qanaqa qilib lyuboy sohangizga toʻgʻri keladigan darajaga keltirishni mana shu kurs davomida oʻrganib chiqamiz.",
+   "start": 39.549,
+   "end": 49.071,
+   "words": [
+    {
+     "w": "Va",
+     "start": 39.549,
+     "end": 39.609
+    },
+    {
+     "w": "klod",
+     "start": 39.669,
+     "end": 39.909
+    },
+    {
+     "w": "sunʼiy",
+     "start": 39.949,
+     "end": 40.109
+    },
+    {
+     "w": "intellekti",
+     "start": 40.109,
+     "end": 40.529
+    },
+    {
+     "w": "bu",
+     "start": 40.549,
+     "end": 40.609
+    },
+    {
+     "w": "prosto",
+     "start": 40.649,
+     "end": 40.909
+    },
+    {
+     "w": "oddiy",
+     "start": 40.989,
+     "end": 41.169
+    },
+    {
+     "w": "chat",
+     "start": 41.209,
+     "end": 41.389
+    },
+    {
+     "w": "qiladigan",
+     "start": 41.449,
+     "end": 42.009
+    },
+    {
+     "w": "sunʼiy",
+     "start": 42.369,
+     "end": 42.549
+    },
+    {
+     "w": "intellekt",
+     "start": 42.549,
+     "end": 42.869
+    },
+    {
+     "w": "emas",
+     "start": 42.869,
+     "end": 43.109
+    },
+    {
+     "w": "biz",
+     "start": 43.149,
+     "end": 43.249
+    },
+    {
+     "w": "uni",
+     "start": 43.349,
+     "end": 43.449
+    },
+    {
+     "w": "qanaqa",
+     "start": 43.489,
+     "end": 43.77
+    },
+    {
+     "w": "qilib",
+     "start": 43.81,
+     "end": 44.03
+    },
+    {
+     "w": "lyuboy",
+     "start": 44.37,
+     "end": 44.61
+    },
+    {
+     "w": "sohangizga",
+     "start": 44.81,
+     "end": 45.25
+    },
+    {
+     "w": "toʻgʻri",
+     "start": 45.31,
+     "end": 45.51
+    },
+    {
+     "w": "keladigan",
+     "start": 45.53,
+     "end": 45.97
+    },
+    {
+     "w": "darajaga",
+     "start": 46.03,
+     "end": 46.43
+    },
+    {
+     "w": "keltirishni",
+     "start": 46.49,
+     "end": 46.91
+    },
+    {
+     "w": "mana",
+     "start": 46.95,
+     "end": 47.23
+    },
+    {
+     "w": "shu",
+     "start": 47.33,
+     "end": 47.39
+    },
+    {
+     "w": "kurs",
+     "start": 47.41,
+     "end": 47.57
+    },
+    {
+     "w": "davomida",
+     "start": 47.61,
+     "end": 47.97
+    },
+    {
+     "w": "oʻrganib",
+     "start": 48.371,
+     "end": 48.711
+    },
+    {
+     "w": "chiqamiz",
+     "start": 48.731,
+     "end": 49.071
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, keling, oʻzi Claude sunʼiy intellekti nima va uni siz qanaqa qilib ishlatishingiz mumkin, shuni gaplashaylik.",
+   "start": 49.231,
+   "end": 53.492,
+   "words": [
+    {
+     "w": "Xoʻp",
+     "start": 49.231,
+     "end": 49.351
+    },
+    {
+     "w": "keling",
+     "start": 49.411,
+     "end": 49.651
+    },
+    {
+     "w": "oʻzi",
+     "start": 49.651,
+     "end": 49.791
+    },
+    {
+     "w": "klod",
+     "start": 49.851,
+     "end": 50.051
+    },
+    {
+     "w": "sunʼiy",
+     "start": 50.071,
+     "end": 50.251
+    },
+    {
+     "w": "intellekti",
+     "start": 50.271,
+     "end": 50.631
+    },
+    {
+     "w": "nima",
+     "start": 50.671,
+     "end": 50.851
+    },
+    {
+     "w": "va",
+     "start": 51.011,
+     "end": 51.071
+    },
+    {
+     "w": "uni",
+     "start": 51.151,
+     "end": 51.271
+    },
+    {
+     "w": "siz",
+     "start": 51.331,
+     "end": 51.451
+    },
+    {
+     "w": "qanaqa",
+     "start": 51.511,
+     "end": 51.691
+    },
+    {
+     "w": "qilib",
+     "start": 51.691,
+     "end": 51.811
+    },
+    {
+     "w": "ishlatishingiz",
+     "start": 51.811,
+     "end": 52.251
+    },
+    {
+     "w": "mumkin",
+     "start": 52.271,
+     "end": 52.571
+    },
+    {
+     "w": "shuni",
+     "start": 52.711,
+     "end": 52.851
+    },
+    {
+     "w": "gaplashaylik",
+     "start": 52.891,
+     "end": 53.492
+    }
+   ]
+  },
+  {
+   "text": "Claude sunʼiy intellekti bu Anthropic tomonidan chiqarilgan sunʼiy intellekt modeli, bu ChatGPT, Gemini'dan keyin chiqqan sunʼiy intellekt boʻlib, uni Anthropic birinchi boʻlib chiqardi, va Claude sunʼiy intellektini siz uch xil yoʻl yordamida ishlatsangiz boʻladi.",
+   "start": 53.852,
+   "end": 68.195,
+   "words": [
+    {
+     "w": "klod",
+     "start": 53.852,
+     "end": 54.092
+    },
+    {
+     "w": "sunʼiy",
+     "start": 54.112,
+     "end": 54.292
+    },
+    {
+     "w": "intellekti",
+     "start": 54.292,
+     "end": 54.752
+    },
+    {
+     "w": "bu",
+     "start": 54.832,
+     "end": 54.912
+    },
+    {
+     "w": "antropik",
+     "start": 55.112,
+     "end": 55.512
+    },
+    {
+     "w": "tomonidan",
+     "start": 55.592,
+     "end": 56.072
+    },
+    {
+     "w": "chiqarilgan",
+     "start": 56.132,
+     "end": 56.712
+    },
+    {
+     "w": "sunʼiy",
+     "start": 56.772,
+     "end": 56.992
+    },
+    {
+     "w": "intellekt",
+     "start": 56.992,
+     "end": 57.292
+    },
+    {
+     "w": "modeli",
+     "start": 57.312,
+     "end": 57.633
+    },
+    {
+     "w": "bu",
+     "start": 57.733,
+     "end": 57.813
+    },
+    {
+     "w": "chatjipiti",
+     "start": 58.213,
+     "end": 58.733
+    },
+    {
+     "w": "geminidan",
+     "start": 58.853,
+     "end": 59.293
+    },
+    {
+     "w": "kin",
+     "start": 59.353,
+     "end": 59.533
+    },
+    {
+     "w": "chiqqan",
+     "start": 59.553,
+     "end": 59.913
+    },
+    {
+     "w": "sunʼiy",
+     "start": 60.013,
+     "end": 60.213
+    },
+    {
+     "w": "intellekt",
+     "start": 60.213,
+     "end": 60.573
+    },
+    {
+     "w": "boʻlib",
+     "start": 60.593,
+     "end": 60.873
+    },
+    {
+     "w": "uni",
+     "start": 61.293,
+     "end": 61.393
+    },
+    {
+     "w": "antropik",
+     "start": 61.433,
+     "end": 61.793
+    },
+    {
+     "w": "birinchi",
+     "start": 61.833,
+     "end": 62.073
+    },
+    {
+     "w": "boʻlib",
+     "start": 62.073,
+     "end": 62.194
+    },
+    {
+     "w": "chiqardi",
+     "start": 62.194,
+     "end": 62.574
+    },
+    {
+     "w": "va",
+     "start": 63.074,
+     "end": 63.154
+    },
+    {
+     "w": "klod",
+     "start": 63.374,
+     "end": 63.634
+    },
+    {
+     "w": "sunʼiy",
+     "start": 63.674,
+     "end": 63.854
+    },
+    {
+     "w": "intellektini",
+     "start": 63.854,
+     "end": 64.334
+    },
+    {
+     "w": "siz",
+     "start": 64.414,
+     "end": 64.554
+    },
+    {
+     "w": "uch",
+     "start": 65.954,
+     "end": 66.074
+    },
+    {
+     "w": "xil",
+     "start": 66.374,
+     "end": 66.494
+    },
+    {
+     "w": "yoʻl",
+     "start": 66.935,
+     "end": 67.095
+    },
+    {
+     "w": "yordamida",
+     "start": 67.135,
+     "end": 67.515
+    },
+    {
+     "w": "ishlatsangiz",
+     "start": 67.535,
+     "end": 67.915
+    },
+    {
+     "w": "boʻladi",
+     "start": 67.935,
+     "end": 68.195
+    }
+   ]
+  }
+ ]
+}

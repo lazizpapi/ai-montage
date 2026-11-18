@@ -1,0 +1,581 @@
+{
+ "model": "mms_fa (text from gemini-3.1-pro-preview)",
+ "sentences": [
+  {
+   "text": "Endi siz ishlatayotgan sun'iy intellekt Alex Hormozi, Alisher Isayev, Davron Turdiyev yoki boshqa mentorlar kabi savollaringizga javob va maslahatlar bera oladi.",
+   "start": 0.1,
+   "end": 8.021,
+   "words": [
+    {
+     "w": "Endi",
+     "start": 0.1,
+     "end": 0.26
+    },
+    {
+     "w": "siz",
+     "start": 0.3,
+     "end": 0.42
+    },
+    {
+     "w": "ishlatayotgan",
+     "start": 0.46,
+     "end": 0.96
+    },
+    {
+     "w": "sun'iy",
+     "start": 1.0,
+     "end": 1.22
+    },
+    {
+     "w": "intellekt",
+     "start": 1.22,
+     "end": 1.66
+    },
+    {
+     "w": "Alex",
+     "start": 1.82,
+     "end": 2.02
+    },
+    {
+     "w": "Hormozi,",
+     "start": 2.12,
+     "end": 2.58
+    },
+    {
+     "w": "Alisher",
+     "start": 2.74,
+     "end": 3.06
+    },
+    {
+     "w": "Isayev,",
+     "start": 3.08,
+     "end": 3.48
+    },
+    {
+     "w": "Davron",
+     "start": 3.54,
+     "end": 3.841
+    },
+    {
+     "w": "Turdiyev",
+     "start": 3.881,
+     "end": 4.241
+    },
+    {
+     "w": "yoki",
+     "start": 4.301,
+     "end": 4.481
+    },
+    {
+     "w": "boshqa",
+     "start": 4.561,
+     "end": 4.861
+    },
+    {
+     "w": "mentorlar",
+     "start": 4.901,
+     "end": 5.301
+    },
+    {
+     "w": "kabi",
+     "start": 5.321,
+     "end": 5.541
+    },
+    {
+     "w": "savollaringizga",
+     "start": 5.681,
+     "end": 6.261
+    },
+    {
+     "w": "javob",
+     "start": 6.321,
+     "end": 6.621
+    },
+    {
+     "w": "va",
+     "start": 6.801,
+     "end": 6.881
+    },
+    {
+     "w": "maslahatlar",
+     "start": 7.061,
+     "end": 7.581
+    },
+    {
+     "w": "bera",
+     "start": 7.581,
+     "end": 7.741
+    },
+    {
+     "w": "oladi.",
+     "start": 7.761,
+     "end": 8.021
+    }
+   ]
+  },
+  {
+   "text": "U qanaqa bo'ladi?",
+   "start": 8.241,
+   "end": 9.001,
+   "words": [
+    {
+     "w": "U",
+     "start": 8.241,
+     "end": 8.261
+    },
+    {
+     "w": "qanaqa",
+     "start": 8.341,
+     "end": 8.641
+    },
+    {
+     "w": "bo'ladi?",
+     "start": 8.681,
+     "end": 9.001
+    }
+   ]
+  },
+  {
+   "text": "Siz Claudega o'tib, o'zingiz xohlagan mentorni nomini slash komandasi bilan yozasiz va o'zingizda bo'lgan savolni berasiz.",
+   "start": 9.141,
+   "end": 15.162,
+   "words": [
+    {
+     "w": "Siz",
+     "start": 9.141,
+     "end": 9.321
+    },
+    {
+     "w": "Claudega",
+     "start": 9.381,
+     "end": 9.761
+    },
+    {
+     "w": "o'tib,",
+     "start": 9.861,
+     "end": 10.181
+    },
+    {
+     "w": "o'zingiz",
+     "start": 10.321,
+     "end": 10.541
+    },
+    {
+     "w": "xohlagan",
+     "start": 10.581,
+     "end": 10.942
+    },
+    {
+     "w": "mentorni",
+     "start": 11.002,
+     "end": 11.422
+    },
+    {
+     "w": "nomini",
+     "start": 11.482,
+     "end": 11.862
+    },
+    {
+     "w": "slash",
+     "start": 11.982,
+     "end": 12.302
+    },
+    {
+     "w": "komandasi",
+     "start": 12.342,
+     "end": 12.702
+    },
+    {
+     "w": "bilan",
+     "start": 12.702,
+     "end": 12.862
+    },
+    {
+     "w": "yozasiz",
+     "start": 12.902,
+     "end": 13.422
+    },
+    {
+     "w": "va",
+     "start": 13.522,
+     "end": 13.622
+    },
+    {
+     "w": "o'zingizda",
+     "start": 13.802,
+     "end": 14.082
+    },
+    {
+     "w": "bo'lgan",
+     "start": 14.122,
+     "end": 14.362
+    },
+    {
+     "w": "savolni",
+     "start": 14.402,
+     "end": 14.722
+    },
+    {
+     "w": "berasiz.",
+     "start": 14.742,
+     "end": 15.162
+    }
+   ]
+  },
+  {
+   "text": "Shu orqali siz o'sha odamdan javoblar va maslahatlar olsangiz bo'ladi.",
+   "start": 15.302,
+   "end": 18.843,
+   "words": [
+    {
+     "w": "Shu",
+     "start": 15.302,
+     "end": 15.382
+    },
+    {
+     "w": "orqali",
+     "start": 15.482,
+     "end": 15.802
+    },
+    {
+     "w": "siz",
+     "start": 15.882,
+     "end": 16.042
+    },
+    {
+     "w": "o'sha",
+     "start": 16.122,
+     "end": 16.302
+    },
+    {
+     "w": "odamdan",
+     "start": 16.402,
+     "end": 16.882
+    },
+    {
+     "w": "javoblar",
+     "start": 17.002,
+     "end": 17.502
+    },
+    {
+     "w": "va",
+     "start": 17.602,
+     "end": 17.662
+    },
+    {
+     "w": "maslahatlar",
+     "start": 17.762,
+     "end": 18.243
+    },
+    {
+     "w": "olsangiz",
+     "start": 18.263,
+     "end": 18.503
+    },
+    {
+     "w": "bo'ladi.",
+     "start": 18.543,
+     "end": 18.843
+    }
+   ]
+  },
+  {
+   "text": "Bu skillni yaratish juda ham oson.",
+   "start": 19.023,
+   "end": 20.563,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 19.023,
+     "end": 19.083
+    },
+    {
+     "w": "skillni",
+     "start": 19.143,
+     "end": 19.423
+    },
+    {
+     "w": "yaratish",
+     "start": 19.463,
+     "end": 19.803
+    },
+    {
+     "w": "juda",
+     "start": 19.863,
+     "end": 20.043
+    },
+    {
+     "w": "ham",
+     "start": 20.083,
+     "end": 20.183
+    },
+    {
+     "w": "oson.",
+     "start": 20.263,
+     "end": 20.563
+    }
+   ]
+  },
+  {
+   "text": "Siz o'zingiz xohlagan mentorni kitoblarini, audiolarini yoki podkastlarini tekst formatga o'tkazib olasiz va mana shu men tayyorlab qo'ygan prompt bilan Claudega berasiz, bo'ldi.",
+   "start": 20.703,
+   "end": 30.004,
+   "words": [
+    {
+     "w": "Siz",
+     "start": 20.703,
+     "end": 20.863
+    },
+    {
+     "w": "o'zingiz",
+     "start": 21.023,
+     "end": 21.243
+    },
+    {
+     "w": "xohlagan",
+     "start": 21.283,
+     "end": 21.643
+    },
+    {
+     "w": "mentorni",
+     "start": 21.703,
+     "end": 22.223
+    },
+    {
+     "w": "kitoblarini,",
+     "start": 22.463,
+     "end": 23.103
+    },
+    {
+     "w": "audiolarini",
+     "start": 23.343,
+     "end": 23.903
+    },
+    {
+     "w": "yoki",
+     "start": 23.943,
+     "end": 24.103
+    },
+    {
+     "w": "podkastlarini",
+     "start": 24.143,
+     "end": 24.823
+    },
+    {
+     "w": "tekst",
+     "start": 25.104,
+     "end": 25.304
+    },
+    {
+     "w": "formatga",
+     "start": 25.324,
+     "end": 25.684
+    },
+    {
+     "w": "o'tkazib",
+     "start": 25.704,
+     "end": 26.004
+    },
+    {
+     "w": "olasiz",
+     "start": 26.024,
+     "end": 26.424
+    },
+    {
+     "w": "va",
+     "start": 26.744,
+     "end": 26.804
+    },
+    {
+     "w": "mana",
+     "start": 26.924,
+     "end": 27.124
+    },
+    {
+     "w": "shu",
+     "start": 27.164,
+     "end": 27.264
+    },
+    {
+     "w": "men",
+     "start": 27.324,
+     "end": 27.464
+    },
+    {
+     "w": "tayyorlab",
+     "start": 27.504,
+     "end": 27.804
+    },
+    {
+     "w": "qo'ygan",
+     "start": 27.824,
+     "end": 28.064
+    },
+    {
+     "w": "prompt",
+     "start": 28.124,
+     "end": 28.384
+    },
+    {
+     "w": "bilan",
+     "start": 28.444,
+     "end": 28.664
+    },
+    {
+     "w": "Claudega",
+     "start": 28.904,
+     "end": 29.284
+    },
+    {
+     "w": "berasiz,",
+     "start": 29.324,
+     "end": 29.704
+    },
+    {
+     "w": "bo'ldi.",
+     "start": 29.744,
+     "end": 30.004
+    }
+   ]
+  },
+  {
+   "text": "Claude sizga avtomatik tarzda oʻsha odamni skillini yaratib beradi.",
+   "start": 30.324,
+   "end": 33.845,
+   "words": [
+    {
+     "w": "Claude",
+     "start": 30.324,
+     "end": 30.604
+    },
+    {
+     "w": "sizga",
+     "start": 30.604,
+     "end": 30.824
+    },
+    {
+     "w": "avtomatik",
+     "start": 30.904,
+     "end": 31.364
+    },
+    {
+     "w": "tarzda",
+     "start": 31.424,
+     "end": 31.724
+    },
+    {
+     "w": "oʻsha",
+     "start": 31.844,
+     "end": 32.024
+    },
+    {
+     "w": "odamni",
+     "start": 32.125,
+     "end": 32.505
+    },
+    {
+     "w": "skillini",
+     "start": 32.645,
+     "end": 33.125
+    },
+    {
+     "w": "yaratib",
+     "start": 33.185,
+     "end": 33.525
+    },
+    {
+     "w": "beradi",
+     "start": 33.545,
+     "end": 33.845
+    }
+   ]
+  },
+  {
+   "text": "Xuddi oʻsha promptni olish uchun kommentga mentor soʻzini yozib qoldiring va men sizga promptni tashlab beraman.",
+   "start": 34.105,
+   "end": 38.685,
+   "words": [
+    {
+     "w": "Xuddi",
+     "start": 34.105,
+     "end": 34.305
+    },
+    {
+     "w": "oʻsha",
+     "start": 34.325,
+     "end": 34.485
+    },
+    {
+     "w": "promptni",
+     "start": 34.545,
+     "end": 34.845
+    },
+    {
+     "w": "olish",
+     "start": 34.885,
+     "end": 35.085
+    },
+    {
+     "w": "uchun",
+     "start": 35.085,
+     "end": 35.285
+    },
+    {
+     "w": "kommentga",
+     "start": 35.365,
+     "end": 35.745
+    },
+    {
+     "w": "mentor",
+     "start": 35.845,
+     "end": 36.145
+    },
+    {
+     "w": "soʻzini",
+     "start": 36.205,
+     "end": 36.465
+    },
+    {
+     "w": "yozib",
+     "start": 36.505,
+     "end": 36.705
+    },
+    {
+     "w": "qoldiring",
+     "start": 36.725,
+     "end": 37.085
+    },
+    {
+     "w": "va",
+     "start": 37.105,
+     "end": 37.165
+    },
+    {
+     "w": "men",
+     "start": 37.225,
+     "end": 37.365
+    },
+    {
+     "w": "sizga",
+     "start": 37.405,
+     "end": 37.625
+    },
+    {
+     "w": "promptni",
+     "start": 37.665,
+     "end": 38.005
+    },
+    {
+     "w": "tashlab",
+     "start": 38.045,
+     "end": 38.345
+    },
+    {
+     "w": "beraman",
+     "start": 38.365,
+     "end": 38.685
+    }
+   ]
+  }
+ ]
+}

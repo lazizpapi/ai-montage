@@ -1,0 +1,163 @@
+# clusag reel cut (cut.py): MMS word times from clusag1-5, remapped onto the cut
+
+## [0:00.06–0:04.14] ertalabdan siz Claudeʼga salom berasiz, yoki qanaqadir bitta message berasiz.
+[0:00.06–0:00.72] ertalabdan
+[0:00.80–0:00.98] siz
+[0:01.04–0:01.56] Claudeʼga
+[0:01.68–0:01.98] salom
+[0:02.04–0:02.40] berasiz,
+[0:02.44–0:02.62] yoki
+[0:02.66–0:03.06] qanaqadir
+[0:03.10–0:03.32] bitta
+[0:03.40–0:03.74] message
+[0:03.76–0:04.14] berasiz.
+
+## [0:04.46–0:08.44] Bu sizga besh soatlik limitingizni boshlash, startini bosib beradi.
+[0:04.46–0:04.52] Bu
+[0:04.64–0:05.00] sizga
+[0:05.24–0:05.42] besh
+[0:05.44–0:05.82] soatlik
+[0:05.88–0:06.44] limitingizni
+[0:06.82–0:07.26] boshlash,
+[0:07.36–0:07.80] startini
+[0:07.84–0:08.12] bosib
+[0:08.14–0:08.44] beradi.
+
+## [0:08.76–0:18.76] Besh soatlik limitingizning starti boshlanganidan soʻng, siz ertalabdan hali ishingizni qilib, zavtrakingizni qilib, qaytib ishga kelguningizcha, sizga besh soatlik limitingizdan allaqachon uch soat yoki ikki soat qoladi.
+[0:08.76–0:08.90] Besh
+[0:08.90–0:09.20] soatlik
+[0:09.24–0:09.70] limitingizning
+[0:09.74–0:10.04] starti
+[0:10.08–0:10.70] boshlanganidan
+[0:10.78–0:11.08] soʻng,
+[0:11.36–0:11.50] siz
+[0:11.56–0:12.16] ertalabdan
+[0:12.50–0:12.70] hali
+[0:12.76–0:13.04] ishingizni
+[0:13.10–0:13.40] qilib,
+[0:13.54–0:14.04] zavtrakingizni
+[0:14.10–0:14.34] qilib,
+[0:14.40–0:14.68] qaytib
+[0:14.70–0:14.88] ishga
+[0:14.94–0:15.46] kelguningizcha,
+[0:15.80–0:16.00] sizga
+[0:16.06–0:16.20] besh
+[0:16.22–0:16.48] soatlik
+[0:16.50–0:17.01] limitingizdan
+[0:17.10–0:17.40] allaqachon
+[0:17.44–0:17.54] uch
+[0:17.58–0:17.78] soat
+[0:17.83–0:18.03] yoki
+[0:18.04–0:18.21] ikki
+[0:18.22–0:18.38] soat
+[0:18.44–0:18.76] qoladi.
+
+## [0:19.10–0:25.69] Va soʻng, siz oʻsha ikki soat, uch soat ichida bemalol Opus yoki Fable modellarini tanlab, qoʻyib ishlashingiz boʻladi.
+[0:19.10–0:19.15] Va
+[0:19.24–0:19.49] soʻng,
+[0:19.53–0:19.67] siz
+[0:19.71–0:19.87] oʻsha
+[0:19.94–0:20.12] ikki
+[0:20.15–0:20.31] soat,
+[0:20.37–0:20.47] uch
+[0:20.49–0:20.69] soat
+[0:20.72–0:21.01] ichida
+[0:21.40–0:21.87] bemalol
+[0:21.98–0:22.34] Opus
+[0:22.44–0:22.69] yoki
+[0:22.87–0:23.19] Fable
+[0:23.21–0:23.93] modellarini
+[0:24.03–0:24.57] tanlab,
+[0:24.67–0:24.91] qoʻyib
+[0:24.95–0:25.33] ishlashingiz
+[0:25.37–0:25.69] boʻladi.
+
+## [0:25.77–0:28.25] Va shu orqali, siz produktivroq boʻlasiz.
+[0:25.77–0:25.83] Va
+[0:25.91–0:25.99] shu
+[0:26.07–0:26.41] orqali,
+[0:26.47–0:26.63] siz
+[0:26.99–0:27.81] produktivroq
+[0:27.87–0:28.25] boʻlasiz.
+
+## [0:28.41–0:40.38] Uning zoʻr varianti, bu cron jobs qoʻyish, agar Claudeʼning oʻzida automation degan joyga oʻtib, cron jobsini tanlasangiz va ertalab soat oltini yoki yettini tanlab qoʻysangiz, va oddiy bitta vazifani qilsin deb yozib qoʻysangiz.
+[0:28.41–0:28.67] Uning
+[0:28.81–0:28.99] zoʻr
+[0:29.03–0:29.49] varianti,
+[0:29.67–0:29.75] bu
+[0:29.97–0:30.21] cron
+[0:30.25–0:30.51] jobs
+[0:30.55–0:30.89] qoʻyish,
+[0:31.01–0:31.23] agar
+[0:31.31–0:31.73] Claudeʼning
+[0:31.77–0:32.11] oʻzida
+[0:32.29–0:32.77] automation
+[0:32.79–0:32.99] degan
+[0:33.03–0:33.31] joyga
+[0:33.41–0:33.71] oʻtib,
+[0:34.05–0:34.25] cron
+[0:34.29–0:34.63] jobsini
+[0:34.67–0:35.17] tanlasangiz
+[0:35.25–0:35.31] va
+[0:35.47–0:35.85] ertalab
+[0:35.89–0:36.09] soat
+[0:36.23–0:36.53] oltini
+[0:36.53–0:36.71] yoki
+[0:36.75–0:37.09] yettini
+[0:37.13–0:37.39] tanlab
+[0:37.41–0:37.83] qoʻysangiz,
+[0:38.10–0:38.18] va
+[0:38.36–0:38.56] oddiy
+[0:38.60–0:38.84] bitta
+[0:38.94–0:39.34] vazifani
+[0:39.36–0:39.88] qilsin
+[0:39.90–0:39.96] deb
+[0:39.96–0:40.14] yozib
+[0:40.16–0:40.38] qoʻysangiz.
+
+## [0:40.38–0:43.63] Misol uchun, ertalab har doim qanaqadir kalendarni tekshirsin deb.
+[0:40.38–0:40.62] Misol
+[0:40.66–0:40.84] uchun,
+[0:40.98–0:41.36] ertalab
+[0:41.40–0:41.56] har
+[0:41.62–0:41.84] doim
+[0:42.14–0:42.52] qanaqadir
+[0:42.58–0:43.04] kalendarni
+[0:43.08–0:43.52] tekshirsin
+[0:43.52–0:43.63] deb.
+
+## [0:43.91–0:51.09] Va bu Claudeʼga ertalabdan qanaqadir bitta vazifa beradi, va vazifa berilgandan soʻng bizning besh soatlik sessiyamizni start beriladi.
+[0:43.91–0:43.94] Va
+[0:44.02–0:44.10] bu
+[0:44.57–0:44.94] Claudeʼga
+[0:45.01–0:45.44] ertalabdan
+[0:45.49–0:45.80] qanaqadir
+[0:45.82–0:45.99] bitta
+[0:46.02–0:46.30] vazifa
+[0:46.38–0:46.71] beradi,
+[0:47.01–0:47.07] va
+[0:47.13–0:47.41] vazifa
+[0:47.46–0:47.94] berilgandan
+[0:47.99–0:48.15] soʻng
+[0:48.18–0:48.46] bizning
+[0:48.46–0:48.63] besh
+[0:48.63–0:48.99] soatlik
+[0:49.41–0:50.01] sessiyamizni
+[0:50.35–0:50.61] start
+[0:50.65–0:51.09] beriladi.
+
+## [0:51.33–0:56.12] Toki siz ishga kelguningizcha, yana bemalol sizda ikki uch soatlik vaqt boʻladi ishlay olishga.
+[0:51.33–0:51.55] Toki
+[0:51.55–0:51.67] siz
+[0:51.73–0:51.89] ishga
+[0:51.93–0:52.45] kelguningizcha,
+[0:52.59–0:52.75] yana
+[0:52.83–0:53.25] bemalol
+[0:53.31–0:53.59] sizda
+[0:53.71–0:53.87] ikki
+[0:53.89–0:53.99] uch
+[0:54.01–0:54.41] soatlik
+[0:55.02–0:55.24] vaqt
+[0:55.26–0:55.54] boʻladi
+[0:55.60–0:55.82] ishlay
+[0:55.86–0:56.12] olishga.

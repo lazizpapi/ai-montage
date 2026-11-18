@@ -1,0 +1,51 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.16–0:02.94] Oʻzi bu video qanaqa yaratiladi, man sizga qisqacha tushuntirib beraman.
+[0:00.16–0:00.30] Oʻzi
+[0:00.34–0:00.40] bu
+[0:00.46–0:00.64] video
+[0:00.68–0:00.94] qanaqa
+[0:00.96–0:01.42] yaratiladi
+[0:01.46–0:01.56] man
+[0:01.60–0:01.72] sizga
+[0:01.90–0:02.24] qisqacha
+[0:02.26–0:02.58] tushuntirib
+[0:02.60–0:02.94] beraman
+
+## [0:03.24–0:04.98] Bu videoni bu kod shaklida yozadi.
+[0:03.24–0:03.30] Bu
+[0:03.38–0:03.72] videoni
+[0:03.78–0:03.84] bu
+[0:03.92–0:04.12] kod
+[0:04.16–0:04.54] shaklida
+[0:04.60–0:04.98] yozadi
+
+## [0:05.36–0:08.60] Kod shaklida yozganidan keyin, oʻzi brauzerga oʻtib, oʻsha videoni koʻradi.
+[0:05.36–0:05.52] Kod
+[0:05.54–0:05.86] shaklida
+[0:05.90–0:06.32] yozganidan
+[0:06.36–0:06.52] keyin
+[0:06.58–0:06.74] oʻzi
+[0:06.78–0:07.24] brauzerga
+[0:07.30–0:07.52] oʻtib
+[0:07.60–0:07.76] oʻsha
+[0:07.84–0:08.16] videoni
+[0:08.22–0:08.60] koʻradi
+
+## [0:08.96–0:14.38] Videoni koʻrgandan soʻng, qani qanaqadir bitta xatolari boʻlsa, oʻziga yoqmidigan joylari boʻlsa, ana oʻshani ustida ishlaydi.
+[0:08.96–0:09.26] Videoni
+[0:09.30–0:09.78] koʻrgandan
+[0:09.82–0:10.04] soʻng
+[0:10.08–0:10.20] qani
+[0:10.24–0:10.64] qanaqadir
+[0:10.68–0:10.84] bitta
+[0:10.90–0:11.36] xatolari
+[0:11.40–0:11.62] boʻlsa
+[0:11.68–0:11.90] oʻziga
+[0:11.92–0:12.40] yoqmidigan
+[0:12.43–0:12.77] joylari
+[0:12.79–0:13.01] boʻlsa
+[0:13.40–0:13.53] ana
+[0:13.59–0:13.77] oʻshani
+[0:13.77–0:13.98] ustida
+[0:14.04–0:14.38] ishlaydi

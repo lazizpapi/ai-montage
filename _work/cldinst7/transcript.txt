@@ -1,0 +1,127 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.02–0:07.52] Birinchi boʻlib, u oʻsha mana brauzerdagi mana shu page'ni koʻradi-yu, oʻziga rasmga tushirib oladi, qaysi tugmani bosish kerakligini qaytib sunʼiy intellektga beradi.
+[0:00.02–0:00.26] Birinchi
+[0:00.30–0:00.54] boʻlib
+[0:00.68–0:00.70] u
+[0:00.82–0:01.00] oʻsha
+[0:01.32–0:01.48] mana
+[0:01.54–0:02.04] brauzerdagi
+[0:02.06–0:02.20] mana
+[0:02.20–0:02.28] shu
+[0:02.30–0:02.56] peyjni
+[0:02.60–0:02.96] koʻradi-yu
+[0:03.32–0:03.56] oʻziga
+[0:03.64–0:03.88] rasmga
+[0:03.88–0:04.14] tushirib
+[0:04.16–0:04.54] oladi
+[0:04.66–0:04.90] qaysi
+[0:04.94–0:05.20] tugmani
+[0:05.20–0:05.42] bosish
+[0:05.46–0:06.00] kerakligini
+[0:06.30–0:06.54] qaytib
+[0:06.58–0:06.76] sunʼiy
+[0:06.76–0:07.18] intellektga
+[0:07.22–0:07.52] beradi
+
+## [0:07.80–0:15.87] Sunʼiy intellekt aytadi: mana shu tugmani bos, misol uchun Testing degan tugmani bos deydi, keyin mishkani olib kelib, oʻsha kursorini olib kelib, Testing'ni bosadi, yana qaytib skrinshot oladi.
+[0:07.80–0:07.98] Sunʼiy
+[0:07.98–0:08.32] intellekt
+[0:08.36–0:08.64] aytadi
+[0:08.74–0:08.92] mana
+[0:08.94–0:09.02] shu
+[0:09.06–0:09.40] tugmani
+[0:09.42–0:09.58] bos
+[0:09.64–0:09.86] misol
+[0:09.88–0:10.00] uchun
+[0:10.06–0:10.36] Testing
+[0:10.38–0:10.54] degan
+[0:10.56–0:10.86] tugmani
+[0:10.90–0:11.04] bos
+[0:11.06–0:11.26] deydi
+[0:11.64–0:11.76] kin
+[0:11.80–0:12.10] mishkani
+[0:12.14–0:12.22] olib
+[0:12.26–0:12.50] kelib
+[0:12.66–0:12.80] oʻsha
+[0:12.84–0:13.18] kursorini
+[0:13.20–0:13.28] olib
+[0:13.32–0:13.54] kelib
+[0:13.59–0:13.93] testingni
+[0:13.96–0:14.35] bosadi
+[0:14.71–0:14.87] yana
+[0:14.90–0:15.12] qaytib
+[0:15.14–0:15.48] skrinshot
+[0:15.62–0:15.87] oladi
+
+## [0:16.16–0:19.49] Va shu holatda sizning limitingiz bir tez ketib qoladi, juda ham tez ketadi.
+[0:16.16–0:16.23] Va
+[0:16.29–0:16.36] shu
+[0:16.45–0:16.81] holatda
+[0:16.85–0:17.11] sizning
+[0:17.11–0:17.49] limitingiz
+[0:17.53–0:17.61] bir
+[0:17.95–0:18.15] tez
+[0:18.19–0:18.37] ketib
+[0:18.39–0:18.63] qoladi
+[0:18.65–0:18.81] juda
+[0:18.83–0:18.91] ham
+[0:18.95–0:19.09] tez
+[0:19.13–0:19.49] ketadi
+
+## [0:20.31–0:27.91] Shuning uchun aytib qoʻyaman, agar siz mana shunaqa bot yaratmoqchi boʻlganingizda, birinchi martasida bitta limitingiz toʻliq ketib qoladi,
+[0:20.31–0:20.51] Shuning
+[0:20.51–0:20.63] uchun
+[0:21.01–0:21.15] aytib
+[0:21.15–0:21.65] qoʻyaman
+[0:21.79–0:22.07] agar
+[0:22.11–0:22.27] siz
+[0:22.31–0:22.43] mana
+[0:22.43–0:22.61] shunaqa
+[0:23.05–0:23.23] bot
+[0:23.27–0:23.75] yaratmoqchi
+[0:23.77–0:24.33] boʻlganingizda
+[0:24.73–0:24.99] birinchi
+[0:25.03–0:25.55] martasida
+[0:26.27–0:26.65] bitta
+[0:26.71–0:27.09] limitingiz
+[0:27.09–0:27.31] toʻliq
+[0:27.37–0:27.55] ketib
+[0:27.59–0:27.91] qoladi
+
+## [0:28.27–0:34.53] lekin bu oʻshanga arziydi, stoit, arziydi, sababi bir marta botni yasab olasiz va qaytib umuman pul toʻlashingiz kerak emas.
+[0:28.27–0:28.45] lekin
+[0:28.49–0:28.55] bu
+[0:28.71–0:28.97] oʻshanga
+[0:28.99–0:29.29] arziydi
+[0:29.45–0:29.83] stoit
+[0:30.19–0:30.59] arziydi
+[0:30.69–0:31.07] sababi
+[0:31.43–0:31.53] bir
+[0:31.59–0:31.79] marta
+[0:31.91–0:32.15] botni
+[0:32.17–0:32.43] yasab
+[0:32.43–0:32.81] olasiz
+[0:32.85–0:32.91] va
+[0:33.01–0:33.31] qaytib
+[0:33.39–0:33.69] umuman
+[0:33.71–0:33.83] pul
+[0:33.85–0:34.21] toʻlashingiz
+[0:34.21–0:34.33] kerak
+[0:34.33–0:34.53] emas
+
+## [0:35.35–0:39.87] Misol uchun ChatPlace'ga har oy 200 mingmi toʻlaydi, endi umuman boshqa pul toʻlashingiz shartmas.
+[0:35.35–0:35.59] Misol
+[0:35.59–0:35.71] uchun
+[0:35.81–0:36.27] chatpleysga
+[0:36.33–0:36.49] har
+[0:36.51–0:36.59] oy
+[0:36.63–0:36.91] ikkiyuz
+[0:36.93–0:37.13] mingmi
+[0:37.17–0:37.51] toʻlaydi
+[0:37.93–0:38.17] endi
+[0:38.37–0:38.67] umuman
+[0:38.69–0:38.93] boshqa
+[0:38.99–0:39.09] pul
+[0:39.13–0:39.49] toʻlashingiz
+[0:39.49–0:39.87] shartmas

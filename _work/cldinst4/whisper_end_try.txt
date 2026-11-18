@@ -1,0 +1,15 @@
+﻿p0 beam5 T0.0: vabizigi o shi ikela sinayim, yuzirdayim, ikeliye bolayim.
+p0 beam10 T0.0: vabizigi oshi ikela sinayim, yuzirdayim, ikeliye bolayim.
+p0 beam5 T0.4: vabizigi o shi ikela sinayim yuzirdayim, ikeliya bolayim.
+p1 beam5 T0.0: Salom, doʻstlar, bugun bir narsani aytib beraman.
+p1 beam10 T0.0: Salom, doʻstlar, bugun bir narsani aytib beraman.
+p1 beam5 T0.4: Vabizigi o si ikel asinayim, yuzirdayim, ikeri eboladim.
+p2 beam5 T0.0: vabizigi o shi ikela sinayim, yuzirinayim, ikeliye bolaydi.
+p2 beam10 T0.0: vabizigi o shi ikela sinayim, yuzirinayim, ikeliye bolaydi.
+p2 beam5 T0.4: cun, wabizigi oshi ikelasinayim, yuzirdayim, ikerye boladym.
+p3 beam5 T0.0: Vabizigi oʻsi ikkala sinayim, userinayim, ikkala eboʻladi.
+p3 beam10 T0.0: Vabizigi oʻsi ikkala sinayim, userinayim, ikkala eboʻladi.
+p3 beam5 T0.4: Vabizi giy o shikika lasinayim, userlayim, ikkita akkaunt boʻladi.
+lang ru: И вот здесь я уже и каля сняем, и зверем, и каля бородим.
+lang tr: için. Ve bize diyor ki o şey 2 lersin dedim. | 100 lirayım. 2 liraya bağladım.
+lang kk: үшін. Біздегі ол шекел әсіне ем, үзірден ем, | екере болады.

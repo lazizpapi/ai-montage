@@ -1,0 +1,174 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.22–0:05.34] Eng qizigʻi bunaqa videolarni hech qanaqa Veo, Seedance yoki oʻsha AI video modellari yaratmagan,
+[0:00.22–0:00.34] Eng
+[0:00.38–0:00.64] qizigʻi
+[0:00.74–0:01.00] bunaqa
+[0:01.04–0:01.54] videolarni
+[0:01.64–0:01.78] hech
+[0:01.80–0:02.10] qanaqa
+[0:02.16–0:02.44] Veo
+[0:02.58–0:03.06] Seedance
+[0:03.08–0:03.28] yoki
+[0:03.40–0:03.62] oʻsha
+[0:03.94–0:04.06] AI
+[0:04.12–0:04.34] video
+[0:04.38–0:04.78] modellari
+[0:04.82–0:05.34] yaratmagan
+
+## [0:05.40–0:10.36] balki biz biladigan, oʻzimizning AI agentlar, balki Claude yoki ChatGPT yaratgan.
+[0:05.40–0:05.72] balki
+[0:05.88–0:06.00] biz
+[0:06.10–0:06.58] biladigan
+[0:06.96–0:07.62] oʻzimizning
+[0:07.64–0:07.72] AI
+[0:07.76–0:08.16] agentlar
+[0:08.20–0:08.50] balki
+[0:08.64–0:09.16] Claude
+[0:09.16–0:09.34] yoki
+[0:09.40–0:09.84] ChatGPT
+[0:09.96–0:10.36] yaratgan
+
+## [0:10.62–0:14.36] Bu videoda man sizga xuddi mana shunaqa AI videolarni yaratishni oʻrgataman.
+[0:10.62–0:10.68] Bu
+[0:10.76–0:11.12] videoda
+[0:11.22–0:11.38] man
+[0:11.42–0:11.68] sizga
+[0:11.78–0:11.98] xuddi
+[0:12.00–0:12.14] mana
+[0:12.16–0:12.44] shunaqa
+[0:12.72–0:12.80] AI
+[0:12.86–0:13.36] videolarni
+[0:13.40–0:13.82] yaratishni
+[0:13.88–0:14.36] oʻrgataman
+
+## [0:14.54–0:16.80] Eng qizigʻi bu narsa sizga toʻliq tekinga tushadi.
+[0:14.54–0:14.66] Eng
+[0:14.70–0:15.00] qizigʻi
+[0:15.08–0:15.16] bu
+[0:15.20–0:15.44] narsa
+[0:15.48–0:15.68] sizga
+[0:15.76–0:16.06] toʻliq
+[0:16.12–0:16.46] tekinga
+[0:16.50–0:16.80] tushadi
+
+## [0:17.12–0:19.48] Chunki bu narsani biz Claude yordamida yaratamiz.
+[0:17.12–0:17.32] Chunki
+[0:17.36–0:17.42] bu
+[0:17.48–0:17.84] narsani
+[0:17.88–0:17.98] biz
+[0:18.12–0:18.44] Claude
+[0:18.44–0:18.90] yordamida
+[0:18.98–0:19.48] yaratamiz
+
+## [0:19.62–0:24.86] OK, bunaqa videolar oʻzi sizga Claude yordamida yaratiladi, va sizga Claudeʼning oʻzi kerak boʻladi xolos.
+[0:19.62–0:19.72] OK
+[0:19.86–0:20.10] bunaqa
+[0:20.14–0:20.54] videolar
+[0:20.66–0:20.82] oʻzi
+[0:20.88–0:21.14] sizga
+[0:21.25–0:21.55] Claude
+[0:21.55–0:21.91] yordamida
+[0:21.96–0:22.48] yaratiladi
+[0:22.66–0:22.73] va
+[0:22.79–0:23.02] sizga
+[0:23.11–0:23.57] Claudeʼning
+[0:23.66–0:23.89] oʻzi
+[0:23.98–0:24.23] kerak
+[0:24.25–0:24.50] boʻladi
+[0:24.52–0:24.86] xolos
+
+## [0:25.23–0:30.61] Agar sizda Pro planingiz boʻlsa, albatta bu juda ham zoʻr, chunki siz Opus modelidan foydalana olasiz,
+[0:25.23–0:25.45] Agar
+[0:25.46–0:25.66] sizda
+[0:25.73–0:25.87] Pro
+[0:25.93–0:26.25] planingiz
+[0:26.27–0:26.47] boʻlsa
+[0:26.53–0:26.85] albatta
+[0:27.01–0:27.07] bu
+[0:27.13–0:27.31] juda
+[0:27.35–0:27.45] ham
+[0:27.51–0:27.69] zoʻr
+[0:27.75–0:27.97] chunki
+[0:27.99–0:28.13] siz
+[0:28.49–0:28.79] Opus
+[0:29.29–0:29.73] modelidan
+[0:29.75–0:30.19] foydalana
+[0:30.25–0:30.61] olasiz
+
+## [0:30.67–0:32.89] va yaxshiroq sifatli videolar qila olasiz.
+[0:30.67–0:30.77] va
+[0:31.15–0:31.55] yaxshiroq
+[0:31.59–0:32.03] sifatli
+[0:32.11–0:32.41] videolar
+[0:32.43–0:32.55] qila
+[0:32.59–0:32.89] olasiz
+
+## [0:32.93–0:38.53] Birinchidan, albatta, biz oʻzimizning Claude ilovasini yuklab olamiz, chunki buni biz hech qanaqa brauzer orqali yaratmaymiz.
+[0:32.93–0:33.23] Birinchidan
+[0:33.23–0:33.51] albatta
+[0:33.57–0:33.67] biz
+[0:33.87–0:34.27] oʻzimizning
+[0:34.31–0:34.57] Claude
+[0:34.57–0:34.97] ilovasini
+[0:35.01–0:35.27] yuklab
+[0:35.31–0:35.61] olamiz
+[0:35.73–0:35.97] chunki
+[0:36.03–0:36.19] buni
+[0:36.25–0:36.37] biz
+[0:36.73–0:36.87] hech
+[0:36.89–0:37.11] qanaqa
+[0:37.15–0:37.49] brauzer
+[0:37.55–0:37.89] orqali
+[0:37.97–0:38.53] yaratmaymiz
+
+## [0:38.95–0:46.47] Xoʻp, Claude ilovasini yuklab olganimizdan soʻng, siz oʻshanaqa videolarni yaratishingiz uchun, albatta, sizga juda zoʻr prompt berishingiz kerak.
+[0:38.95–0:39.15] Xoʻp
+[0:39.23–0:39.51] Claude
+[0:39.51–0:39.91] ilovasini
+[0:39.95–0:40.21] yuklab
+[0:40.23–0:40.79] olganimizdan
+[0:40.87–0:41.13] soʻng
+[0:41.47–0:41.79] siz
+[0:42.17–0:42.49] oʻshanaqa
+[0:42.53–0:42.85] videolarni
+[0:42.85–0:43.33] yaratishingiz
+[0:43.33–0:43.57] uchun
+[0:43.73–0:44.13] albatta
+[0:44.37–0:44.59] sizga
+[0:44.63–0:44.81] juda
+[0:45.25–0:45.47] zoʻr
+[0:45.55–0:45.79] prompt
+[0:45.83–0:46.19] berishingiz
+[0:46.23–0:46.47] kerak
+
+## [0:46.87–0:50.87] Oʻzi prompt yozishning har xil yoʻllari bor, lekin bu qanchalik detalli boʻlsa,
+[0:46.87–0:47.03] Oʻzi
+[0:47.09–0:47.37] prompt
+[0:47.47–0:47.89] yozishning
+[0:47.91–0:48.07] har
+[0:48.13–0:48.25] xil
+[0:48.31–0:48.65] yoʻllari
+[0:48.71–0:48.93] bor
+[0:49.07–0:49.33] lekin
+[0:49.39–0:49.45] bu
+[0:49.53–0:50.07] qanchalik
+[0:50.15–0:50.55] detalli
+[0:50.59–0:50.87] boʻlsa
+
+## [0:51.05–0:54.51] va juda ham har bitta qoidalari toʻliq koʻrsatilgan boʻlsa,
+[0:51.05–0:51.13] va
+[0:51.23–0:51.41] juda
+[0:51.45–0:51.57] ham
+[0:51.91–0:52.07] har
+[0:52.11–0:52.41] bitta
+[0:52.93–0:53.43] qoidalari
+[0:53.47–0:53.71] toʻliq
+[0:53.75–0:54.25] koʻrsatilgan
+[0:54.29–0:54.51] boʻlsa
+
+## [0:54.87–0:56.05] sizning videongiz yaxshi chiqadi.
+[0:54.87–0:55.11] sizning
+[0:55.11–0:55.41] videongiz
+[0:55.45–0:55.67] yaxshi
+[0:55.71–0:56.05] chiqadi
