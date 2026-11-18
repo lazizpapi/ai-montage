@@ -1,0 +1,18 @@
+== 0-10.4
+p0: Xob, botke kere digan bosib, biza hana botomuz uzu toluq tayor. | Proste, siz cloud-ki ozasiz, mana-mana, botom tayor. | Unu online qilishi qana xıxsan bolad disiz. | Biza hana promptomuz bi berganligimiz sababli.
+p1: Xob, botke kere digan bosib, bizani botomuz uzu toluq tayor. Prosto siz cloud ge ozasiz, mani mani botom tayor. Unu online qilishi qana xıxsan boladisisiz. Bizani promptomuz bi berganligimiz sababli.
+p2: Қоп, bot кередеген босы, бизе ана ботумыз үжы толық таяр. | Просты сіз клауд ке озасыз, маңа маңа ботум таяр. | Уны онлайн қылышы, қана хықсан болады дейсіз. | Бизе ана prompt-ымыз и бергенлийміз сабабли.
+ru: Как вы видите, у нас уже готово. | Просто вы нажмите на кнопку «Cloud» и вы увидите, что у нас готово. | Вы можете его выключить или выключить онлайн. | Мы просто нажмем на кнопку и нажмем на кнопку «Сделать».
+tr: Bağdaki kere diyelim ki bizim bağdığımız toluğumuz tüylüktür. | Sadece cloud yazarsınız, yani bağdığımız tüylüktür. | Onu online kılışı, kanal hıçıksan böyle deyiniz. | Biz de promptumuzu, belgenliğimizi sağlıyoruz.
+== 10.0-20.6
+p0: pront sizga qadama-qadama uz chuntir beraida, qanaq olnay qilishiz minkon, nimalani bozhishiz kirey, agar siz nimadur qiyinchili bolay digan bosa, cloud-d uzu geytasiz, browser funksiyasna...
+p1: Salom, doʻstlar, bugun bir narsani aytib beraman.
+p2: Промпт сызге, қадам ма қадам, үз чунтур берады. | Қара, қыл, онлайн қылшыз, мүмкун, нымаланы, босчыз, керей. | Агер сыз, нымалны, қиенчили, болады, ген босы, | клоуд, үзге, тасыз, браузер, функцияснан,
+ru: Продолжение следует...
+tr: Fakat sizlere bu konuda çözünürlük veriyor. | Örneğin, online çalışmalarınız mümkün değil. | Örneğin, eğer bu konuda çalışmalarınız mümkün değilse | Cloud'a ulaşabilirsiniz.
+== 20.1-29.53
+p0: faydalanib, uziin ushe ishtinan bacalisisiz, uze sizi computeriz bil, bilmol başqalib, otib online-im qibirada ichqanakim olmos. | Bumidi.
+p1: Salom, doʻstlar, bugun bir narsani aytib beraman.
+p2: Ozyn oze ishtinayim bacalisisiz. Ozy sizi kompyuteriz bil, bilmalol baxxalib, otib online-im qibera da itxalag imanmasib-omidib.
+ru: Я надеюсь, что вам это видео было полезным. Если вы не можете, то можете выбрать урок на компьютере и посмотреть его в интернете. | До встречи!
+tr: faydalanıp, uzun yaşa işinden başarılısayız, o zaman siz de kompüterinizi bir manuel başlatıp, oturtup, online'a, Kibera'da içerik alabilirsiniz. | Bu midir?

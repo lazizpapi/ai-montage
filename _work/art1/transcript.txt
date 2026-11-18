@@ -1,0 +1,61 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.08–0:02.98] Bugundan Art Illustration kursimizni start beramiz.
+[0:00.08–0:00.48] Bugundan
+[0:00.64–0:00.78] Art
+[0:00.84–0:01.40] Illustration
+[0:01.56–0:02.08] kursimizni
+[0:02.22–0:02.52] start
+[0:02.56–0:02.98] beramiz
+
+## [0:03.12–0:06.46] Sizga Art Illustration'ni professional oʻrgataman.
+[0:03.12–0:03.40] Sizga
+[0:03.60–0:03.76] Art
+[0:03.82–0:04.76] Illustrationni
+[0:05.04–0:05.78] professional
+[0:05.96–0:06.46] orgataman
+
+## [0:06.78–0:09.06] Biz Procreate programmasida ishlaymiz,
+[0:06.78–0:06.96] Biz
+[0:07.46–0:07.90] Procreate
+[0:07.94–0:08.54] programmasida
+[0:08.58–0:09.06] ishlaymiz
+
+## [0:09.38–0:13.51] Vektor va raster ishni qanday chizishni men sizga darslarim davomida oʻrgataman.
+[0:09.38–0:09.70] Vektor
+[0:09.76–0:09.82] va
+[0:10.00–0:10.32] raster
+[0:10.50–0:10.72] ishni
+[0:10.79–0:11.03] qanday
+[0:11.06–0:11.38] chizishni
+[0:11.40–0:11.51] men
+[0:11.56–0:11.80] sizga
+[0:12.01–0:12.51] darslarim
+[0:12.56–0:12.95] davomida
+[0:13.06–0:13.51] orgataman
+
+## [0:13.73–0:15.65] Bugun birinchi dars, va birinchi darsda biz
+[0:13.73–0:13.97] Bugun
+[0:14.01–0:14.27] birinchi
+[0:14.31–0:14.59] dars
+[0:14.65–0:14.71] va
+[0:14.77–0:15.07] birinchi
+[0:15.11–0:15.41] darsda
+[0:15.49–0:15.65] biz
+
+## [0:15.91–0:19.99] mana bu bolakayni, mana bunday milliy personajga qanday aylantirishni oʻrganamiz.
+[0:15.91–0:16.09] mana
+[0:16.15–0:16.21] bu
+[0:16.27–0:16.79] bolakayni
+[0:16.99–0:17.15] mana
+[0:17.19–0:17.47] bunday
+[0:17.53–0:17.73] milliy
+[0:17.79–0:18.29] personajga
+[0:18.39–0:18.73] qanday
+[0:18.81–0:19.39] aylantirishni
+[0:19.51–0:19.99] organamiz
+
+## [0:20.77–0:21.69] Xoʻp, qani boshladik.
+[0:20.77–0:20.93] Xop
+[0:21.21–0:21.35] qani
+[0:21.35–0:21.69] boshladik

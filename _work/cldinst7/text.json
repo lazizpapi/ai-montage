@@ -1,0 +1,491 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Birinchi boʻlib, u oʻsha mana brauzerdagi mana shu page'ni koʻradi-yu, oʻziga rasmga tushirib oladi, qaysi tugmani bosish kerakligini qaytib sunʼiy intellektga beradi.",
+"words": [
+{
+"w": "Birinchi",
+"shown": "Birinchi"
+},
+{
+"w": "boʻlib",
+"shown": "boʻlib"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "brauzerdagi",
+"shown": "brauzerdagi"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "peyjni",
+"shown": "page'ni"
+},
+{
+"w": "koʻradi-yu",
+"shown": "koʻradi-yu"
+},
+{
+"w": "oʻziga",
+"shown": "oʻziga"
+},
+{
+"w": "rasmga",
+"shown": "rasmga"
+},
+{
+"w": "tushirib",
+"shown": "tushirib"
+},
+{
+"w": "oladi",
+"shown": "oladi"
+},
+{
+"w": "qaysi",
+"shown": "qaysi"
+},
+{
+"w": "tugmani",
+"shown": "tugmani"
+},
+{
+"w": "bosish",
+"shown": "bosish"
+},
+{
+"w": "kerakligini",
+"shown": "kerakligini"
+},
+{
+"w": "qaytib",
+"shown": "qaytib"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektga",
+"shown": "intellektga"
+},
+{
+"w": "beradi",
+"shown": "beradi"
+}
+]
+},
+{
+"text": "Sunʼiy intellekt aytadi: mana shu tugmani bos, misol uchun Testing degan tugmani bos deydi, keyin mishkani olib kelib, oʻsha kursorini olib kelib, Testing'ni bosadi, yana qaytib skrinshot oladi.",
+"words": [
+{
+"w": "Sunʼiy",
+"shown": "Sunʼiy"
+},
+{
+"w": "intellekt",
+"shown": "intellekt"
+},
+{
+"w": "aytadi",
+"shown": "aytadi"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "tugmani",
+"shown": "tugmani"
+},
+{
+"w": "bos",
+"shown": "bos"
+},
+{
+"w": "misol",
+"shown": "misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "Testing",
+"shown": "Testing"
+},
+{
+"w": "degan",
+"shown": "degan"
+},
+{
+"w": "tugmani",
+"shown": "tugmani"
+},
+{
+"w": "bos",
+"shown": "bos"
+},
+{
+"w": "deydi",
+"shown": "deydi"
+},
+{
+"w": "kin",
+"shown": "keyin"
+},
+{
+"w": "mishkani",
+"shown": "mishkani"
+},
+{
+"w": "olib",
+"shown": "olib"
+},
+{
+"w": "kelib",
+"shown": "kelib"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "kursorini",
+"shown": "kursorini"
+},
+{
+"w": "olib",
+"shown": "olib"
+},
+{
+"w": "kelib",
+"shown": "kelib"
+},
+{
+"w": "testingni",
+"shown": "Testing'ni"
+},
+{
+"w": "bosadi",
+"shown": "bosadi"
+},
+{
+"w": "yana",
+"shown": "yana"
+},
+{
+"w": "qaytib",
+"shown": "qaytib"
+},
+{
+"w": "skrinshot",
+"shown": "skrinshot"
+},
+{
+"w": "oladi",
+"shown": "oladi"
+}
+]
+},
+{
+"text": "Va shu holatda sizning limitingiz bir tez ketib qoladi, juda ham tez ketadi.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "holatda",
+"shown": "holatda"
+},
+{
+"w": "sizning",
+"shown": "sizning"
+},
+{
+"w": "limitingiz",
+"shown": "limitingiz"
+},
+{
+"w": "bir",
+"shown": "bir"
+},
+{
+"w": "tez",
+"shown": "tez"
+},
+{
+"w": "ketib",
+"shown": "ketib"
+},
+{
+"w": "qoladi",
+"shown": "qoladi"
+},
+{
+"w": "juda",
+"shown": "juda"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "tez",
+"shown": "tez"
+},
+{
+"w": "ketadi",
+"shown": "ketadi"
+}
+]
+},
+{
+"text": "Shuning uchun aytib qoʻyaman, agar siz mana shunaqa bot yaratmoqchi boʻlganingizda, birinchi martasida bitta limitingiz toʻliq ketib qoladi,",
+"words": [
+{
+"w": "Shuning",
+"shown": "Shuning"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "aytib",
+"shown": "aytib"
+},
+{
+"w": "qoʻyaman",
+"shown": "qoʻyaman"
+},
+{
+"w": "agar",
+"shown": "agar"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shunaqa",
+"shown": "shunaqa"
+},
+{
+"w": "bot",
+"shown": "bot"
+},
+{
+"w": "yaratmoqchi",
+"shown": "yaratmoqchi"
+},
+{
+"w": "boʻlganingizda",
+"shown": "boʻlganingizda"
+},
+{
+"w": "birinchi",
+"shown": "birinchi"
+},
+{
+"w": "martasida",
+"shown": "martasida"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "limitingiz",
+"shown": "limitingiz"
+},
+{
+"w": "toʻliq",
+"shown": "toʻliq"
+},
+{
+"w": "ketib",
+"shown": "ketib"
+},
+{
+"w": "qoladi",
+"shown": "qoladi"
+}
+]
+},
+{
+"text": "lekin bu oʻshanga arziydi, stoit, arziydi, sababi bir marta botni yasab olasiz va qaytib umuman pul toʻlashingiz kerak emas.",
+"words": [
+{
+"w": "lekin",
+"shown": "lekin"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "oʻshanga",
+"shown": "oʻshanga"
+},
+{
+"w": "arziydi",
+"shown": "arziydi"
+},
+{
+"w": "stoit",
+"shown": "stoit"
+},
+{
+"w": "arziydi",
+"shown": "arziydi"
+},
+{
+"w": "sababi",
+"shown": "sababi"
+},
+{
+"w": "bir",
+"shown": "bir"
+},
+{
+"w": "marta",
+"shown": "marta"
+},
+{
+"w": "botni",
+"shown": "botni"
+},
+{
+"w": "yasab",
+"shown": "yasab"
+},
+{
+"w": "olasiz",
+"shown": "olasiz"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "qaytib",
+"shown": "qaytib"
+},
+{
+"w": "umuman",
+"shown": "umuman"
+},
+{
+"w": "pul",
+"shown": "pul"
+},
+{
+"w": "toʻlashingiz",
+"shown": "toʻlashingiz"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "emas",
+"shown": "emas"
+}
+]
+},
+{
+"text": "Misol uchun ChatPlace'ga har oy 200 mingmi toʻlaydi, endi umuman boshqa pul toʻlashingiz shartmas.",
+"words": [
+{
+"w": "Misol",
+"shown": "Misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "chatpleysga",
+"shown": "ChatPlace'ga"
+},
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "oy",
+"shown": "oy"
+},
+{
+"w": "ikkiyuz",
+"shown": "200"
+},
+{
+"w": "mingmi",
+"shown": "mingmi"
+},
+{
+"w": "toʻlaydi",
+"shown": "toʻlaydi"
+},
+{
+"w": "endi",
+"shown": "endi"
+},
+{
+"w": "umuman",
+"shown": "umuman"
+},
+{
+"w": "boshqa",
+"shown": "boshqa"
+},
+{
+"w": "pul",
+"shown": "pul"
+},
+{
+"w": "toʻlashingiz",
+"shown": "toʻlashingiz"
+},
+{
+"w": "shartmas",
+"shown": "shartmas"
+}
+]
+}
+]
+}

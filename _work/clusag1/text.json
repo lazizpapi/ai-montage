@@ -1,0 +1,1238 @@
+{
+ "model": "whisper large-v3, corrected by hand",
+ "sentences": [
+  {
+   "text": "Bilarmidingiz siz Claudeʼga yozgan oʻninchi xabar birinchi yozgan xabaringizdan oʻn bir marta qimmat ekanini.",
+   "words": [
+    {
+     "w": "Bilarmidingiz"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "Claudeʼga"
+    },
+    {
+     "w": "yozgan"
+    },
+    {
+     "w": "oʻninchi"
+    },
+    {
+     "w": "xabar"
+    },
+    {
+     "w": "birinchi"
+    },
+    {
+     "w": "yozgan"
+    },
+    {
+     "w": "xabaringizdan"
+    },
+    {
+     "w": "oʻn"
+    },
+    {
+     "w": "bir"
+    },
+    {
+     "w": "marta"
+    },
+    {
+     "w": "qimmat"
+    },
+    {
+     "w": "ekanini."
+    }
+   ]
+  },
+  {
+   "text": "Yoʻq, gap promptda emas.",
+   "words": [
+    {
+     "w": "Yoʻq,"
+    },
+    {
+     "w": "gap"
+    },
+    {
+     "w": "promptda"
+    },
+    {
+     "w": "emas."
+    }
+   ]
+  },
+  {
+   "text": "Balki, Claude yangi xabaringizni oʻqish uchun boshida yozgan har bitta xabaringizni qaytadan oʻqib chiqadi va shu orqali sizning limitingiz, yaʼni tezda juda ham tez ketib qoladi.",
+   "words": [
+    {
+     "w": "Balki,"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "yangi"
+    },
+    {
+     "w": "xabaringizni"
+    },
+    {
+     "w": "oʻqish"
+    },
+    {
+     "w": "uchun"
+    },
+    {
+     "w": "boshida"
+    },
+    {
+     "w": "yozgan"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "xabaringizni"
+    },
+    {
+     "w": "qaytadan"
+    },
+    {
+     "w": "oʻqib"
+    },
+    {
+     "w": "chiqadi"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "shu"
+    },
+    {
+     "w": "orqali"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "limitingiz,"
+    },
+    {
+     "w": "yaʼni"
+    },
+    {
+     "w": "tezda"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "tez"
+    },
+    {
+     "w": "ketib"
+    },
+    {
+     "w": "qoladi."
+    }
+   ]
+  },
+  {
+   "text": "Avvallari Claude limitimni har kun tugatib qoʻyardim, lekin keyin ayrim bir amallardan foydalana boshlaganimdan soʻng, Claudeʼdan soatlab foydalanaman.",
+   "words": [
+    {
+     "w": "Avvallari"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "limitimni"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "kun"
+    },
+    {
+     "w": "tugatib"
+    },
+    {
+     "w": "qoʻyardim,"
+    },
+    {
+     "w": "lekin"
+    },
+    {
+     "w": "keyin"
+    },
+    {
+     "w": "ayrim"
+    },
+    {
+     "w": "bir"
+    },
+    {
+     "w": "amallardan"
+    },
+    {
+     "w": "foydalana"
+    },
+    {
+     "w": "boshlaganimdan"
+    },
+    {
+     "w": "soʻng,"
+    },
+    {
+     "w": "Claudeʼdan"
+    },
+    {
+     "w": "soatlab"
+    },
+    {
+     "w": "foydalanaman."
+    }
+   ]
+  },
+  {
+   "text": "Bugun men sizga oʻrgatadigan sakkizta lifehackʼdan keyin, siz yigirma dollarlik Claude obunasidan, xuddi yuz dollarlik obunadan foydalangandek foydalanasiz.",
+   "words": [
+    {
+     "w": "Bugun"
+    },
+    {
+     "w": "men"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "oʻrgatadigan"
+    },
+    {
+     "w": "sakkizta"
+    },
+    {
+     "w": "lifehackʼdan"
+    },
+    {
+     "w": "keyin,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "yigirma"
+    },
+    {
+     "w": "dollarlik"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "obunasidan,"
+    },
+    {
+     "w": "xuddi"
+    },
+    {
+     "w": "yuz"
+    },
+    {
+     "w": "dollarlik"
+    },
+    {
+     "w": "obunadan"
+    },
+    {
+     "w": "foydalangandek"
+    },
+    {
+     "w": "foydalanasiz."
+    }
+   ]
+  },
+  {
+   "text": "Sababi shu lifehacklarni siz toʻgʻri foydalansangiz, Claude limitingizni siz unchi-munchiga urib qoʻymaysiz.",
+   "words": [
+    {
+     "w": "Sababi"
+    },
+    {
+     "w": "shu"
+    },
+    {
+     "w": "lifehacklarni"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "toʻgʻri"
+    },
+    {
+     "w": "foydalansangiz,"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "limitingizni"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "unchi-munchiga"
+    },
+    {
+     "w": "urib"
+    },
+    {
+     "w": "qoʻymaysiz."
+    }
+   ]
+  },
+  {
+   "text": "Videoni boshlashdan oldin, siz videoga like va menga obuna boʻlib qoʻying, va biz boshladik.",
+   "words": [
+    {
+     "w": "Videoni"
+    },
+    {
+     "w": "boshlashdan"
+    },
+    {
+     "w": "oldin,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "videoga"
+    },
+    {
+     "w": "like"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "menga"
+    },
+    {
+     "w": "obuna"
+    },
+    {
+     "w": "boʻlib"
+    },
+    {
+     "w": "qoʻying,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "biz"
+    },
+    {
+     "w": "boshladik."
+    }
+   ]
+  },
+  {
+   "text": "Okey, keling, birinchi navbatda Claude oʻzi qanaqasiga limitini ketkazishini tushunamiz.",
+   "words": [
+    {
+     "w": "Okey,"
+    },
+    {
+     "w": "keling,"
+    },
+    {
+     "w": "birinchi"
+    },
+    {
+     "w": "navbatda"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "oʻzi"
+    },
+    {
+     "w": "qanaqasiga"
+    },
+    {
+     "w": "limitini"
+    },
+    {
+     "w": "ketkazishini"
+    },
+    {
+     "w": "tushunamiz."
+    }
+   ]
+  },
+  {
+   "text": "Chunki sunʼiy intellektda soʻz degan tushuncha yoʻq.",
+   "words": [
+    {
+     "w": "Chunki"
+    },
+    {
+     "w": "sunʼiy"
+    },
+    {
+     "w": "intellektda"
+    },
+    {
+     "w": "soʻz"
+    },
+    {
+     "w": "degan"
+    },
+    {
+     "w": "tushuncha"
+    },
+    {
+     "w": "yoʻq."
+    }
+   ]
+  },
+  {
+   "text": "Balki, ularda token deyiladi.",
+   "words": [
+    {
+     "w": "Balki,"
+    },
+    {
+     "w": "ularda"
+    },
+    {
+     "w": "token"
+    },
+    {
+     "w": "deyiladi."
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun, men bugun darsga bordim degan gap, toʻrtta soʻzdan iborat.",
+   "words": [
+    {
+     "w": "Misol"
+    },
+    {
+     "w": "uchun,"
+    },
+    {
+     "w": "men"
+    },
+    {
+     "w": "bugun"
+    },
+    {
+     "w": "darsga"
+    },
+    {
+     "w": "bordim"
+    },
+    {
+     "w": "degan"
+    },
+    {
+     "w": "gap,"
+    },
+    {
+     "w": "toʻrtta"
+    },
+    {
+     "w": "soʻzdan"
+    },
+    {
+     "w": "iborat."
+    }
+   ]
+  },
+  {
+   "text": "Lekin, Claude uchun bu oltita token hisoblanadi.",
+   "words": [
+    {
+     "w": "Lekin,"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "uchun"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "oltita"
+    },
+    {
+     "w": "token"
+    },
+    {
+     "w": "hisoblanadi."
+    }
+   ]
+  },
+  {
+   "text": "Umumiy qilib aytganda, bizning oʻnta soʻzimiz Claude uchun oʻn oʻn beshta token, va aynan shu asosida Claude oʻzining limitini yeydi.",
+   "words": [
+    {
+     "w": "Umumiy"
+    },
+    {
+     "w": "qilib"
+    },
+    {
+     "w": "aytganda,"
+    },
+    {
+     "w": "bizning"
+    },
+    {
+     "w": "oʻnta"
+    },
+    {
+     "w": "soʻzimiz"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "uchun"
+    },
+    {
+     "w": "oʻn"
+    },
+    {
+     "w": "oʻn"
+    },
+    {
+     "w": "beshta"
+    },
+    {
+     "w": "token,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "aynan"
+    },
+    {
+     "w": "shu"
+    },
+    {
+     "w": "asosida"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "oʻzining"
+    },
+    {
+     "w": "limitini"
+    },
+    {
+     "w": "yeydi."
+    }
+   ]
+  },
+  {
+   "text": "Har doim siz Claudeʼga xabar yozganingizda, Claude boshidan boʻlgan har bitta xabarni oʻqib chiqib, shunga yarasha tokenni sarflab, sizga javobini beradi.",
+   "words": [
+    {
+     "w": "Har"
+    },
+    {
+     "w": "doim"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "Claudeʼga"
+    },
+    {
+     "w": "xabar"
+    },
+    {
+     "w": "yozganingizda,"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "boshidan"
+    },
+    {
+     "w": "boʻlgan"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "xabarni"
+    },
+    {
+     "w": "oʻqib"
+    },
+    {
+     "w": "chiqib,"
+    },
+    {
+     "w": "shunga"
+    },
+    {
+     "w": "yarasha"
+    },
+    {
+     "w": "tokenni"
+    },
+    {
+     "w": "sarflab,"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "javobini"
+    },
+    {
+     "w": "beradi."
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun, hattoki sizning birinchi xabaringizga uch yuzta token ketsa, keyingi xabarlaringizga toʻrt besh minglab tokenlar sarflanadi.",
+   "words": [
+    {
+     "w": "Shuning"
+    },
+    {
+     "w": "uchun,"
+    },
+    {
+     "w": "hattoki"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "birinchi"
+    },
+    {
+     "w": "xabaringizga"
+    },
+    {
+     "w": "uch"
+    },
+    {
+     "w": "yuzta"
+    },
+    {
+     "w": "token"
+    },
+    {
+     "w": "ketsa,"
+    },
+    {
+     "w": "keyingi"
+    },
+    {
+     "w": "xabarlaringizga"
+    },
+    {
+     "w": "toʻrt"
+    },
+    {
+     "w": "besh"
+    },
+    {
+     "w": "minglab"
+    },
+    {
+     "w": "tokenlar"
+    },
+    {
+     "w": "sarflanadi."
+    }
+   ]
+  },
+  {
+   "text": "Agar token oʻzi nimaligini tushungan boʻlsangiz juda zoʻr, endi esa men sizga koʻrsatadigan lifehacklarim xuddi shu tushuncha asosida boʻladi.",
+   "words": [
+    {
+     "w": "Agar"
+    },
+    {
+     "w": "token"
+    },
+    {
+     "w": "oʻzi"
+    },
+    {
+     "w": "nimaligini"
+    },
+    {
+     "w": "tushungan"
+    },
+    {
+     "w": "boʻlsangiz"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "zoʻr,"
+    },
+    {
+     "w": "endi"
+    },
+    {
+     "w": "esa"
+    },
+    {
+     "w": "men"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "koʻrsatadigan"
+    },
+    {
+     "w": "lifehacklarim"
+    },
+    {
+     "w": "xuddi"
+    },
+    {
+     "w": "shu"
+    },
+    {
+     "w": "tushuncha"
+    },
+    {
+     "w": "asosida"
+    },
+    {
+     "w": "boʻladi."
+    }
+   ]
+  },
+  {
+   "text": "Birinchi lifehack, ketma-ket xabarlarni yozish.",
+   "words": [
+    {
+     "w": "Birinchi"
+    },
+    {
+     "w": "lifehack,"
+    },
+    {
+     "w": "ketma-ket"
+    },
+    {
+     "w": "xabarlarni"
+    },
+    {
+     "w": "yozish."
+    }
+   ]
+  },
+  {
+   "text": "Koʻpchilik qiladigan eng katta xato, bu sunʼiy intellekt qachonki xato javob bersa yoki xato qilsa, uni oʻsha joyda qaytadan toʻgʻrilab, yana xabar yozishi.",
+   "words": [
+    {
+     "w": "Koʻpchilik"
+    },
+    {
+     "w": "qiladigan"
+    },
+    {
+     "w": "eng"
+    },
+    {
+     "w": "katta"
+    },
+    {
+     "w": "xato,"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "sunʼiy"
+    },
+    {
+     "w": "intellekt"
+    },
+    {
+     "w": "qachonki"
+    },
+    {
+     "w": "xato"
+    },
+    {
+     "w": "javob"
+    },
+    {
+     "w": "bersa"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "xato"
+    },
+    {
+     "w": "qilsa,"
+    },
+    {
+     "w": "uni"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "joyda"
+    },
+    {
+     "w": "qaytadan"
+    },
+    {
+     "w": "toʻgʻrilab,"
+    },
+    {
+     "w": "yana"
+    },
+    {
+     "w": "xabar"
+    },
+    {
+     "w": "yozishi."
+    }
+   ]
+  },
+  {
+   "text": "Yoʻq, men uni qil demadim, buni qil.",
+   "words": [
+    {
+     "w": "Yoʻq,"
+    },
+    {
+     "w": "men"
+    },
+    {
+     "w": "uni"
+    },
+    {
+     "w": "qil"
+    },
+    {
+     "w": "demadim,"
+    },
+    {
+     "w": "buni"
+    },
+    {
+     "w": "qil."
+    }
+   ]
+  },
+  {
+   "text": "Bu men xohlagan narsa emas.",
+   "words": [
+    {
+     "w": "Bu"
+    },
+    {
+     "w": "men"
+    },
+    {
+     "w": "xohlagan"
+    },
+    {
+     "w": "narsa"
+    },
+    {
+     "w": "emas."
+    }
+   ]
+  },
+  {
+   "text": "Boshqa fayl ishlat.",
+   "words": [
+    {
+     "w": "Boshqa"
+    },
+    {
+     "w": "fayl"
+    },
+    {
+     "w": "ishlat."
+    }
+   ]
+  },
+  {
+   "text": "Menga bu faylni oʻzgartir.",
+   "words": [
+    {
+     "w": "Menga"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "faylni"
+    },
+    {
+     "w": "oʻzgartir."
+    }
+   ]
+  },
+  {
+   "text": "Biz ketma-ket xabarlarni doim yuboramiz.",
+   "words": [
+    {
+     "w": "Biz"
+    },
+    {
+     "w": "ketma-ket"
+    },
+    {
+     "w": "xabarlarni"
+    },
+    {
+     "w": "doim"
+    },
+    {
+     "w": "yuboramiz."
+    }
+   ]
+  },
+  {
+   "text": "Sunʼiy intellekt xato yozadi, va biz oʻsha xatoni toʻgʻrilash maqsadida yana ketma-ket xabarlarni berib boramiz, oʻsha xatoni toʻgʻrilash uchun.",
+   "words": [
+    {
+     "w": "Sunʼiy"
+    },
+    {
+     "w": "intellekt"
+    },
+    {
+     "w": "xato"
+    },
+    {
+     "w": "yozadi,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "biz"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "xatoni"
+    },
+    {
+     "w": "toʻgʻrilash"
+    },
+    {
+     "w": "maqsadida"
+    },
+    {
+     "w": "yana"
+    },
+    {
+     "w": "ketma-ket"
+    },
+    {
+     "w": "xabarlarni"
+    },
+    {
+     "w": "berib"
+    },
+    {
+     "w": "boramiz,"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "xatoni"
+    },
+    {
+     "w": "toʻgʻrilash"
+    },
+    {
+     "w": "uchun."
+    }
+   ]
+  },
+  {
+   "text": "Shu qadar, bizning berib borgan xabarlarimiz juda ham koʻpayib ketadi, va har bitta xabarimizni Claude boshidan qaytadan oʻqib chiqqani tufayli, bizning limitimiz juda ham tez ketib qoladi.",
+   "words": [
+    {
+     "w": "Shu"
+    },
+    {
+     "w": "qadar,"
+    },
+    {
+     "w": "bizning"
+    },
+    {
+     "w": "berib"
+    },
+    {
+     "w": "borgan"
+    },
+    {
+     "w": "xabarlarimiz"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "koʻpayib"
+    },
+    {
+     "w": "ketadi,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "xabarimizni"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "boshidan"
+    },
+    {
+     "w": "qaytadan"
+    },
+    {
+     "w": "oʻqib"
+    },
+    {
+     "w": "chiqqani"
+    },
+    {
+     "w": "tufayli,"
+    },
+    {
+     "w": "bizning"
+    },
+    {
+     "w": "limitimiz"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "tez"
+    },
+    {
+     "w": "ketib"
+    },
+    {
+     "w": "qoladi."
+    }
+   ]
+  },
+  {
+   "text": "Bunaqa holatda eng zoʻr yechim, bu biz yozgan xabarimizni qaytadan oʻsha edit tugmasi, qalamcha tugmasini bosish orqali, oʻzgartirib, tahrirlab qaytadan joʻnatish.",
+   "words": [
+    {
+     "w": "Bunaqa"
+    },
+    {
+     "w": "holatda"
+    },
+    {
+     "w": "eng"
+    },
+    {
+     "w": "zoʻr"
+    },
+    {
+     "w": "yechim,"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "biz"
+    },
+    {
+     "w": "yozgan"
+    },
+    {
+     "w": "xabarimizni"
+    },
+    {
+     "w": "qaytadan"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "edit"
+    },
+    {
+     "w": "tugmasi,"
+    },
+    {
+     "w": "qalamcha"
+    },
+    {
+     "w": "tugmasini"
+    },
+    {
+     "w": "bosish"
+    },
+    {
+     "w": "orqali,"
+    },
+    {
+     "w": "oʻzgartirib,"
+    },
+    {
+     "w": "tahrirlab"
+    },
+    {
+     "w": "qaytadan"
+    },
+    {
+     "w": "joʻnatish."
+    }
+   ]
+  },
+  {
+   "text": "Shu orqali, biz yangi Claudeʼga koʻproq prompt bermaymiz, oʻsha oʻzimiz bergan promptni tahrirlab, qayta oʻsha promptni beramiz, va shu orqali Claude oʻz tokenlarini tejab qoladi.",
+   "words": [
+    {
+     "w": "Shu"
+    },
+    {
+     "w": "orqali,"
+    },
+    {
+     "w": "biz"
+    },
+    {
+     "w": "yangi"
+    },
+    {
+     "w": "Claudeʼga"
+    },
+    {
+     "w": "koʻproq"
+    },
+    {
+     "w": "prompt"
+    },
+    {
+     "w": "bermaymiz,"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "oʻzimiz"
+    },
+    {
+     "w": "bergan"
+    },
+    {
+     "w": "promptni"
+    },
+    {
+     "w": "tahrirlab,"
+    },
+    {
+     "w": "qayta"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "promptni"
+    },
+    {
+     "w": "beramiz,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "shu"
+    },
+    {
+     "w": "orqali"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "oʻz"
+    },
+    {
+     "w": "tokenlarini"
+    },
+    {
+     "w": "tejab"
+    },
+    {
+     "w": "qoladi."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.18–0:06.38] AIʼda looping degan termin bor, yaʼni har bitta AI oʻzini ishini qaytib koʻrib chiqadi, yoqmagan joyini yana qaytib ustida ishlaydi.
+[0:00.18–0:00.40] AIʼda
+[0:00.52–0:00.80] looping
+[0:00.82–0:01.04] degan
+[0:01.10–0:01.42] termin
+[0:01.46–0:01.68] bor
+[0:01.74–0:01.90] yaʼni
+[0:01.98–0:02.14] har
+[0:02.18–0:02.40] bitta
+[0:02.64–0:02.74] AI
+[0:03.04–0:03.22] oʻzini
+[0:03.24–0:03.42] ishini
+[0:03.44–0:03.66] qaytib
+[0:03.68–0:03.86] koʻrib
+[0:03.86–0:04.14] chiqadi
+[0:04.64–0:05.04] yoqmagan
+[0:05.08–0:05.32] joyini
+[0:05.38–0:05.52] yana
+[0:05.56–0:05.80] qaytib
+[0:05.82–0:06.02] ustida
+[0:06.06–0:06.38] ishlaydi
+
+## [0:06.62–0:11.88] Bu nima degani, agar sizga birinchi rezultati juda ham yoqib chiqmasa, uni siz looping qilishingiz kerak boʻladi.
+[0:06.62–0:06.68] Bu
+[0:06.80–0:06.94] nima
+[0:07.00–0:07.28] degani
+[0:07.32–0:07.54] agar
+[0:07.58–0:07.84] sizga
+[0:08.04–0:08.36] birinchi
+[0:08.44–0:08.92] rezultati
+[0:09.02–0:09.18] juda
+[0:09.22–0:09.28] ham
+[0:09.32–0:09.52] yoqib
+[0:09.54–0:09.96] chiqmasa
+[0:10.38–0:10.50] uni
+[0:10.54–0:10.68] siz
+[0:10.78–0:11.06] looping
+[0:11.08–0:11.36] qilishingiz
+[0:11.40–0:11.60] kerak
+[0:11.62–0:11.88] boʻladi
+
+## [0:11.94–0:17.27] Yaʼni Claudeʼga aytasiz, mana shunaqa shunaqa kamchiligi bor, uni ustida yana ishla deb prompt berasiz.
+[0:11.94–0:12.14] Yaʼni
+[0:12.90–0:13.24] Claudeʼga
+[0:13.26–0:13.64] aytasiz
+[0:13.68–0:13.80] mana
+[0:13.84–0:14.06] shunaqa
+[0:14.10–0:14.35] shunaqa
+[0:14.40–0:14.85] kamchiligi
+[0:14.88–0:15.06] bor
+[0:15.35–0:15.46] uni
+[0:15.51–0:15.80] ustida
+[0:15.87–0:16.00] yana
+[0:16.09–0:16.32] ishla
+[0:16.52–0:16.64] deb
+[0:16.68–0:16.95] prompt
+[0:16.95–0:17.27] berasiz
+
+## [0:17.51–0:20.87] Va yana videoni koʻrasiz, yana kamchiligini koʻrib, yana prompt berasiz.
+[0:17.51–0:17.57] Va
+[0:17.61–0:17.75] yana
+[0:17.79–0:18.11] videoni
+[0:18.13–0:18.59] koʻrasiz
+[0:18.81–0:18.95] yana
+[0:18.99–0:19.57] kamchiligini
+[0:19.57–0:19.83] koʻrib
+[0:20.15–0:20.31] yana
+[0:20.35–0:20.59] prompt
+[0:20.59–0:20.87] berasiz
+
+## [0:20.89–0:24.81] Va shunaqa qilib, toʻrt besh martada oʻzingiz xohlagan darajaga chiqib oladi.
+[0:20.89–0:20.95] Va
+[0:21.01–0:21.27] shunaqa
+[0:21.31–0:21.53] qilib
+[0:21.59–0:21.81] toʻrt
+[0:21.87–0:22.03] besh
+[0:22.07–0:22.47] martada
+[0:22.93–0:23.23] oʻzingiz
+[0:23.29–0:23.81] xohlagan
+[0:23.89–0:24.27] darajaga
+[0:24.33–0:24.51] chiqib
+[0:24.55–0:24.81] oladi
+
+## [0:25.25–0:28.85] Toʻgʻri, video yaratganda sizning limitingizni bu narsa juda ham tez yeb qoʻyadi.
+[0:25.25–0:25.57] Toʻgʻri
+[0:25.79–0:25.97] video
+[0:26.01–0:26.51] yaratganda
+[0:26.59–0:26.83] sizning
+[0:26.83–0:27.23] limitingizni
+[0:27.23–0:27.29] bu
+[0:27.35–0:27.59] narsa
+[0:27.67–0:27.87] juda
+[0:27.91–0:28.03] ham
+[0:28.09–0:28.27] tez
+[0:28.29–0:28.39] yeb
+[0:28.45–0:28.85] qoʻyadi
+
+## [0:28.99–0:35.63] Bitta video yaratishga sizning besh soatlik limitingiz balkim yetishi mumkin, videongizning qiyinligiga qarab, yoki yetmasligi mumkin.
+[0:28.99–0:29.23] Bitta
+[0:29.29–0:29.49] video
+[0:29.53–0:29.97] yaratishga
+[0:30.35–0:30.55] sizning
+[0:30.55–0:30.73] besh
+[0:30.75–0:31.05] soatlik
+[0:31.09–0:31.47] limitingiz
+[0:31.51–0:31.83] balkim
+[0:31.87–0:32.15] yetishi
+[0:32.19–0:32.57] mumkin
+[0:33.15–0:33.55] videongizning
+[0:33.55–0:34.07] qiyinligiga
+[0:34.13–0:34.41] qarab
+[0:34.45–0:34.65] yoki
+[0:34.71–0:35.25] yetmasligi
+[0:35.25–0:35.63] mumkin
+
+## [0:35.97–0:41.79] Lekin agar siz albatta sifatli boʻlsin desangiz, xuddi Claude Maxʼga oʻxshab, siz koʻp limit bilan yaxshiroq video yarata olasiz.
+[0:35.97–0:36.33] Lekin
+[0:36.39–0:36.61] agar
+[0:36.67–0:36.79] siz
+[0:36.85–0:37.15] albatta
+[0:37.21–0:37.49] sifatli
+[0:37.49–0:37.71] boʻlsin
+[0:37.71–0:38.29] desangiz
+[0:38.33–0:38.47] xuddi
+[0:38.51–0:38.79] Claude
+[0:38.79–0:38.99] Maxʼga
+[0:39.05–0:39.33] oʻxshab
+[0:39.53–0:39.79] siz
+[0:39.87–0:40.03] koʻp
+[0:40.09–0:40.35] limit
+[0:40.35–0:40.59] bilan
+[0:40.63–0:40.99] yaxshiroq
+[0:41.01–0:41.19] video
+[0:41.23–0:41.45] yarata
+[0:41.49–0:41.79] olasiz

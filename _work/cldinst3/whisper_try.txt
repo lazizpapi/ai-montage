@@ -1,0 +1,23 @@
+﻿== 0-7/P2
+    Yani(0.00) de,(0.18) chat(0.48) place,(0.98) agar(1.32) bilsiz,(1.60) qanaqadur(2.12) rius(2.98) riyol(3.18) agaynizdin(3.40) son,(3.82) usher(4.12) riusi(4.36) qanaqadur(4.70) bitti(5.24) kalit(5.38) itib(5.80) qoldin(6.10) indiyiz.(6.34)
+    Misaliz.(6.64)
+== 0-7/none
+    Yani(0.00) da,(0.18) chat(0.48) place,(0.98) agar(1.32) bilsiz,(1.60) qanaqadur(2.12) rius(3.00) riyola(3.18) gyanizdin(3.42) son,(3.82) usher(4.12) riusi(4.36) qanaqadur(4.70) bitti(5.24) kalit(5.38) itib(5.80) qoldin(6.10) indiyiz.(6.34)
+    Misalus.(6.64)
+== 22.6-30.3/P2
+    Lekin,(22.60) agar(23.62) saksidi(24.00) çatqili(24.38) shkere(24.88) boladigan(25.14) buz,(25.58) musaali(25.80) quman(26.06) qovrasli(26.30) geyasa(26.78) bergan,(27.04) ma(27.42) bunar(27.52) sani(27.82) uzini(28.00) saksi(28.46) profiligi(28.74) odamni(29.24) ozadim.(29.76)
+== 22.6-30.3/none
+    bu(22.60) midi?(22.68) Lekin,(23.06) agar(23.62) shaxsi(24.02) idi,(24.36)
+    chat(24.50) qilish(24.62) kere(24.96) boladigan(25.14) bu,(25.58) misal,(25.78)
+    kubraqla(26.06) geyasa(26.78) bergan,(27.04) ma(27.42) bunar(27.52) sana(27.82)
+    uzini(27.94) shaxsi(28.46) profilige(28.84) odamniyoz(29.30) adim.(29.98)
+== 30.0-36.5/P1
+    Salom,(30.00) doʻstlar,(30.50) bugun(31.14) bir(31.14) narsani(32.18) aytib(33.34) beraman.(33.54)
+== 30.0-36.5/P2
+    Misal,(30.00) ki,(30.42) Mahmut(30.58) Umar(30.80) batdi.(31.04) Una(31.48) qana(31.86) qibduzat(32.10) samibu(32.42) alaydi?(32.78) Nima(32.94) masaqat(33.08) berasitib?(33.44) Soridi.(33.94)
+    Yoki,(34.38) ulani(34.90) uslugalarini(35.26) soridi.(36.06)
+== 30.0-36.5/none
+    Қазады,(30.00) мисалыч,(30.20) Мамуту(30.50) Мауруадды,(30.84) ұна(31.48) қана(31.86) қыд(32.10) түзад(32.26) самболады,(32.40) ныма(32.94) маса(33.12) ғаз(33.34) берасы(33.50) тиб,(33.82) суриды.(33.98)
+    Ыл(34.74) әни,(35.10) ұслуг(35.38) әл(35.74) әни,(35.96) суриды.(36.10)
+== 36.4-44.7/P2
+    Usyanaqi(36.40) qoliddi,(37.14) siz(37.68) AI(37.88) -ni(38.34) ulab(38.50) qoyusayiz,(38.66) AI(39.16) shaksi(39.42) nozidi,(40.24) bi(40.68) manol(41.04) uslugani(41.34) etadi,(42.02) nimaqili(42.48) shkereligini(42.80) etadi,(43.24) mazili(43.68) tasibiradi.(43.94)

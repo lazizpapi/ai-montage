@@ -1,0 +1,84 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.04–0:02.84] Xoʻp, botga keladigan boʻlsak, bizning botimiz oʻzi toʻliq tayyor.
+[0:00.04–0:00.18] xop
+[0:00.20–0:00.46] botga
+[0:00.50–0:00.88] keladigan
+[0:00.90–0:01.08] boʻlsak
+[0:01.10–0:01.38] bizning
+[0:01.38–0:01.70] botimiz
+[0:01.78–0:01.96] oʻzi
+[0:02.18–0:02.46] toʻliq
+[0:02.50–0:02.84] tayyor
+
+## [0:03.10–0:08.04] Prosto siz Claude'ga yozasiz: mening botim tayyor, uni online qilishni qanaqa qilsa boʻladi, deysiz.
+[0:03.10–0:03.36] prosto
+[0:03.42–0:03.54] siz
+[0:03.60–0:03.94] klodga
+[0:03.94–0:04.40] yozasiz
+[0:04.48–0:04.88] mening
+[0:04.92–0:05.18] botim
+[0:05.22–0:05.56] tayyor
+[0:05.88–0:06.02] uni
+[0:06.18–0:06.48] onlayn
+[0:06.54–0:06.88] qilishni
+[0:06.98–0:07.24] qanaqa
+[0:07.26–0:07.40] qilsa
+[0:07.50–0:07.74] boʻladi
+[0:07.74–0:08.04] deysiz
+
+## [0:08.34–0:15.51] Bizning promptimizni berganligimiz sababli, prompt sizga qadam-baqadam oʻzi tushuntirib beradi, qanaqa online qilishingiz mumkin, nimalarni bosishingiz kerak.
+[0:08.34–0:08.64] Bizning
+[0:08.66–0:09.14] promptimizni
+[0:09.20–0:09.76] berganligimiz
+[0:09.86–0:10.26] sababli
+[0:10.64–0:10.88] prompt
+[0:10.92–0:11.12] sizga
+[0:11.22–0:11.84] qadam-baqadam
+[0:11.88–0:11.98] oʻzi
+[0:11.98–0:12.30] tushuntirib
+[0:12.32–0:12.58] beradi
+[0:12.62–0:12.92] qanaqa
+[0:13.10–0:13.36] onlayn
+[0:13.38–0:13.70] qilishingiz
+[0:13.70–0:13.98] mumkin
+[0:14.53–0:14.90] nimalarni
+[0:14.95–0:15.22] bosishingiz
+[0:15.24–0:15.51] kerak
+
+## [0:15.82–0:23.77] Agar siz nimadir qiyinchilik boʻladigan boʻlsa, Claude'ning oʻziga aytasiz, brauzer funksiyasidan foydalanib, oʻzingiz oʻsha ishniyam bajara olasizmi,
+[0:15.82–0:16.05] Agar
+[0:16.12–0:16.27] siz
+[0:16.30–0:16.59] nimadir
+[0:16.66–0:17.13] qiyinchilik
+[0:17.15–0:17.55] boʻladigan
+[0:17.59–0:17.79] boʻlsa
+[0:18.09–0:18.45] klodning
+[0:18.47–0:18.65] oʻziga
+[0:18.69–0:19.13] aytasiz
+[0:19.55–0:19.91] brauzer
+[0:19.95–0:20.45] funksiyasidan
+[0:20.49–0:21.11] foydalanib
+[0:21.87–0:22.13] oʻzingiz
+[0:22.15–0:22.35] oʻsha
+[0:22.79–0:23.11] ishniyam
+[0:23.11–0:23.39] bajara
+[0:23.39–0:23.77] olasizmi
+
+## [0:24.13–0:28.33] oʻzi sizning kompyuteringizni bemalol boshqarib, oʻtib, online ham qilib beradi.
+[0:24.13–0:24.33] oʻzi
+[0:24.51–0:24.73] sizning
+[0:24.73–0:25.17] kompyuteringizni
+[0:25.51–0:25.77] bemalol
+[0:25.81–0:26.25] boshqarib
+[0:27.05–0:27.31] oʻtib
+[0:27.57–0:27.83] onlayn
+[0:27.83–0:27.91] ham
+[0:27.91–0:28.03] qilib
+[0:28.05–0:28.33] beradi
+
+## [0:28.35–0:29.41] Hech qanaqa muammosi boʻlmaydi.
+[0:28.35–0:28.45] Hech
+[0:28.47–0:28.69] qanaqa
+[0:28.75–0:29.11] muammosi
+[0:29.13–0:29.41] boʻlmaydi

@@ -1,0 +1,142 @@
+# gemini model=gemini-3.1-pro-preview duration=45.23 chunks=[0.0, 33.62, 45.23]
+
+## [0:00.00–0:02.50] Veb koderlar ishlatishi shart boʻlgan uchta plagin.
+[0:00.00–0:00.40] Veb
+[0:00.40–0:00.80] koderlar
+[0:00.80–0:01.20] ishlatishi
+[0:01.20–0:01.40] shart
+[0:01.40–0:01.70] boʻlgan
+[0:01.70–0:02.00] uchta
+[0:02.00–0:02.50] plagin.
+
+## [0:02.50–0:04.80] Yoʻqotib qoʻymaslik uchun videoni saqlab qoʻying.
+[0:02.50–0:03.00] Yoʻqotib
+[0:03.00–0:03.40] qoʻymaslik
+[0:03.40–0:03.70] uchun
+[0:03.70–0:04.10] videoni
+[0:04.10–0:04.50] saqlab
+[0:04.50–0:04.80] qoʻying.
+
+## [0:04.80–0:06.80] Birinchisi bu Claude Code Setup.
+[0:04.80–0:05.40] Birinchisi
+[0:05.40–0:05.60] bu
+[0:05.60–0:06.00] Claude
+[0:06.00–0:06.30] Code
+[0:06.30–0:06.80] Setup.
+
+## [0:06.80–0:15.20] Bu plagin Anthropicning rasmiy plagini boʻlib, bu yordamida Claude Code avtomatik tarzda oʻziga kerakli boʻladigan MCP, skilllar, subagentlarni topib tanlaydi.
+[0:06.80–0:07.00] Bu
+[0:07.00–0:07.40] plagin
+[0:07.40–0:08.00] Anthropicning
+[0:08.00–0:08.40] rasmiy
+[0:08.40–0:08.80] plagini
+[0:08.80–0:09.10] boʻlib,
+[0:09.10–0:09.30] bu
+[0:09.30–0:09.80] yordamida
+[0:09.80–0:10.20] Claude
+[0:10.20–0:10.50] Code
+[0:10.50–0:11.10] avtomatik
+[0:11.10–0:11.50] tarzda
+[0:11.50–0:11.90] oʻziga
+[0:11.90–0:12.30] kerakli
+[0:12.30–0:12.70] boʻladigan
+[0:12.70–0:13.20] MCP,
+[0:13.20–0:13.60] skilllar,
+[0:13.60–0:14.30] subagentlarni
+[0:14.30–0:14.70] topib
+[0:14.70–0:15.20] tanlaydi.
+
+## [0:15.20–0:17.00] Ikkinchisi bu Task Observer.
+[0:15.20–0:15.80] Ikkinchisi
+[0:15.80–0:16.00] bu
+[0:16.00–0:16.40] Task
+[0:16.40–0:17.00] Observer.
+
+## [0:17.00–0:25.40] Bu yordamida Claude siz qanaqa ishlaysiz, qachon va qaysi tonda gapirishingizni toʻliq oʻrganib olib, sizda boʻlgan skilllarni har doim oʻzgartirib yaxshilab boradi.
+[0:17.00–0:17.20] Bu
+[0:17.20–0:17.70] yordamida
+[0:17.70–0:18.10] Claude
+[0:18.10–0:18.30] siz
+[0:18.30–0:18.70] qanaqa
+[0:18.70–0:19.20] ishlaysiz,
+[0:19.20–0:19.60] qachon
+[0:19.60–0:19.80] va
+[0:19.80–0:20.10] qaysi
+[0:20.10–0:20.40] tonda
+[0:20.40–0:20.90] gapirishingizni
+[0:20.90–0:21.30] toʻliq
+[0:21.30–0:21.70] oʻrganib
+[0:21.70–0:22.00] olib,
+[0:22.00–0:22.30] sizda
+[0:22.30–0:22.70] boʻlgan
+[0:22.70–0:23.20] skilllarni
+[0:23.20–0:23.50] har
+[0:23.50–0:23.80] doim
+[0:23.80–0:24.40] oʻzgartirib
+[0:24.40–0:24.90] yaxshilab
+[0:24.90–0:25.40] boradi.
+
+## [0:25.40–0:28.80] Uchinchisi bu Graphify, mana shu listdagi eng zoʻr plagin.
+[0:25.40–0:26.00] Uchinchisi
+[0:26.00–0:26.20] bu
+[0:26.20–0:26.80] Graphify,
+[0:26.80–0:27.10] mana
+[0:27.10–0:27.30] shu
+[0:27.30–0:27.80] listdagi
+[0:27.80–0:28.00] eng
+[0:28.00–0:28.30] zoʻr
+[0:28.30–0:28.80] plagin.
+
+## [0:28.80–0:33.62] Bu plagin kod bazasidagi hamma narsani oʻziga maʼlumot sifatida shakllantirib oladi.
+[0:28.80–0:29.00] Bu
+[0:29.00–0:29.40] plagin
+[0:29.40–0:29.70] kod
+[0:29.70–0:30.40] bazasidagi
+[0:30.40–0:30.70] hamma
+[0:30.70–0:31.20] narsani
+[0:31.20–0:31.60] oʻziga
+[0:31.60–0:32.20] maʼlumot
+[0:32.20–0:32.70] sifatida
+[0:32.70–0:33.40] shakllantirib
+[0:33.40–0:33.62] oladi.
+
+## [0:33.62–0:38.33] Shu yordamida Claude hamma fayllarni oʻqib emas, balki oʻziga kerak boʻladiganni tez topib oladi.
+[0:33.62–0:33.83] Shu
+[0:33.83–0:34.23] yordamida
+[0:34.23–0:34.62] Claude
+[0:34.62–0:34.92] hamma
+[0:34.92–0:35.33] fayllarni
+[0:35.33–0:35.62] oʻqib
+[0:35.62–0:35.92] emas,
+[0:35.92–0:36.23] balki
+[0:36.23–0:36.62] oʻziga
+[0:36.62–0:36.92] kerak
+[0:36.92–0:37.33] boʻladiganni
+[0:37.33–0:37.62] tez
+[0:37.62–0:37.92] topib
+[0:37.92–0:38.33] oladi.
+
+## [0:38.33–0:42.12] Bu uchta plaginni siz mening telegram kanalimdan bepulga olishingiz mumkin.
+[0:38.33–0:38.52] Bu
+[0:38.52–0:38.83] uchta
+[0:38.83–0:39.33] plaginni
+[0:39.33–0:39.52] siz
+[0:39.52–0:39.73] mening
+[0:39.73–0:40.23] telegram
+[0:40.23–0:40.73] kanalimdan
+[0:40.73–0:41.23] bepulga
+[0:41.23–0:41.73] olishingiz
+[0:41.73–0:42.12] mumkin.
+
+## [0:42.12–0:45.23] Kommentga uch soʻzini qoldiring va men sizga shu linkni tashlab beraman.
+[0:42.12–0:42.62] Kommentga
+[0:42.62–0:42.92] uch
+[0:42.92–0:43.33] soʻzini
+[0:43.33–0:43.73] qoldiring
+[0:43.73–0:43.92] va
+[0:43.92–0:44.12] men
+[0:44.12–0:44.33] sizga
+[0:44.33–0:44.52] shu
+[0:44.52–0:44.83] linkni
+[0:44.83–0:45.12] tashlab
+[0:45.12–0:45.23] beraman.

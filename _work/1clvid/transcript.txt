@@ -1,0 +1,16 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.04–0:04.88] Hozir sila koʻrib turgan videola Instagram va YouTubeʼda juda koʻp prosmotrlani yigʻib oldi.
+[0:00.04–0:00.32] Hozir
+[0:00.36–0:00.52] sila
+[0:00.56–0:00.74] koʻrib
+[0:00.76–0:01.00] turgan
+[0:01.04–0:01.56] videola
+[0:01.73–0:02.23] Instagram
+[0:02.31–0:02.37] va
+[0:02.47–0:02.85] YouTubeʼda
+[0:02.97–0:03.17] juda
+[0:03.39–0:03.59] koʻp
+[0:03.63–0:04.37] prosmotrlani
+[0:04.41–0:04.62] yigʻib
+[0:04.66–0:04.88] oldi

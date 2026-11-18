@@ -1,0 +1,831 @@
+{
+"model": "whisper large-v3, corrected by hand + MMS candidate scoring",
+"sentences": [
+{
+"text": "Bor-yoʻgʻi 90 sekund ichida sunʼiy intellektga toʻgʻri prompt yozishni oʻrganib olasiz.",
+"words": [
+{
+"w": "Boryoʻgʻi"
+},
+{
+"w": "toʻqson"
+},
+{
+"w": "sekund"
+},
+{
+"w": "ichida"
+},
+{
+"w": "sunʼiy"
+},
+{
+"w": "intellektga"
+},
+{
+"w": "toʻgʻri"
+},
+{
+"w": "prompt"
+},
+{
+"w": "yozishni"
+},
+{
+"w": "oʻrganib"
+},
+{
+"w": "olasiz"
+}
+]
+},
+{
+"text": "Sunʼiy intellektni 90 foiz odam xuddi Google'ni ishlatganday ishlatadi.",
+"words": [
+{
+"w": "Sunʼiy"
+},
+{
+"w": "intellektni"
+},
+{
+"w": "toʻqson"
+},
+{
+"w": "foiz"
+},
+{
+"w": "odam"
+},
+{
+"w": "xuddi"
+},
+{
+"w": "Google'ni"
+},
+{
+"w": "ishlatganday"
+},
+{
+"w": "ishlatadi"
+}
+]
+},
+{
+"text": "Va u sizga siz xohlagan javobni bermaydi.",
+"words": [
+{
+"w": "Va"
+},
+{
+"w": "u"
+},
+{
+"w": "sizga"
+},
+{
+"w": "siz"
+},
+{
+"w": "xohlagan"
+},
+{
+"w": "javobni"
+},
+{
+"w": "bermaydi"
+}
+]
+},
+{
+"text": "Sababi, siz bergan koʻrsatma undan aniq nimani xohlayotganingizni toʻliq ochib bermasligi.",
+"words": [
+{
+"w": "Sababi"
+},
+{
+"w": "siz"
+},
+{
+"w": "bergan"
+},
+{
+"w": "koʻrsatma"
+},
+{
+"w": "undan"
+},
+{
+"w": "aniq"
+},
+{
+"w": "nimani"
+},
+{
+"w": "xohlayotganingizni"
+},
+{
+"w": "toʻliq"
+},
+{
+"w": "ochib"
+},
+{
+"w": "bermasligi"
+}
+]
+},
+{
+"text": "Toʻgʻri koʻrsatma, yaʼni prompt berish uchun siz faqatgina bitta soʻzni eslab qolsangiz boʻladi.",
+"words": [
+{
+"w": "Toʻgʻri"
+},
+{
+"w": "koʻrsatma"
+},
+{
+"w": "yaʼni"
+},
+{
+"w": "prompt"
+},
+{
+"w": "berish"
+},
+{
+"w": "uchun"
+},
+{
+"w": "siz"
+},
+{
+"w": "faqatgina"
+},
+{
+"w": "bitta"
+},
+{
+"w": "soʻzni"
+},
+{
+"w": "eslab"
+},
+{
+"w": "qolsangiz"
+},
+{
+"w": "boʻladi"
+}
+]
+},
+{
+"text": "Bu soʻz esa FIKR. F, I, K, R.",
+"words": [
+{
+"w": "Bu"
+},
+{
+"w": "soʻz"
+},
+{
+"w": "esa"
+},
+{
+"w": "FIKR"
+},
+{
+"w": "F"
+},
+{
+"w": "I"
+},
+{
+"w": "K"
+},
+{
+"w": "R"
+}
+]
+},
+{
+"text": "Keling, bu soʻzning oxirgi harfidan boshlaymiz.",
+"words": [
+{
+"w": "Keling"
+},
+{
+"w": "bu"
+},
+{
+"w": "soʻzning"
+},
+{
+"w": "oxirgi"
+},
+{
+"w": "harfidan"
+},
+{
+"w": "boshlaymiz"
+}
+]
+},
+{
+"text": "R harfi: rol.",
+"words": [
+{
+"w": "R"
+},
+{
+"w": "harfi"
+},
+{
+"w": "rol"
+}
+]
+},
+{
+"text": "Sunʼiy intellekt sizga kim boʻlib javob bersin?",
+"words": [
+{
+"w": "Sunʼiy"
+},
+{
+"w": "intellekt"
+},
+{
+"w": "sizga"
+},
+{
+"w": "kim"
+},
+{
+"w": "boʻlib"
+},
+{
+"w": "javob"
+},
+{
+"w": "bersin"
+}
+]
+},
+{
+"text": "Doktormi, oʻqituvchimi, SMM mutaxassisimi yoki bitta oddiy oʻrtogʻingizmi?",
+"words": [
+{
+"w": "Doktormi"
+},
+{
+"w": "oʻqituvchimi"
+},
+{
+"w": "SMM"
+},
+{
+"w": "mutaxassisimi"
+},
+{
+"w": "yoki"
+},
+{
+"w": "bitta"
+},
+{
+"w": "oddiy"
+},
+{
+"w": "oʻrtogʻingizmi"
+}
+]
+},
+{
+"text": "Shu joyda sunʼiy intellekt aynan sizga qaysi tonda gapirishini aniqlashtirib oladi.",
+"words": [
+{
+"w": "Shu"
+},
+{
+"w": "joyda"
+},
+{
+"w": "sunʼiy"
+},
+{
+"w": "intellekt"
+},
+{
+"w": "aynan"
+},
+{
+"w": "sizga"
+},
+{
+"w": "qaysi"
+},
+{
+"w": "tonda"
+},
+{
+"w": "gapirishini"
+},
+{
+"w": "aniqlashtirib"
+},
+{
+"w": "oladi"
+}
+]
+},
+{
+"text": "Misol uchun, men oʻzimning promptimda «Sen tajribali SMM mutaxassisisan» deb yozdim.",
+"words": [
+{
+"w": "Misol"
+},
+{
+"w": "uchun"
+},
+{
+"w": "men"
+},
+{
+"w": "oʻzimning"
+},
+{
+"w": "promptimda"
+},
+{
+"w": "Sen"
+},
+{
+"w": "tajribali"
+},
+{
+"w": "SMM"
+},
+{
+"w": "mutaxassisisan"
+},
+{
+"w": "deb"
+},
+{
+"w": "yozdim"
+}
+]
+},
+{
+"text": "Keyingi harfimiz bu K: kontekst.",
+"words": [
+{
+"w": "Keyingi"
+},
+{
+"w": "harfimiz"
+},
+{
+"w": "bu"
+},
+{
+"w": "K"
+},
+{
+"w": "kontekst"
+}
+]
+},
+{
+"text": "Bu yerda siz kimligingizni va nimaga shu topshiriqni berayotganingizni yozasiz.",
+"words": [
+{
+"w": "Bu"
+},
+{
+"w": "yerda"
+},
+{
+"w": "siz"
+},
+{
+"w": "kimligingizni"
+},
+{
+"w": "va"
+},
+{
+"w": "nimaga"
+},
+{
+"w": "shu"
+},
+{
+"w": "topshiriqni"
+},
+{
+"w": "berayotganingizni"
+},
+{
+"w": "yozasiz"
+}
+]
+},
+{
+"text": "Bu joyda koʻpincha siz koʻproq maʼlumot berasiz, sunʼiy intellekt umumiy holatni yaxshiroq tushunib oladi.",
+"words": [
+{
+"w": "Bu"
+},
+{
+"w": "joyda"
+},
+{
+"w": "koʻpincha"
+},
+{
+"w": "siz"
+},
+{
+"w": "koʻproq"
+},
+{
+"w": "maʼlumot"
+},
+{
+"w": "berasiz"
+},
+{
+"w": "sunʼiy"
+},
+{
+"w": "intellekt"
+},
+{
+"w": "umumiy"
+},
+{
+"w": "holatni"
+},
+{
+"w": "yaxshiroq"
+},
+{
+"w": "tushunib"
+},
+{
+"w": "oladi"
+}
+]
+},
+{
+"text": "Men esa promptimda «Toshkentda kichik kofexonam bor va mijozlarim talabalar» deb yozdim.",
+"words": [
+{
+"w": "Men"
+},
+{
+"w": "esa"
+},
+{
+"w": "promptimda"
+},
+{
+"w": "Toshkentda"
+},
+{
+"w": "kichik"
+},
+{
+"w": "kofexonam"
+},
+{
+"w": "bor"
+},
+{
+"w": "va"
+},
+{
+"w": "mijozlarim"
+},
+{
+"w": "talabalar"
+},
+{
+"w": "deb"
+},
+{
+"w": "yozdim"
+}
+]
+},
+{
+"text": "Uchinchi harfimiz I: instruksiya.",
+"words": [
+{
+"w": "Uchinchi"
+},
+{
+"w": "harfimiz"
+},
+{
+"w": "I"
+},
+{
+"w": "instruksiya"
+}
+]
+},
+{
+"text": "Sunʼiy intellektga berayotgan vazifangiz.",
+"words": [
+{
+"w": "Sunʼiy"
+},
+{
+"w": "intellektga"
+},
+{
+"w": "berayotgan"
+},
+{
+"w": "vazifangiz"
+}
+]
+},
+{
+"text": "Yaʼni sunʼiy intellekt sizga nima qilib bersin?",
+"words": [
+{
+"w": "Yaʼni"
+},
+{
+"w": "sunʼiy"
+},
+{
+"w": "intellekt"
+},
+{
+"w": "sizga"
+},
+{
+"w": "nima"
+},
+{
+"w": "qilib"
+},
+{
+"w": "bersin"
+}
+]
+},
+{
+"text": "Yozsinmi, chizsinmi, nimadir yasab bersinmi?",
+"words": [
+{
+"w": "Yozsinmi"
+},
+{
+"w": "chizsinmi"
+},
+{
+"w": "nimadir"
+},
+{
+"w": "yasab"
+},
+{
+"w": "bersinmi"
+}
+]
+},
+{
+"text": "Shuni mana shu joyda yozasiz.",
+"words": [
+{
+"w": "Shuni"
+},
+{
+"w": "mana"
+},
+{
+"w": "shu"
+},
+{
+"w": "joyda"
+},
+{
+"w": "yozasiz"
+}
+]
+},
+{
+"text": "Men oʻzimning promptimda «Yangi kofe taʼmi uchun Instagram post yozib ber» deb yozdim.",
+"words": [
+{
+"w": "Men"
+},
+{
+"w": "oʻzimning"
+},
+{
+"w": "promptimda"
+},
+{
+"w": "Yangi"
+},
+{
+"w": "kofe"
+},
+{
+"w": "taʼmi"
+},
+{
+"w": "uchun"
+},
+{
+"w": "Instagram"
+},
+{
+"w": "post"
+},
+{
+"w": "yozib"
+},
+{
+"w": "ber"
+},
+{
+"w": "deb"
+},
+{
+"w": "yozdim"
+}
+]
+},
+{
+"text": "Va oxirgi harf, F: format.",
+"words": [
+{
+"w": "Va"
+},
+{
+"w": "oxirgi"
+},
+{
+"w": "harf"
+},
+{
+"w": "F"
+},
+{
+"w": "format"
+}
+]
+},
+{
+"text": "AI beradigan javob qanaqa koʻrinishda va qancha uzunlikda boʻlishi.",
+"words": [
+{
+"w": "AI"
+},
+{
+"w": "beradigan"
+},
+{
+"w": "javob"
+},
+{
+"w": "qanaqa"
+},
+{
+"w": "koʻrinishda"
+},
+{
+"w": "va"
+},
+{
+"w": "qancha"
+},
+{
+"w": "uzunlikda"
+},
+{
+"w": "boʻlishi"
+}
+]
+},
+{
+"text": "Shu joyda, agar oʻzingizda qanaqadir referens boʻlsa, oʻshani joylaysiz, sunʼiy intellekt siz xohlagan natijani chiqarib beradi.",
+"words": [
+{
+"w": "Shu"
+},
+{
+"w": "joyda"
+},
+{
+"w": "agar"
+},
+{
+"w": "oʻzingizda"
+},
+{
+"w": "qanaqadir"
+},
+{
+"w": "referens"
+},
+{
+"w": "boʻlsa"
+},
+{
+"w": "oʻshani"
+},
+{
+"w": "joylaysiz"
+},
+{
+"w": "sunʼiy"
+},
+{
+"w": "intellekt"
+},
+{
+"w": "siz"
+},
+{
+"w": "xohlagan"
+},
+{
+"w": "natijani"
+},
+{
+"w": "chiqarib"
+},
+{
+"w": "beradi"
+}
+]
+},
+{
+"text": "Sunʼiy intellektdan oʻzingiz xohlagan javobni olish uchun sizga aqlli model kerak emas, balki unga toʻgʻri koʻrsatma berishingiz kerak.",
+"words": [
+{
+"w": "Sunʼiy"
+},
+{
+"w": "intellektdan"
+},
+{
+"w": "oʻzingiz"
+},
+{
+"w": "xohlagan"
+},
+{
+"w": "javobni"
+},
+{
+"w": "olish"
+},
+{
+"w": "uchun"
+},
+{
+"w": "sizga"
+},
+{
+"w": "aqlli"
+},
+{
+"w": "model"
+},
+{
+"w": "kerak"
+},
+{
+"w": "emas"
+},
+{
+"w": "balki"
+},
+{
+"w": "unga"
+},
+{
+"w": "toʻgʻri"
+},
+{
+"w": "koʻrsatma"
+},
+{
+"w": "berishingiz"
+},
+{
+"w": "kerak"
+}
+]
+}
+]
+}

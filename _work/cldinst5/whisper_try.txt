@@ -1,0 +1,22 @@
+﻿== all/P1
+    Bugun(0.00) imadi(0.28) gani,(0.44) agar(0.76) sizi(1.10) akaunt(1.34) izdi,(1.76) chat(2.04) place,(2.20) many(2.74) chat,(2.86) shunak(3.14) oldin,(3.38) isratken(3.72) bosayiz,(4.02) sizi(4.58) u(5.02) Instagram(5.12) akaunt(5.34) izgi(5.80) ulanyan(6.00) bob(6.38) qoladi.(6.50)
+    Musalichi,(6.96) man(7.40) ozim(7.52) torbi(7.98) shoydan(8.62) beri(8.96) chat(9.34) place(9.76) -dan(10.02) faydalanyab,(10.20) unigi(10.78) oigi(11.00) 220(11.44) .000(12.06) -i(12.54) tolardim,(12.66) 200(13.10) .000(13.28) -i(13.52) adasmasam,(13.62)
+    va(14.10) indi(14.24) man(14.84) bu(15.02) open(15.22) reply(15.72) -dan(15.98) tikin(16.22) faydalanyamokchi(16.54) bosam,(17.06) man(17.46) u(17.80) yoldan(17.96) chat(18.20) place(18.32) -i(18.56) birinci(18.68) chikarivorishim(18.86) giri,(19.42) uchir(19.64) koyishim(19.82) giri(20.14) Instagram(20.34) akaunt.(20.56)
+== all/noprompt
+    Bu(0.00) ilimadi(0.18) gani,(0.44) agar(0.76) sizi(1.10) akaunt(1.34) izdi(1.76) chat(2.00) place,(2.16) mini(2.74) chat(2.86) shuna(3.12) qoldin(3.32) isratkan(3.70) bosayiz,(4.04) sizi(4.58) u(5.02) Instagram(5.12) akaunt(5.34) izgi(5.80) ulanyan(6.00) bob(6.38) qoladi.(6.50)
+    Musalichi,(6.96) man(7.40) ozim(7.52) torbi(7.98) shoydan(8.62) beri(8.96) chat(9.34) place(9.76) -dan(10.02) foydalanib,(10.20) unigi(10.74) oigi(11.00) 220(11.44) .000(12.06) -i(12.54) tolardim,(12.66) 200(13.10) .000(13.28) -i(13.52) adasmasam,(13.62)
+    va(14.10) indi(14.26) man(14.84) bu(15.02) open(15.22) reply(15.72) -dan(15.98) tikin(16.22) foydalanmokchi(16.50) bosam,(17.06) man(17.46) u(17.80) yoldan(17.96) chat(18.20) place(18.32) -i(18.56) birinci(18.68) chikarivoshim(18.88) giri,(19.42) uchir(19.64) koshim(19.82) giri(20.16) Instagram(20.34) akaunt.(20.56)
+== all/P2
+    Bugun(0.00) imadi(0.28) gani,(0.44) agar(0.76) sizi(1.10) akaunt(1.34) izdi,(1.76) chat(2.04) place,(2.20) many(2.74) chat(2.86) shuna(3.10) qoldin(3.32) ishlatkan(3.68) bosayiz,(4.04) sizi(4.58) u(5.02) Instagram(5.12) akaunt(5.34) izgi(5.80) ulanyan(6.00) bob(6.38) qoladi.(6.50)
+    Musalichi,(6.96) man(7.40) ozim(7.52) torbi(7.98) shoydan(8.62) beri(8.96) chat(9.34) place(9.78) -dan(10.02) foydalanib,(10.20) unigi(10.74) oigi(11.00) 220(11.44) milimi(12.06) tolardim,(12.62) 200(13.10) milimi(13.26) adasmasam.(13.60)
+    Va(14.10) indi(14.26) man(14.84) bu(15.02) open(15.20) reply(15.72) -dan(15.98) tikin(16.20) foydalanmokchi(16.50) bosam,(17.06) man(17.46) u(17.80) yoldan(17.96) chat(18.20) place(18.32) -i(18.56) birinci(18.68) chikarivoshim(18.88) giri,(19.42) uchir(19.64) koshim(19.82) giri(20.16) Instagram(20.34) akaunt.(20.56)
+== 0-7/P1
+    Bugun(0.00) imadi(0.28) gani,(0.44) agar(0.76) sizi(1.10) akauntizdi(1.32) chatlist,(1.98) mini(2.74) chat,(2.88) shunokoldin(3.26) isratkan(3.70) bosiz,(4.04) sizi(4.56) u(5.02) Instagram(5.12) akauntizgi(5.34) ulangan(6.00) bob(6.30) qoladi.(6.50)
+== 5-12/P1
+    Salom,(5.00) doʻstlar,(5.12) bugun(5.48) bir(6.62) narsani(7.42) aytib(8.84) beraman.(8.96)
+== 10-17/P1
+    Salom,(10.00) doʻstlar,(10.00) bugun(10.64) bir(10.92) narsani(11.06) aytib(12.38) beraman.(12.72)
+== 15-22/P1
+    Salom,(15.00) doʻstlar,(15.00) bugun(15.18) bir(15.34) narsani(15.84) aytib(19.36) beraman.(21.12)
+== 20-27/P1
+    Instagram(20.00) account(20.48)

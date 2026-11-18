@@ -1,0 +1,284 @@
+{
+ "model": "mms_fa (text from gemini)",
+ "sentences": [
+  {
+   "text": "Bugundan Art Illustration kursimizni start beramiz.",
+   "start": 0.08,
+   "end": 2.981,
+   "words": [
+    {
+     "w": "Bugundan",
+     "start": 0.08,
+     "end": 0.48
+    },
+    {
+     "w": "Art",
+     "start": 0.64,
+     "end": 0.78
+    },
+    {
+     "w": "Illustration",
+     "start": 0.84,
+     "end": 1.401
+    },
+    {
+     "w": "kursimizni",
+     "start": 1.561,
+     "end": 2.081
+    },
+    {
+     "w": "start",
+     "start": 2.221,
+     "end": 2.521
+    },
+    {
+     "w": "beramiz",
+     "start": 2.561,
+     "end": 2.981
+    }
+   ]
+  },
+  {
+   "text": "Sizga Art Illustration'ni professional oʻrgataman.",
+   "start": 3.121,
+   "end": 6.463,
+   "words": [
+    {
+     "w": "Sizga",
+     "start": 3.121,
+     "end": 3.401
+    },
+    {
+     "w": "Art",
+     "start": 3.602,
+     "end": 3.762
+    },
+    {
+     "w": "Illustrationni",
+     "start": 3.822,
+     "end": 4.762
+    },
+    {
+     "w": "professional",
+     "start": 5.042,
+     "end": 5.782
+    },
+    {
+     "w": "orgataman",
+     "start": 5.962,
+     "end": 6.463
+    }
+   ]
+  },
+  {
+   "text": "Biz Procreate programmasida ishlaymiz,",
+   "start": 6.783,
+   "end": 9.064,
+   "words": [
+    {
+     "w": "Biz",
+     "start": 6.783,
+     "end": 6.963
+    },
+    {
+     "w": "Procreate",
+     "start": 7.463,
+     "end": 7.903
+    },
+    {
+     "w": "programmasida",
+     "start": 7.943,
+     "end": 8.544
+    },
+    {
+     "w": "ishlaymiz",
+     "start": 8.584,
+     "end": 9.064
+    }
+   ]
+  },
+  {
+   "text": "Vektor va raster ishni qanday chizishni men sizga darslarim davomida oʻrgataman.",
+   "start": 9.384,
+   "end": 13.506,
+   "words": [
+    {
+     "w": "Vektor",
+     "start": 9.384,
+     "end": 9.704
+    },
+    {
+     "w": "va",
+     "start": 9.764,
+     "end": 9.824
+    },
+    {
+     "w": "raster",
+     "start": 10.004,
+     "end": 10.324
+    },
+    {
+     "w": "ishni",
+     "start": 10.504,
+     "end": 10.724
+    },
+    {
+     "w": "qanday",
+     "start": 10.785,
+     "end": 11.025
+    },
+    {
+     "w": "chizishni",
+     "start": 11.065,
+     "end": 11.385
+    },
+    {
+     "w": "men",
+     "start": 11.405,
+     "end": 11.505
+    },
+    {
+     "w": "sizga",
+     "start": 11.565,
+     "end": 11.805
+    },
+    {
+     "w": "darslarim",
+     "start": 12.005,
+     "end": 12.505
+    },
+    {
+     "w": "davomida",
+     "start": 12.565,
+     "end": 12.945
+    },
+    {
+     "w": "orgataman",
+     "start": 13.065,
+     "end": 13.506
+    }
+   ]
+  },
+  {
+   "text": "Bugun birinchi dars, va birinchi darsda biz",
+   "start": 13.726,
+   "end": 15.647,
+   "words": [
+    {
+     "w": "Bugun",
+     "start": 13.726,
+     "end": 13.966
+    },
+    {
+     "w": "birinchi",
+     "start": 14.006,
+     "end": 14.266
+    },
+    {
+     "w": "dars",
+     "start": 14.306,
+     "end": 14.586
+    },
+    {
+     "w": "va",
+     "start": 14.646,
+     "end": 14.706
+    },
+    {
+     "w": "birinchi",
+     "start": 14.766,
+     "end": 15.066
+    },
+    {
+     "w": "darsda",
+     "start": 15.106,
+     "end": 15.406
+    },
+    {
+     "w": "biz",
+     "start": 15.486,
+     "end": 15.647
+    }
+   ]
+  },
+  {
+   "text": "mana bu bolakayni, mana bunday milliy personajga qanday aylantirishni oʻrganamiz.",
+   "start": 15.907,
+   "end": 19.988,
+   "words": [
+    {
+     "w": "mana",
+     "start": 15.907,
+     "end": 16.087
+    },
+    {
+     "w": "bu",
+     "start": 16.147,
+     "end": 16.207
+    },
+    {
+     "w": "bolakayni",
+     "start": 16.267,
+     "end": 16.787
+    },
+    {
+     "w": "mana",
+     "start": 16.987,
+     "end": 17.147
+    },
+    {
+     "w": "bunday",
+     "start": 17.187,
+     "end": 17.467
+    },
+    {
+     "w": "milliy",
+     "start": 17.527,
+     "end": 17.727
+    },
+    {
+     "w": "personajga",
+     "start": 17.787,
+     "end": 18.288
+    },
+    {
+     "w": "qanday",
+     "start": 18.388,
+     "end": 18.728
+    },
+    {
+     "w": "aylantirishni",
+     "start": 18.808,
+     "end": 19.388
+    },
+    {
+     "w": "organamiz",
+     "start": 19.508,
+     "end": 19.988
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, qani boshladik.",
+   "start": 20.769,
+   "end": 21.689,
+   "words": [
+    {
+     "w": "Xop",
+     "start": 20.769,
+     "end": 20.929
+    },
+    {
+     "w": "qani",
+     "start": 21.209,
+     "end": 21.349
+    },
+    {
+     "w": "boshladik",
+     "start": 21.349,
+     "end": 21.689
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+# forced alignment: torchaudio MMS_FA, text from gemini.json
+
+## [0:00.10–0:08.02] Endi siz ishlatayotgan sun'iy intellekt Alex Hormozi, Alisher Isayev, Davron Turdiyev yoki boshqa mentorlar kabi savollaringizga javob va maslahatlar bera oladi.
+[0:00.10–0:00.26] Endi
+[0:00.30–0:00.42] siz
+[0:00.46–0:00.96] ishlatayotgan
+[0:01.00–0:01.22] sun'iy
+[0:01.22–0:01.66] intellekt
+[0:01.82–0:02.02] Alex
+[0:02.12–0:02.58] Hormozi,
+[0:02.74–0:03.06] Alisher
+[0:03.08–0:03.48] Isayev,
+[0:03.54–0:03.84] Davron
+[0:03.88–0:04.24] Turdiyev
+[0:04.30–0:04.48] yoki
+[0:04.56–0:04.86] boshqa
+[0:04.90–0:05.30] mentorlar
+[0:05.32–0:05.54] kabi
+[0:05.68–0:06.26] savollaringizga
+[0:06.32–0:06.62] javob
+[0:06.80–0:06.88] va
+[0:07.06–0:07.58] maslahatlar
+[0:07.58–0:07.74] bera
+[0:07.76–0:08.02] oladi.
+
+## [0:08.24–0:09.00] U qanaqa bo'ladi?
+[0:08.24–0:08.26] U
+[0:08.34–0:08.64] qanaqa
+[0:08.68–0:09.00] bo'ladi?
+
+## [0:09.14–0:15.16] Siz Claudega o'tib, o'zingiz xohlagan mentorni nomini slash komandasi bilan yozasiz va o'zingizda bo'lgan savolni berasiz.
+[0:09.14–0:09.32] Siz
+[0:09.38–0:09.76] Claudega
+[0:09.86–0:10.18] o'tib,
+[0:10.32–0:10.54] o'zingiz
+[0:10.58–0:10.94] xohlagan
+[0:11.00–0:11.42] mentorni
+[0:11.48–0:11.86] nomini
+[0:11.98–0:12.30] slash
+[0:12.34–0:12.70] komandasi
+[0:12.70–0:12.86] bilan
+[0:12.90–0:13.42] yozasiz
+[0:13.52–0:13.62] va
+[0:13.80–0:14.08] o'zingizda
+[0:14.12–0:14.36] bo'lgan
+[0:14.40–0:14.72] savolni
+[0:14.74–0:15.16] berasiz.
+
+## [0:15.30–0:18.84] Shu orqali siz o'sha odamdan javoblar va maslahatlar olsangiz bo'ladi.
+[0:15.30–0:15.38] Shu
+[0:15.48–0:15.80] orqali
+[0:15.88–0:16.04] siz
+[0:16.12–0:16.30] o'sha
+[0:16.40–0:16.88] odamdan
+[0:17.00–0:17.50] javoblar
+[0:17.60–0:17.66] va
+[0:17.76–0:18.24] maslahatlar
+[0:18.26–0:18.50] olsangiz
+[0:18.54–0:18.84] bo'ladi.
+
+## [0:19.02–0:20.56] Bu skillni yaratish juda ham oson.
+[0:19.02–0:19.08] Bu
+[0:19.14–0:19.42] skillni
+[0:19.46–0:19.80] yaratish
+[0:19.86–0:20.04] juda
+[0:20.08–0:20.18] ham
+[0:20.26–0:20.56] oson.
+
+## [0:20.70–0:30.00] Siz o'zingiz xohlagan mentorni kitoblarini, audiolarini yoki podkastlarini tekst formatga o'tkazib olasiz va mana shu men tayyorlab qo'ygan prompt bilan Claudega berasiz, bo'ldi.
+[0:20.70–0:20.86] Siz
+[0:21.02–0:21.24] o'zingiz
+[0:21.28–0:21.64] xohlagan
+[0:21.70–0:22.22] mentorni
+[0:22.46–0:23.10] kitoblarini,
+[0:23.34–0:23.90] audiolarini
+[0:23.94–0:24.10] yoki
+[0:24.14–0:24.82] podkastlarini
+[0:25.10–0:25.30] tekst
+[0:25.32–0:25.68] formatga
+[0:25.70–0:26.00] o'tkazib
+[0:26.02–0:26.42] olasiz
+[0:26.74–0:26.80] va
+[0:26.92–0:27.12] mana
+[0:27.16–0:27.26] shu
+[0:27.32–0:27.46] men
+[0:27.50–0:27.80] tayyorlab
+[0:27.82–0:28.06] qo'ygan
+[0:28.12–0:28.38] prompt
+[0:28.44–0:28.66] bilan
+[0:28.90–0:29.28] Claudega
+[0:29.32–0:29.70] berasiz,
+[0:29.74–0:30.00] bo'ldi.
+
+## [0:30.32–0:33.84] Claude sizga avtomatik tarzda oʻsha odamni skillini yaratib beradi.
+[0:30.32–0:30.60] Claude
+[0:30.60–0:30.82] sizga
+[0:30.90–0:31.36] avtomatik
+[0:31.42–0:31.72] tarzda
+[0:31.84–0:32.02] oʻsha
+[0:32.12–0:32.51] odamni
+[0:32.65–0:33.12] skillini
+[0:33.19–0:33.52] yaratib
+[0:33.55–0:33.84] beradi
+
+## [0:34.10–0:38.69] Xuddi oʻsha promptni olish uchun kommentga mentor soʻzini yozib qoldiring va men sizga promptni tashlab beraman.
+[0:34.10–0:34.30] Xuddi
+[0:34.33–0:34.48] oʻsha
+[0:34.55–0:34.84] promptni
+[0:34.88–0:35.09] olish
+[0:35.09–0:35.28] uchun
+[0:35.37–0:35.74] kommentga
+[0:35.84–0:36.15] mentor
+[0:36.20–0:36.47] soʻzini
+[0:36.51–0:36.70] yozib
+[0:36.73–0:37.09] qoldiring
+[0:37.10–0:37.16] va
+[0:37.23–0:37.37] men
+[0:37.41–0:37.62] sizga
+[0:37.66–0:38.01] promptni
+[0:38.05–0:38.34] tashlab
+[0:38.37–0:38.69] beraman

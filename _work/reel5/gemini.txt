@@ -1,0 +1,116 @@
+# gemini model=gemini-3.1-pro-preview duration=35.90 chunks=[0.0, 28.77, 35.9]
+
+## [0:00.00–0:05.00] Mana qanaqa qilib siz xuddi shunaqa, hozir trendda yurgan AI videolarni Claude bilan tekinga yaratasiz.
+[0:00.00–0:00.18] Mana
+[0:00.18–0:00.44] qanaqa
+[0:00.44–0:00.62] qilib
+[0:00.62–0:00.80] siz
+[0:00.80–0:01.04] xuddi
+[0:01.04–0:01.40] shunaqa,
+[0:01.40–0:01.70] hozir
+[0:01.70–0:02.06] trendda
+[0:02.06–0:02.36] yurgan
+[0:02.36–0:02.66] AI
+[0:02.66–0:03.26] videolarni
+[0:03.26–0:03.62] Claude
+[0:03.62–0:03.86] bilan
+[0:03.86–0:04.34] tekinga
+[0:04.34–0:05.00] yaratasiz.
+
+## [0:05.00–0:08.00] Birinchi boʻlib siz Claudega mana bu skillni oʻrnatib olasiz.
+[0:05.00–0:05.42] Birinchi
+[0:05.42–0:05.66] boʻlib
+[0:05.66–0:05.84] siz
+[0:05.84–0:06.26] Claudega
+[0:06.26–0:06.50] mana
+[0:06.50–0:06.62] bu
+[0:06.62–0:07.04] skillni
+[0:07.04–0:07.46] oʻrnatib
+[0:07.46–0:08.00] olasiz.
+
+## [0:08.00–0:13.22] Chunki bu skillni ichida Claudega beriladigan oltmish olti xil video stil animatsiyalari yotibdi.
+[0:08.00–0:08.36] Chunki
+[0:08.36–0:08.48] bu
+[0:08.48–0:08.84] skillni
+[0:08.84–0:09.20] ichida
+[0:09.20–0:09.68] Claudega
+[0:09.68–0:10.34] beriladigan
+[0:10.34–0:10.76] oltmish
+[0:10.76–0:11.06] olti
+[0:11.06–0:11.30] xil
+[0:11.30–0:11.66] video
+[0:11.66–0:11.96] stil
+[0:11.96–0:12.74] animatsiyalari
+[0:12.74–0:13.22] yotibdi.
+
+## [0:13.22–0:18.62] Soʻngra oʻzingiz xohlayotgan stilni tanlab, qanaqa video xohlayotganingizni Claudega toʻliq tushuntirib berasiz.
+[0:13.22–0:13.64] Soʻngra
+[0:13.64–0:14.06] oʻzingiz
+[0:14.06–0:14.60] xohlayotgan
+[0:14.60–0:14.96] stilni
+[0:14.96–0:15.38] tanlab,
+[0:15.38–0:15.74] qanaqa
+[0:15.74–0:16.10] video
+[0:16.10–0:16.88] xohlayotganingizni
+[0:16.88–0:17.30] Claudega
+[0:17.30–0:17.66] toʻliq
+[0:17.66–0:18.20] tushuntirib
+[0:18.20–0:18.62] berasiz.
+
+## [0:18.62–0:20.30] Va Claude videoni oʻzi yaratadi.
+[0:18.62–0:18.80] Va
+[0:18.80–0:19.16] Claude
+[0:19.16–0:19.58] videoni
+[0:19.58–0:19.82] oʻzi
+[0:19.82–0:20.30] yaratadi.
+
+## [0:20.30–0:28.46] Agar siz unga ElevenLabsni ulab qoʻysangiz, u bemalol sound effect va ovozli video qilib yaratib, sizga videoni toʻliq MP toʻrt formatda render ham qilib beradi.
+[0:20.30–0:20.60] Agar
+[0:20.60–0:20.78] siz
+[0:20.78–0:21.02] unga
+[0:21.02–0:21.68] ElevenLabsni
+[0:21.68–0:21.98] ulab
+[0:21.98–0:22.46] qoʻysangiz,
+[0:22.46–0:22.58] u
+[0:22.58–0:23.00] bemalol
+[0:23.00–0:23.30] sound
+[0:23.30–0:23.60] effect
+[0:23.60–0:23.72] va
+[0:23.72–0:24.14] ovozli
+[0:24.14–0:24.44] video
+[0:24.44–0:24.68] qilib
+[0:24.68–0:25.16] yaratib,
+[0:25.16–0:25.46] sizga
+[0:25.46–0:25.88] videoni
+[0:25.88–0:26.24] toʻliq
+[0:26.24–0:26.54] MP
+[0:26.54–0:26.78] toʻrt
+[0:26.78–0:27.26] formatda
+[0:27.26–0:27.62] render
+[0:27.62–0:27.80] ham
+[0:27.80–0:28.04] qilib
+[0:28.04–0:28.46] beradi.
+
+## [0:28.77–0:30.97] Man bu haqida toʻliq video darslik tayyorladim,
+[0:28.77–0:28.92] Man
+[0:28.92–0:29.07] bu
+[0:29.07–0:29.38] haqida
+[0:29.38–0:29.67] toʻliq
+[0:29.67–0:29.97] video
+[0:29.97–0:30.38] darslik
+[0:30.38–0:30.97] tayyorladim,
+
+## [0:30.97–0:35.77] darslikni tekinga olish uchun kommentga plyus belgisini qoʻysangiz, man sizga darslikni tashlab beraman.
+[0:30.97–0:31.47] darslikni
+[0:31.47–0:31.88] tekinga
+[0:31.88–0:32.17] olish
+[0:32.17–0:32.48] uchun
+[0:32.48–0:32.98] kommentga
+[0:32.98–0:33.27] plyus
+[0:33.27–0:33.67] belgisini
+[0:33.67–0:34.17] qoʻysangiz,
+[0:34.17–0:34.38] man
+[0:34.38–0:34.67] sizga
+[0:34.67–0:35.07] darslikni
+[0:35.07–0:35.38] tashlab
+[0:35.38–0:35.77] beraman.

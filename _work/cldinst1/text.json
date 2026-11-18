@@ -1,0 +1,987 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Bu video oʻzi kim uchun?",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "video",
+"shown": "video"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "kim",
+"shown": "kim"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+}
+]
+},
+{
+"text": "Agar siz frilanser boʻlib, Instagramda AI botlar qurib berib sotmoqchi boʻlsangiz,",
+"words": [
+{
+"w": "Agar",
+"shown": "Agar"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "frilanser",
+"shown": "frilanser"
+},
+{
+"w": "boʻlib",
+"shown": "boʻlib"
+},
+{
+"w": "Instagramda",
+"shown": "Instagramda"
+},
+{
+"w": "eyay",
+"shown": "AI"
+},
+{
+"w": "botlar",
+"shown": "botlar"
+},
+{
+"w": "qurib",
+"shown": "qurib"
+},
+{
+"w": "berib",
+"shown": "berib"
+},
+{
+"w": "sotmoqchi",
+"shown": "sotmoqchi"
+},
+{
+"w": "boʻlsangiz",
+"shown": "boʻlsangiz"
+}
+]
+},
+{
+"text": "yoki oʻzingizni blogingizni, kompaniyangizni Instagram akkauntini sunʼiy intellektga ulab qoʻymoqchi boʻlsangiz,",
+"words": [
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "oʻzingizni",
+"shown": "oʻzingizni"
+},
+{
+"w": "blogingizni",
+"shown": "blogingizni"
+},
+{
+"w": "kompaniyangizni",
+"shown": "kompaniyangizni"
+},
+{
+"w": "Instagram",
+"shown": "Instagram"
+},
+{
+"w": "akkauntini",
+"shown": "akkauntini"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektga",
+"shown": "intellektga"
+},
+{
+"w": "ulab",
+"shown": "ulab"
+},
+{
+"w": "qoʻymoqchi",
+"shown": "qoʻymoqchi"
+},
+{
+"w": "boʻlsangiz",
+"shown": "boʻlsangiz"
+}
+]
+},
+{
+"text": "mana bu video aynan siz uchun.",
+"words": [
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "video",
+"shown": "video"
+},
+{
+"w": "aynan",
+"shown": "aynan"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+}
+]
+},
+{
+"text": "Chunki bu videoda men sizga qanaqa qilib Claude, GPT yoki Gemini, boshqa sunʼiy intellektlarni Instagramga qadam-baqadam ulashni koʻrsatib beraman.",
+"words": [
+{
+"w": "Chunki",
+"shown": "Chunki"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "videoda",
+"shown": "videoda"
+},
+{
+"w": "men",
+"shown": "men"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "jipiti",
+"shown": "GPT"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "jemini",
+"shown": "Gemini"
+},
+{
+"w": "boshqa",
+"shown": "boshqa"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektlarni",
+"shown": "intellektlarni"
+},
+{
+"w": "Instagramga",
+"shown": "Instagramga"
+},
+{
+"w": "qadam-baqadam",
+"shown": "qadam-baqadam"
+},
+{
+"w": "ulashni",
+"shown": "ulashni"
+},
+{
+"w": "koʻrsatib",
+"shown": "koʻrsatib"
+},
+{
+"w": "beraman",
+"shown": "beraman"
+}
+]
+},
+{
+"text": "Ha, aytgancha, bu videodan keyin sizga hech qanaqa ChatPlace, ManyChat yoki boshqa shunaqa platformalar kerak boʻlmaydi.",
+"words": [
+{
+"w": "Ha",
+"shown": "Ha"
+},
+{
+"w": "aytgancha",
+"shown": "aytgancha"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "videodan",
+"shown": "videodan"
+},
+{
+"w": "keyin",
+"shown": "keyin"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "hech",
+"shown": "hech"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "chatpleys",
+"shown": "ChatPlace"
+},
+{
+"w": "menichat",
+"shown": "ManyChat"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "boshqa",
+"shown": "boshqa"
+},
+{
+"w": "shunaqa",
+"shown": "shunaqa"
+},
+{
+"w": "platformalar",
+"shown": "platformalar"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "boʻlmaydi",
+"shown": "boʻlmaydi"
+}
+]
+},
+{
+"text": "Chunki ular qiladigan ishni endi bizning AI agent botimiz Instagramda bemalol qila oladi.",
+"words": [
+{
+"w": "Chunki",
+"shown": "Chunki"
+},
+{
+"w": "ular",
+"shown": "ular"
+},
+{
+"w": "qiladigan",
+"shown": "qiladigan"
+},
+{
+"w": "ishni",
+"shown": "ishni"
+},
+{
+"w": "endi",
+"shown": "endi"
+},
+{
+"w": "bizning",
+"shown": "bizning"
+},
+{
+"w": "eyay",
+"shown": "AI"
+},
+{
+"w": "agent",
+"shown": "agent"
+},
+{
+"w": "botimiz",
+"shown": "botimiz"
+},
+{
+"w": "Instagramda",
+"shown": "Instagramda"
+},
+{
+"w": "bemalol",
+"shown": "bemalol"
+},
+{
+"w": "qila",
+"shown": "qila"
+},
+{
+"w": "oladi",
+"shown": "oladi"
+}
+]
+},
+{
+"text": "Va bu sizga toʻliq tekinga tushadi.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "toʻliq",
+"shown": "toʻliq"
+},
+{
+"w": "tekinga",
+"shown": "tekinga"
+},
+{
+"w": "tushadi",
+"shown": "tushadi"
+}
+]
+},
+{
+"text": "Videoni boshlashdan oldin videoga layk va menga obuna boʻlishni unutmang va biz boshladik.",
+"words": [
+{
+"w": "Videoni",
+"shown": "Videoni"
+},
+{
+"w": "boshlashdan",
+"shown": "boshlashdan"
+},
+{
+"w": "oldin",
+"shown": "oldin"
+},
+{
+"w": "videoga",
+"shown": "videoga"
+},
+{
+"w": "layk",
+"shown": "layk"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "menga",
+"shown": "menga"
+},
+{
+"w": "obuna",
+"shown": "obuna"
+},
+{
+"w": "boʻlishni",
+"shown": "boʻlishni"
+},
+{
+"w": "unutmang",
+"shown": "unutmang"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "boshladik",
+"shown": "boshladik"
+}
+]
+},
+{
+"text": "Men bundan oldingi videoda qanaqa qilib Claude sunʼiy intellektini Telegramdagi oʻzingizni shaxsiy profilingizga ulashni koʻrsatib bergandim",
+"words": [
+{
+"w": "Men",
+"shown": "Men"
+},
+{
+"w": "bundan",
+"shown": "bundan"
+},
+{
+"w": "oldingi",
+"shown": "oldingi"
+},
+{
+"w": "videoda",
+"shown": "videoda"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektini",
+"shown": "intellektini"
+},
+{
+"w": "Telegramdagi",
+"shown": "Telegramdagi"
+},
+{
+"w": "oʻzingizni",
+"shown": "oʻzingizni"
+},
+{
+"w": "shaxsiy",
+"shown": "shaxsiy"
+},
+{
+"w": "profilingizga",
+"shown": "profilingizga"
+},
+{
+"w": "ulashni",
+"shown": "ulashni"
+},
+{
+"w": "koʻrsatib",
+"shown": "koʻrsatib"
+},
+{
+"w": "bergandim",
+"shown": "bergandim"
+}
+]
+},
+{
+"text": "va koʻpchilik oʻsha 20 minutlik darsni koʻrib, oʻzlarining Telegram akkauntiga Claude sunʼiy intellektini ulab, bemalol ishlatishyapti.",
+"words": [
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "koʻpchilik",
+"shown": "koʻpchilik"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "yigirma",
+"shown": "20"
+},
+{
+"w": "minutlik",
+"shown": "minutlik"
+},
+{
+"w": "darsni",
+"shown": "darsni"
+},
+{
+"w": "koʻrib",
+"shown": "koʻrib"
+},
+{
+"w": "oʻzlarining",
+"shown": "oʻzlarining"
+},
+{
+"w": "Telegram",
+"shown": "Telegram"
+},
+{
+"w": "akkauntiga",
+"shown": "akkauntiga"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektini",
+"shown": "intellektini"
+},
+{
+"w": "ulab",
+"shown": "ulab"
+},
+{
+"w": "bemalol",
+"shown": "bemalol"
+},
+{
+"w": "ishlatishyapti",
+"shown": "ishlatishyapti"
+}
+]
+},
+{
+"text": "Lekin bu video sal qiyinroq boʻladi, chunki Instagram akkauntni sunʼiy intellektga ulash uchun biz Meta platformasidan ruxsat olishimiz kerak.",
+"words": [
+{
+"w": "Lekin",
+"shown": "Lekin"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "video",
+"shown": "video"
+},
+{
+"w": "sal",
+"shown": "sal"
+},
+{
+"w": "qiyinroq",
+"shown": "qiyinroq"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+},
+{
+"w": "chunki",
+"shown": "chunki"
+},
+{
+"w": "Instagram",
+"shown": "Instagram"
+},
+{
+"w": "akkauntni",
+"shown": "akkauntni"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektga",
+"shown": "intellektga"
+},
+{
+"w": "ulash",
+"shown": "ulash"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "Meta",
+"shown": "Meta"
+},
+{
+"w": "platformasidan",
+"shown": "platformasidan"
+},
+{
+"w": "ruxsat",
+"shown": "ruxsat"
+},
+{
+"w": "olishimiz",
+"shown": "olishimiz"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+}
+]
+},
+{
+"text": "U ruxsat olish salgina qiyinroq jarayon boʻladi.",
+"words": [
+{
+"w": "U",
+"shown": "U"
+},
+{
+"w": "ruxsat",
+"shown": "ruxsat"
+},
+{
+"w": "olish",
+"shown": "olish"
+},
+{
+"w": "salgina",
+"shown": "salgina"
+},
+{
+"w": "qiyinroq",
+"shown": "qiyinroq"
+},
+{
+"w": "jarayon",
+"shown": "jarayon"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Lekin u ruxsatni biz bittama-bitta knopkalarni bosib chiqib oʻtirmaymiz,",
+"words": [
+{
+"w": "Lekin",
+"shown": "Lekin"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "ruxsatni",
+"shown": "ruxsatni"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "bittama-bitta",
+"shown": "bittama-bitta"
+},
+{
+"w": "knopkalarni",
+"shown": "knopkalarni"
+},
+{
+"w": "bosib",
+"shown": "bosib"
+},
+{
+"w": "chiqib",
+"shown": "chiqib"
+},
+{
+"w": "oʻtirmaymiz",
+"shown": "oʻtirmaymiz"
+}
+]
+},
+{
+"text": "va ularni hammasini bizning ChatGPT yoki Claude sunʼiy intellektimiz remote control degan funksiyasi orqali qiladi.",
+"words": [
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "ularni",
+"shown": "ularni"
+},
+{
+"w": "hammasini",
+"shown": "hammasini"
+},
+{
+"w": "bizning",
+"shown": "bizning"
+},
+{
+"w": "chatjipiti",
+"shown": "ChatGPT"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektimiz",
+"shown": "intellektimiz"
+},
+{
+"w": "rimout",
+"shown": "remote"
+},
+{
+"w": "kontrol",
+"shown": "control"
+},
+{
+"w": "degan",
+"shown": "degan"
+},
+{
+"w": "funksiyasi",
+"shown": "funksiyasi"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "qiladi",
+"shown": "qiladi"
+}
+]
+},
+{
+"text": "Remote control funksiyasi oʻzi nima desangiz,",
+"words": [
+{
+"w": "rimout",
+"shown": "Remote"
+},
+{
+"w": "kontrol",
+"shown": "control"
+},
+{
+"w": "funksiyasi",
+"shown": "funksiyasi"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "desangiz",
+"shown": "desangiz"
+}
+]
+},
+{
+"text": "remote control funksiyasi orqali sizning sunʼiy intellektingiz bemalol kompyuteringizni, brauzeringizni, lyuboy bitta ilovalaringizni boshqara oladi.",
+"words": [
+{
+"w": "rimout",
+"shown": "remote"
+},
+{
+"w": "kontrol",
+"shown": "control"
+},
+{
+"w": "funksiyasi",
+"shown": "funksiyasi"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "sizning",
+"shown": "sizning"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektingiz",
+"shown": "intellektingiz"
+},
+{
+"w": "bemalol",
+"shown": "bemalol"
+},
+{
+"w": "kompyuteringizni",
+"shown": "kompyuteringizni"
+},
+{
+"w": "brauzeringizni",
+"shown": "brauzeringizni"
+},
+{
+"w": "lyuboy",
+"shown": "lyuboy"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "ilovalaringizni",
+"shown": "ilovalaringizni"
+},
+{
+"w": "boshqara",
+"shown": "boshqara"
+},
+{
+"w": "oladi",
+"shown": "oladi"
+}
+]
+},
+{
+"text": "Shuning uchun biz remote control funksiyasini yoqamiz va sunʼiy intellektga oʻzi toʻliq Meta akkaunt yaratishni, Instagramni ulashni oʻziga qoʻyib beramiz.",
+"words": [
+{
+"w": "Shuning",
+"shown": "Shuning"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "rimout",
+"shown": "remote"
+},
+{
+"w": "kontrol",
+"shown": "control"
+},
+{
+"w": "funksiyasini",
+"shown": "funksiyasini"
+},
+{
+"w": "yoqamiz",
+"shown": "yoqamiz"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektga",
+"shown": "intellektga"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "toʻliq",
+"shown": "toʻliq"
+},
+{
+"w": "Meta",
+"shown": "Meta"
+},
+{
+"w": "akkaunt",
+"shown": "akkaunt"
+},
+{
+"w": "yaratishni",
+"shown": "yaratishni"
+},
+{
+"w": "Instagramni",
+"shown": "Instagramni"
+},
+{
+"w": "ulashni",
+"shown": "ulashni"
+},
+{
+"w": "oʻziga",
+"shown": "oʻziga"
+},
+{
+"w": "qoʻyib",
+"shown": "qoʻyib"
+},
+{
+"w": "beramiz",
+"shown": "beramiz"
+}
+]
+}
+]
+}

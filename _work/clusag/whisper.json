@@ -1,0 +1,11140 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.34,
+  "text": "Bilarimdi siz Cloud ki ozgan 10-nchi xabar,",
+  "words": [
+   [
+    0.0,
+    0.4,
+    " Bilarimdi"
+   ],
+   [
+    0.4,
+    0.6,
+    " siz"
+   ],
+   [
+    0.6,
+    0.94,
+    " Cloud"
+   ],
+   [
+    0.94,
+    1.1,
+    " ki"
+   ],
+   [
+    1.1,
+    1.34,
+    " ozgan"
+   ],
+   [
+    1.34,
+    1.68,
+    " 10"
+   ],
+   [
+    1.68,
+    1.96,
+    "-nchi"
+   ],
+   [
+    1.96,
+    2.34,
+    " xabar,"
+   ]
+  ]
+ },
+ {
+  "start": 2.34,
+  "end": 5.52,
+  "text": "1-nchi ozgan xabarizdan 11 marti qimbat ki tushinib.",
+  "words": [
+   [
+    2.34,
+    2.52,
+    " 1"
+   ],
+   [
+    2.52,
+    2.82,
+    "-nchi"
+   ],
+   [
+    2.82,
+    3.04,
+    " ozgan"
+   ],
+   [
+    3.04,
+    3.68,
+    " xabarizdan"
+   ],
+   [
+    3.68,
+    4.1,
+    " 11"
+   ],
+   [
+    4.1,
+    4.56,
+    " marti"
+   ],
+   [
+    4.56,
+    4.88,
+    " qimbat"
+   ],
+   [
+    4.88,
+    5.02,
+    " ki"
+   ],
+   [
+    5.02,
+    5.52,
+    " tushinib."
+   ]
+  ]
+ },
+ {
+  "start": 5.54,
+  "end": 6.54,
+  "text": "Yok, gap promptamaz.",
+  "words": [
+   [
+    5.54,
+    5.82,
+    " Yok,"
+   ],
+   [
+    5.9,
+    6.08,
+    " gap"
+   ],
+   [
+    6.08,
+    6.54,
+    " promptamaz."
+   ]
+  ]
+ },
+ {
+  "start": 6.76,
+  "end": 9.04,
+  "text": "Balkim, Cloud yanki xabarini oxsu uchun,",
+  "words": [
+   [
+    6.76,
+    7.2,
+    " Balkim,"
+   ],
+   [
+    7.2,
+    7.46,
+    " Cloud"
+   ],
+   [
+    7.46,
+    8.02,
+    " yanki"
+   ],
+   [
+    8.02,
+    8.44,
+    " xabarini"
+   ],
+   [
+    8.44,
+    8.72,
+    " oxsu"
+   ],
+   [
+    8.72,
+    9.04,
+    " uchun,"
+   ]
+  ]
+ },
+ {
+  "start": 9.04,
+  "end": 12.26,
+  "text": "boshdi ozgan xar bitdi xabarini qaytaddan oxu chikadi",
+  "words": [
+   [
+    9.04,
+    9.48,
+    " boshdi"
+   ],
+   [
+    9.48,
+    9.7,
+    " ozgan"
+   ],
+   [
+    9.7,
+    10.12,
+    " xar"
+   ],
+   [
+    10.12,
+    10.4,
+    " bitdi"
+   ],
+   [
+    10.4,
+    10.82,
+    " xabarini"
+   ],
+   [
+    10.82,
+    11.72,
+    " qaytaddan"
+   ],
+   [
+    11.72,
+    11.94,
+    " oxu"
+   ],
+   [
+    11.94,
+    12.26,
+    " chikadi"
+   ]
+  ]
+ },
+ {
+  "start": 12.26,
+  "end": 14.22,
+  "text": "va shu orqali sizi limit diz,",
+  "words": [
+   [
+    12.26,
+    12.7,
+    " va"
+   ],
+   [
+    12.7,
+    12.94,
+    " shu"
+   ],
+   [
+    12.94,
+    13.3,
+    " orqali"
+   ],
+   [
+    13.3,
+    13.6,
+    " sizi"
+   ],
+   [
+    13.6,
+    14.0,
+    " limit"
+   ],
+   [
+    14.0,
+    14.22,
+    " diz,"
+   ]
+  ]
+ },
+ {
+  "start": 14.34,
+  "end": 16.44,
+  "text": "yani 100-ciz cüdeyam diz kitib qoladi.",
+  "words": [
+   [
+    14.34,
+    14.58,
+    " yani"
+   ],
+   [
+    14.58,
+    14.88,
+    " 100"
+   ],
+   [
+    14.88,
+    15.14,
+    "-ciz"
+   ],
+   [
+    15.14,
+    15.64,
+    " cüdeyam"
+   ],
+   [
+    15.64,
+    15.84,
+    " diz"
+   ],
+   [
+    15.84,
+    16.18,
+    " kitib"
+   ],
+   [
+    16.18,
+    16.44,
+    " qoladi."
+   ]
+  ]
+ },
+ {
+  "start": 16.64,
+  "end": 19.6,
+  "text": "Maul dillari Cloud limitimi xar kun tukat qoyardim,",
+  "words": [
+   [
+    16.64,
+    16.94,
+    " Maul"
+   ],
+   [
+    16.94,
+    17.28,
+    " dillari"
+   ],
+   [
+    17.28,
+    17.64,
+    " Cloud"
+   ],
+   [
+    17.64,
+    18.18,
+    " limitimi"
+   ],
+   [
+    18.18,
+    18.58,
+    " xar"
+   ],
+   [
+    18.58,
+    18.8,
+    " kun"
+   ],
+   [
+    18.8,
+    19.0,
+    " tukat"
+   ],
+   [
+    19.0,
+    19.6,
+    " qoyardim,"
+   ]
+  ]
+ },
+ {
+  "start": 19.6,
+  "end": 22.7,
+  "text": "lekin keyin ayram bir amali qoydalan orginganimdan son,",
+  "words": [
+   [
+    19.6,
+    19.92,
+    " lekin"
+   ],
+   [
+    19.92,
+    20.34,
+    " keyin"
+   ],
+   [
+    20.34,
+    20.74,
+    " ayram"
+   ],
+   [
+    20.74,
+    20.96,
+    " bir"
+   ],
+   [
+    20.96,
+    21.32,
+    " amali"
+   ],
+   [
+    21.32,
+    21.7,
+    " qoydalan"
+   ],
+   [
+    21.7,
+    22.46,
+    " orginganimdan"
+   ],
+   [
+    22.46,
+    22.7,
+    " son,"
+   ]
+  ]
+ },
+ {
+  "start": 22.84,
+  "end": 24.96,
+  "text": "Clouddan soadla foydalan omanma.",
+  "words": [
+   [
+    22.84,
+    23.62,
+    " Clouddan"
+   ],
+   [
+    23.62,
+    24.22,
+    " soadla"
+   ],
+   [
+    24.22,
+    24.58,
+    " foydalan"
+   ],
+   [
+    24.58,
+    24.96,
+    " omanma."
+   ]
+  ]
+ },
+ {
+  "start": 25.1,
+  "end": 27.98,
+  "text": "Bugun man sizgi orgetadigan 8-si life hakimdan keyin,",
+  "words": [
+   [
+    25.1,
+    25.34,
+    " Bugun"
+   ],
+   [
+    25.34,
+    25.44,
+    " man"
+   ],
+   [
+    25.44,
+    25.74,
+    " sizgi"
+   ],
+   [
+    25.74,
+    26.3,
+    " orgetadigan"
+   ],
+   [
+    26.3,
+    26.64,
+    " 8"
+   ],
+   [
+    26.64,
+    26.88,
+    "-si"
+   ],
+   [
+    26.88,
+    27.06,
+    " life"
+   ],
+   [
+    27.06,
+    27.52,
+    " hakimdan"
+   ],
+   [
+    27.52,
+    27.98,
+    " keyin,"
+   ]
+  ]
+ },
+ {
+  "start": 27.98,
+  "end": 30.28,
+  "text": "siz 20-dollarli Cloud abunasidan,",
+  "words": [
+   [
+    27.98,
+    28.3,
+    " siz"
+   ],
+   [
+    28.3,
+    28.68,
+    " 20"
+   ],
+   [
+    28.68,
+    29.28,
+    "-dollarli"
+   ],
+   [
+    29.28,
+    29.54,
+    " Cloud"
+   ],
+   [
+    29.54,
+    30.28,
+    " abunasidan,"
+   ]
+  ]
+ },
+ {
+  "start": 30.44,
+  "end": 33.4,
+  "text": "xutu 100-dollarli abunadan foydalan gandi, foydalanaz.",
+  "words": [
+   [
+    30.44,
+    30.72,
+    " xutu"
+   ],
+   [
+    30.72,
+    30.94,
+    " 100"
+   ],
+   [
+    30.94,
+    31.38,
+    "-dollarli"
+   ],
+   [
+    31.38,
+    31.82,
+    " abunadan"
+   ],
+   [
+    31.82,
+    32.28,
+    " foydalan"
+   ],
+   [
+    32.28,
+    32.62,
+    " gandi,"
+   ],
+   [
+    32.72,
+    33.4,
+    " foydalanaz."
+   ]
+  ]
+ },
+ {
+  "start": 33.52,
+  "end": 35.98,
+  "text": "Sababi shu life haklani siz tohru foydalansiz,",
+  "words": [
+   [
+    33.52,
+    33.92,
+    " Sababi"
+   ],
+   [
+    33.92,
+    34.14,
+    " shu"
+   ],
+   [
+    34.14,
+    34.34,
+    " life"
+   ],
+   [
+    34.34,
+    34.74,
+    " haklani"
+   ],
+   [
+    34.74,
+    34.98,
+    " siz"
+   ],
+   [
+    34.98,
+    35.36,
+    " tohru"
+   ],
+   [
+    35.36,
+    35.98,
+    " foydalansiz,"
+   ]
+  ]
+ },
+ {
+  "start": 36.1,
+  "end": 38.88,
+  "text": "Cloud limitizi siz unchi-munchi ge urub qoymisiz.",
+  "words": [
+   [
+    36.1,
+    36.36,
+    " Cloud"
+   ],
+   [
+    36.36,
+    36.9,
+    " limitizi"
+   ],
+   [
+    36.9,
+    37.12,
+    " siz"
+   ],
+   [
+    37.12,
+    37.5,
+    " unchi"
+   ],
+   [
+    37.5,
+    37.74,
+    "-munchi"
+   ],
+   [
+    37.74,
+    37.9,
+    " ge"
+   ],
+   [
+    37.9,
+    38.34,
+    " urub"
+   ],
+   [
+    38.34,
+    38.88,
+    " qoymisiz."
+   ]
+  ]
+ },
+ {
+  "start": 39.0,
+  "end": 40.86,
+  "text": "Videonu boshlasda olun, siz videoga like",
+  "words": [
+   [
+    39.0,
+    39.4,
+    " Videonu"
+   ],
+   [
+    39.4,
+    39.8,
+    " boshlasda"
+   ],
+   [
+    39.8,
+    40.0,
+    " olun,"
+   ],
+   [
+    40.04,
+    40.18,
+    " siz"
+   ],
+   [
+    40.18,
+    40.56,
+    " videoga"
+   ],
+   [
+    40.56,
+    40.86,
+    " like"
+   ]
+  ]
+ },
+ {
+  "start": 40.86,
+  "end": 43.1,
+  "text": "va mangi abunub qoyin, va bize boshladik.",
+  "words": [
+   [
+    40.86,
+    41.08,
+    " va"
+   ],
+   [
+    41.08,
+    41.32,
+    " mangi"
+   ],
+   [
+    41.32,
+    41.76,
+    " abunub"
+   ],
+   [
+    41.76,
+    42.26,
+    " qoyin,"
+   ],
+   [
+    42.26,
+    42.62,
+    " va"
+   ],
+   [
+    42.62,
+    42.8,
+    " bize"
+   ],
+   [
+    42.8,
+    43.1,
+    " boshladik."
+   ]
+  ]
+ },
+ {
+  "start": 43.66,
+  "end": 44.94,
+  "text": "Okey, kelin, birinchi nabatdi,",
+  "words": [
+   [
+    43.66,
+    43.92,
+    " Okey,"
+   ],
+   [
+    44.04,
+    44.22,
+    " kelin,"
+   ],
+   [
+    44.28,
+    44.48,
+    " birinchi"
+   ],
+   [
+    44.48,
+    44.94,
+    " nabatdi,"
+   ]
+  ]
+ },
+ {
+  "start": 45.02,
+  "end": 47.72,
+  "text": "Cloud ozu qanayxib limitini kitqis chini chualamiz.",
+  "words": [
+   [
+    45.02,
+    45.3,
+    " Cloud"
+   ],
+   [
+    45.3,
+    45.56,
+    " ozu"
+   ],
+   [
+    45.56,
+    45.96,
+    " qanayxib"
+   ],
+   [
+    45.96,
+    46.4,
+    " limitini"
+   ],
+   [
+    46.4,
+    46.82,
+    " kitqis"
+   ],
+   [
+    46.82,
+    47.08,
+    " chini"
+   ],
+   [
+    47.08,
+    47.72,
+    " chualamiz."
+   ]
+  ]
+ },
+ {
+  "start": 47.78,
+  "end": 48.78,
+  "text": "Chuki sun incilikdi,",
+  "words": [
+   [
+    47.78,
+    48.0,
+    " Chuki"
+   ],
+   [
+    48.0,
+    48.26,
+    " sun"
+   ],
+   [
+    48.26,
+    48.78,
+    " incilikdi,"
+   ]
+  ]
+ },
+ {
+  "start": 48.92,
+  "end": 50.1,
+  "text": "soz digan tushunca yok.",
+  "words": [
+   [
+    48.92,
+    49.22,
+    " soz"
+   ],
+   [
+    49.22,
+    49.54,
+    " digan"
+   ],
+   [
+    49.54,
+    49.94,
+    " tushunca"
+   ],
+   [
+    49.94,
+    50.1,
+    " yok."
+   ]
+  ]
+ },
+ {
+  "start": 50.28,
+  "end": 51.84,
+  "text": "Balkim, uledi token digiladi.",
+  "words": [
+   [
+    50.28,
+    50.66,
+    " Balkim,"
+   ],
+   [
+    50.66,
+    50.98,
+    " uledi"
+   ],
+   [
+    50.98,
+    51.26,
+    " token"
+   ],
+   [
+    51.26,
+    51.84,
+    " digiladi."
+   ]
+  ]
+ },
+ {
+  "start": 52.0,
+  "end": 54.7,
+  "text": "Musal uchun, man bugun darski bardim digan gap,",
+  "words": [
+   [
+    52.0,
+    52.38,
+    " Musal"
+   ],
+   [
+    52.38,
+    52.68,
+    " uchun,"
+   ],
+   [
+    52.68,
+    52.96,
+    " man"
+   ],
+   [
+    52.96,
+    53.42,
+    " bugun"
+   ],
+   [
+    53.42,
+    53.76,
+    " darski"
+   ],
+   [
+    53.76,
+    54.16,
+    " bardim"
+   ],
+   [
+    54.16,
+    54.5,
+    " digan"
+   ],
+   [
+    54.5,
+    54.7,
+    " gap,"
+   ]
+  ]
+ },
+ {
+  "start": 54.86,
+  "end": 56.14,
+  "text": "tord da sozdan ibarat.",
+  "words": [
+   [
+    54.86,
+    55.3,
+    " tord"
+   ],
+   [
+    55.3,
+    55.4,
+    " da"
+   ],
+   [
+    55.4,
+    55.74,
+    " sozdan"
+   ],
+   [
+    55.74,
+    56.14,
+    " ibarat."
+   ]
+  ]
+ },
+ {
+  "start": 56.14,
+  "end": 58.7,
+  "text": "Likin, Cloud uchun bu ultite token xosoblanadi.",
+  "words": [
+   [
+    56.14,
+    56.62,
+    " Likin,"
+   ],
+   [
+    56.62,
+    56.84,
+    " Cloud"
+   ],
+   [
+    56.84,
+    57.22,
+    " uchun"
+   ],
+   [
+    57.22,
+    57.34,
+    " bu"
+   ],
+   [
+    57.34,
+    57.76,
+    " ultite"
+   ],
+   [
+    57.76,
+    58.04,
+    " token"
+   ],
+   [
+    58.04,
+    58.7,
+    " xosoblanadi."
+   ]
+  ]
+ },
+ {
+  "start": 58.82,
+  "end": 60.9,
+  "text": "Umumi qilib etkendi, bizani unti sozimiz,",
+  "words": [
+   [
+    58.82,
+    59.12,
+    " Umumi"
+   ],
+   [
+    59.12,
+    59.38,
+    " qilib"
+   ],
+   [
+    59.38,
+    59.76,
+    " etkendi,"
+   ],
+   [
+    59.84,
+    60.12,
+    " bizani"
+   ],
+   [
+    60.12,
+    60.48,
+    " unti"
+   ],
+   [
+    60.48,
+    60.9,
+    " sozimiz,"
+   ]
+  ]
+ },
+ {
+  "start": 61.04,
+  "end": 62.8,
+  "text": "Cloud uchun 10-15-te token,",
+  "words": [
+   [
+    61.04,
+    61.36,
+    " Cloud"
+   ],
+   [
+    61.36,
+    61.8,
+    " uchun"
+   ],
+   [
+    61.8,
+    62.0,
+    " 10"
+   ],
+   [
+    62.0,
+    62.26,
+    "-15"
+   ],
+   [
+    62.26,
+    62.58,
+    "-te"
+   ],
+   [
+    62.58,
+    62.8,
+    " token,"
+   ]
+  ]
+ },
+ {
+  "start": 62.98,
+  "end": 65.72,
+  "text": "va aynan shu asoside Cloud ozanin limitini yidi.",
+  "words": [
+   [
+    62.98,
+    63.32,
+    " va"
+   ],
+   [
+    63.32,
+    63.58,
+    " aynan"
+   ],
+   [
+    63.58,
+    63.78,
+    " shu"
+   ],
+   [
+    63.78,
+    64.24,
+    " asoside"
+   ],
+   [
+    64.24,
+    64.58,
+    " Cloud"
+   ],
+   [
+    64.58,
+    65.04,
+    " ozanin"
+   ],
+   [
+    65.04,
+    65.44,
+    " limitini"
+   ],
+   [
+    65.44,
+    65.72,
+    " yidi."
+   ]
+  ]
+ },
+ {
+  "start": 65.92,
+  "end": 68.04,
+  "text": "Xar doyimsiz, Cloudke xaber yozganizdi,",
+  "words": [
+   [
+    65.92,
+    66.2,
+    " Xar"
+   ],
+   [
+    66.2,
+    66.64,
+    " doyimsiz,"
+   ],
+   [
+    66.7,
+    67.1,
+    " Cloudke"
+   ],
+   [
+    67.1,
+    67.38,
+    " xaber"
+   ],
+   [
+    67.38,
+    68.04,
+    " yozganizdi,"
+   ]
+  ]
+ },
+ {
+  "start": 68.12,
+  "end": 70.98,
+  "text": "Cloud boshida bogin xar bitdi xabarini uxub chikib,",
+  "words": [
+   [
+    68.12,
+    68.52,
+    " Cloud"
+   ],
+   [
+    68.52,
+    69.0,
+    " boshida"
+   ],
+   [
+    69.0,
+    69.3,
+    " bogin"
+   ],
+   [
+    69.3,
+    69.54,
+    " xar"
+   ],
+   [
+    69.54,
+    69.82,
+    " bitdi"
+   ],
+   [
+    69.82,
+    70.34,
+    " xabarini"
+   ],
+   [
+    70.34,
+    70.6,
+    " uxub"
+   ],
+   [
+    70.6,
+    70.98,
+    " chikib,"
+   ]
+  ]
+ },
+ {
+  "start": 70.98,
+  "end": 72.56,
+  "text": "chungi yarashi tokeni sarflad,",
+  "words": [
+   [
+    70.98,
+    71.4,
+    " chungi"
+   ],
+   [
+    71.4,
+    71.66,
+    " yarashi"
+   ],
+   [
+    71.66,
+    72.08,
+    " tokeni"
+   ],
+   [
+    72.08,
+    72.56,
+    " sarflad,"
+   ]
+  ]
+ },
+ {
+  "start": 72.58,
+  "end": 73.66,
+  "text": "sizgi jawabini beradi.",
+  "words": [
+   [
+    72.58,
+    72.9,
+    " sizgi"
+   ],
+   [
+    72.9,
+    73.3,
+    " jawabini"
+   ],
+   [
+    73.3,
+    73.66,
+    " beradi."
+   ]
+  ]
+ },
+ {
+  "start": 73.88,
+  "end": 75.68,
+  "text": "Shuni uchun, xamsizdi birinchi xaberizgi",
+  "words": [
+   [
+    73.88,
+    74.18,
+    " Shuni"
+   ],
+   [
+    74.18,
+    74.5,
+    " uchun,"
+   ],
+   [
+    74.5,
+    74.9,
+    " xamsizdi"
+   ],
+   [
+    74.9,
+    75.22,
+    " birinchi"
+   ],
+   [
+    75.22,
+    75.68,
+    " xaberizgi"
+   ]
+  ]
+ },
+ {
+  "start": 75.68,
+  "end": 76.78,
+  "text": "300-te token ketsi,",
+  "words": [
+   [
+    75.68,
+    76.04,
+    " 300"
+   ],
+   [
+    76.04,
+    76.24,
+    "-te"
+   ],
+   [
+    76.24,
+    76.44,
+    " token"
+   ],
+   [
+    76.44,
+    76.78,
+    " ketsi,"
+   ]
+  ]
+ },
+ {
+  "start": 76.94,
+  "end": 80.02,
+  "text": "kengi xaberlarizgi tur 5-mi ilad tokenla sarflanadi.",
+  "words": [
+   [
+    76.94,
+    77.52,
+    " kengi"
+   ],
+   [
+    77.52,
+    78.14,
+    " xaberlarizgi"
+   ],
+   [
+    78.14,
+    78.36,
+    " tur"
+   ],
+   [
+    78.36,
+    78.62,
+    " 5"
+   ],
+   [
+    78.62,
+    78.84,
+    "-mi"
+   ],
+   [
+    78.84,
+    79.04,
+    " ilad"
+   ],
+   [
+    79.04,
+    79.48,
+    " tokenla"
+   ],
+   [
+    79.48,
+    80.02,
+    " sarflanadi."
+   ]
+  ]
+ },
+ {
+  "start": 80.18,
+  "end": 82.94,
+  "text": "Agar token uzu nimalgini chumagyan boshiz judeyam zor,",
+  "words": [
+   [
+    80.18,
+    80.46,
+    " Agar"
+   ],
+   [
+    80.46,
+    80.72,
+    " token"
+   ],
+   [
+    80.72,
+    81.06,
+    " uzu"
+   ],
+   [
+    81.06,
+    81.62,
+    " nimalgini"
+   ],
+   [
+    81.62,
+    82.0,
+    " chumagyan"
+   ],
+   [
+    82.0,
+    82.28,
+    " boshiz"
+   ],
+   [
+    82.28,
+    82.7,
+    " judeyam"
+   ],
+   [
+    82.7,
+    82.94,
+    " zor,"
+   ]
+  ]
+ },
+ {
+  "start": 82.94,
+  "end": 85.66,
+  "text": "endi ese mansizgi xamma kursladigin lifelikelarim",
+  "words": [
+   [
+    82.94,
+    83.44,
+    " endi"
+   ],
+   [
+    83.44,
+    83.58,
+    " ese"
+   ],
+   [
+    83.58,
+    84.04,
+    " mansizgi"
+   ],
+   [
+    84.04,
+    84.42,
+    " xamma"
+   ],
+   [
+    84.42,
+    85.02,
+    " kursladigin"
+   ],
+   [
+    85.02,
+    85.66,
+    " lifelikelarim"
+   ]
+  ]
+ },
+ {
+  "start": 85.66,
+  "end": 87.24,
+  "text": "xud dushun arsi asoside boladi.",
+  "words": [
+   [
+    85.66,
+    86.08,
+    " xud"
+   ],
+   [
+    86.08,
+    86.3,
+    " dushun"
+   ],
+   [
+    86.3,
+    86.54,
+    " arsi"
+   ],
+   [
+    86.54,
+    86.94,
+    " asoside"
+   ],
+   [
+    86.94,
+    87.24,
+    " boladi."
+   ]
+  ]
+ },
+ {
+  "start": 87.38,
+  "end": 89.74,
+  "text": "Birinchi lifelike, ket maket xabarilani yozish.",
+  "words": [
+   [
+    87.38,
+    87.82,
+    " Birinchi"
+   ],
+   [
+    87.82,
+    88.2,
+    " lifelike,"
+   ],
+   [
+    88.34,
+    88.54,
+    " ket"
+   ],
+   [
+    88.54,
+    88.86,
+    " maket"
+   ],
+   [
+    88.86,
+    89.4,
+    " xabarilani"
+   ],
+   [
+    89.4,
+    89.74,
+    " yozish."
+   ]
+  ]
+ },
+ {
+  "start": 89.9,
+  "end": 91.6,
+  "text": "Kopchili qiladigin en katta xato,",
+  "words": [
+   [
+    89.9,
+    90.32,
+    " Kopchili"
+   ],
+   [
+    90.32,
+    90.8,
+    " qiladigin"
+   ],
+   [
+    90.8,
+    90.98,
+    " en"
+   ],
+   [
+    90.98,
+    91.38,
+    " katta"
+   ],
+   [
+    91.38,
+    91.6,
+    " xato,"
+   ]
+  ]
+ },
+ {
+  "start": 91.76,
+  "end": 95.1,
+  "text": "bu sunin chilek qa chungi xato jawab bersayoy ki xato qolisi,",
+  "words": [
+   [
+    91.76,
+    91.94,
+    " bu"
+   ],
+   [
+    91.94,
+    92.4,
+    " sunin"
+   ],
+   [
+    92.4,
+    92.7,
+    " chilek"
+   ],
+   [
+    92.7,
+    92.86,
+    " qa"
+   ],
+   [
+    92.86,
+    93.14,
+    " chungi"
+   ],
+   [
+    93.14,
+    93.6,
+    " xato"
+   ],
+   [
+    93.6,
+    93.92,
+    " jawab"
+   ],
+   [
+    93.92,
+    94.36,
+    " bersayoy"
+   ],
+   [
+    94.36,
+    94.52,
+    " ki"
+   ],
+   [
+    94.52,
+    94.74,
+    " xato"
+   ],
+   [
+    94.74,
+    95.1,
+    " qolisi,"
+   ]
+  ]
+ },
+ {
+  "start": 95.16,
+  "end": 97.02,
+  "text": "unu uxani qaytadan toqorilab,",
+  "words": [
+   [
+    95.16,
+    95.66,
+    " unu"
+   ],
+   [
+    95.66,
+    95.94,
+    " uxani"
+   ],
+   [
+    95.94,
+    96.4,
+    " qaytadan"
+   ],
+   [
+    96.4,
+    97.02,
+    " toqorilab,"
+   ]
+  ]
+ },
+ {
+  "start": 97.06,
+  "end": 98.16,
+  "text": "yanan xabarli yozishi.",
+  "words": [
+   [
+    97.06,
+    97.42,
+    " yanan"
+   ],
+   [
+    97.42,
+    97.76,
+    " xabarli"
+   ],
+   [
+    97.76,
+    98.16,
+    " yozishi."
+   ]
+  ]
+ },
+ {
+  "start": 98.38,
+  "end": 100.14,
+  "text": "Yo, ma unu qil demadim, bunu qil,",
+  "words": [
+   [
+    98.38,
+    98.52,
+    " Yo,"
+   ],
+   [
+    98.6,
+    98.7,
+    " ma"
+   ],
+   [
+    98.7,
+    98.96,
+    " unu"
+   ],
+   [
+    98.96,
+    99.12,
+    " qil"
+   ],
+   [
+    99.12,
+    99.54,
+    " demadim,"
+   ],
+   [
+    99.58,
+    99.72,
+    " bunu"
+   ],
+   [
+    99.72,
+    100.14,
+    " qil,"
+   ]
+  ]
+ },
+ {
+  "start": 100.2,
+  "end": 101.74,
+  "text": "bu man qolagin narsil maz,",
+  "words": [
+   [
+    100.2,
+    100.38,
+    " bu"
+   ],
+   [
+    100.38,
+    100.56,
+    " man"
+   ],
+   [
+    100.56,
+    101.0,
+    " qolagin"
+   ],
+   [
+    101.0,
+    101.28,
+    " narsil"
+   ],
+   [
+    101.28,
+    101.74,
+    " maz,"
+   ]
+  ]
+ },
+ {
+  "start": 101.78,
+  "end": 102.86,
+  "text": "boshka fail nislad,",
+  "words": [
+   [
+    101.78,
+    102.12,
+    " boshka"
+   ],
+   [
+    102.12,
+    102.4,
+    " fail"
+   ],
+   [
+    102.4,
+    102.86,
+    " nislad,"
+   ]
+  ]
+ },
+ {
+  "start": 102.94,
+  "end": 104.24,
+  "text": "manu bu failni uzgertir,",
+  "words": [
+   [
+    102.94,
+    103.18,
+    " manu"
+   ],
+   [
+    103.18,
+    103.26,
+    " bu"
+   ],
+   [
+    103.26,
+    103.7,
+    " failni"
+   ],
+   [
+    103.7,
+    104.24,
+    " uzgertir,"
+   ]
+  ]
+ },
+ {
+  "start": 104.36,
+  "end": 106.78,
+  "text": "bizi ket maket xabarilani doam etiramiz.",
+  "words": [
+   [
+    104.36,
+    104.92,
+    " bizi"
+   ],
+   [
+    104.92,
+    105.1,
+    " ket"
+   ],
+   [
+    105.1,
+    105.52,
+    " maket"
+   ],
+   [
+    105.52,
+    106.06,
+    " xabarilani"
+   ],
+   [
+    106.06,
+    106.36,
+    " doam"
+   ],
+   [
+    106.36,
+    106.78,
+    " etiramiz."
+   ]
+  ]
+ },
+ {
+  "start": 106.78,
+  "end": 107.92,
+  "text": "Sunin chilek xato yozadi,",
+  "words": [
+   [
+    106.78,
+    107.04,
+    " Sunin"
+   ],
+   [
+    107.04,
+    107.32,
+    " chilek"
+   ],
+   [
+    107.32,
+    107.52,
+    " xato"
+   ],
+   [
+    107.52,
+    107.92,
+    " yozadi,"
+   ]
+  ]
+ },
+ {
+  "start": 107.92,
+  "end": 109.92,
+  "text": "va bizi o xato onu toqorilasi maksadidi,",
+  "words": [
+   [
+    107.92,
+    108.24,
+    " va"
+   ],
+   [
+    108.24,
+    108.48,
+    " bizi"
+   ],
+   [
+    108.48,
+    108.62,
+    " o"
+   ],
+   [
+    108.62,
+    108.82,
+    " xato"
+   ],
+   [
+    108.82,
+    109.04,
+    " onu"
+   ],
+   [
+    109.04,
+    109.44,
+    " toqorilasi"
+   ],
+   [
+    109.44,
+    109.92,
+    " maksadidi,"
+   ]
+  ]
+ },
+ {
+  "start": 110.0,
+  "end": 111.92,
+  "text": "yanan ket maket xabarilani veri oramiz,",
+  "words": [
+   [
+    110.0,
+    110.22,
+    " yanan"
+   ],
+   [
+    110.22,
+    110.42,
+    " ket"
+   ],
+   [
+    110.42,
+    110.84,
+    " maket"
+   ],
+   [
+    110.84,
+    111.28,
+    " xabarilani"
+   ],
+   [
+    111.28,
+    111.54,
+    " veri"
+   ],
+   [
+    111.54,
+    111.92,
+    " oramiz,"
+   ]
+  ]
+ },
+ {
+  "start": 111.92,
+  "end": 113.2,
+  "text": "o xato onu toqorilasi uchun.",
+  "words": [
+   [
+    111.92,
+    112.02,
+    " o"
+   ],
+   [
+    112.02,
+    112.2,
+    " xato"
+   ],
+   [
+    112.2,
+    112.42,
+    " onu"
+   ],
+   [
+    112.42,
+    112.86,
+    " toqorilasi"
+   ],
+   [
+    112.86,
+    113.2,
+    " uchun."
+   ]
+  ]
+ },
+ {
+  "start": 113.2,
+  "end": 115.2,
+  "text": "Shukaba, bizani veri otgan xabarilamizi",
+  "words": [
+   [
+    113.2,
+    113.68,
+    " Shukaba,"
+   ],
+   [
+    113.74,
+    114.1,
+    " bizani"
+   ],
+   [
+    114.1,
+    114.32,
+    " veri"
+   ],
+   [
+    114.32,
+    114.5,
+    " otgan"
+   ],
+   [
+    114.5,
+    115.2,
+    " xabarilamizi"
+   ]
+  ]
+ },
+ {
+  "start": 115.2,
+  "end": 116.36,
+  "text": "judeyam kopayib getadi,",
+  "words": [
+   [
+    115.2,
+    115.66,
+    " judeyam"
+   ],
+   [
+    115.66,
+    116.1,
+    " kopayib"
+   ],
+   [
+    116.1,
+    116.36,
+    " getadi,"
+   ]
+  ]
+ },
+ {
+  "start": 116.46,
+  "end": 117.52,
+  "text": "va xarbitda xabarimizdi,",
+  "words": [
+   [
+    116.46,
+    116.54,
+    " va"
+   ],
+   [
+    116.54,
+    116.96,
+    " xarbitda"
+   ],
+   [
+    116.96,
+    117.52,
+    " xabarimizdi,"
+   ]
+  ]
+ },
+ {
+  "start": 117.6,
+  "end": 120.1,
+  "text": "cloud boshidan qaytattan oxu chigali gi tufayli,",
+  "words": [
+   [
+    117.6,
+    117.84,
+    " cloud"
+   ],
+   [
+    117.84,
+    118.36,
+    " boshidan"
+   ],
+   [
+    118.36,
+    118.88,
+    " qaytattan"
+   ],
+   [
+    118.88,
+    119.24,
+    " oxu"
+   ],
+   [
+    119.24,
+    119.56,
+    " chigali"
+   ],
+   [
+    119.56,
+    119.7,
+    " gi"
+   ],
+   [
+    119.7,
+    120.1,
+    " tufayli,"
+   ]
+  ]
+ },
+ {
+  "start": 120.16,
+  "end": 122.64,
+  "text": "bizani limitimizi judeyam tezgitib qoladi.",
+  "words": [
+   [
+    120.16,
+    120.66,
+    " bizani"
+   ],
+   [
+    120.66,
+    121.24,
+    " limitimizi"
+   ],
+   [
+    121.24,
+    121.86,
+    " judeyam"
+   ],
+   [
+    121.86,
+    122.4,
+    " tezgitib"
+   ],
+   [
+    122.4,
+    122.64,
+    " qoladi."
+   ]
+  ]
+ },
+ {
+  "start": 122.82,
+  "end": 124.44,
+  "text": "Buna qa xolati en zor yechen,",
+  "words": [
+   [
+    122.82,
+    123.14,
+    " Buna"
+   ],
+   [
+    123.14,
+    123.34,
+    " qa"
+   ],
+   [
+    123.34,
+    123.58,
+    " xolati"
+   ],
+   [
+    123.58,
+    123.86,
+    " en"
+   ],
+   [
+    123.86,
+    124.1,
+    " zor"
+   ],
+   [
+    124.1,
+    124.44,
+    " yechen,"
+   ]
+  ]
+ },
+ {
+  "start": 124.56,
+  "end": 126.1,
+  "text": "bu bize yozgan xabarimizani,",
+  "words": [
+   [
+    124.56,
+    124.68,
+    " bu"
+   ],
+   [
+    124.68,
+    124.98,
+    " bize"
+   ],
+   [
+    124.98,
+    125.34,
+    " yozgan"
+   ],
+   [
+    125.34,
+    126.1,
+    " xabarimizani,"
+   ]
+  ]
+ },
+ {
+  "start": 126.2,
+  "end": 128.24,
+  "text": "qaytattan o xe edit tugmasi,",
+  "words": [
+   [
+    126.2,
+    126.92,
+    " qaytattan"
+   ],
+   [
+    126.92,
+    127.32,
+    " o"
+   ],
+   [
+    127.32,
+    127.42,
+    " xe"
+   ],
+   [
+    127.42,
+    127.78,
+    " edit"
+   ],
+   [
+    127.78,
+    128.24,
+    " tugmasi,"
+   ]
+  ]
+ },
+ {
+  "start": 128.26,
+  "end": 129.76,
+  "text": "qalamcha tugmasini basish orqali,",
+  "words": [
+   [
+    128.26,
+    128.64,
+    " qalamcha"
+   ],
+   [
+    128.64,
+    129.12,
+    " tugmasini"
+   ],
+   [
+    129.12,
+    129.42,
+    " basish"
+   ],
+   [
+    129.42,
+    129.76,
+    " orqali,"
+   ]
+  ]
+ },
+ {
+  "start": 129.9,
+  "end": 132.22,
+  "text": "uzgertirib, takhililab qaytattan jonatish.",
+  "words": [
+   [
+    129.9,
+    130.82,
+    " uzgertirib,"
+   ],
+   [
+    130.82,
+    131.28,
+    " takhililab"
+   ],
+   [
+    131.28,
+    131.68,
+    " qaytattan"
+   ],
+   [
+    131.68,
+    132.22,
+    " jonatish."
+   ]
+  ]
+ },
+ {
+  "start": 132.22,
+  "end": 134.1,
+  "text": "Sho orqali, bize ongi cloudki",
+  "words": [
+   [
+    132.22,
+    132.58,
+    " Sho"
+   ],
+   [
+    132.58,
+    132.94,
+    " orqali,"
+   ],
+   [
+    133.08,
+    133.24,
+    " bize"
+   ],
+   [
+    133.24,
+    133.56,
+    " ongi"
+   ],
+   [
+    133.56,
+    134.1,
+    " cloudki"
+   ]
+  ]
+ },
+ {
+  "start": 134.1,
+  "end": 135.52,
+  "text": "kuprog prompt vermimizadi,",
+  "words": [
+   [
+    134.1,
+    134.58,
+    " kuprog"
+   ],
+   [
+    134.58,
+    134.78,
+    " prompt"
+   ],
+   [
+    134.78,
+    135.52,
+    " vermimizadi,"
+   ]
+  ]
+ },
+ {
+  "start": 135.64,
+  "end": 137.94,
+  "text": "ushi uzuniz vergan promptini takhililab,",
+  "words": [
+   [
+    135.64,
+    136.12,
+    " ushi"
+   ],
+   [
+    136.12,
+    136.48,
+    " uzuniz"
+   ],
+   [
+    136.48,
+    136.74,
+    " vergan"
+   ],
+   [
+    136.74,
+    137.2,
+    " promptini"
+   ],
+   [
+    137.2,
+    137.94,
+    " takhililab,"
+   ]
+  ]
+ },
+ {
+  "start": 137.94,
+  "end": 139.58,
+  "text": "qayta ushi promptig varamizi,",
+  "words": [
+   [
+    137.94,
+    138.62,
+    " qayta"
+   ],
+   [
+    138.62,
+    138.88,
+    " ushi"
+   ],
+   [
+    138.88,
+    139.22,
+    " promptig"
+   ],
+   [
+    139.22,
+    139.58,
+    " varamizi,"
+   ]
+  ]
+ },
+ {
+  "start": 139.66,
+  "end": 142.22,
+  "text": "va sho orqali cloud uzun toqillarini tecab qoladi.",
+  "words": [
+   [
+    139.66,
+    139.78,
+    " va"
+   ],
+   [
+    139.78,
+    139.92,
+    " sho"
+   ],
+   [
+    139.92,
+    140.24,
+    " orqali"
+   ],
+   [
+    140.24,
+    140.56,
+    " cloud"
+   ],
+   [
+    140.56,
+    140.88,
+    " uzun"
+   ],
+   [
+    140.88,
+    141.46,
+    " toqillarini"
+   ],
+   [
+    141.46,
+    141.84,
+    " tecab"
+   ],
+   [
+    141.84,
+    142.22,
+    " qoladi."
+   ]
+  ]
+ },
+ {
+  "start": 142.34,
+  "end": 144.02,
+  "text": "Kengi lifehack bu kuprog",
+  "words": [
+   [
+    142.34,
+    142.76,
+    " Kengi"
+   ],
+   [
+    142.76,
+    143.16,
+    " lifehack"
+   ],
+   [
+    143.16,
+    143.36,
+    " bu"
+   ],
+   [
+    143.36,
+    144.02,
+    " kuprog"
+   ]
+  ]
+ },
+ {
+  "start": 144.02,
+  "end": 145.54,
+  "text": "yangi chat otishilash.",
+  "words": [
+   [
+    144.02,
+    144.52,
+    " yangi"
+   ],
+   [
+    144.52,
+    144.7,
+    " chat"
+   ],
+   [
+    144.7,
+    145.54,
+    " otishilash."
+   ]
+  ]
+ },
+ {
+  "start": 145.68,
+  "end": 147.48,
+  "text": "Xar 20-30 xabardan ken,",
+  "words": [
+   [
+    145.68,
+    146.0,
+    " Xar"
+   ],
+   [
+    146.0,
+    146.24,
+    " 20"
+   ],
+   [
+    146.24,
+    146.74,
+    "-30"
+   ],
+   [
+    146.74,
+    147.24,
+    " xabardan"
+   ],
+   [
+    147.24,
+    147.48,
+    " ken,"
+   ]
+  ]
+ },
+ {
+  "start": 147.64,
+  "end": 150.0,
+  "text": "bize cloudki yangi chat otishimiz zarur.",
+  "words": [
+   [
+    147.64,
+    147.84,
+    " bize"
+   ],
+   [
+    147.84,
+    148.38,
+    " cloudki"
+   ],
+   [
+    148.38,
+    148.9,
+    " yangi"
+   ],
+   [
+    148.9,
+    149.08,
+    " chat"
+   ],
+   [
+    149.08,
+    149.62,
+    " otishimiz"
+   ],
+   [
+    149.62,
+    150.0,
+    " zarur."
+   ]
+  ]
+ },
+ {
+  "start": 150.1,
+  "end": 151.2,
+  "text": "Cuki tasaur qilay,",
+  "words": [
+   [
+    150.1,
+    150.5,
+    " Cuki"
+   ],
+   [
+    150.5,
+    150.86,
+    " tasaur"
+   ],
+   [
+    150.86,
+    151.2,
+    " qilay,"
+   ]
+  ]
+ },
+ {
+  "start": 151.2,
+  "end": 152.24,
+  "text": "sisi 100-ci xabariz,",
+  "words": [
+   [
+    151.2,
+    151.38,
+    " sisi"
+   ],
+   [
+    151.38,
+    151.58,
+    " 100"
+   ],
+   [
+    151.58,
+    151.78,
+    "-ci"
+   ],
+   [
+    151.78,
+    152.24,
+    " xabariz,"
+   ]
+  ]
+ },
+ {
+  "start": 152.32,
+  "end": 155.06,
+  "text": "pashdi 2-3 milyon toqin da sarfla varadi.",
+  "words": [
+   [
+    152.32,
+    152.68,
+    " pashdi"
+   ],
+   [
+    152.68,
+    153.04,
+    " 2"
+   ],
+   [
+    153.04,
+    153.7,
+    "-3"
+   ],
+   [
+    153.7,
+    153.88,
+    " milyon"
+   ],
+   [
+    153.88,
+    154.34,
+    " toqin"
+   ],
+   [
+    154.34,
+    154.4,
+    " da"
+   ],
+   [
+    154.4,
+    154.74,
+    " sarfla"
+   ],
+   [
+    154.74,
+    155.06,
+    " varadi."
+   ]
+  ]
+ },
+ {
+  "start": 155.18,
+  "end": 157.1,
+  "text": "Bu digani, sisi 5 saatli limitizi,",
+  "words": [
+   [
+    155.18,
+    155.44,
+    " Bu"
+   ],
+   [
+    155.44,
+    155.82,
+    " digani,"
+   ],
+   [
+    155.9,
+    156.1,
+    " sisi"
+   ],
+   [
+    156.1,
+    156.34,
+    " 5"
+   ],
+   [
+    156.34,
+    156.7,
+    " saatli"
+   ],
+   [
+    156.7,
+    157.1,
+    " limitizi,"
+   ]
+  ]
+ },
+ {
+  "start": 157.2,
+  "end": 158.22,
+  "text": "pashdi yarimi digani,",
+  "words": [
+   [
+    157.2,
+    157.46,
+    " pashdi"
+   ],
+   [
+    157.46,
+    157.92,
+    " yarimi"
+   ],
+   [
+    157.92,
+    158.22,
+    " digani,"
+   ]
+  ]
+ },
+ {
+  "start": 158.32,
+  "end": 160.16,
+  "text": "agar sisi oddi planda boshiyiz.",
+  "words": [
+   [
+    158.32,
+    158.78,
+    " agar"
+   ],
+   [
+    158.78,
+    159.02,
+    " sisi"
+   ],
+   [
+    159.02,
+    159.34,
+    " oddi"
+   ],
+   [
+    159.34,
+    159.66,
+    " planda"
+   ],
+   [
+    159.66,
+    160.16,
+    " boshiyiz."
+   ]
+  ]
+ },
+ {
+  "start": 160.26,
+  "end": 162.14,
+  "text": "Shuniyonchun, agar sisi chatyiz,",
+  "words": [
+   [
+    160.26,
+    160.9,
+    " Shuniyonchun,"
+   ],
+   [
+    161.02,
+    161.38,
+    " agar"
+   ],
+   [
+    161.38,
+    161.6,
+    " sisi"
+   ],
+   [
+    161.6,
+    162.14,
+    " chatyiz,"
+   ]
+  ]
+ },
+ {
+  "start": 162.22,
+  "end": 165.26,
+  "text": "20-30 xabardan uzun bok qagyan boshiyiz,",
+  "words": [
+   [
+    162.22,
+    162.74,
+    " 20"
+   ],
+   [
+    162.74,
+    163.14,
+    "-30"
+   ],
+   [
+    163.14,
+    163.66,
+    " xabardan"
+   ],
+   [
+    163.66,
+    164.3,
+    " uzun"
+   ],
+   [
+    164.3,
+    164.46,
+    " bok"
+   ],
+   [
+    164.46,
+    164.86,
+    " qagyan"
+   ],
+   [
+    164.86,
+    165.26,
+    " boshiyiz,"
+   ]
+  ]
+ },
+ {
+  "start": 165.26,
+  "end": 166.88,
+  "text": "sisi new chat tugmasini basib,",
+  "words": [
+   [
+    165.26,
+    165.68,
+    " sisi"
+   ],
+   [
+    165.68,
+    165.86,
+    " new"
+   ],
+   [
+    165.86,
+    166.1,
+    " chat"
+   ],
+   [
+    166.1,
+    166.6,
+    " tugmasini"
+   ],
+   [
+    166.6,
+    166.88,
+    " basib,"
+   ]
+  ]
+ },
+ {
+  "start": 166.9,
+  "end": 167.92,
+  "text": "yangi chat otib,",
+  "words": [
+   [
+    166.9,
+    167.38,
+    " yangi"
+   ],
+   [
+    167.38,
+    167.52,
+    " chat"
+   ],
+   [
+    167.52,
+    167.92,
+    " otib,"
+   ]
+  ]
+ },
+ {
+  "start": 168.0,
+  "end": 170.12,
+  "text": "ushi erdi davamittir shiz kerey boladib.",
+  "words": [
+   [
+    168.0,
+    168.46,
+    " ushi"
+   ],
+   [
+    168.46,
+    168.68,
+    " erdi"
+   ],
+   [
+    168.68,
+    169.22,
+    " davamittir"
+   ],
+   [
+    169.22,
+    169.44,
+    " shiz"
+   ],
+   [
+    169.44,
+    169.68,
+    " kerey"
+   ],
+   [
+    169.68,
+    170.12,
+    " boladib."
+   ]
+  ]
+ },
+ {
+  "start": 170.12,
+  "end": 171.72,
+  "text": "Agar sisi da ushi chatta",
+  "words": [
+   [
+    170.12,
+    170.64,
+    " Agar"
+   ],
+   [
+    170.64,
+    170.86,
+    " sisi"
+   ],
+   [
+    170.86,
+    171.0,
+    " da"
+   ],
+   [
+    171.0,
+    171.3,
+    " ushi"
+   ],
+   [
+    171.3,
+    171.72,
+    " chatta"
+   ]
+  ]
+ },
+ {
+  "start": 171.72,
+  "end": 173.62,
+  "text": "qanakadur ishi yakullanmagyan boshiyiz,",
+  "words": [
+   [
+    171.72,
+    172.3,
+    " qanakadur"
+   ],
+   [
+    172.3,
+    172.52,
+    " ishi"
+   ],
+   [
+    172.52,
+    173.18,
+    " yakullanmagyan"
+   ],
+   [
+    173.18,
+    173.62,
+    " boshiyiz,"
+   ]
+  ]
+ },
+ {
+  "start": 173.62,
+  "end": 176.64,
+  "text": "yuki xali ishi davamittir shiz kerey boladigyan boshiyiz,",
+  "words": [
+   [
+    173.62,
+    174.0,
+    " yuki"
+   ],
+   [
+    174.0,
+    174.34,
+    " xali"
+   ],
+   [
+    174.34,
+    175.12,
+    " ishi"
+   ],
+   [
+    175.12,
+    175.6,
+    " davamittir"
+   ],
+   [
+    175.6,
+    175.74,
+    " shiz"
+   ],
+   [
+    175.74,
+    175.88,
+    " kerey"
+   ],
+   [
+    175.88,
+    176.28,
+    " boladigyan"
+   ],
+   [
+    176.28,
+    176.64,
+    " boshiyiz,"
+   ]
+  ]
+ },
+ {
+  "start": 176.68,
+  "end": 178.92,
+  "text": "clouddan ushi bogyan chat xaqidi",
+  "words": [
+   [
+    176.68,
+    177.48,
+    " clouddan"
+   ],
+   [
+    177.48,
+    177.94,
+    " ushi"
+   ],
+   [
+    177.94,
+    178.36,
+    " bogyan"
+   ],
+   [
+    178.36,
+    178.56,
+    " chat"
+   ],
+   [
+    178.56,
+    178.92,
+    " xaqidi"
+   ]
+  ]
+ },
+ {
+  "start": 178.92,
+  "end": 180.36,
+  "text": "xolosi yozberdib sorisiz,",
+  "words": [
+   [
+    178.92,
+    179.34,
+    " xolosi"
+   ],
+   [
+    179.34,
+    179.86,
+    " yozberdib"
+   ],
+   [
+    179.86,
+    180.36,
+    " sorisiz,"
+   ]
+  ]
+ },
+ {
+  "start": 180.52,
+  "end": 182.34,
+  "text": "yozbergan xolosani kopi qilib,",
+  "words": [
+   [
+    180.52,
+    181.22,
+    " yozbergan"
+   ],
+   [
+    181.22,
+    181.64,
+    " xolosani"
+   ],
+   [
+    181.64,
+    181.98,
+    " kopi"
+   ],
+   [
+    181.98,
+    182.34,
+    " qilib,"
+   ]
+  ]
+ },
+ {
+  "start": 182.34,
+  "end": 183.62,
+  "text": "yangi chatki jahilisiz.",
+  "words": [
+   [
+    182.34,
+    182.84,
+    " yangi"
+   ],
+   [
+    182.84,
+    183.18,
+    " chatki"
+   ],
+   [
+    183.18,
+    183.62,
+    " jahilisiz."
+   ]
+  ]
+ },
+ {
+  "start": 183.72,
+  "end": 186.0,
+  "text": "Sho orqali, sisi yangi chatizdaki cloud,",
+  "words": [
+   [
+    183.72,
+    183.88,
+    " Sho"
+   ],
+   [
+    183.88,
+    184.32,
+    " orqali,"
+   ],
+   [
+    184.48,
+    184.72,
+    " sisi"
+   ],
+   [
+    184.72,
+    185.1,
+    " yangi"
+   ],
+   [
+    185.1,
+    185.58,
+    " chatizdaki"
+   ],
+   [
+    185.58,
+    186.0,
+    " cloud,"
+   ]
+  ]
+ },
+ {
+  "start": 186.24,
+  "end": 187.88,
+  "text": "nima xaqidi gap getiyotganini",
+  "words": [
+   [
+    186.24,
+    186.62,
+    " nima"
+   ],
+   [
+    186.62,
+    186.98,
+    " xaqidi"
+   ],
+   [
+    186.98,
+    187.2,
+    " gap"
+   ],
+   [
+    187.2,
+    187.88,
+    " getiyotganini"
+   ]
+  ]
+ },
+ {
+  "start": 187.88,
+  "end": 188.88,
+  "text": "birdangi bilbaradi.",
+  "words": [
+   [
+    187.88,
+    188.26,
+    " birdangi"
+   ],
+   [
+    188.26,
+    188.88,
+    " bilbaradi."
+   ]
+  ]
+ },
+ {
+  "start": 189.0,
+  "end": 189.98,
+  "text": "Va shu bilan,",
+  "words": [
+   [
+    189.0,
+    189.3,
+    " Va"
+   ],
+   [
+    189.3,
+    189.6,
+    " shu"
+   ],
+   [
+    189.6,
+    189.98,
+    " bilan,"
+   ]
+  ]
+ },
+ {
+  "start": 189.98,
+  "end": 192.5,
+  "text": "sisi uzuzi tokenizi anchi tecaq qolasiz.",
+  "words": [
+   [
+    189.98,
+    190.26,
+    " sisi"
+   ],
+   [
+    190.26,
+    190.66,
+    " uzuzi"
+   ],
+   [
+    190.66,
+    191.2,
+    " tokenizi"
+   ],
+   [
+    191.2,
+    191.68,
+    " anchi"
+   ],
+   [
+    191.68,
+    192.06,
+    " tecaq"
+   ],
+   [
+    192.06,
+    192.5,
+    " qolasiz."
+   ]
+  ]
+ },
+ {
+  "start": 192.6,
+  "end": 193.34,
+  "text": "Uchunchi layof xaq,",
+  "words": [
+   [
+    192.6,
+    192.9,
+    " Uchunchi"
+   ],
+   [
+    192.9,
+    193.14,
+    " layof"
+   ],
+   [
+    193.14,
+    193.34,
+    " xaq,"
+   ]
+  ]
+ },
+ {
+  "start": 193.42,
+  "end": 195.44,
+  "text": "bitti prompti kopiroq vazifa bering.",
+  "words": [
+   [
+    193.42,
+    193.68,
+    " bitti"
+   ],
+   [
+    193.68,
+    194.16,
+    " prompti"
+   ],
+   [
+    194.16,
+    194.62,
+    " kopiroq"
+   ],
+   [
+    194.62,
+    195.06,
+    " vazifa"
+   ],
+   [
+    195.06,
+    195.44,
+    " bering."
+   ]
+  ]
+ },
+ {
+  "start": 195.58,
+  "end": 197.88,
+  "text": "Bileslam, 90% odamge keladigan xayol,",
+  "words": [
+   [
+    195.58,
+    195.98,
+    " Bileslam,"
+   ],
+   [
+    196.06,
+    196.24,
+    " 90"
+   ],
+   [
+    196.24,
+    196.54,
+    "%"
+   ],
+   [
+    196.54,
+    197.04,
+    " odamge"
+   ],
+   [
+    197.04,
+    197.5,
+    " keladigan"
+   ],
+   [
+    197.5,
+    197.88,
+    " xayol,"
+   ]
+  ]
+ },
+ {
+  "start": 198.0,
+  "end": 198.82,
+  "text": "bu cloudki,",
+  "words": [
+   [
+    198.0,
+    198.14,
+    " bu"
+   ],
+   [
+    198.14,
+    198.82,
+    " cloudki,"
+   ]
+  ]
+ },
+ {
+  "start": 198.88,
+  "end": 201.72,
+  "text": "man agar bolib-bolib uzumla vazifamni bersam,",
+  "words": [
+   [
+    198.88,
+    199.1,
+    " man"
+   ],
+   [
+    199.1,
+    199.46,
+    " agar"
+   ],
+   [
+    199.46,
+    199.82,
+    " bolib"
+   ],
+   [
+    199.82,
+    200.08,
+    "-bolib"
+   ],
+   [
+    200.08,
+    200.42,
+    " uzumla"
+   ],
+   [
+    200.42,
+    201.3,
+    " vazifamni"
+   ],
+   [
+    201.3,
+    201.72,
+    " bersam,"
+   ]
+  ]
+ },
+ {
+  "start": 201.78,
+  "end": 203.3,
+  "text": "cloud sho orqali teziroq",
+  "words": [
+   [
+    201.78,
+    202.22,
+    " cloud"
+   ],
+   [
+    202.22,
+    202.38,
+    " sho"
+   ],
+   [
+    202.38,
+    202.68,
+    " orqali"
+   ],
+   [
+    202.68,
+    203.3,
+    " teziroq"
+   ]
+  ]
+ },
+ {
+  "start": 203.3,
+  "end": 204.88,
+  "text": "va yaxshiroq ishliyidib oyliyidib.",
+  "words": [
+   [
+    203.3,
+    203.38,
+    " va"
+   ],
+   [
+    203.38,
+    203.86,
+    " yaxshiroq"
+   ],
+   [
+    203.86,
+    204.22,
+    " ishliyidib"
+   ],
+   [
+    204.22,
+    204.88,
+    " oyliyidib."
+   ]
+  ]
+ },
+ {
+  "start": 204.88,
+  "end": 205.86,
+  "text": "Lekin yo, unagamaz,",
+  "words": [
+   [
+    204.88,
+    205.26,
+    " Lekin"
+   ],
+   [
+    205.26,
+    205.4,
+    " yo,"
+   ],
+   [
+    205.46,
+    205.86,
+    " unagamaz,"
+   ]
+  ]
+ },
+ {
+  "start": 206.08,
+  "end": 207.8,
+  "text": "sisi cloudki buyuroq verganizdi,",
+  "words": [
+   [
+    206.08,
+    206.36,
+    " sisi"
+   ],
+   [
+    206.36,
+    206.8,
+    " cloudki"
+   ],
+   [
+    206.8,
+    207.14,
+    " buyuroq"
+   ],
+   [
+    207.14,
+    207.8,
+    " verganizdi,"
+   ]
+  ]
+ },
+ {
+  "start": 207.84,
+  "end": 208.64,
+  "text": "iloji borichi,",
+  "words": [
+   [
+    207.84,
+    208.2,
+    " iloji"
+   ],
+   [
+    208.2,
+    208.64,
+    " borichi,"
+   ]
+  ]
+ },
+ {
+  "start": 208.72,
+  "end": 209.76,
+  "text": "xama vazifalanini,",
+  "words": [
+   [
+    208.72,
+    208.96,
+    " xama"
+   ],
+   [
+    208.96,
+    209.76,
+    " vazifalanini,"
+   ]
+  ]
+ },
+ {
+  "start": 209.8,
+  "end": 211.28,
+  "text": "toluq konteksti birdan bersiz,",
+  "words": [
+   [
+    209.8,
+    210.12,
+    " toluq"
+   ],
+   [
+    210.12,
+    210.58,
+    " konteksti"
+   ],
+   [
+    210.58,
+    210.96,
+    " birdan"
+   ],
+   [
+    210.96,
+    211.28,
+    " bersiz,"
+   ]
+  ]
+ },
+ {
+  "start": 211.44,
+  "end": 213.24,
+  "text": "cloud umumi konteksti qarab,",
+  "words": [
+   [
+    211.44,
+    211.98,
+    " cloud"
+   ],
+   [
+    211.98,
+    212.32,
+    " umumi"
+   ],
+   [
+    212.32,
+    212.84,
+    " konteksti"
+   ],
+   [
+    212.84,
+    213.24,
+    " qarab,"
+   ]
+  ]
+ },
+ {
+  "start": 213.24,
+  "end": 215.52,
+  "text": "sisi niman xoloyotganizi birdan chongoladib,",
+  "words": [
+   [
+    213.24,
+    213.48,
+    " sisi"
+   ],
+   [
+    213.48,
+    213.82,
+    " niman"
+   ],
+   [
+    213.82,
+    214.6,
+    " xoloyotganizi"
+   ],
+   [
+    214.6,
+    215.16,
+    " birdan"
+   ],
+   [
+    215.16,
+    215.52,
+    " chongoladib,"
+   ]
+  ]
+ },
+ {
+  "start": 215.8,
+  "end": 217.54,
+  "text": "va kembiroq tokenizlatib,",
+  "words": [
+   [
+    215.8,
+    215.94,
+    " va"
+   ],
+   [
+    215.94,
+    216.48,
+    " kembiroq"
+   ],
+   [
+    216.48,
+    217.54,
+    " tokenizlatib,"
+   ]
+  ]
+ },
+ {
+  "start": 217.54,
+  "end": 220.84,
+  "text": "sisi xoloygan natijani teziroq irshishki ordan beradi.",
+  "words": [
+   [
+    217.54,
+    218.0,
+    " sisi"
+   ],
+   [
+    218.0,
+    218.52,
+    " xoloygan"
+   ],
+   [
+    218.52,
+    219.0,
+    " natijani"
+   ],
+   [
+    219.0,
+    219.58,
+    " teziroq"
+   ],
+   [
+    219.58,
+    220.2,
+    " irshishki"
+   ],
+   [
+    220.2,
+    220.48,
+    " ordan"
+   ],
+   [
+    220.48,
+    220.84,
+    " beradi."
+   ]
+  ]
+ },
+ {
+  "start": 220.98,
+  "end": 221.7,
+  "text": "Xunyunchun,",
+  "words": [
+   [
+    220.98,
+    221.7,
+    " Xunyunchun,"
+   ]
+  ]
+ },
+ {
+  "start": 221.7,
+  "end": 223.24,
+  "text": "agar sisi qanaqadur prompt versiz,",
+  "words": [
+   [
+    221.7,
+    221.98,
+    " agar"
+   ],
+   [
+    221.98,
+    222.16,
+    " sisi"
+   ],
+   [
+    222.16,
+    222.52,
+    " qanaqadur"
+   ],
+   [
+    222.52,
+    222.8,
+    " prompt"
+   ],
+   [
+    222.8,
+    223.24,
+    " versiz,"
+   ]
+  ]
+ },
+ {
+  "start": 223.42,
+  "end": 224.56,
+  "text": "xama vazifalanini,",
+  "words": [
+   [
+    223.42,
+    223.8,
+    " xama"
+   ],
+   [
+    223.8,
+    224.56,
+    " vazifalanini,"
+   ]
+  ]
+ },
+ {
+  "start": 224.58,
+  "end": 226.88,
+  "text": "bitti prompti xige sxidirishki xarakat qiling.",
+  "words": [
+   [
+    224.58,
+    224.8,
+    " bitti"
+   ],
+   [
+    224.8,
+    225.3,
+    " prompti"
+   ],
+   [
+    225.3,
+    225.52,
+    " xige"
+   ],
+   [
+    225.52,
+    226.16,
+    " sxidirishki"
+   ],
+   [
+    226.16,
+    226.58,
+    " xarakat"
+   ],
+   [
+    226.58,
+    226.88,
+    " qiling."
+   ]
+  ]
+ },
+ {
+  "start": 227.06,
+  "end": 227.84,
+  "text": "Shubilan cloud,",
+  "words": [
+   [
+    227.06,
+    227.58,
+    " Shubilan"
+   ],
+   [
+    227.58,
+    227.84,
+    " cloud,"
+   ]
+  ]
+ },
+ {
+  "start": 228.1,
+  "end": 229.12,
+  "text": "konteksti reloadini,",
+  "words": [
+   [
+    228.1,
+    228.54,
+    " konteksti"
+   ],
+   [
+    228.54,
+    229.12,
+    " reloadini,"
+   ]
+  ]
+ },
+ {
+  "start": 229.18,
+  "end": 230.56,
+  "text": "iki uch barabarga kemadiradi.",
+  "words": [
+   [
+    229.18,
+    229.38,
+    " iki"
+   ],
+   [
+    229.38,
+    229.56,
+    " uch"
+   ],
+   [
+    229.56,
+    230.02,
+    " barabarga"
+   ],
+   [
+    230.02,
+    230.56,
+    " kemadiradi."
+   ]
+  ]
+ },
+ {
+  "start": 230.68,
+  "end": 232.0,
+  "text": "Yani, sisi kontekstizi,",
+  "words": [
+   [
+    230.68,
+    231.04,
+    " Yani,"
+   ],
+   [
+    231.08,
+    231.28,
+    " sisi"
+   ],
+   [
+    231.28,
+    232.0,
+    " kontekstizi,"
+   ]
+  ]
+ },
+ {
+  "start": 232.18,
+  "end": 233.68,
+  "text": "iki uch barada kembiroq,",
+  "words": [
+   [
+    232.18,
+    232.56,
+    " iki"
+   ],
+   [
+    232.56,
+    232.8,
+    " uch"
+   ],
+   [
+    232.8,
+    233.0,
+    " barada"
+   ],
+   [
+    233.0,
+    233.68,
+    " kembiroq,"
+   ]
+  ]
+ },
+ {
+  "start": 233.7,
+  "end": 234.88,
+  "text": "xaytadan uqvi chikadi,",
+  "words": [
+   [
+    233.7,
+    234.12,
+    " xaytadan"
+   ],
+   [
+    234.12,
+    234.5,
+    " uqvi"
+   ],
+   [
+    234.5,
+    234.88,
+    " chikadi,"
+   ]
+  ]
+ },
+ {
+  "start": 234.98,
+  "end": 236.06,
+  "text": "va bu bilan,",
+  "words": [
+   [
+    234.98,
+    235.46,
+    " va"
+   ],
+   [
+    235.46,
+    235.66,
+    " bu"
+   ],
+   [
+    235.66,
+    236.06,
+    " bilan,"
+   ]
+  ]
+ },
+ {
+  "start": 236.06,
+  "end": 238.72,
+  "text": "sisi cloudis anchi limitizi tecaq qoladi.",
+  "words": [
+   [
+    236.06,
+    236.28,
+    " sisi"
+   ],
+   [
+    236.28,
+    236.9,
+    " cloudis"
+   ],
+   [
+    236.9,
+    237.4,
+    " anchi"
+   ],
+   [
+    237.4,
+    237.92,
+    " limitizi"
+   ],
+   [
+    237.92,
+    238.36,
+    " tecaq"
+   ],
+   [
+    238.36,
+    238.72,
+    " qoladi."
+   ]
+  ]
+ },
+ {
+  "start": 238.86,
+  "end": 241.52,
+  "text": "Faillani cloud projects digan qisimga yuklash.",
+  "words": [
+   [
+    238.86,
+    239.4,
+    " Faillani"
+   ],
+   [
+    239.4,
+    239.74,
+    " cloud"
+   ],
+   [
+    239.74,
+    240.32,
+    " projects"
+   ],
+   [
+    240.32,
+    240.76,
+    " digan"
+   ],
+   [
+    240.76,
+    241.16,
+    " qisimga"
+   ],
+   [
+    241.16,
+    241.52,
+    " yuklash."
+   ]
+  ]
+ },
+ {
+  "start": 241.68,
+  "end": 243.12,
+  "text": "Xub, sisi student bolasimi yo,",
+  "words": [
+   [
+    241.68,
+    241.88,
+    " Xub,"
+   ],
+   [
+    241.88,
+    242.1,
+    " sisi"
+   ],
+   [
+    242.1,
+    242.44,
+    " student"
+   ],
+   [
+    242.44,
+    242.92,
+    " bolasimi"
+   ],
+   [
+    242.92,
+    243.12,
+    " yo,"
+   ]
+  ]
+ },
+ {
+  "start": 243.2,
+  "end": 244.78,
+  "text": "ki qanaqadur kampanidi ishlasiz,",
+  "words": [
+   [
+    243.2,
+    243.3,
+    " ki"
+   ],
+   [
+    243.3,
+    243.8,
+    " qanaqadur"
+   ],
+   [
+    243.8,
+    244.28,
+    " kampanidi"
+   ],
+   [
+    244.28,
+    244.78,
+    " ishlasiz,"
+   ]
+  ]
+ },
+ {
+  "start": 244.78,
+  "end": 247.48,
+  "text": "sisi, albatda sisi dhe faillla bilan ishlas boladi,",
+  "words": [
+   [
+    244.78,
+    244.9,
+    " sisi,"
+   ],
+   [
+    244.94,
+    245.42,
+    " albatda"
+   ],
+   [
+    245.42,
+    245.64,
+    " sisi"
+   ],
+   [
+    245.64,
+    245.86,
+    " dhe"
+   ],
+   [
+    245.86,
+    246.42,
+    " faillla"
+   ],
+   [
+    246.42,
+    246.62,
+    " bilan"
+   ],
+   [
+    246.62,
+    246.88,
+    " ishlas"
+   ],
+   [
+    246.88,
+    247.48,
+    " boladi,"
+   ]
+  ]
+ },
+ {
+  "start": 247.6,
+  "end": 250.54,
+  "text": "va sisi xardoyin faillani taxrilla ushchun,",
+  "words": [
+   [
+    247.6,
+    248.04,
+    " va"
+   ],
+   [
+    248.04,
+    248.4,
+    " sisi"
+   ],
+   [
+    248.4,
+    249.08,
+    " xardoyin"
+   ],
+   [
+    249.08,
+    249.6,
+    " faillani"
+   ],
+   [
+    249.6,
+    250.08,
+    " taxrilla"
+   ],
+   [
+    250.08,
+    250.54,
+    " ushchun,"
+   ]
+  ]
+ },
+ {
+  "start": 250.54,
+  "end": 252.26,
+  "text": "yo, ki qanaqadur malimodni olushchun,",
+  "words": [
+   [
+    250.54,
+    250.7,
+    " yo,"
+   ],
+   [
+    250.7,
+    250.78,
+    " ki"
+   ],
+   [
+    250.78,
+    251.24,
+    " qanaqadur"
+   ],
+   [
+    251.24,
+    251.68,
+    " malimodni"
+   ],
+   [
+    251.68,
+    252.26,
+    " olushchun,"
+   ]
+  ]
+ },
+ {
+  "start": 252.26,
+  "end": 253.92,
+  "text": "u faillani sisi cloudki yuklisis.",
+  "words": [
+   [
+    252.26,
+    252.62,
+    " u"
+   ],
+   [
+    252.62,
+    253.04,
+    " faillani"
+   ],
+   [
+    253.04,
+    253.16,
+    " sisi"
+   ],
+   [
+    253.16,
+    253.56,
+    " cloudki"
+   ],
+   [
+    253.56,
+    253.92,
+    " yuklisis."
+   ]
+  ]
+ },
+ {
+  "start": 254.12,
+  "end": 257.58,
+  "text": "Va cloud, uxe faillani toluq uquchkishki xarakat qiladi.",
+  "words": [
+   [
+    254.12,
+    254.54,
+    " Va"
+   ],
+   [
+    254.54,
+    254.92,
+    " cloud,"
+   ],
+   [
+    255.08,
+    255.3,
+    " uxe"
+   ],
+   [
+    255.3,
+    255.72,
+    " faillani"
+   ],
+   [
+    255.72,
+    256.16,
+    " toluq"
+   ],
+   [
+    256.16,
+    256.72,
+    " uquchkishki"
+   ],
+   [
+    256.72,
+    257.24,
+    " xarakat"
+   ],
+   [
+    257.24,
+    257.58,
+    " qiladi."
+   ]
+  ]
+ },
+ {
+  "start": 257.78,
+  "end": 258.72,
+  "text": "Uquchqan nakin,",
+  "words": [
+   [
+    257.78,
+    258.5,
+    " Uquchqan"
+   ],
+   [
+    258.5,
+    258.72,
+    " nakin,"
+   ]
+  ]
+ },
+ {
+  "start": 258.92,
+  "end": 260.76,
+  "text": "uxe faillani umumi manosini,",
+  "words": [
+   [
+    258.92,
+    259.22,
+    " uxe"
+   ],
+   [
+    259.22,
+    259.84,
+    " faillani"
+   ],
+   [
+    259.84,
+    260.22,
+    " umumi"
+   ],
+   [
+    260.22,
+    260.76,
+    " manosini,"
+   ]
+  ]
+ },
+ {
+  "start": 260.82,
+  "end": 262.7,
+  "text": "uzgi kech sifatidi ovaladi.",
+  "words": [
+   [
+    260.82,
+    261.06,
+    " uzgi"
+   ],
+   [
+    261.06,
+    261.42,
+    " kech"
+   ],
+   [
+    261.42,
+    261.86,
+    " sifatidi"
+   ],
+   [
+    261.86,
+    262.7,
+    " ovaladi."
+   ]
+  ]
+ },
+ {
+  "start": 262.82,
+  "end": 265.44,
+  "text": "Va bu, sisi xardoyin xabar yozganizdi,",
+  "words": [
+   [
+    262.82,
+    263.24,
+    " Va"
+   ],
+   [
+    263.24,
+    263.42,
+    " bu,"
+   ],
+   [
+    263.54,
+    263.82,
+    " sisi"
+   ],
+   [
+    263.82,
+    264.52,
+    " xardoyin"
+   ],
+   [
+    264.52,
+    264.8,
+    " xabar"
+   ],
+   [
+    264.8,
+    265.44,
+    " yozganizdi,"
+   ]
+  ]
+ },
+ {
+  "start": 265.52,
+  "end": 267.12,
+  "text": "uxe kechini qaytiddan uqidi.",
+  "words": [
+   [
+    265.52,
+    265.92,
+    " uxe"
+   ],
+   [
+    265.92,
+    266.28,
+    " kechini"
+   ],
+   [
+    266.28,
+    266.78,
+    " qaytiddan"
+   ],
+   [
+    266.78,
+    267.12,
+    " uqidi."
+   ]
+  ]
+ },
+ {
+  "start": 267.28,
+  "end": 268.3,
+  "text": "Qub qolatiladi,",
+  "words": [
+   [
+    267.28,
+    267.78,
+    " Qub"
+   ],
+   [
+    267.78,
+    268.3,
+    " qolatiladi,"
+   ]
+  ]
+ },
+ {
+  "start": 268.36,
+  "end": 270.68,
+  "text": "odemli, uxe faillani uchdurmati yuklidi,",
+  "words": [
+   [
+    268.36,
+    268.9,
+    " odemli,"
+   ],
+   [
+    268.94,
+    269.2,
+    " uxe"
+   ],
+   [
+    269.2,
+    269.64,
+    " faillani"
+   ],
+   [
+    269.64,
+    270.18,
+    " uchdurmati"
+   ],
+   [
+    270.18,
+    270.68,
+    " yuklidi,"
+   ]
+  ]
+ },
+ {
+  "start": 270.68,
+  "end": 272.14,
+  "text": "yangi chat ochib, yani yuklidi,",
+  "words": [
+   [
+    270.68,
+    271.1,
+    " yangi"
+   ],
+   [
+    271.1,
+    271.32,
+    " chat"
+   ],
+   [
+    271.32,
+    271.6,
+    " ochib,"
+   ],
+   [
+    271.62,
+    271.78,
+    " yani"
+   ],
+   [
+    271.78,
+    272.14,
+    " yuklidi,"
+   ]
+  ]
+ },
+ {
+  "start": 272.3,
+  "end": 274.08,
+  "text": "misalishun, qanaqadur bitti kitab bariyo,",
+  "words": [
+   [
+    272.3,
+    272.96,
+    " misalishun,"
+   ],
+   [
+    272.98,
+    273.26,
+    " qanaqadur"
+   ],
+   [
+    273.26,
+    273.42,
+    " bitti"
+   ],
+   [
+    273.42,
+    273.76,
+    " kitab"
+   ],
+   [
+    273.76,
+    274.08,
+    " bariyo,"
+   ]
+  ]
+ },
+ {
+  "start": 274.08,
+  "end": 276.06,
+  "text": "ki faill bari torunin qaytiddan uqushkiri.",
+  "words": [
+   [
+    274.08,
+    274.16,
+    " ki"
+   ],
+   [
+    274.16,
+    274.44,
+    " faill"
+   ],
+   [
+    274.44,
+    274.68,
+    " bari"
+   ],
+   [
+    274.68,
+    275.02,
+    " torunin"
+   ],
+   [
+    275.02,
+    275.62,
+    " qaytiddan"
+   ],
+   [
+    275.62,
+    276.06,
+    " uqushkiri."
+   ]
+  ]
+ },
+ {
+  "start": 276.18,
+  "end": 279.24,
+  "text": "Va bu, judeyam sisi Qub tokenisi sarfla varadi.",
+  "words": [
+   [
+    276.18,
+    276.6,
+    " Va"
+   ],
+   [
+    276.6,
+    276.94,
+    " bu,"
+   ],
+   [
+    277.06,
+    277.56,
+    " judeyam"
+   ],
+   [
+    277.56,
+    277.76,
+    " sisi"
+   ],
+   [
+    277.76,
+    278.06,
+    " Qub"
+   ],
+   [
+    278.06,
+    278.48,
+    " tokenisi"
+   ],
+   [
+    278.48,
+    278.92,
+    " sarfla"
+   ],
+   [
+    278.92,
+    279.24,
+    " varadi."
+   ]
+  ]
+ },
+ {
+  "start": 279.4,
+  "end": 281.44,
+  "text": "Agar sisi dhe qanaqadur bitti faill bosi,",
+  "words": [
+   [
+    279.4,
+    279.98,
+    " Agar"
+   ],
+   [
+    279.98,
+    280.18,
+    " sisi"
+   ],
+   [
+    280.18,
+    280.32,
+    " dhe"
+   ],
+   [
+    280.32,
+    280.7,
+    " qanaqadur"
+   ],
+   [
+    280.7,
+    280.86,
+    " bitti"
+   ],
+   [
+    280.86,
+    281.22,
+    " faill"
+   ],
+   [
+    281.22,
+    281.44,
+    " bosi,"
+   ]
+  ]
+ },
+ {
+  "start": 281.58,
+  "end": 282.72,
+  "text": "Qub inci faillani",
+  "words": [
+   [
+    281.58,
+    281.9,
+    " Qub"
+   ],
+   [
+    281.9,
+    282.12,
+    " inci"
+   ],
+   [
+    282.12,
+    282.72,
+    " faillani"
+   ]
+  ]
+ },
+ {
+  "start": 282.72,
+  "end": 285.2,
+  "text": "projects qismi bilan ishlasiz, judeyam zor.",
+  "words": [
+   [
+    282.72,
+    283.44,
+    " projects"
+   ],
+   [
+    283.44,
+    284.04,
+    " qismi"
+   ],
+   [
+    284.04,
+    284.22,
+    " bilan"
+   ],
+   [
+    284.22,
+    284.7,
+    " ishlasiz,"
+   ],
+   [
+    284.74,
+    285.02,
+    " judeyam"
+   ],
+   [
+    285.02,
+    285.2,
+    " zor."
+   ]
+  ]
+ },
+ {
+  "start": 285.32,
+  "end": 286.98,
+  "text": "Chunki projectske, sisi",
+  "words": [
+   [
+    285.32,
+    285.84,
+    " Chunki"
+   ],
+   [
+    285.84,
+    286.68,
+    " projectske,"
+   ],
+   [
+    286.76,
+    286.98,
+    " sisi"
+   ]
+  ]
+ },
+ {
+  "start": 286.98,
+  "end": 289.5,
+  "text": "yigirmatachi faillini, bimolini yukli olasiz,",
+  "words": [
+   [
+    286.98,
+    287.88,
+    " yigirmatachi"
+   ],
+   [
+    287.88,
+    288.4,
+    " faillini,"
+   ],
+   [
+    288.4,
+    288.78,
+    " bimolini"
+   ],
+   [
+    288.78,
+    289.0,
+    " yukli"
+   ],
+   [
+    289.0,
+    289.5,
+    " olasiz,"
+   ]
+  ]
+ },
+ {
+  "start": 289.62,
+  "end": 292.02,
+  "text": "va u faillini cloud bariyogu birmat toqiydi,",
+  "words": [
+   [
+    289.62,
+    290.0,
+    " va"
+   ],
+   [
+    290.0,
+    290.1,
+    " u"
+   ],
+   [
+    290.1,
+    290.52,
+    " faillini"
+   ],
+   [
+    290.52,
+    290.74,
+    " cloud"
+   ],
+   [
+    290.74,
+    291.26,
+    " bariyogu"
+   ],
+   [
+    291.26,
+    291.54,
+    " birmat"
+   ],
+   [
+    291.54,
+    292.02,
+    " toqiydi,"
+   ]
+  ]
+ },
+ {
+  "start": 292.14,
+  "end": 293.34,
+  "text": "birmat toqigan nakin,",
+  "words": [
+   [
+    292.14,
+    292.68,
+    " birmat"
+   ],
+   [
+    292.68,
+    293.08,
+    " toqigan"
+   ],
+   [
+    293.08,
+    293.34,
+    " nakin,"
+   ]
+  ]
+ },
+ {
+  "start": 293.44,
+  "end": 294.94,
+  "text": "xamma failldaki malimodlani",
+  "words": [
+   [
+    293.44,
+    293.84,
+    " xamma"
+   ],
+   [
+    293.84,
+    294.32,
+    " failldaki"
+   ],
+   [
+    294.32,
+    294.94,
+    " malimodlani"
+   ]
+  ]
+ },
+ {
+  "start": 294.94,
+  "end": 297.6,
+  "text": "uzgi kech sifatidi urgani ovaladi.",
+  "words": [
+   [
+    294.94,
+    295.58,
+    " uzgi"
+   ],
+   [
+    295.58,
+    295.94,
+    " kech"
+   ],
+   [
+    295.94,
+    296.32,
+    " sifatidi"
+   ],
+   [
+    296.32,
+    297.32,
+    " urgani"
+   ],
+   [
+    297.32,
+    297.6,
+    " ovaladi."
+   ]
+  ]
+ },
+ {
+  "start": 297.6,
+  "end": 299.28,
+  "text": "Va sisi qachonki pron diyosiz,",
+  "words": [
+   [
+    297.6,
+    297.96,
+    " Va"
+   ],
+   [
+    297.96,
+    298.2,
+    " sisi"
+   ],
+   [
+    298.2,
+    298.64,
+    " qachonki"
+   ],
+   [
+    298.64,
+    298.82,
+    " pron"
+   ],
+   [
+    298.82,
+    299.28,
+    " diyosiz,"
+   ]
+  ]
+ },
+ {
+  "start": 299.4,
+  "end": 300.7,
+  "text": "yuki qanaqadur buyrug versiz,",
+  "words": [
+   [
+    299.4,
+    299.62,
+    " yuki"
+   ],
+   [
+    299.62,
+    300.04,
+    " qanaqadur"
+   ],
+   [
+    300.04,
+    300.36,
+    " buyrug"
+   ],
+   [
+    300.36,
+    300.7,
+    " versiz,"
+   ]
+  ]
+ },
+ {
+  "start": 300.84,
+  "end": 302.22,
+  "text": "ushi failldaki malimodlani",
+  "words": [
+   [
+    300.84,
+    301.26,
+    " ushi"
+   ],
+   [
+    301.26,
+    301.62,
+    " failldaki"
+   ],
+   [
+    301.62,
+    302.22,
+    " malimodlani"
+   ]
+  ]
+ },
+ {
+  "start": 302.22,
+  "end": 304.42,
+  "text": "umumi limitlizdan ket qizmastan",
+  "words": [
+   [
+    302.22,
+    302.74,
+    " umumi"
+   ],
+   [
+    302.74,
+    303.42,
+    " limitlizdan"
+   ],
+   [
+    303.42,
+    303.7,
+    " ket"
+   ],
+   [
+    303.7,
+    304.42,
+    " qizmastan"
+   ]
+  ]
+ },
+ {
+  "start": 304.42,
+  "end": 306.16,
+  "text": "uqup, sizgi jawabbi veradi.",
+  "words": [
+   [
+    304.42,
+    305.08,
+    " uqup,"
+   ],
+   [
+    305.12,
+    305.48,
+    " sizgi"
+   ],
+   [
+    305.48,
+    305.86,
+    " jawabbi"
+   ],
+   [
+    305.86,
+    306.16,
+    " veradi."
+   ]
+  ]
+ },
+ {
+  "start": 306.28,
+  "end": 307.9,
+  "text": "Xunin uchun, agar faill bilan ishlasiz,",
+  "words": [
+   [
+    306.28,
+    306.48,
+    " Xunin"
+   ],
+   [
+    306.48,
+    306.74,
+    " uchun,"
+   ],
+   [
+    306.74,
+    306.98,
+    " agar"
+   ],
+   [
+    306.98,
+    307.28,
+    " faill"
+   ],
+   [
+    307.28,
+    307.52,
+    " bilan"
+   ],
+   [
+    307.52,
+    307.9,
+    " ishlasiz,"
+   ]
+  ]
+ },
+ {
+  "start": 308.0,
+  "end": 310.44,
+  "text": "unu projectske yukilagani judeyam zor.",
+  "words": [
+   [
+    308.0,
+    308.36,
+    " unu"
+   ],
+   [
+    308.36,
+    309.14,
+    " projectske"
+   ],
+   [
+    309.14,
+    309.62,
+    " yukilagani"
+   ],
+   [
+    309.62,
+    310.18,
+    " judeyam"
+   ],
+   [
+    310.18,
+    310.44,
+    " zor."
+   ]
+  ]
+ },
+ {
+  "start": 310.62,
+  "end": 312.12,
+  "text": "Xob, qozeta digan lifehackimi",
+  "words": [
+   [
+    310.62,
+    310.88,
+    " Xob,"
+   ],
+   [
+    310.9,
+    311.26,
+    " qozeta"
+   ],
+   [
+    311.26,
+    311.58,
+    " digan"
+   ],
+   [
+    311.58,
+    312.12,
+    " lifehackimi"
+   ]
+  ]
+ },
+ {
+  "start": 312.12,
+  "end": 313.52,
+  "text": "Qubchilik faydasini bilmidi,",
+  "words": [
+   [
+    312.12,
+    312.68,
+    " Qubchilik"
+   ],
+   [
+    312.68,
+    313.16,
+    " faydasini"
+   ],
+   [
+    313.16,
+    313.52,
+    " bilmidi,"
+   ]
+  ]
+ },
+ {
+  "start": 313.7,
+  "end": 315.84,
+  "text": "likin bu, sizgi anchi ishizi",
+  "words": [
+   [
+    313.7,
+    314.1,
+    " likin"
+   ],
+   [
+    314.1,
+    314.34,
+    " bu,"
+   ],
+   [
+    314.48,
+    314.82,
+    " sizgi"
+   ],
+   [
+    314.82,
+    315.32,
+    " anchi"
+   ],
+   [
+    315.32,
+    315.84,
+    " ishizi"
+   ]
+  ]
+ },
+ {
+  "start": 315.84,
+  "end": 317.56,
+  "text": "samarodorligini oshirish munkun.",
+  "words": [
+   [
+    315.84,
+    316.74,
+    " samarodorligini"
+   ],
+   [
+    316.74,
+    317.18,
+    " oshirish"
+   ],
+   [
+    317.18,
+    317.56,
+    " munkun."
+   ]
+  ]
+ },
+ {
+  "start": 317.64,
+  "end": 318.86,
+  "text": "Bishinci lifehack, bu,",
+  "words": [
+   [
+    317.64,
+    318.04,
+    " Bishinci"
+   ],
+   [
+    318.04,
+    318.52,
+    " lifehack,"
+   ],
+   [
+    318.64,
+    318.86,
+    " bu,"
+   ]
+  ]
+ },
+ {
+  "start": 318.98,
+  "end": 320.86,
+  "text": "cloudki irtalabdurub salon berish.",
+  "words": [
+   [
+    318.98,
+    319.48,
+    " cloudki"
+   ],
+   [
+    319.48,
+    320.12,
+    " irtalabdurub"
+   ],
+   [
+    320.12,
+    320.38,
+    " salon"
+   ],
+   [
+    320.38,
+    320.86,
+    " berish."
+   ]
+  ]
+ },
+ {
+  "start": 320.98,
+  "end": 322.52,
+  "text": "Xob, bunuma digan, irtalabdurub",
+  "words": [
+   [
+    320.98,
+    321.18,
+    " Xob,"
+   ],
+   [
+    321.28,
+    321.46,
+    " bunuma"
+   ],
+   [
+    321.46,
+    321.78,
+    " digan,"
+   ],
+   [
+    321.8,
+    322.52,
+    " irtalabdurub"
+   ]
+  ]
+ },
+ {
+  "start": 322.52,
+  "end": 324.22,
+  "text": "siz cloudki salon berasiz,",
+  "words": [
+   [
+    322.52,
+    322.7,
+    " siz"
+   ],
+   [
+    322.7,
+    323.32,
+    " cloudki"
+   ],
+   [
+    323.32,
+    323.7,
+    " salon"
+   ],
+   [
+    323.7,
+    324.22,
+    " berasiz,"
+   ]
+  ]
+ },
+ {
+  "start": 324.22,
+  "end": 325.94,
+  "text": "yuki qanaqadur butdi mesiji berasiz.",
+  "words": [
+   [
+    324.22,
+    324.38,
+    " yuki"
+   ],
+   [
+    324.38,
+    324.88,
+    " qanaqadur"
+   ],
+   [
+    324.88,
+    325.08,
+    " butdi"
+   ],
+   [
+    325.08,
+    325.48,
+    " mesiji"
+   ],
+   [
+    325.48,
+    325.94,
+    " berasiz."
+   ]
+  ]
+ },
+ {
+  "start": 326.0,
+  "end": 328.16,
+  "text": "Bu, sizgi 5 soot limitlizi",
+  "words": [
+   [
+    326.0,
+    326.32,
+    " Bu,"
+   ],
+   [
+    326.4,
+    326.72,
+    " sizgi"
+   ],
+   [
+    326.72,
+    327.1,
+    " 5"
+   ],
+   [
+    327.1,
+    327.46,
+    " soot"
+   ],
+   [
+    327.46,
+    328.16,
+    " limitlizi"
+   ]
+  ]
+ },
+ {
+  "start": 328.16,
+  "end": 330.18,
+  "text": "boshlash, startini boshli beradi.",
+  "words": [
+   [
+    328.16,
+    328.98,
+    " boshlash,"
+   ],
+   [
+    329.06,
+    329.58,
+    " startini"
+   ],
+   [
+    329.58,
+    329.88,
+    " boshli"
+   ],
+   [
+    329.88,
+    330.18,
+    " beradi."
+   ]
+  ]
+ },
+ {
+  "start": 330.3,
+  "end": 332.68,
+  "text": "5 soot limitlizi starti boshlaynginna song,",
+  "words": [
+   [
+    330.3,
+    330.66,
+    " 5"
+   ],
+   [
+    330.66,
+    330.92,
+    " soot"
+   ],
+   [
+    330.92,
+    331.44,
+    " limitlizi"
+   ],
+   [
+    331.44,
+    331.88,
+    " starti"
+   ],
+   [
+    331.88,
+    332.5,
+    " boshlaynginna"
+   ],
+   [
+    332.5,
+    332.68,
+    " song,"
+   ]
+  ]
+ },
+ {
+  "start": 332.96,
+  "end": 335.2,
+  "text": "siz irtalabdurub hali ishizi qilib,",
+  "words": [
+   [
+    332.96,
+    333.22,
+    " siz"
+   ],
+   [
+    333.22,
+    333.96,
+    " irtalabdurub"
+   ],
+   [
+    333.96,
+    334.46,
+    " hali"
+   ],
+   [
+    334.46,
+    334.78,
+    " ishizi"
+   ],
+   [
+    334.78,
+    335.2,
+    " qilib,"
+   ]
+  ]
+ },
+ {
+  "start": 335.2,
+  "end": 337.22,
+  "text": "zaftarigizi qilib, qaytib ishki 2 gunus chi,",
+  "words": [
+   [
+    335.2,
+    335.8,
+    " zaftarigizi"
+   ],
+   [
+    335.8,
+    336.16,
+    " qilib,"
+   ],
+   [
+    336.16,
+    336.42,
+    " qaytib"
+   ],
+   [
+    336.42,
+    336.64,
+    " ishki"
+   ],
+   [
+    336.64,
+    336.84,
+    " 2"
+   ],
+   [
+    336.84,
+    337.08,
+    " gunus"
+   ],
+   [
+    337.08,
+    337.22,
+    " chi,"
+   ]
+  ]
+ },
+ {
+  "start": 337.32,
+  "end": 338.76,
+  "text": "sizgi 5 soot limitlizdan",
+  "words": [
+   [
+    337.32,
+    337.82,
+    " sizgi"
+   ],
+   [
+    337.82,
+    337.98,
+    " 5"
+   ],
+   [
+    337.98,
+    338.2,
+    " soot"
+   ],
+   [
+    338.2,
+    338.76,
+    " limitlizdan"
+   ]
+  ]
+ },
+ {
+  "start": 338.76,
+  "end": 340.48,
+  "text": "baruygu 3 soot, yuki 2 soot qoladi.",
+  "words": [
+   [
+    338.76,
+    339.16,
+    " baruygu"
+   ],
+   [
+    339.16,
+    339.32,
+    " 3"
+   ],
+   [
+    339.32,
+    339.64,
+    " soot,"
+   ],
+   [
+    339.64,
+    339.76,
+    " yuki"
+   ],
+   [
+    339.76,
+    339.94,
+    " 2"
+   ],
+   [
+    339.94,
+    340.24,
+    " soot"
+   ],
+   [
+    340.24,
+    340.48,
+    " qoladi."
+   ]
+  ]
+ },
+ {
+  "start": 340.62,
+  "end": 342.74,
+  "text": "Va song, siz ushi 2 soot, 3 soot icidi,",
+  "words": [
+   [
+    340.62,
+    340.94,
+    " Va"
+   ],
+   [
+    340.94,
+    341.26,
+    " song,"
+   ],
+   [
+    341.28,
+    341.42,
+    " siz"
+   ],
+   [
+    341.42,
+    341.68,
+    " ushi"
+   ],
+   [
+    341.68,
+    341.86,
+    " 2"
+   ],
+   [
+    341.86,
+    342.14,
+    " soot,"
+   ],
+   [
+    342.14,
+    342.24,
+    " 3"
+   ],
+   [
+    342.24,
+    342.5,
+    " soot"
+   ],
+   [
+    342.5,
+    342.74,
+    " icidi,"
+   ]
+  ]
+ },
+ {
+  "start": 342.86,
+  "end": 345.64,
+  "text": "BMRL, Opus, yuki Fable modelarini",
+  "words": [
+   [
+    342.86,
+    343.64,
+    " BMRL,"
+   ],
+   [
+    343.66,
+    344.16,
+    " Opus,"
+   ],
+   [
+    344.16,
+    344.38,
+    " yuki"
+   ],
+   [
+    344.38,
+    344.9,
+    " Fable"
+   ],
+   [
+    344.9,
+    345.64,
+    " modelarini"
+   ]
+  ]
+ },
+ {
+  "start": 345.64,
+  "end": 347.4,
+  "text": "chan gitib, qoyib ishlasiz boladi.",
+  "words": [
+   [
+    345.64,
+    346.0,
+    " chan"
+   ],
+   [
+    346.0,
+    346.36,
+    " gitib,"
+   ],
+   [
+    346.36,
+    346.76,
+    " qoyib"
+   ],
+   [
+    346.76,
+    347.08,
+    " ishlasiz"
+   ],
+   [
+    347.08,
+    347.4,
+    " boladi."
+   ]
+  ]
+ },
+ {
+  "start": 347.52,
+  "end": 348.36,
+  "text": "Va shu orqali, siz",
+  "words": [
+   [
+    347.52,
+    347.68,
+    " Va"
+   ],
+   [
+    347.68,
+    347.84,
+    " shu"
+   ],
+   [
+    347.84,
+    348.12,
+    " orqali,"
+   ],
+   [
+    348.24,
+    348.36,
+    " siz"
+   ]
+  ]
+ },
+ {
+  "start": 348.36,
+  "end": 350.02,
+  "text": "produktivni roq bolasiz.",
+  "words": [
+   [
+    348.36,
+    349.36,
+    " produktivni"
+   ],
+   [
+    349.36,
+    349.62,
+    " roq"
+   ],
+   [
+    349.62,
+    350.02,
+    " bolasiz."
+   ]
+  ]
+ },
+ {
+  "start": 350.08,
+  "end": 352.04,
+  "text": "Likin, digilik, siz keldizdi,",
+  "words": [
+   [
+    350.08,
+    350.48,
+    " Likin,"
+   ],
+   [
+    350.48,
+    350.9,
+    " digilik,"
+   ],
+   [
+    350.9,
+    351.02,
+    " siz"
+   ],
+   [
+    351.02,
+    352.04,
+    " keldizdi,"
+   ]
+  ]
+ },
+ {
+  "start": 352.04,
+  "end": 353.14,
+  "text": "soot 10 da ishki kelib,",
+  "words": [
+   [
+    352.04,
+    352.34,
+    " soot"
+   ],
+   [
+    352.34,
+    352.52,
+    " 10"
+   ],
+   [
+    352.52,
+    352.66,
+    " da"
+   ],
+   [
+    352.66,
+    352.8,
+    " ishki"
+   ],
+   [
+    352.8,
+    353.14,
+    " kelib,"
+   ]
+  ]
+ },
+ {
+  "start": 353.16,
+  "end": 354.96,
+  "text": "ushi qlaudizdan qanaqadur butdi",
+  "words": [
+   [
+    353.16,
+    353.66,
+    " ushi"
+   ],
+   [
+    353.66,
+    354.24,
+    " qlaudizdan"
+   ],
+   [
+    354.24,
+    354.76,
+    " qanaqadur"
+   ],
+   [
+    354.76,
+    354.96,
+    " butdi"
+   ]
+  ]
+ },
+ {
+  "start": 354.96,
+  "end": 356.26,
+  "text": "wazifalani berib boshladiz.",
+  "words": [
+   [
+    354.96,
+    355.46,
+    " wazifalani"
+   ],
+   [
+    355.46,
+    355.7,
+    " berib"
+   ],
+   [
+    355.7,
+    356.26,
+    " boshladiz."
+   ]
+  ]
+ },
+ {
+  "start": 356.32,
+  "end": 358.56,
+  "text": "Va sunaq, wazifalani berib boshlaganizdan song,",
+  "words": [
+   [
+    356.32,
+    356.66,
+    " Va"
+   ],
+   [
+    356.66,
+    356.98,
+    " sunaq,"
+   ],
+   [
+    356.98,
+    357.44,
+    " wazifalani"
+   ],
+   [
+    357.44,
+    357.68,
+    " berib"
+   ],
+   [
+    357.68,
+    358.34,
+    " boshlaganizdan"
+   ],
+   [
+    358.34,
+    358.56,
+    " song,"
+   ]
+  ]
+ },
+ {
+  "start": 358.72,
+  "end": 360.82,
+  "text": "sizgi 5 soot limitliz ushanda boshlaydi.",
+  "words": [
+   [
+    358.72,
+    359.12,
+    " sizgi"
+   ],
+   [
+    359.12,
+    359.26,
+    " 5"
+   ],
+   [
+    359.26,
+    359.52,
+    " soot"
+   ],
+   [
+    359.52,
+    360.02,
+    " limitliz"
+   ],
+   [
+    360.02,
+    360.5,
+    " ushanda"
+   ],
+   [
+    360.5,
+    360.82,
+    " boshlaydi."
+   ]
+  ]
+ },
+ {
+  "start": 360.84,
+  "end": 362.54,
+  "text": "Yani, siz ishi boshlaganizdi,",
+  "words": [
+   [
+    360.84,
+    360.98,
+    " Yani,"
+   ],
+   [
+    360.98,
+    361.16,
+    " siz"
+   ],
+   [
+    361.16,
+    361.7,
+    " ishi"
+   ],
+   [
+    361.7,
+    362.54,
+    " boshlaganizdi,"
+   ]
+  ]
+ },
+ {
+  "start": 362.58,
+  "end": 364.66,
+  "text": "sizgi 5 soot limitlizi starti beriladi.",
+  "words": [
+   [
+    362.58,
+    363.04,
+    " sizgi"
+   ],
+   [
+    363.04,
+    363.22,
+    " 5"
+   ],
+   [
+    363.22,
+    363.44,
+    " soot"
+   ],
+   [
+    363.44,
+    363.9,
+    " limitlizi"
+   ],
+   [
+    363.9,
+    364.3,
+    " starti"
+   ],
+   [
+    364.3,
+    364.66,
+    " beriladi."
+   ]
+  ]
+ },
+ {
+  "start": 364.74,
+  "end": 366.0,
+  "text": "Songri, siz qlaud limitlini",
+  "words": [
+   [
+    364.74,
+    365.04,
+    " Songri,"
+   ],
+   [
+    365.1,
+    365.22,
+    " siz"
+   ],
+   [
+    365.22,
+    365.56,
+    " qlaud"
+   ],
+   [
+    365.56,
+    366.0,
+    " limitlini"
+   ]
+  ]
+ },
+ {
+  "start": 366.0,
+  "end": 367.82,
+  "text": "baruygu 2-3 sootda yeb qoyasiz,",
+  "words": [
+   [
+    366.0,
+    366.44,
+    " baruygu"
+   ],
+   [
+    366.44,
+    366.6,
+    " 2"
+   ],
+   [
+    366.6,
+    366.8,
+    "-3"
+   ],
+   [
+    366.8,
+    367.12,
+    " sootda"
+   ],
+   [
+    367.12,
+    367.3,
+    " yeb"
+   ],
+   [
+    367.3,
+    367.82,
+    " qoyasiz,"
+   ]
+  ]
+ },
+ {
+  "start": 367.96,
+  "end": 369.72,
+  "text": "ki qoygan 2 soot icidi",
+  "words": [
+   [
+    367.96,
+    368.56,
+    " ki"
+   ],
+   [
+    368.56,
+    369.04,
+    " qoygan"
+   ],
+   [
+    369.04,
+    369.16,
+    " 2"
+   ],
+   [
+    369.16,
+    369.48,
+    " soot"
+   ],
+   [
+    369.48,
+    369.72,
+    " icidi"
+   ]
+  ]
+ },
+ {
+  "start": 369.72,
+  "end": 371.2,
+  "text": "nima qilisi bilmiye otirasiz.",
+  "words": [
+   [
+    369.72,
+    369.98,
+    " nima"
+   ],
+   [
+    369.98,
+    370.28,
+    " qilisi"
+   ],
+   [
+    370.28,
+    370.7,
+    " bilmiye"
+   ],
+   [
+    370.7,
+    371.2,
+    " otirasiz."
+   ]
+  ]
+ },
+ {
+  "start": 371.3,
+  "end": 372.94,
+  "text": "Suni uchun, agar irtalabdurub",
+  "words": [
+   [
+    371.3,
+    371.5,
+    " Suni"
+   ],
+   [
+    371.5,
+    371.8,
+    " uchun,"
+   ],
+   [
+    371.86,
+    372.2,
+    " agar"
+   ],
+   [
+    372.2,
+    372.94,
+    " irtalabdurub"
+   ]
+  ]
+ },
+ {
+  "start": 372.94,
+  "end": 374.26,
+  "text": "birdan kuziz ochganizdi,",
+  "words": [
+   [
+    372.94,
+    373.24,
+    " birdan"
+   ],
+   [
+    373.24,
+    373.52,
+    " kuziz"
+   ],
+   [
+    373.52,
+    374.26,
+    " ochganizdi,"
+   ]
+  ]
+ },
+ {
+  "start": 374.36,
+  "end": 376.74,
+  "text": "qlaudgi salamda prosto yos qoysisiz,",
+  "words": [
+   [
+    374.36,
+    375.1,
+    " qlaudgi"
+   ],
+   [
+    375.1,
+    375.64,
+    " salamda"
+   ],
+   [
+    375.64,
+    376.06,
+    " prosto"
+   ],
+   [
+    376.06,
+    376.2,
+    " yos"
+   ],
+   [
+    376.2,
+    376.74,
+    " qoysisiz,"
+   ]
+  ]
+ },
+ {
+  "start": 376.74,
+  "end": 377.84,
+  "text": "oddii madilini tallab,",
+  "words": [
+   [
+    376.74,
+    377.1,
+    " oddii"
+   ],
+   [
+    377.1,
+    377.44,
+    " madilini"
+   ],
+   [
+    377.44,
+    377.84,
+    " tallab,"
+   ]
+  ]
+ },
+ {
+  "start": 377.9,
+  "end": 380.26,
+  "text": "behi manolxal ishki 2 gunuschi",
+  "words": [
+   [
+    377.9,
+    378.42,
+    " behi"
+   ],
+   [
+    378.42,
+    378.82,
+    " manolxal"
+   ],
+   [
+    378.82,
+    379.18,
+    " ishki"
+   ],
+   [
+    379.18,
+    379.84,
+    " 2"
+   ],
+   [
+    379.84,
+    380.26,
+    " gunuschi"
+   ]
+  ]
+ },
+ {
+  "start": 380.26,
+  "end": 382.1,
+  "text": "qlaudizda 2-3 soot voxti boladi,",
+  "words": [
+   [
+    380.26,
+    380.92,
+    " qlaudizda"
+   ],
+   [
+    380.92,
+    381.14,
+    " 2"
+   ],
+   [
+    381.14,
+    381.32,
+    "-3"
+   ],
+   [
+    381.32,
+    381.46,
+    " soot"
+   ],
+   [
+    381.46,
+    381.82,
+    " voxti"
+   ],
+   [
+    381.82,
+    382.1,
+    " boladi,"
+   ]
+  ]
+ },
+ {
+  "start": 382.22,
+  "end": 383.92,
+  "text": "ki yanisi qimadro madilini qoyab,",
+  "words": [
+   [
+    382.22,
+    382.52,
+    " ki"
+   ],
+   [
+    382.52,
+    382.72,
+    " yanisi"
+   ],
+   [
+    382.72,
+    383.2,
+    " qimadro"
+   ],
+   [
+    383.2,
+    383.56,
+    " madilini"
+   ],
+   [
+    383.56,
+    383.92,
+    " qoyab,"
+   ]
+  ]
+ },
+ {
+  "start": 383.92,
+  "end": 385.2,
+  "text": "yaxsi ginay ishslatsiz boladi.",
+  "words": [
+   [
+    383.92,
+    384.3,
+    " yaxsi"
+   ],
+   [
+    384.3,
+    384.54,
+    " ginay"
+   ],
+   [
+    384.54,
+    384.88,
+    " ishslatsiz"
+   ],
+   [
+    384.88,
+    385.2,
+    " boladi."
+   ]
+  ]
+ },
+ {
+  "start": 385.36,
+  "end": 386.58,
+  "text": "Unisi zor varyanti,",
+  "words": [
+   [
+    385.36,
+    385.8,
+    " Unisi"
+   ],
+   [
+    385.8,
+    386.1,
+    " zor"
+   ],
+   [
+    386.1,
+    386.58,
+    " varyanti,"
+   ]
+  ]
+ },
+ {
+  "start": 386.74,
+  "end": 388.1,
+  "text": "bu cronjobs qoyish,",
+  "words": [
+   [
+    386.74,
+    386.94,
+    " bu"
+   ],
+   [
+    386.94,
+    387.64,
+    " cronjobs"
+   ],
+   [
+    387.64,
+    388.1,
+    " qoyish,"
+   ]
+  ]
+ },
+ {
+  "start": 388.1,
+  "end": 389.22,
+  "text": "agar qlaudin uzige",
+  "words": [
+   [
+    388.1,
+    388.42,
+    " agar"
+   ],
+   [
+    388.42,
+    388.86,
+    " qlaudin"
+   ],
+   [
+    388.86,
+    389.22,
+    " uzige"
+   ]
+  ]
+ },
+ {
+  "start": 389.22,
+  "end": 390.86,
+  "text": "automation digan joygu utib,",
+  "words": [
+   [
+    389.22,
+    389.68,
+    " automation"
+   ],
+   [
+    389.68,
+    390.2,
+    " digan"
+   ],
+   [
+    390.2,
+    390.46,
+    " joygu"
+   ],
+   [
+    390.46,
+    390.86,
+    " utib,"
+   ]
+  ]
+ },
+ {
+  "start": 390.9,
+  "end": 392.3,
+  "text": "cronjobsini tallasiz",
+  "words": [
+   [
+    390.9,
+    391.8,
+    " cronjobsini"
+   ],
+   [
+    391.8,
+    392.3,
+    " tallasiz"
+   ]
+  ]
+ },
+ {
+  "start": 392.3,
+  "end": 393.9,
+  "text": "va irtalab soot ol diyo ki",
+  "words": [
+   [
+    392.3,
+    392.5,
+    " va"
+   ],
+   [
+    392.5,
+    393.04,
+    " irtalab"
+   ],
+   [
+    393.04,
+    393.28,
+    " soot"
+   ],
+   [
+    393.28,
+    393.56,
+    " ol"
+   ],
+   [
+    393.56,
+    393.76,
+    " diyo"
+   ],
+   [
+    393.76,
+    393.9,
+    " ki"
+   ]
+  ]
+ },
+ {
+  "start": 393.9,
+  "end": 395.04,
+  "text": "7-tani tallab qoysisiz,",
+  "words": [
+   [
+    393.9,
+    394.1,
+    " 7"
+   ],
+   [
+    394.1,
+    394.3,
+    "-tani"
+   ],
+   [
+    394.3,
+    394.6,
+    " tallab"
+   ],
+   [
+    394.6,
+    395.04,
+    " qoysisiz,"
+   ]
+  ]
+ },
+ {
+  "start": 395.06,
+  "end": 396.84,
+  "text": "va oddii bitdi mamni qiqili",
+  "words": [
+   [
+    395.06,
+    395.54,
+    " va"
+   ],
+   [
+    395.54,
+    395.96,
+    " oddii"
+   ],
+   [
+    395.96,
+    396.2,
+    " bitdi"
+   ],
+   [
+    396.2,
+    396.5,
+    " mamni"
+   ],
+   [
+    396.5,
+    396.84,
+    " qiqili"
+   ]
+  ]
+ },
+ {
+  "start": 396.84,
+  "end": 397.68,
+  "text": "besiz yos payaz.",
+  "words": [
+   [
+    396.84,
+    397.26,
+    " besiz"
+   ],
+   [
+    397.26,
+    397.44,
+    " yos"
+   ],
+   [
+    397.44,
+    397.68,
+    " payaz."
+   ]
+  ]
+ },
+ {
+  "start": 397.76,
+  "end": 399.22,
+  "text": "Misal uchun, irtalab hardoyim",
+  "words": [
+   [
+    397.76,
+    397.96,
+    " Misal"
+   ],
+   [
+    397.96,
+    398.24,
+    " uchun,"
+   ],
+   [
+    398.24,
+    398.76,
+    " irtalab"
+   ],
+   [
+    398.76,
+    399.22,
+    " hardoyim"
+   ]
+  ]
+ },
+ {
+  "start": 399.22,
+  "end": 401.0,
+  "text": "qanaqadur kalendar tikshirsindib.",
+  "words": [
+   [
+    399.22,
+    399.9,
+    " qanaqadur"
+   ],
+   [
+    399.9,
+    400.26,
+    " kalendar"
+   ],
+   [
+    400.26,
+    401.0,
+    " tikshirsindib."
+   ]
+  ]
+ },
+ {
+  "start": 401.04,
+  "end": 402.8,
+  "text": "Va bu, qlaudki irtalabdan",
+  "words": [
+   [
+    401.04,
+    401.3,
+    " Va"
+   ],
+   [
+    401.3,
+    401.48,
+    " bu,"
+   ],
+   [
+    401.6,
+    402.26,
+    " qlaudki"
+   ],
+   [
+    402.26,
+    402.8,
+    " irtalabdan"
+   ]
+  ]
+ },
+ {
+  "start": 402.8,
+  "end": 404.02,
+  "text": "qanaqadur butta wazifa beradi,",
+  "words": [
+   [
+    402.8,
+    403.18,
+    " qanaqadur"
+   ],
+   [
+    403.18,
+    403.36,
+    " butta"
+   ],
+   [
+    403.36,
+    403.62,
+    " wazifa"
+   ],
+   [
+    403.62,
+    404.02,
+    " beradi,"
+   ]
+  ]
+ },
+ {
+  "start": 404.12,
+  "end": 405.46,
+  "text": "va wazifa berligandan song",
+  "words": [
+   [
+    404.12,
+    404.44,
+    " va"
+   ],
+   [
+    404.44,
+    404.72,
+    " wazifa"
+   ],
+   [
+    404.72,
+    405.2,
+    " berligandan"
+   ],
+   [
+    405.2,
+    405.46,
+    " song"
+   ]
+  ]
+ },
+ {
+  "start": 405.46,
+  "end": 407.3,
+  "text": "bizani 5 sootli session-imizi",
+  "words": [
+   [
+    405.46,
+    405.72,
+    " bizani"
+   ],
+   [
+    405.72,
+    405.94,
+    " 5"
+   ],
+   [
+    405.94,
+    406.28,
+    " sootli"
+   ],
+   [
+    406.28,
+    406.98,
+    " session"
+   ],
+   [
+    406.98,
+    407.3,
+    "-imizi"
+   ]
+  ]
+ },
+ {
+  "start": 407.3,
+  "end": 408.38,
+  "text": "start beriladi.",
+  "words": [
+   [
+    407.3,
+    407.86,
+    " start"
+   ],
+   [
+    407.86,
+    408.38,
+    " beriladi."
+   ]
+  ]
+ },
+ {
+  "start": 408.5,
+  "end": 409.72,
+  "text": "To usiz 3-2 gunuschi,",
+  "words": [
+   [
+    408.5,
+    408.76,
+    " To"
+   ],
+   [
+    408.76,
+    409.0,
+    " usiz"
+   ],
+   [
+    409.0,
+    409.18,
+    " 3"
+   ],
+   [
+    409.18,
+    409.3,
+    "-2"
+   ],
+   [
+    409.3,
+    409.72,
+    " gunuschi,"
+   ]
+  ]
+ },
+ {
+  "start": 409.84,
+  "end": 410.9,
+  "text": "yana behi manolxizda",
+  "words": [
+   [
+    409.84,
+    410.08,
+    " yana"
+   ],
+   [
+    410.08,
+    410.32,
+    " behi"
+   ],
+   [
+    410.32,
+    410.9,
+    " manolxizda"
+   ]
+  ]
+ },
+ {
+  "start": 410.9,
+  "end": 412.92,
+  "text": "2-3 sootli vaxt boladi",
+  "words": [
+   [
+    410.9,
+    411.16,
+    " 2"
+   ],
+   [
+    411.16,
+    411.34,
+    "-3"
+   ],
+   [
+    411.34,
+    411.68,
+    " sootli"
+   ],
+   [
+    411.68,
+    412.64,
+    " vaxt"
+   ],
+   [
+    412.64,
+    412.92,
+    " boladi"
+   ]
+  ]
+ },
+ {
+  "start": 412.92,
+  "end": 413.5,
+  "text": "ishli olishki.",
+  "words": [
+   [
+    412.92,
+    413.18,
+    " ishli"
+   ],
+   [
+    413.18,
+    413.5,
+    " olishki."
+   ]
+  ]
+ },
+ {
+  "start": 413.64,
+  "end": 414.56,
+  "text": "Ultinchi layfrak,",
+  "words": [
+   [
+    413.64,
+    414.2,
+    " Ultinchi"
+   ],
+   [
+    414.2,
+    414.56,
+    " layfrak,"
+   ]
+  ]
+ },
+ {
+  "start": 414.7,
+  "end": 415.98,
+  "text": "connector va plug-illi.",
+  "words": [
+   [
+    414.7,
+    415.04,
+    " connector"
+   ],
+   [
+    415.04,
+    415.42,
+    " va"
+   ],
+   [
+    415.42,
+    415.74,
+    " plug"
+   ],
+   [
+    415.74,
+    415.98,
+    "-illi."
+   ]
+  ]
+ },
+ {
+  "start": 416.12,
+  "end": 417.56,
+  "text": "Kobchili mungi eti var qimidi,",
+  "words": [
+   [
+    416.12,
+    416.58,
+    " Kobchili"
+   ],
+   [
+    416.58,
+    416.86,
+    " mungi"
+   ],
+   [
+    416.86,
+    417.02,
+    " eti"
+   ],
+   [
+    417.02,
+    417.2,
+    " var"
+   ],
+   [
+    417.2,
+    417.56,
+    " qimidi,"
+   ]
+  ]
+ },
+ {
+  "start": 417.7,
+  "end": 418.84,
+  "text": "lekin qlaudizda,",
+  "words": [
+   [
+    417.7,
+    418.06,
+    " lekin"
+   ],
+   [
+    418.06,
+    418.84,
+    " qlaudizda,"
+   ]
+  ]
+ },
+ {
+  "start": 418.88,
+  "end": 420.42,
+  "text": "agar ma bu plus duymasini bosib",
+  "words": [
+   [
+    418.88,
+    419.16,
+    " agar"
+   ],
+   [
+    419.16,
+    419.28,
+    " ma"
+   ],
+   [
+    419.28,
+    419.42,
+    " bu"
+   ],
+   [
+    419.42,
+    419.68,
+    " plus"
+   ],
+   [
+    419.68,
+    420.14,
+    " duymasini"
+   ],
+   [
+    420.14,
+    420.42,
+    " bosib"
+   ]
+  ]
+ },
+ {
+  "start": 420.42,
+  "end": 421.6,
+  "text": "connectors qismigi otzi,",
+  "words": [
+   [
+    420.42,
+    420.74,
+    " connectors"
+   ],
+   [
+    420.74,
+    421.3,
+    " qismigi"
+   ],
+   [
+    421.3,
+    421.6,
+    " otzi,"
+   ]
+  ]
+ },
+ {
+  "start": 421.72,
+  "end": 423.94,
+  "text": "sisi xarkil MCP-li connectorli",
+  "words": [
+   [
+    421.72,
+    422.02,
+    " sisi"
+   ],
+   [
+    422.02,
+    422.58,
+    " xarkil"
+   ],
+   [
+    422.58,
+    423.12,
+    " MCP"
+   ],
+   [
+    423.12,
+    423.22,
+    "-li"
+   ],
+   [
+    423.22,
+    423.94,
+    " connectorli"
+   ]
+  ]
+ },
+ {
+  "start": 423.94,
+  "end": 425.44,
+  "text": "mamniqi yonuk turgen boladi.",
+  "words": [
+   [
+    423.94,
+    424.54,
+    " mamniqi"
+   ],
+   [
+    424.54,
+    424.86,
+    " yonuk"
+   ],
+   [
+    424.86,
+    425.12,
+    " turgen"
+   ],
+   [
+    425.12,
+    425.44,
+    " boladi."
+   ]
+  ]
+ },
+ {
+  "start": 425.58,
+  "end": 427.46,
+  "text": "Va buni yonuk turusini uziyam,",
+  "words": [
+   [
+    425.58,
+    425.9,
+    " Va"
+   ],
+   [
+    425.9,
+    426.18,
+    " buni"
+   ],
+   [
+    426.18,
+    426.46,
+    " yonuk"
+   ],
+   [
+    426.46,
+    426.86,
+    " turusini"
+   ],
+   [
+    426.86,
+    427.46,
+    " uziyam,"
+   ]
+  ]
+ },
+ {
+  "start": 427.5,
+  "end": 429.84,
+  "text": "sisi anti-limitizi sarflab qoyadi,",
+  "words": [
+   [
+    427.5,
+    428.0,
+    " sisi"
+   ],
+   [
+    428.0,
+    428.5,
+    " anti"
+   ],
+   [
+    428.5,
+    429.02,
+    "-limitizi"
+   ],
+   [
+    429.02,
+    429.44,
+    " sarflab"
+   ],
+   [
+    429.44,
+    429.84,
+    " qoyadi,"
+   ]
+  ]
+ },
+ {
+  "start": 429.84,
+  "end": 432.14,
+  "text": "sababi ulanisci da uzini kodlari",
+  "words": [
+   [
+    429.84,
+    430.38,
+    " sababi"
+   ],
+   [
+    430.38,
+    431.04,
+    " ulanisci"
+   ],
+   [
+    431.04,
+    431.16,
+    " da"
+   ],
+   [
+    431.16,
+    431.56,
+    " uzini"
+   ],
+   [
+    431.56,
+    432.14,
+    " kodlari"
+   ]
+  ]
+ },
+ {
+  "start": 432.14,
+  "end": 433.38,
+  "text": "va wazifalar bor,",
+  "words": [
+   [
+    432.14,
+    432.42,
+    " va"
+   ],
+   [
+    432.42,
+    433.1,
+    " wazifalar"
+   ],
+   [
+    433.1,
+    433.38,
+    " bor,"
+   ]
+  ]
+ },
+ {
+  "start": 433.52,
+  "end": 434.54,
+  "text": "prompt yozilgen boladi,",
+  "words": [
+   [
+    433.52,
+    433.76,
+    " prompt"
+   ],
+   [
+    433.76,
+    434.22,
+    " yozilgen"
+   ],
+   [
+    434.22,
+    434.54,
+    " boladi,"
+   ]
+  ]
+ },
+ {
+  "start": 434.62,
+  "end": 436.06,
+  "text": "harbitda yozgan xaberizdi,",
+  "words": [
+   [
+    434.62,
+    435.22,
+    " harbitda"
+   ],
+   [
+    435.22,
+    435.4,
+    " yozgan"
+   ],
+   [
+    435.4,
+    436.06,
+    " xaberizdi,"
+   ]
+  ]
+ },
+ {
+  "start": 436.08,
+  "end": 437.12,
+  "text": "qlaud uzu bor,",
+  "words": [
+   [
+    436.08,
+    436.6,
+    " qlaud"
+   ],
+   [
+    436.6,
+    436.94,
+    " uzu"
+   ],
+   [
+    436.94,
+    437.12,
+    " bor,"
+   ]
+  ]
+ },
+ {
+  "start": 437.16,
+  "end": 438.74,
+  "text": "xarbitda tulni ichigi kirib",
+  "words": [
+   [
+    437.16,
+    437.72,
+    " xarbitda"
+   ],
+   [
+    437.72,
+    438.1,
+    " tulni"
+   ],
+   [
+    438.1,
+    438.44,
+    " ichigi"
+   ],
+   [
+    438.44,
+    438.74,
+    " kirib"
+   ]
+  ]
+ },
+ {
+  "start": 438.74,
+  "end": 439.32,
+  "text": "uxib chikadi,",
+  "words": [
+   [
+    438.74,
+    439.02,
+    " uxib"
+   ],
+   [
+    439.02,
+    439.32,
+    " chikadi,"
+   ]
+  ]
+ },
+ {
+  "start": 439.4,
+  "end": 440.74,
+  "text": "kireymas malimotli bosiyam.",
+  "words": [
+   [
+    439.4,
+    439.84,
+    " kireymas"
+   ],
+   [
+    439.84,
+    440.32,
+    " malimotli"
+   ],
+   [
+    440.32,
+    440.74,
+    " bosiyam."
+   ]
+  ]
+ },
+ {
+  "start": 440.8,
+  "end": 442.14,
+  "text": "Shuniy uchun, agar sizgi",
+  "words": [
+   [
+    440.8,
+    441.24,
+    " Shuniy"
+   ],
+   [
+    441.24,
+    441.52,
+    " uchun,"
+   ],
+   [
+    441.54,
+    441.72,
+    " agar"
+   ],
+   [
+    441.72,
+    442.14,
+    " sizgi"
+   ]
+  ]
+ },
+ {
+  "start": 442.14,
+  "end": 443.9,
+  "text": "ushi tulni ishlatmi otgin bosiyiz,",
+  "words": [
+   [
+    442.14,
+    442.72,
+    " ushi"
+   ],
+   [
+    442.72,
+    442.98,
+    " tulni"
+   ],
+   [
+    442.98,
+    443.32,
+    " ishlatmi"
+   ],
+   [
+    443.32,
+    443.48,
+    " otgin"
+   ],
+   [
+    443.48,
+    443.9,
+    " bosiyiz,"
+   ]
+  ]
+ },
+ {
+  "start": 443.96,
+  "end": 445.74,
+  "text": "connectorni ishlatmi otgin bosiyiz,",
+  "words": [
+   [
+    443.96,
+    444.76,
+    " connectorni"
+   ],
+   [
+    444.76,
+    445.1,
+    " ishlatmi"
+   ],
+   [
+    445.1,
+    445.26,
+    " otgin"
+   ],
+   [
+    445.26,
+    445.74,
+    " bosiyiz,"
+   ]
+  ]
+ },
+ {
+  "start": 445.76,
+  "end": 446.88,
+  "text": "uchirib qoysis,",
+  "words": [
+   [
+    445.76,
+    446.58,
+    " uchirib"
+   ],
+   [
+    446.58,
+    446.88,
+    " qoysis,"
+   ]
+  ]
+ },
+ {
+  "start": 447.16,
+  "end": 448.6,
+  "text": "behi malol sisi qlaudiz",
+  "words": [
+   [
+    447.16,
+    447.46,
+    " behi"
+   ],
+   [
+    447.46,
+    447.72,
+    " malol"
+   ],
+   [
+    447.72,
+    448.06,
+    " sisi"
+   ],
+   [
+    448.06,
+    448.6,
+    " qlaudiz"
+   ]
+  ]
+ },
+ {
+  "start": 448.6,
+  "end": 449.6,
+  "text": "unchi kub tokenini",
+  "words": [
+   [
+    448.6,
+    448.88,
+    " unchi"
+   ],
+   [
+    448.88,
+    449.12,
+    " kub"
+   ],
+   [
+    449.12,
+    449.6,
+    " tokenini"
+   ]
+  ]
+ },
+ {
+  "start": 449.6,
+  "end": 450.92,
+  "text": "bilxudagi sarflab vormidi.",
+  "words": [
+   [
+    449.6,
+    450.22,
+    " bilxudagi"
+   ],
+   [
+    450.22,
+    450.64,
+    " sarflab"
+   ],
+   [
+    450.64,
+    450.92,
+    " vormidi."
+   ]
+  ]
+ },
+ {
+  "start": 451.12,
+  "end": 451.94,
+  "text": "Yittinchi layfrak,",
+  "words": [
+   [
+    451.12,
+    451.56,
+    " Yittinchi"
+   ],
+   [
+    451.56,
+    451.94,
+    " layfrak,"
+   ]
+  ]
+ },
+ {
+  "start": 452.1,
+  "end": 453.22,
+  "text": "togri madilini talash.",
+  "words": [
+   [
+    452.1,
+    452.42,
+    " togri"
+   ],
+   [
+    452.42,
+    452.86,
+    " madilini"
+   ],
+   [
+    452.86,
+    453.22,
+    " talash."
+   ]
+  ]
+ },
+ {
+  "start": 453.36,
+  "end": 455.1,
+  "text": "Man judeyim kobchili qodamni kuzetaman,",
+  "words": [
+   [
+    453.36,
+    453.54,
+    " Man"
+   ],
+   [
+    453.54,
+    453.94,
+    " judeyim"
+   ],
+   [
+    453.94,
+    454.26,
+    " kobchili"
+   ],
+   [
+    454.26,
+    454.58,
+    " qodamni"
+   ],
+   [
+    454.58,
+    455.1,
+    " kuzetaman,"
+   ]
+  ]
+ },
+ {
+  "start": 455.1,
+  "end": 456.66,
+  "text": "ula oddi ishlak yaxam",
+  "words": [
+   [
+    455.1,
+    455.52,
+    " ula"
+   ],
+   [
+    455.52,
+    455.9,
+    " oddi"
+   ],
+   [
+    455.9,
+    456.22,
+    " ishlak"
+   ],
+   [
+    456.22,
+    456.66,
+    " yaxam"
+   ]
+  ]
+ },
+ {
+  "start": 456.66,
+  "end": 458.4,
+  "text": "opus, yuki fable madilani",
+  "words": [
+   [
+    456.66,
+    457.3,
+    " opus,"
+   ],
+   [
+    457.3,
+    457.56,
+    " yuki"
+   ],
+   [
+    457.56,
+    457.9,
+    " fable"
+   ],
+   [
+    457.9,
+    458.4,
+    " madilani"
+   ]
+  ]
+ },
+ {
+  "start": 458.4,
+  "end": 459.4,
+  "text": "qoyib qilishadi.",
+  "words": [
+   [
+    458.4,
+    458.86,
+    " qoyib"
+   ],
+   [
+    458.86,
+    459.4,
+    " qilishadi."
+   ]
+  ]
+ },
+ {
+  "start": 459.48,
+  "end": 461.26,
+  "text": "Va bu ula judeyim kob",
+  "words": [
+   [
+    459.48,
+    459.66,
+    " Va"
+   ],
+   [
+    459.66,
+    459.88,
+    " bu"
+   ],
+   [
+    459.88,
+    460.24,
+    " ula"
+   ],
+   [
+    460.24,
+    460.98,
+    " judeyim"
+   ],
+   [
+    460.98,
+    461.26,
+    " kob"
+   ]
+  ]
+ },
+ {
+  "start": 461.26,
+  "end": 462.64,
+  "text": "tokenini sarflashki",
+  "words": [
+   [
+    461.26,
+    462.04,
+    " tokenini"
+   ],
+   [
+    462.04,
+    462.64,
+    " sarflashki"
+   ]
+  ]
+ },
+ {
+  "start": 462.64,
+  "end": 463.94,
+  "text": "togri keterib qoyadi.",
+  "words": [
+   [
+    462.64,
+    463.26,
+    " togri"
+   ],
+   [
+    463.26,
+    463.64,
+    " keterib"
+   ],
+   [
+    463.64,
+    463.94,
+    " qoyadi."
+   ]
+  ]
+ },
+ {
+  "start": 464.02,
+  "end": 465.22,
+  "text": "Chunki judeyim kob adam",
+  "words": [
+   [
+    464.02,
+    464.32,
+    " Chunki"
+   ],
+   [
+    464.32,
+    464.68,
+    " judeyim"
+   ],
+   [
+    464.68,
+    464.92,
+    " kob"
+   ],
+   [
+    464.92,
+    465.22,
+    " adam"
+   ]
+  ]
+ },
+ {
+  "start": 465.22,
+  "end": 466.42,
+  "text": "uzu qaisi madilini",
+  "words": [
+   [
+    465.22,
+    465.6,
+    " uzu"
+   ],
+   [
+    465.6,
+    465.98,
+    " qaisi"
+   ],
+   [
+    465.98,
+    466.42,
+    " madilini"
+   ]
+  ]
+ },
+ {
+  "start": 466.42,
+  "end": 467.22,
+  "text": "qanaqi effort,",
+  "words": [
+   [
+    466.42,
+    466.82,
+    " qanaqi"
+   ],
+   [
+    466.82,
+    467.22,
+    " effort,"
+   ]
+  ]
+ },
+ {
+  "start": 467.4,
+  "end": 468.92,
+  "text": "yani kuchu bilan ishlatishi bilmidib.",
+  "words": [
+   [
+    467.4,
+    467.56,
+    " yani"
+   ],
+   [
+    467.56,
+    467.84,
+    " kuchu"
+   ],
+   [
+    467.84,
+    468.08,
+    " bilan"
+   ],
+   [
+    468.08,
+    468.46,
+    " ishlatishi"
+   ],
+   [
+    468.46,
+    468.92,
+    " bilmidib."
+   ]
+  ]
+ },
+ {
+  "start": 469.02,
+  "end": 470.18,
+  "text": "Kili oziman sizgi",
+  "words": [
+   [
+    469.02,
+    469.4,
+    " Kili"
+   ],
+   [
+    469.4,
+    469.78,
+    " oziman"
+   ],
+   [
+    469.78,
+    470.18,
+    " sizgi"
+   ]
+  ]
+ },
+ {
+  "start": 470.18,
+  "end": 471.62,
+  "text": "oddi biti jadval orqali,",
+  "words": [
+   [
+    470.18,
+    470.58,
+    " oddi"
+   ],
+   [
+    470.58,
+    470.9,
+    " biti"
+   ],
+   [
+    470.9,
+    471.22,
+    " jadval"
+   ],
+   [
+    471.22,
+    471.62,
+    " orqali,"
+   ]
+  ]
+ },
+ {
+  "start": 471.78,
+  "end": 473.82,
+  "text": "qaisi madilini qaisi kuchu orqali,",
+  "words": [
+   [
+    471.78,
+    472.4,
+    " qaisi"
+   ],
+   [
+    472.4,
+    472.8,
+    " madilini"
+   ],
+   [
+    472.8,
+    473.2,
+    " qaisi"
+   ],
+   [
+    473.2,
+    473.42,
+    " kuchu"
+   ],
+   [
+    473.42,
+    473.82,
+    " orqali,"
+   ]
+  ]
+ },
+ {
+  "start": 473.98,
+  "end": 475.94,
+  "text": "kanday sharoyotligi ishlatishizi",
+  "words": [
+   [
+    473.98,
+    474.82,
+    " kanday"
+   ],
+   [
+    474.82,
+    475.34,
+    " sharoyotligi"
+   ],
+   [
+    475.34,
+    475.94,
+    " ishlatishizi"
+   ]
+  ]
+ },
+ {
+  "start": 475.94,
+  "end": 476.64,
+  "text": "chuntira bereman.",
+  "words": [
+   [
+    475.94,
+    476.32,
+    " chuntira"
+   ],
+   [
+    476.32,
+    476.64,
+    " bereman."
+   ]
+  ]
+ },
+ {
+  "start": 476.8,
+  "end": 478.36,
+  "text": "Qob, uzu siz agar qlaudini",
+  "words": [
+   [
+    476.8,
+    477.08,
+    " Qob,"
+   ],
+   [
+    477.1,
+    477.32,
+    " uzu"
+   ],
+   [
+    477.32,
+    477.48,
+    " siz"
+   ],
+   [
+    477.48,
+    477.86,
+    " agar"
+   ],
+   [
+    477.86,
+    478.36,
+    " qlaudini"
+   ]
+  ]
+ },
+ {
+  "start": 478.36,
+  "end": 480.32,
+  "text": "Bipul Tekin versiyasidi bosiyiz,",
+  "words": [
+   [
+    478.36,
+    479.06,
+    " Bipul"
+   ],
+   [
+    479.06,
+    479.38,
+    " Tekin"
+   ],
+   [
+    479.38,
+    479.88,
+    " versiyasidi"
+   ],
+   [
+    479.88,
+    480.32,
+    " bosiyiz,"
+   ]
+  ]
+ },
+ {
+  "start": 480.36,
+  "end": 481.86,
+  "text": "sizda fakat gini ikita madil bar.",
+  "words": [
+   [
+    480.36,
+    480.58,
+    " sizda"
+   ],
+   [
+    480.58,
+    480.9,
+    " fakat"
+   ],
+   [
+    480.9,
+    481.06,
+    " gini"
+   ],
+   [
+    481.06,
+    481.38,
+    " ikita"
+   ],
+   [
+    481.38,
+    481.68,
+    " madil"
+   ],
+   [
+    481.68,
+    481.86,
+    " bar."
+   ]
+  ]
+ },
+ {
+  "start": 481.86,
+  "end": 484.16,
+  "text": "Birincisi bu xaiku, ikincisi bu sonit.",
+  "words": [
+   [
+    481.86,
+    482.38,
+    " Birincisi"
+   ],
+   [
+    482.38,
+    482.54,
+    " bu"
+   ],
+   [
+    482.54,
+    482.9,
+    " xaiku,"
+   ],
+   [
+    483.1,
+    483.6,
+    " ikincisi"
+   ],
+   [
+    483.6,
+    483.78,
+    " bu"
+   ],
+   [
+    483.78,
+    484.16,
+    " sonit."
+   ]
+  ]
+ },
+ {
+  "start": 484.24,
+  "end": 485.68,
+  "text": "Xaiku madili bu judeyim arzon",
+  "words": [
+   [
+    484.24,
+    484.5,
+    " Xaiku"
+   ],
+   [
+    484.5,
+    484.84,
+    " madili"
+   ],
+   [
+    484.84,
+    485.0,
+    " bu"
+   ],
+   [
+    485.0,
+    485.28,
+    " judeyim"
+   ],
+   [
+    485.28,
+    485.68,
+    " arzon"
+   ]
+  ]
+ },
+ {
+  "start": 485.68,
+  "end": 487.78,
+  "text": "va qlaudini enk tez madilidan biri.",
+  "words": [
+   [
+    485.68,
+    485.94,
+    " va"
+   ],
+   [
+    485.94,
+    486.48,
+    " qlaudini"
+   ],
+   [
+    486.48,
+    486.92,
+    " enk"
+   ],
+   [
+    486.92,
+    487.12,
+    " tez"
+   ],
+   [
+    487.12,
+    487.58,
+    " madilidan"
+   ],
+   [
+    487.58,
+    487.78,
+    " biri."
+   ]
+  ]
+ },
+ {
+  "start": 487.88,
+  "end": 489.26,
+  "text": "A sonit madili isi",
+  "words": [
+   [
+    487.88,
+    488.26,
+    " A"
+   ],
+   [
+    488.26,
+    488.66,
+    " sonit"
+   ],
+   [
+    488.66,
+    489.0,
+    " madili"
+   ],
+   [
+    489.0,
+    489.26,
+    " isi"
+   ]
+  ]
+ },
+ {
+  "start": 489.26,
+  "end": 491.26,
+  "text": "xaiku madilidan aqili rog",
+  "words": [
+   [
+    489.26,
+    489.74,
+    " xaiku"
+   ],
+   [
+    489.74,
+    490.28,
+    " madilidan"
+   ],
+   [
+    490.28,
+    490.76,
+    " aqili"
+   ],
+   [
+    490.76,
+    491.26,
+    " rog"
+   ]
+  ]
+ },
+ {
+  "start": 491.26,
+  "end": 493.2,
+  "text": "va undan sal siki rog.",
+  "words": [
+   [
+    491.26,
+    491.78,
+    " va"
+   ],
+   [
+    491.78,
+    492.26,
+    " undan"
+   ],
+   [
+    492.26,
+    492.5,
+    " sal"
+   ],
+   [
+    492.5,
+    492.8,
+    " siki"
+   ],
+   [
+    492.8,
+    493.2,
+    " rog."
+   ]
+  ]
+ },
+ {
+  "start": 493.2,
+  "end": 494.44,
+  "text": "Lekin xaikudan kore",
+  "words": [
+   [
+    493.2,
+    493.62,
+    " Lekin"
+   ],
+   [
+    493.62,
+    494.14,
+    " xaikudan"
+   ],
+   [
+    494.14,
+    494.44,
+    " kore"
+   ]
+  ]
+ },
+ {
+  "start": 494.44,
+  "end": 496.3,
+  "text": "anchi aqili rog bogayalligi tifayli",
+  "words": [
+   [
+    494.44,
+    494.84,
+    " anchi"
+   ],
+   [
+    494.84,
+    495.18,
+    " aqili"
+   ],
+   [
+    495.18,
+    495.44,
+    " rog"
+   ],
+   [
+    495.44,
+    495.92,
+    " bogayalligi"
+   ],
+   [
+    495.92,
+    496.3,
+    " tifayli"
+   ]
+  ]
+ },
+ {
+  "start": 496.3,
+  "end": 498.9,
+  "text": "siz sonitdan kobrog foydalani shiz kerey.",
+  "words": [
+   [
+    496.3,
+    496.82,
+    " siz"
+   ],
+   [
+    496.82,
+    497.54,
+    " sonitdan"
+   ],
+   [
+    497.54,
+    498.0,
+    " kobrog"
+   ],
+   [
+    498.0,
+    498.46,
+    " foydalani"
+   ],
+   [
+    498.46,
+    498.66,
+    " shiz"
+   ],
+   [
+    498.66,
+    498.9,
+    " kerey."
+   ]
+  ]
+ },
+ {
+  "start": 499.0,
+  "end": 499.98,
+  "text": "Lekin agar siz",
+  "words": [
+   [
+    499.0,
+    499.46,
+    " Lekin"
+   ],
+   [
+    499.46,
+    499.72,
+    " agar"
+   ],
+   [
+    499.72,
+    499.98,
+    " siz"
+   ]
+  ]
+ },
+ {
+  "start": 499.98,
+  "end": 502.0,
+  "text": "qlaudini yigirma dolarili planini",
+  "words": [
+   [
+    499.98,
+    500.7,
+    " qlaudini"
+   ],
+   [
+    500.7,
+    501.1,
+    " yigirma"
+   ],
+   [
+    501.1,
+    501.54,
+    " dolarili"
+   ],
+   [
+    501.54,
+    502.0,
+    " planini"
+   ]
+  ]
+ },
+ {
+  "start": 502.0,
+  "end": 503.06,
+  "text": "sotvogyan bosiyiz,",
+  "words": [
+   [
+    502.0,
+    502.52,
+    " sotvogyan"
+   ],
+   [
+    502.52,
+    503.06,
+    " bosiyiz,"
+   ]
+  ]
+ },
+ {
+  "start": 503.08,
+  "end": 504.9,
+  "text": "sizgi yana biti yingi madili koshiladi.",
+  "words": [
+   [
+    503.08,
+    503.42,
+    " sizgi"
+   ],
+   [
+    503.42,
+    503.64,
+    " yana"
+   ],
+   [
+    503.64,
+    503.86,
+    " biti"
+   ],
+   [
+    503.86,
+    504.2,
+    " yingi"
+   ],
+   [
+    504.2,
+    504.46,
+    " madili"
+   ],
+   [
+    504.46,
+    504.9,
+    " koshiladi."
+   ]
+  ]
+ },
+ {
+  "start": 505.0,
+  "end": 507.06,
+  "text": "Va bu madilini nomi opus madili.",
+  "words": [
+   [
+    505.0,
+    505.38,
+    " Va"
+   ],
+   [
+    505.38,
+    505.52,
+    " bu"
+   ],
+   [
+    505.52,
+    505.96,
+    " madilini"
+   ],
+   [
+    505.96,
+    506.28,
+    " nomi"
+   ],
+   [
+    506.28,
+    506.7,
+    " opus"
+   ],
+   [
+    506.7,
+    507.06,
+    " madili."
+   ]
+  ]
+ },
+ {
+  "start": 507.16,
+  "end": 509.62,
+  "text": "Opus madili torri seni qibetkanda",
+  "words": [
+   [
+    507.16,
+    507.82,
+    " Opus"
+   ],
+   [
+    507.82,
+    508.2,
+    " madili"
+   ],
+   [
+    508.2,
+    508.88,
+    " torri"
+   ],
+   [
+    508.88,
+    509.02,
+    " seni"
+   ],
+   [
+    509.02,
+    509.62,
+    " qibetkanda"
+   ]
+  ]
+ },
+ {
+  "start": 509.62,
+  "end": 511.6,
+  "text": "xozurki aynan bugunki kundaki",
+  "words": [
+   [
+    509.62,
+    510.24,
+    " xozurki"
+   ],
+   [
+    510.24,
+    510.72,
+    " aynan"
+   ],
+   [
+    510.72,
+    511.24,
+    " bugunki"
+   ],
+   [
+    511.24,
+    511.6,
+    " kundaki"
+   ]
+  ]
+ },
+ {
+  "start": 511.6,
+  "end": 513.22,
+  "text": "opus 505 madili",
+  "words": [
+   [
+    511.6,
+    512.36,
+    " opus"
+   ],
+   [
+    512.36,
+    512.84,
+    " 505"
+   ],
+   [
+    512.84,
+    513.22,
+    " madili"
+   ]
+  ]
+ },
+ {
+  "start": 513.22,
+  "end": 516.04,
+  "text": "duniyodaki enk zor top madillardan biri.",
+  "words": [
+   [
+    513.22,
+    514.1,
+    " duniyodaki"
+   ],
+   [
+    514.1,
+    514.52,
+    " enk"
+   ],
+   [
+    514.52,
+    514.72,
+    " zor"
+   ],
+   [
+    514.72,
+    515.06,
+    " top"
+   ],
+   [
+    515.06,
+    515.72,
+    " madillardan"
+   ],
+   [
+    515.72,
+    516.04,
+    " biri."
+   ]
+  ]
+ },
+ {
+  "start": 516.18,
+  "end": 518.18,
+  "text": "U madil xaiku sonitdan",
+  "words": [
+   [
+    516.18,
+    516.4,
+    " U"
+   ],
+   [
+    516.4,
+    516.9,
+    " madil"
+   ],
+   [
+    516.9,
+    517.34,
+    " xaiku"
+   ],
+   [
+    517.34,
+    518.18,
+    " sonitdan"
+   ]
+  ]
+ },
+ {
+  "start": 518.18,
+  "end": 519.36,
+  "text": "anchi aqili rog",
+  "words": [
+   [
+    518.18,
+    518.64,
+    " anchi"
+   ],
+   [
+    518.64,
+    519.02,
+    " aqili"
+   ],
+   [
+    519.02,
+    519.36,
+    " rog"
+   ]
+  ]
+ },
+ {
+  "start": 519.36,
+  "end": 521.0,
+  "text": "lekin ishla shiqam judeqam siki.",
+  "words": [
+   [
+    519.36,
+    519.64,
+    " lekin"
+   ],
+   [
+    519.64,
+    519.98,
+    " ishla"
+   ],
+   [
+    519.98,
+    520.3,
+    " shiqam"
+   ],
+   [
+    520.3,
+    520.76,
+    " judeqam"
+   ],
+   [
+    520.76,
+    521.0,
+    " siki."
+   ]
+  ]
+ },
+ {
+  "start": 521.14,
+  "end": 521.88,
+  "text": "Undan ki yenisi",
+  "words": [
+   [
+    521.14,
+    521.5,
+    " Undan"
+   ],
+   [
+    521.5,
+    521.64,
+    " ki"
+   ],
+   [
+    521.64,
+    521.88,
+    " yenisi"
+   ]
+  ]
+ },
+ {
+  "start": 521.88,
+  "end": 524.4,
+  "text": "agar siz maxiyoki ultra plandi bosiyiz,",
+  "words": [
+   [
+    521.88,
+    522.28,
+    " agar"
+   ],
+   [
+    522.28,
+    522.46,
+    " siz"
+   ],
+   [
+    522.46,
+    523.06,
+    " maxiyoki"
+   ],
+   [
+    523.06,
+    523.4,
+    " ultra"
+   ],
+   [
+    523.4,
+    523.82,
+    " plandi"
+   ],
+   [
+    523.82,
+    524.4,
+    " bosiyiz,"
+   ]
+  ]
+ },
+ {
+  "start": 524.42,
+  "end": 526.0,
+  "text": "sizgi yana biti yingi madil",
+  "words": [
+   [
+    524.42,
+    524.82,
+    " sizgi"
+   ],
+   [
+    524.82,
+    525.08,
+    " yana"
+   ],
+   [
+    525.08,
+    525.3,
+    " biti"
+   ],
+   [
+    525.3,
+    525.7,
+    " yingi"
+   ],
+   [
+    525.7,
+    526.0,
+    " madil"
+   ]
+  ]
+ },
+ {
+  "start": 526.0,
+  "end": 527.28,
+  "text": "fable madili koshiladi.",
+  "words": [
+   [
+    526.0,
+    526.44,
+    " fable"
+   ],
+   [
+    526.44,
+    526.86,
+    " madili"
+   ],
+   [
+    526.86,
+    527.28,
+    " koshiladi."
+   ]
+  ]
+ },
+ {
+  "start": 527.38,
+  "end": 529.12,
+  "text": "Bu qlaudini enk kushli suni intilik",
+  "words": [
+   [
+    527.38,
+    527.54,
+    " Bu"
+   ],
+   [
+    527.54,
+    528.02,
+    " qlaudini"
+   ],
+   [
+    528.02,
+    528.4,
+    " enk"
+   ],
+   [
+    528.4,
+    528.56,
+    " kushli"
+   ],
+   [
+    528.56,
+    528.88,
+    " suni"
+   ],
+   [
+    528.88,
+    529.12,
+    " intilik"
+   ]
+  ]
+ },
+ {
+  "start": 529.12,
+  "end": 530.28,
+  "text": "madil oylasi bolib,",
+  "words": [
+   [
+    529.12,
+    529.52,
+    " madil"
+   ],
+   [
+    529.52,
+    529.96,
+    " oylasi"
+   ],
+   [
+    529.96,
+    530.28,
+    " bolib,"
+   ]
+  ]
+ },
+ {
+  "start": 530.3,
+  "end": 531.18,
+  "text": "unda xar doyan",
+  "words": [
+   [
+    530.3,
+    530.6,
+    " unda"
+   ],
+   [
+    530.6,
+    530.88,
+    " xar"
+   ],
+   [
+    530.88,
+    531.18,
+    " doyan"
+   ]
+  ]
+ },
+ {
+  "start": 531.18,
+  "end": 532.3,
+  "text": "agar yingi madil xixse",
+  "words": [
+   [
+    531.18,
+    531.48,
+    " agar"
+   ],
+   [
+    531.48,
+    531.76,
+    " yingi"
+   ],
+   [
+    531.76,
+    532.0,
+    " madil"
+   ],
+   [
+    532.0,
+    532.3,
+    " xixse"
+   ]
+  ]
+ },
+ {
+  "start": 532.3,
+  "end": 533.84,
+  "text": "xamma qoygan madillladan",
+  "words": [
+   [
+    532.3,
+    532.88,
+    " xamma"
+   ],
+   [
+    532.88,
+    533.2,
+    " qoygan"
+   ],
+   [
+    533.2,
+    533.84,
+    " madillladan"
+   ]
+  ]
+ },
+ {
+  "start": 533.84,
+  "end": 535.02,
+  "text": "judeqam zor bolib xikadi",
+  "words": [
+   [
+    533.84,
+    534.24,
+    " judeqam"
+   ],
+   [
+    534.24,
+    534.46,
+    " zor"
+   ],
+   [
+    534.46,
+    534.76,
+    " bolib"
+   ],
+   [
+    534.76,
+    535.02,
+    " xikadi"
+   ]
+  ]
+ },
+ {
+  "start": 535.02,
+  "end": 536.94,
+  "text": "va narxiyom judeyom qimat",
+  "words": [
+   [
+    535.02,
+    535.54,
+    " va"
+   ],
+   [
+    535.54,
+    536.4,
+    " narxiyom"
+   ],
+   [
+    536.4,
+    536.7,
+    " judeyom"
+   ],
+   [
+    536.7,
+    536.94,
+    " qimat"
+   ]
+  ]
+ },
+ {
+  "start": 536.94,
+  "end": 539.24,
+  "text": "va unu ishla shiqam judeqam siki.",
+  "words": [
+   [
+    536.94,
+    537.36,
+    " va"
+   ],
+   [
+    537.36,
+    537.56,
+    " unu"
+   ],
+   [
+    537.56,
+    537.78,
+    " ishla"
+   ],
+   [
+    537.78,
+    538.3,
+    " shiqam"
+   ],
+   [
+    538.3,
+    538.98,
+    " judeqam"
+   ],
+   [
+    538.98,
+    539.24,
+    " siki."
+   ]
+  ]
+ },
+ {
+  "start": 539.38,
+  "end": 540.34,
+  "text": "Ho, biza bilboldik",
+  "words": [
+   [
+    539.38,
+    539.58,
+    " Ho,"
+   ],
+   [
+    539.64,
+    539.88,
+    " biza"
+   ],
+   [
+    539.88,
+    540.34,
+    " bilboldik"
+   ]
+  ]
+ },
+ {
+  "start": 540.34,
+  "end": 541.56,
+  "text": "biza di turxil madil bar.",
+  "words": [
+   [
+    540.34,
+    540.54,
+    " biza"
+   ],
+   [
+    540.54,
+    540.66,
+    " di"
+   ],
+   [
+    540.66,
+    541.06,
+    " turxil"
+   ],
+   [
+    541.06,
+    541.36,
+    " madil"
+   ],
+   [
+    541.36,
+    541.56,
+    " bar."
+   ]
+  ]
+ },
+ {
+  "start": 541.7,
+  "end": 543.56,
+  "text": "Va endi olaani uzini effort xam var.",
+  "words": [
+   [
+    541.7,
+    541.84,
+    " Va"
+   ],
+   [
+    541.84,
+    542.14,
+    " endi"
+   ],
+   [
+    542.14,
+    542.42,
+    " olaani"
+   ],
+   [
+    542.42,
+    542.74,
+    " uzini"
+   ],
+   [
+    542.74,
+    543.12,
+    " effort"
+   ],
+   [
+    543.12,
+    543.44,
+    " xam"
+   ],
+   [
+    543.44,
+    543.56,
+    " var."
+   ]
+  ]
+ },
+ {
+  "start": 543.66,
+  "end": 545.52,
+  "text": "Effort digani bu ushe madil",
+  "words": [
+   [
+    543.66,
+    544.02,
+    " Effort"
+   ],
+   [
+    544.02,
+    544.32,
+    " digani"
+   ],
+   [
+    544.32,
+    544.58,
+    " bu"
+   ],
+   [
+    544.58,
+    545.2,
+    " ushe"
+   ],
+   [
+    545.2,
+    545.52,
+    " madil"
+   ]
+  ]
+ },
+ {
+  "start": 545.52,
+  "end": 547.14,
+  "text": "qanchi bar kuchi bilan ishlasib.",
+  "words": [
+   [
+    545.52,
+    545.92,
+    " qanchi"
+   ],
+   [
+    545.92,
+    546.08,
+    " bar"
+   ],
+   [
+    546.08,
+    546.42,
+    " kuchi"
+   ],
+   [
+    546.42,
+    546.7,
+    " bilan"
+   ],
+   [
+    546.7,
+    547.14,
+    " ishlasib."
+   ]
+  ]
+ },
+ {
+  "start": 547.22,
+  "end": 549.0,
+  "text": "Qlaudda biza di bishqil effort bar.",
+  "words": [
+   [
+    547.22,
+    547.7,
+    " Qlaudda"
+   ],
+   [
+    547.7,
+    547.88,
+    " biza"
+   ],
+   [
+    547.88,
+    548.04,
+    " di"
+   ],
+   [
+    548.04,
+    548.4,
+    " bishqil"
+   ],
+   [
+    548.4,
+    548.72,
+    " effort"
+   ],
+   [
+    548.72,
+    549.0,
+    " bar."
+   ]
+  ]
+ },
+ {
+  "start": 549.14,
+  "end": 550.26,
+  "text": "Lo bu enk fasi,",
+  "words": [
+   [
+    549.14,
+    549.38,
+    " Lo"
+   ],
+   [
+    549.38,
+    549.66,
+    " bu"
+   ],
+   [
+    549.66,
+    550.04,
+    " enk"
+   ],
+   [
+    550.04,
+    550.26,
+    " fasi,"
+   ]
+  ]
+ },
+ {
+  "start": 550.4,
+  "end": 552.38,
+  "text": "yani siz xaragadur lo ni tallab,",
+  "words": [
+   [
+    550.4,
+    550.7,
+    " yani"
+   ],
+   [
+    550.7,
+    550.92,
+    " siz"
+   ],
+   [
+    550.92,
+    551.4,
+    " xaragadur"
+   ],
+   [
+    551.4,
+    551.78,
+    " lo"
+   ],
+   [
+    551.78,
+    551.96,
+    " ni"
+   ],
+   [
+    551.96,
+    552.38,
+    " tallab,"
+   ]
+  ]
+ },
+ {
+  "start": 552.4,
+  "end": 554.18,
+  "text": "misal chung sonit madilini tallasiz,",
+  "words": [
+   [
+    552.4,
+    552.64,
+    " misal"
+   ],
+   [
+    552.64,
+    552.84,
+    " chung"
+   ],
+   [
+    552.84,
+    553.2,
+    " sonit"
+   ],
+   [
+    553.2,
+    553.7,
+    " madilini"
+   ],
+   [
+    553.7,
+    554.18,
+    " tallasiz,"
+   ]
+  ]
+ },
+ {
+  "start": 554.32,
+  "end": 555.64,
+  "text": "sonit madili judeyom ki",
+  "words": [
+   [
+    554.32,
+    554.82,
+    " sonit"
+   ],
+   [
+    554.82,
+    555.14,
+    " madili"
+   ],
+   [
+    555.14,
+    555.54,
+    " judeyom"
+   ],
+   [
+    555.54,
+    555.64,
+    " ki"
+   ]
+  ]
+ },
+ {
+  "start": 555.64,
+  "end": 556.96,
+  "text": "uzini xaragit qimaslan",
+  "words": [
+   [
+    555.64,
+    556.04,
+    " uzini"
+   ],
+   [
+    556.04,
+    556.42,
+    " xaragit"
+   ],
+   [
+    556.42,
+    556.96,
+    " qimaslan"
+   ]
+  ]
+ },
+ {
+  "start": 556.96,
+  "end": 558.54,
+  "text": "siz bergan vazifani bacaradi.",
+  "words": [
+   [
+    556.96,
+    557.38,
+    " siz"
+   ],
+   [
+    557.38,
+    557.7,
+    " bergan"
+   ],
+   [
+    557.7,
+    558.12,
+    " vazifani"
+   ],
+   [
+    558.12,
+    558.54,
+    " bacaradi."
+   ]
+  ]
+ },
+ {
+  "start": 558.66,
+  "end": 560.7,
+  "text": "Agar siz opus madilini tallab,",
+  "words": [
+   [
+    558.66,
+    559.14,
+    " Agar"
+   ],
+   [
+    559.14,
+    559.32,
+    " siz"
+   ],
+   [
+    559.32,
+    559.82,
+    " opus"
+   ],
+   [
+    559.82,
+    560.26,
+    " madilini"
+   ],
+   [
+    560.26,
+    560.7,
+    " tallab,"
+   ]
+  ]
+ },
+ {
+  "start": 560.7,
+  "end": 562.62,
+  "text": "xay, yoki, maxigi qoyvasiz,",
+  "words": [
+   [
+    560.7,
+    561.08,
+    " xay,"
+   ],
+   [
+    561.1,
+    561.48,
+    " yoki,"
+   ],
+   [
+    561.48,
+    562.1,
+    " maxigi"
+   ],
+   [
+    562.1,
+    562.62,
+    " qoyvasiz,"
+   ]
+  ]
+ },
+ {
+  "start": 562.72,
+  "end": 565.22,
+  "text": "opus madili kov vaqtini sariflab,",
+  "words": [
+   [
+    562.72,
+    563.56,
+    " opus"
+   ],
+   [
+    563.56,
+    563.92,
+    " madili"
+   ],
+   [
+    563.92,
+    564.3,
+    " kov"
+   ],
+   [
+    564.3,
+    564.7,
+    " vaqtini"
+   ],
+   [
+    564.7,
+    565.22,
+    " sariflab,"
+   ]
+  ]
+ },
+ {
+  "start": 565.34,
+  "end": 567.14,
+  "text": "ushe mauzun ichigi kopiroq kirib,",
+  "words": [
+   [
+    565.34,
+    565.58,
+    " ushe"
+   ],
+   [
+    565.58,
+    566.04,
+    " mauzun"
+   ],
+   [
+    566.04,
+    566.34,
+    " ichigi"
+   ],
+   [
+    566.34,
+    566.84,
+    " kopiroq"
+   ],
+   [
+    566.84,
+    567.14,
+    " kirib,"
+   ]
+  ]
+ },
+ {
+  "start": 567.14,
+  "end": 569.44,
+  "text": "vazifani yaksiroq bacarsiki xaragit qiladi,",
+  "words": [
+   [
+    567.14,
+    567.82,
+    " vazifani"
+   ],
+   [
+    567.82,
+    568.36,
+    " yaksiroq"
+   ],
+   [
+    568.36,
+    568.78,
+    " bacarsiki"
+   ],
+   [
+    568.78,
+    569.06,
+    " xaragit"
+   ],
+   [
+    569.06,
+    569.44,
+    " qiladi,"
+   ]
+  ]
+ },
+ {
+  "start": 569.44,
+  "end": 571.16,
+  "text": "va judeyom kop oylidi.",
+  "words": [
+   [
+    569.44,
+    569.8,
+    " va"
+   ],
+   [
+    569.8,
+    570.36,
+    " judeyom"
+   ],
+   [
+    570.36,
+    570.58,
+    " kop"
+   ],
+   [
+    570.58,
+    571.16,
+    " oylidi."
+   ]
+  ]
+ },
+ {
+  "start": 571.3,
+  "end": 573.94,
+  "text": "Shuniyon shun, agar sizda beruotgan vazifeyiz,",
+  "words": [
+   [
+    571.3,
+    571.66,
+    " Shuniyon"
+   ],
+   [
+    571.66,
+    571.84,
+    " shun,"
+   ],
+   [
+    571.92,
+    572.2,
+    " agar"
+   ],
+   [
+    572.2,
+    572.6,
+    " sizda"
+   ],
+   [
+    572.6,
+    573.26,
+    " beruotgan"
+   ],
+   [
+    573.26,
+    573.94,
+    " vazifeyiz,"
+   ]
+  ]
+ },
+ {
+  "start": 573.98,
+  "end": 576.02,
+  "text": "qar odibiddi dokumenti ukib chigayish,",
+  "words": [
+   [
+    573.98,
+    574.28,
+    " qar"
+   ],
+   [
+    574.28,
+    574.9,
+    " odibiddi"
+   ],
+   [
+    574.9,
+    575.42,
+    " dokumenti"
+   ],
+   [
+    575.42,
+    575.66,
+    " ukib"
+   ],
+   [
+    575.66,
+    576.02,
+    " chigayish,"
+   ]
+  ]
+ },
+ {
+  "start": 576.02,
+  "end": 577.1,
+  "text": "yoki odibiddi narsani,",
+  "words": [
+   [
+    576.02,
+    576.16,
+    " yoki"
+   ],
+   [
+    576.16,
+    576.7,
+    " odibiddi"
+   ],
+   [
+    576.7,
+    577.1,
+    " narsani,"
+   ]
+  ]
+ },
+ {
+  "start": 577.22,
+  "end": 578.12,
+  "text": "prosta rangini,",
+  "words": [
+   [
+    577.22,
+    577.74,
+    " prosta"
+   ],
+   [
+    577.74,
+    578.12,
+    " rangini,"
+   ]
+  ]
+ },
+ {
+  "start": 578.22,
+  "end": 580.24,
+  "text": "yoki shaklini uzgaterish kerey boladygan bose,",
+  "words": [
+   [
+    578.22,
+    578.44,
+    " yoki"
+   ],
+   [
+    578.44,
+    578.8,
+    " shaklini"
+   ],
+   [
+    578.8,
+    579.4,
+    " uzgaterish"
+   ],
+   [
+    579.4,
+    579.64,
+    " kerey"
+   ],
+   [
+    579.64,
+    580.04,
+    " boladygan"
+   ],
+   [
+    580.04,
+    580.24,
+    " bose,"
+   ]
+  ]
+ },
+ {
+  "start": 580.38,
+  "end": 583.02,
+  "text": "sonit madilini xay efforti gi qoyib,",
+  "words": [
+   [
+    580.38,
+    580.98,
+    " sonit"
+   ],
+   [
+    580.98,
+    581.46,
+    " madilini"
+   ],
+   [
+    581.46,
+    581.82,
+    " xay"
+   ],
+   [
+    581.82,
+    582.56,
+    " efforti"
+   ],
+   [
+    582.56,
+    582.62,
+    " gi"
+   ],
+   [
+    582.62,
+    583.02,
+    " qoyib,"
+   ]
+  ]
+ },
+ {
+  "start": 583.02,
+  "end": 584.1,
+  "text": "slatsini maslangan bereman,",
+  "words": [
+   [
+    583.02,
+    583.4,
+    " slatsini"
+   ],
+   [
+    583.4,
+    583.74,
+    " maslangan"
+   ],
+   [
+    583.74,
+    584.1,
+    " bereman,"
+   ]
+  ]
+ },
+ {
+  "start": 584.24,
+  "end": 585.82,
+  "text": "chunki bu sudun judeyom tokeni",
+  "words": [
+   [
+    584.24,
+    584.62,
+    " chunki"
+   ],
+   [
+    584.62,
+    584.78,
+    " bu"
+   ],
+   [
+    584.78,
+    585.12,
+    " sudun"
+   ],
+   [
+    585.12,
+    585.46,
+    " judeyom"
+   ],
+   [
+    585.46,
+    585.82,
+    " tokeni"
+   ]
+  ]
+ },
+ {
+  "start": 585.82,
+  "end": 586.48,
+  "text": "kam sariflidi,",
+  "words": [
+   [
+    585.82,
+    586.0,
+    " kam"
+   ],
+   [
+    586.0,
+    586.48,
+    " sariflidi,"
+   ]
+  ]
+ },
+ {
+  "start": 586.6,
+  "end": 587.76,
+  "text": "va uzu judeyom tez.",
+  "words": [
+   [
+    586.6,
+    586.82,
+    " va"
+   ],
+   [
+    586.82,
+    587.16,
+    " uzu"
+   ],
+   [
+    587.16,
+    587.54,
+    " judeyom"
+   ],
+   [
+    587.54,
+    587.76,
+    " tez."
+   ]
+  ]
+ },
+ {
+  "start": 587.86,
+  "end": 590.32,
+  "text": "Agar sizda qanagadur qiroq vazifa bose,",
+  "words": [
+   [
+    587.86,
+    588.44,
+    " Agar"
+   ],
+   [
+    588.44,
+    588.7,
+    " sizda"
+   ],
+   [
+    588.7,
+    589.12,
+    " qanagadur"
+   ],
+   [
+    589.12,
+    589.56,
+    " qiroq"
+   ],
+   [
+    589.56,
+    590.06,
+    " vazifa"
+   ],
+   [
+    590.06,
+    590.32,
+    " bose,"
+   ]
+  ]
+ },
+ {
+  "start": 590.48,
+  "end": 591.56,
+  "text": "umumi plant uzish,",
+  "words": [
+   [
+    590.48,
+    590.82,
+    " umumi"
+   ],
+   [
+    590.82,
+    591.08,
+    " plant"
+   ],
+   [
+    591.08,
+    591.56,
+    " uzish,"
+   ]
+  ]
+ },
+ {
+  "start": 591.64,
+  "end": 593.64,
+  "text": "arkitektura qilish kerey boladygan bose,",
+  "words": [
+   [
+    591.64,
+    592.58,
+    " arkitektura"
+   ],
+   [
+    592.58,
+    592.82,
+    " qilish"
+   ],
+   [
+    592.82,
+    593.04,
+    " kerey"
+   ],
+   [
+    593.04,
+    593.42,
+    " boladygan"
+   ],
+   [
+    593.42,
+    593.64,
+    " bose,"
+   ]
+  ]
+ },
+ {
+  "start": 593.84,
+  "end": 595.84,
+  "text": "fable, yoki opus madillarini",
+  "words": [
+   [
+    593.84,
+    594.4,
+    " fable,"
+   ],
+   [
+    594.44,
+    594.74,
+    " yoki"
+   ],
+   [
+    594.74,
+    595.1,
+    " opus"
+   ],
+   [
+    595.1,
+    595.84,
+    " madillarini"
+   ]
+  ]
+ },
+ {
+  "start": 595.84,
+  "end": 597.16,
+  "text": "ekstra gi qoyib,",
+  "words": [
+   [
+    595.84,
+    596.58,
+    " ekstra"
+   ],
+   [
+    596.58,
+    596.78,
+    " gi"
+   ],
+   [
+    596.78,
+    597.16,
+    " qoyib,"
+   ]
+  ]
+ },
+ {
+  "start": 597.16,
+  "end": 599.72,
+  "text": "yoki da xay efforti gi qoyib islatish,",
+  "words": [
+   [
+    597.16,
+    597.46,
+    " yoki"
+   ],
+   [
+    597.46,
+    597.58,
+    " da"
+   ],
+   [
+    597.58,
+    597.94,
+    " xay"
+   ],
+   [
+    597.94,
+    598.88,
+    " efforti"
+   ],
+   [
+    598.88,
+    598.94,
+    " gi"
+   ],
+   [
+    598.94,
+    599.24,
+    " qoyib"
+   ],
+   [
+    599.24,
+    599.72,
+    " islatish,"
+   ]
+  ]
+ },
+ {
+  "start": 599.78,
+  "end": 600.94,
+  "text": "judexamsizgi zor tushadi,",
+  "words": [
+   [
+    599.78,
+    600.34,
+    " judexamsizgi"
+   ],
+   [
+    600.34,
+    600.56,
+    " zor"
+   ],
+   [
+    600.56,
+    600.94,
+    " tushadi,"
+   ]
+  ]
+ },
+ {
+  "start": 601.04,
+  "end": 603.28,
+  "text": "chunki u madilli uzu kopro oylashki,",
+  "words": [
+   [
+    601.04,
+    601.44,
+    " chunki"
+   ],
+   [
+    601.44,
+    601.58,
+    " u"
+   ],
+   [
+    601.58,
+    601.92,
+    " madilli"
+   ],
+   [
+    601.92,
+    602.36,
+    " uzu"
+   ],
+   [
+    602.36,
+    602.68,
+    " kopro"
+   ],
+   [
+    602.68,
+    603.28,
+    " oylashki,"
+   ]
+  ]
+ },
+ {
+  "start": 603.4,
+  "end": 603.98,
+  "text": "maslashki,",
+  "words": [
+   [
+    603.4,
+    603.98,
+    " maslashki,"
+   ]
+  ]
+ },
+ {
+  "start": 604.1,
+  "end": 604.74,
+  "text": "likin siz,",
+  "words": [
+   [
+    604.1,
+    604.56,
+    " likin"
+   ],
+   [
+    604.56,
+    604.74,
+    " siz,"
+   ]
+  ]
+ },
+ {
+  "start": 604.96,
+  "end": 606.08,
+  "text": "umumi urtache,",
+  "words": [
+   [
+    604.96,
+    605.66,
+    " umumi"
+   ],
+   [
+    605.66,
+    606.08,
+    " urtache,"
+   ]
+  ]
+ },
+ {
+  "start": 606.26,
+  "end": 607.38,
+  "text": "agar vazifali bose,",
+  "words": [
+   [
+    606.26,
+    606.72,
+    " agar"
+   ],
+   [
+    606.72,
+    607.14,
+    " vazifali"
+   ],
+   [
+    607.14,
+    607.38,
+    " bose,"
+   ]
+  ]
+ },
+ {
+  "start": 607.54,
+  "end": 610.16,
+  "text": "opus 5.5 madilini medium efforti,",
+  "words": [
+   [
+    607.54,
+    608.04,
+    " opus"
+   ],
+   [
+    608.04,
+    608.22,
+    " 5"
+   ],
+   [
+    608.22,
+    608.46,
+    ".5"
+   ],
+   [
+    608.46,
+    608.98,
+    " madilini"
+   ],
+   [
+    608.98,
+    609.38,
+    " medium"
+   ],
+   [
+    609.38,
+    610.16,
+    " efforti,"
+   ]
+  ]
+ },
+ {
+  "start": 610.18,
+  "end": 612.68,
+  "text": "90% tasklani bemolol bacar olady.",
+  "words": [
+   [
+    610.18,
+    610.54,
+    " 90"
+   ],
+   [
+    610.54,
+    610.82,
+    "%"
+   ],
+   [
+    610.82,
+    611.42,
+    " tasklani"
+   ],
+   [
+    611.42,
+    612.08,
+    " bemolol"
+   ],
+   [
+    612.08,
+    612.36,
+    " bacar"
+   ],
+   [
+    612.36,
+    612.68,
+    " olady."
+   ]
+  ]
+ },
+ {
+  "start": 612.8,
+  "end": 614.82,
+  "text": "Va okhurgi life hackimizda bu cloudini",
+  "words": [
+   [
+    612.8,
+    612.96,
+    " Va"
+   ],
+   [
+    612.96,
+    613.38,
+    " okhurgi"
+   ],
+   [
+    613.38,
+    613.58,
+    " life"
+   ],
+   [
+    613.58,
+    614.08,
+    " hackimizda"
+   ],
+   [
+    614.08,
+    614.26,
+    " bu"
+   ],
+   [
+    614.26,
+    614.82,
+    " cloudini"
+   ]
+  ]
+ },
+ {
+  "start": 614.82,
+  "end": 615.88,
+  "text": "pick soatlari.",
+  "words": [
+   [
+    614.82,
+    615.2,
+    " pick"
+   ],
+   [
+    615.2,
+    615.88,
+    " soatlari."
+   ]
+  ]
+ },
+ {
+  "start": 615.92,
+  "end": 616.52,
+  "text": "Xob cloud,",
+  "words": [
+   [
+    615.92,
+    616.2,
+    " Xob"
+   ],
+   [
+    616.2,
+    616.52,
+    " cloud,"
+   ]
+  ]
+ },
+ {
+  "start": 616.74,
+  "end": 617.54,
+  "text": "airim kullardi,",
+  "words": [
+   [
+    616.74,
+    617.14,
+    " airim"
+   ],
+   [
+    617.14,
+    617.54,
+    " kullardi,"
+   ]
+  ]
+ },
+ {
+  "start": 617.7,
+  "end": 619.36,
+  "text": "va kunning airim soatlaridi,",
+  "words": [
+   [
+    617.7,
+    617.94,
+    " va"
+   ],
+   [
+    617.94,
+    618.26,
+    " kunning"
+   ],
+   [
+    618.26,
+    618.7,
+    " airim"
+   ],
+   [
+    618.7,
+    619.36,
+    " soatlaridi,"
+   ]
+  ]
+ },
+ {
+  "start": 619.5,
+  "end": 622.12,
+  "text": "unzini limitini judexam tez kit qiz varady.",
+  "words": [
+   [
+    619.5,
+    620.08,
+    " unzini"
+   ],
+   [
+    620.08,
+    620.7,
+    " limitini"
+   ],
+   [
+    620.7,
+    621.2,
+    " judexam"
+   ],
+   [
+    621.2,
+    621.46,
+    " tez"
+   ],
+   [
+    621.46,
+    621.62,
+    " kit"
+   ],
+   [
+    621.62,
+    621.84,
+    " qiz"
+   ],
+   [
+    621.84,
+    622.12,
+    " varady."
+   ]
+  ]
+ },
+ {
+  "start": 622.28,
+  "end": 625.52,
+  "text": "Bu xangida cloud twitterdi uzu afisyenli post joylaygan,",
+  "words": [
+   [
+    622.28,
+    622.64,
+    " Bu"
+   ],
+   [
+    622.64,
+    622.98,
+    " xangida"
+   ],
+   [
+    622.98,
+    623.28,
+    " cloud"
+   ],
+   [
+    623.28,
+    624.04,
+    " twitterdi"
+   ],
+   [
+    624.04,
+    624.28,
+    " uzu"
+   ],
+   [
+    624.28,
+    624.84,
+    " afisyenli"
+   ],
+   [
+    624.84,
+    625.02,
+    " post"
+   ],
+   [
+    625.02,
+    625.52,
+    " joylaygan,"
+   ]
+  ]
+ },
+ {
+  "start": 625.62,
+  "end": 627.14,
+  "text": "yanyi manushi-manushi vaqtlari,",
+  "words": [
+   [
+    625.62,
+    626.06,
+    " yanyi"
+   ],
+   [
+    626.06,
+    626.36,
+    " manushi"
+   ],
+   [
+    626.36,
+    626.64,
+    "-manushi"
+   ],
+   [
+    626.64,
+    627.14,
+    " vaqtlari,"
+   ]
+  ]
+ },
+ {
+  "start": 627.14,
+  "end": 629.58,
+  "text": "cloud di limiti judexam tez kit adadi.",
+  "words": [
+   [
+    627.14,
+    627.52,
+    " cloud"
+   ],
+   [
+    627.52,
+    627.82,
+    " di"
+   ],
+   [
+    627.82,
+    628.24,
+    " limiti"
+   ],
+   [
+    628.24,
+    628.84,
+    " judexam"
+   ],
+   [
+    628.84,
+    629.06,
+    " tez"
+   ],
+   [
+    629.06,
+    629.26,
+    " kit"
+   ],
+   [
+    629.26,
+    629.58,
+    " adadi."
+   ]
+  ]
+ },
+ {
+  "start": 629.74,
+  "end": 630.78,
+  "text": "Bu vaqli uzu qachon,",
+  "words": [
+   [
+    629.74,
+    630.02,
+    " Bu"
+   ],
+   [
+    630.02,
+    630.2,
+    " vaqli"
+   ],
+   [
+    630.2,
+    630.4,
+    " uzu"
+   ],
+   [
+    630.4,
+    630.78,
+    " qachon,"
+   ]
+  ]
+ },
+ {
+  "start": 630.84,
+  "end": 633.06,
+  "text": "agar bizi toshgin vaqti bilan ola digan bosek,",
+  "words": [
+   [
+    630.84,
+    631.22,
+    " agar"
+   ],
+   [
+    631.22,
+    631.36,
+    " bizi"
+   ],
+   [
+    631.36,
+    631.74,
+    " toshgin"
+   ],
+   [
+    631.74,
+    631.96,
+    " vaqti"
+   ],
+   [
+    631.96,
+    632.12,
+    " bilan"
+   ],
+   [
+    632.12,
+    632.32,
+    " ola"
+   ],
+   [
+    632.32,
+    632.56,
+    " digan"
+   ],
+   [
+    632.56,
+    633.06,
+    " bosek,"
+   ]
+  ]
+ },
+ {
+  "start": 633.06,
+  "end": 634.0,
+  "text": "dusanbak kurnan,",
+  "words": [
+   [
+    633.06,
+    633.66,
+    " dusanbak"
+   ],
+   [
+    633.66,
+    634.0,
+    " kurnan,"
+   ]
+  ]
+ },
+ {
+  "start": 634.02,
+  "end": 634.76,
+  "text": "jumay kun gechi,",
+  "words": [
+   [
+    634.02,
+    634.32,
+    " jumay"
+   ],
+   [
+    634.32,
+    634.48,
+    " kun"
+   ],
+   [
+    634.48,
+    634.76,
+    " gechi,"
+   ]
+  ]
+ },
+ {
+  "start": 634.86,
+  "end": 636.44,
+  "text": "soat 17.00 dan,",
+  "words": [
+   [
+    634.86,
+    635.26,
+    " soat"
+   ],
+   [
+    635.26,
+    635.56,
+    " 17"
+   ],
+   [
+    635.56,
+    636.04,
+    ".00"
+   ],
+   [
+    636.04,
+    636.44,
+    " dan,"
+   ]
+  ]
+ },
+ {
+  "start": 636.56,
+  "end": 638.76,
+  "text": "kishgunun soat 21.00 gechi,",
+  "words": [
+   [
+    636.56,
+    637.22,
+    " kishgunun"
+   ],
+   [
+    637.22,
+    637.48,
+    " soat"
+   ],
+   [
+    637.48,
+    637.7,
+    " 21"
+   ],
+   [
+    637.7,
+    638.02,
+    ".00"
+   ],
+   [
+    638.02,
+    638.76,
+    " gechi,"
+   ]
+  ]
+ },
+ {
+  "start": 638.8,
+  "end": 641.62,
+  "text": "sizi limitiz qismat tez roh kit adi.",
+  "words": [
+   [
+    638.8,
+    639.26,
+    " sizi"
+   ],
+   [
+    639.26,
+    639.84,
+    " limitiz"
+   ],
+   [
+    639.84,
+    640.64,
+    " qismat"
+   ],
+   [
+    640.64,
+    640.88,
+    " tez"
+   ],
+   [
+    640.88,
+    641.06,
+    " roh"
+   ],
+   [
+    641.06,
+    641.28,
+    " kit"
+   ],
+   [
+    641.28,
+    641.62,
+    " adi."
+   ]
+  ]
+ },
+ {
+  "start": 641.68,
+  "end": 642.28,
+  "text": "Xuniz,",
+  "words": [
+   [
+    641.68,
+    642.28,
+    " Xuniz,"
+   ]
+  ]
+ },
+ {
+  "start": 642.28,
+  "end": 643.4,
+  "text": "siz isizdi op koyin,",
+  "words": [
+   [
+    642.28,
+    642.44,
+    " siz"
+   ],
+   [
+    642.44,
+    642.9,
+    " isizdi"
+   ],
+   [
+    642.9,
+    643.02,
+    " op"
+   ],
+   [
+    643.02,
+    643.4,
+    " koyin,"
+   ]
+  ]
+ },
+ {
+  "start": 643.46,
+  "end": 646.14,
+  "text": "agar siz xanagadur bonanta vazifali bacar vatgan boseyizdi,",
+  "words": [
+   [
+    643.46,
+    643.74,
+    " agar"
+   ],
+   [
+    643.74,
+    643.9,
+    " siz"
+   ],
+   [
+    643.9,
+    644.32,
+    " xanagadur"
+   ],
+   [
+    644.32,
+    644.64,
+    " bonanta"
+   ],
+   [
+    644.64,
+    645.04,
+    " vazifali"
+   ],
+   [
+    645.04,
+    645.34,
+    " bacar"
+   ],
+   [
+    645.34,
+    645.56,
+    " vatgan"
+   ],
+   [
+    645.56,
+    646.14,
+    " boseyizdi,"
+   ]
+  ]
+ },
+ {
+  "start": 646.18,
+  "end": 647.24,
+  "text": "sizi cloudiz,",
+  "words": [
+   [
+    646.18,
+    646.56,
+    " sizi"
+   ],
+   [
+    646.56,
+    647.24,
+    " cloudiz,"
+   ]
+  ]
+ },
+ {
+  "start": 647.28,
+  "end": 649.86,
+  "text": "xar doyumkidan tez roh limitizi yeb koyisi,",
+  "words": [
+   [
+    647.28,
+    648.02,
+    " xar"
+   ],
+   [
+    648.02,
+    648.46,
+    " doyumkidan"
+   ],
+   [
+    648.46,
+    648.66,
+    " tez"
+   ],
+   [
+    648.66,
+    648.86,
+    " roh"
+   ],
+   [
+    648.86,
+    649.36,
+    " limitizi"
+   ],
+   [
+    649.36,
+    649.52,
+    " yeb"
+   ],
+   [
+    649.52,
+    649.86,
+    " koyisi,"
+   ]
+  ]
+ },
+ {
+  "start": 649.94,
+  "end": 653.34,
+  "text": "bu siz xato vaqti islatotganizdan bolishqan mumkun.",
+  "words": [
+   [
+    649.94,
+    650.3,
+    " bu"
+   ],
+   [
+    650.3,
+    650.54,
+    " siz"
+   ],
+   [
+    650.54,
+    651.02,
+    " xato"
+   ],
+   [
+    651.02,
+    651.32,
+    " vaqti"
+   ],
+   [
+    651.32,
+    652.3,
+    " islatotganizdan"
+   ],
+   [
+    652.3,
+    652.92,
+    " bolishqan"
+   ],
+   [
+    652.92,
+    653.34,
+    " mumkun."
+   ]
+  ]
+ },
+ {
+  "start": 653.5,
+  "end": 654.42,
+  "text": "Uyliyima ki indi,",
+  "words": [
+   [
+    653.5,
+    653.88,
+    " Uyliyima"
+   ],
+   [
+    653.88,
+    654.06,
+    " ki"
+   ],
+   [
+    654.06,
+    654.42,
+    " indi,"
+   ]
+  ]
+ },
+ {
+  "start": 654.42,
+  "end": 656.64,
+  "text": "siz manshiz haqisi dala yaxaktan faydalanib,",
+  "words": [
+   [
+    654.42,
+    654.64,
+    " siz"
+   ],
+   [
+    654.64,
+    655.12,
+    " manshiz"
+   ],
+   [
+    655.12,
+    655.44,
+    " haqisi"
+   ],
+   [
+    655.44,
+    655.62,
+    " dala"
+   ],
+   [
+    655.62,
+    656.08,
+    " yaxaktan"
+   ],
+   [
+    656.08,
+    656.64,
+    " faydalanib,"
+   ]
+  ]
+ },
+ {
+  "start": 656.64,
+  "end": 659.32,
+  "text": "cloud limitizi unchi-unchigi yeb koymisiz.",
+  "words": [
+   [
+    656.64,
+    657.06,
+    " cloud"
+   ],
+   [
+    657.06,
+    657.6,
+    " limitizi"
+   ],
+   [
+    657.6,
+    658.1,
+    " unchi"
+   ],
+   [
+    658.1,
+    658.46,
+    "-unchigi"
+   ],
+   [
+    658.46,
+    658.78,
+    " yeb"
+   ],
+   [
+    658.78,
+    659.32,
+    " koymisiz."
+   ]
+  ]
+ },
+ {
+  "start": 659.44,
+  "end": 659.78,
+  "text": "Tohri,",
+  "words": [
+   [
+    659.44,
+    659.78,
+    " Tohri,"
+   ]
+  ]
+ },
+ {
+  "start": 659.84,
+  "end": 661.6,
+  "text": "uzu bundaqa murakka bragu yorlar bar,",
+  "words": [
+   [
+    659.84,
+    660.08,
+    " uzu"
+   ],
+   [
+    660.08,
+    660.48,
+    " bundaqa"
+   ],
+   [
+    660.48,
+    660.86,
+    " murakka"
+   ],
+   [
+    660.86,
+    661.12,
+    " bragu"
+   ],
+   [
+    661.12,
+    661.42,
+    " yorlar"
+   ],
+   [
+    661.42,
+    661.6,
+    " bar,"
+   ]
+  ]
+ },
+ {
+  "start": 661.84,
+  "end": 663.48,
+  "text": "musaali chun cloud emzi bilansilash,",
+  "words": [
+   [
+    661.84,
+    662.12,
+    " musaali"
+   ],
+   [
+    662.12,
+    662.36,
+    " chun"
+   ],
+   [
+    662.36,
+    662.58,
+    " cloud"
+   ],
+   [
+    662.58,
+    662.92,
+    " emzi"
+   ],
+   [
+    662.92,
+    663.48,
+    " bilansilash,"
+   ]
+  ]
+ },
+ {
+  "start": 663.6,
+  "end": 664.76,
+  "text": "skill-la bilansilash,",
+  "words": [
+   [
+    663.6,
+    664.0,
+    " skill"
+   ],
+   [
+    664.0,
+    664.18,
+    "-la"
+   ],
+   [
+    664.18,
+    664.76,
+    " bilansilash,"
+   ]
+  ]
+ },
+ {
+  "start": 664.78,
+  "end": 666.22,
+  "text": "man bu xaqida xan video qilaman,",
+  "words": [
+   [
+    664.78,
+    665.06,
+    " man"
+   ],
+   [
+    665.06,
+    665.22,
+    " bu"
+   ],
+   [
+    665.22,
+    665.54,
+    " xaqida"
+   ],
+   [
+    665.54,
+    665.76,
+    " xan"
+   ],
+   [
+    665.76,
+    665.92,
+    " video"
+   ],
+   [
+    665.92,
+    666.22,
+    " qilaman,"
+   ]
+  ]
+ },
+ {
+  "start": 666.38,
+  "end": 667.7,
+  "text": "agar sizgi bu qizil bose,",
+  "words": [
+   [
+    666.38,
+    666.9,
+    " agar"
+   ],
+   [
+    666.9,
+    667.12,
+    " sizgi"
+   ],
+   [
+    667.12,
+    667.24,
+    " bu"
+   ],
+   [
+    667.24,
+    667.5,
+    " qizil"
+   ],
+   [
+    667.5,
+    667.7,
+    " bose,"
+   ]
+  ]
+ },
+ {
+  "start": 667.8,
+  "end": 669.26,
+  "text": "kamentarida yazib qoldirin.",
+  "words": [
+   [
+    667.8,
+    668.44,
+    " kamentarida"
+   ],
+   [
+    668.44,
+    668.84,
+    " yazib"
+   ],
+   [
+    668.84,
+    669.26,
+    " qoldirin."
+   ]
+  ]
+ },
+ {
+  "start": 669.4,
+  "end": 671.1,
+  "text": "Videon oaxar gechi korganishi cho rakhbat,",
+  "words": [
+   [
+    669.4,
+    669.78,
+    " Videon"
+   ],
+   [
+    669.78,
+    669.98,
+    " oaxar"
+   ],
+   [
+    669.98,
+    670.18,
+    " gechi"
+   ],
+   [
+    670.18,
+    670.58,
+    " korganishi"
+   ],
+   [
+    670.58,
+    670.7,
+    " cho"
+   ],
+   [
+    670.7,
+    671.1,
+    " rakhbat,"
+   ]
+  ]
+ },
+ {
+  "start": 671.24,
+  "end": 672.98,
+  "text": "gengi videolada korushkunchi xayir,",
+  "words": [
+   [
+    671.24,
+    671.56,
+    " gengi"
+   ],
+   [
+    671.56,
+    671.96,
+    " videolada"
+   ],
+   [
+    671.96,
+    672.48,
+    " korushkunchi"
+   ],
+   [
+    672.48,
+    672.98,
+    " xayir,"
+   ]
+  ]
+ },
+ {
+  "start": 672.98,
+  "end": 673.5,
+  "text": "soq bolin.",
+  "words": [
+   [
+    672.98,
+    673.22,
+    " soq"
+   ],
+   [
+    673.22,
+    673.5,
+    " bolin."
+   ]
+  ]
+ }
+]

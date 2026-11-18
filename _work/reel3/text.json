@@ -1,0 +1,439 @@
+{
+ "model": "whisper large-v3 + hand-corrected",
+ "sentences": [
+  {
+   "text": "Claudeda qachon qaysi modelni ishlatishni bilmayotgan boʻlsangiz, mana bu video siz uchun.",
+   "words": [
+    {
+     "w": "Claudeda"
+    },
+    {
+     "w": "qachon"
+    },
+    {
+     "w": "qaysi"
+    },
+    {
+     "w": "modelni"
+    },
+    {
+     "w": "ishlatishni"
+    },
+    {
+     "w": "bilmayotgan"
+    },
+    {
+     "w": "boʻlsangiz,"
+    },
+    {
+     "w": "mana"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "video"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "uchun."
+    }
+   ]
+  },
+  {
+   "text": "Videoni yoʻqotib qoʻymaslik uchun buni saqlab qoʻying.",
+   "words": [
+    {
+     "w": "Videoni"
+    },
+    {
+     "w": "yoʻqotib"
+    },
+    {
+     "w": "qoʻymaslik"
+    },
+    {
+     "w": "uchun"
+    },
+    {
+     "w": "buni"
+    },
+    {
+     "w": "saqlab"
+    },
+    {
+     "w": "qoʻying."
+    }
+   ]
+  },
+  {
+   "text": "Sonnet modeli har kuni ishlatadigan kundalik modelimiz, bu model juda ham tez va umumiy mavzularda yaxshi javob bera oladi.",
+   "words": [
+    {
+     "w": "Sonnet"
+    },
+    {
+     "w": "modeli"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "kuni"
+    },
+    {
+     "w": "ishlatadigan"
+    },
+    {
+     "w": "kundalik"
+    },
+    {
+     "w": "modelimiz,"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "model"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "tez"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "umumiy"
+    },
+    {
+     "w": "mavzularda"
+    },
+    {
+     "w": "yaxshi"
+    },
+    {
+     "w": "javob"
+    },
+    {
+     "w": "bera"
+    },
+    {
+     "w": "oladi."
+    }
+   ]
+  },
+  {
+   "text": "Oddiy savollarmi yoki qanaqadir bitta ilovadagi bagni tekshirish kerakmi, bu model juda ham zoʻr eplaydi.",
+   "words": [
+    {
+     "w": "Oddiy"
+    },
+    {
+     "w": "savollarmi"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "qanaqadir"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "ilovadagi"
+    },
+    {
+     "w": "bagni"
+    },
+    {
+     "w": "tekshirish"
+    },
+    {
+     "w": "kerakmi,"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "model"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "zoʻr"
+    },
+    {
+     "w": "eplaydi."
+    }
+   ]
+  },
+  {
+   "text": "Lekin qachonki Claude bilan ishimiz sal jiddiyroq boʻlsa, Opus modelini ishlatishni tavsiya qilaman.",
+   "words": [
+    {
+     "w": "Lekin"
+    },
+    {
+     "w": "qachonki"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "bilan"
+    },
+    {
+     "w": "ishimiz"
+    },
+    {
+     "w": "sal"
+    },
+    {
+     "w": "jiddiyroq"
+    },
+    {
+     "w": "boʻlsa,"
+    },
+    {
+     "w": "Opus"
+    },
+    {
+     "w": "modelini"
+    },
+    {
+     "w": "ishlatishni"
+    },
+    {
+     "w": "tavsiya"
+    },
+    {
+     "w": "qilaman."
+    }
+   ]
+  },
+  {
+   "text": "Bu modelni qachonki bag, errorlarni topishda yoki qanaqadir bitta qiyin masala yoki dizaynlarni yaratishda ishlataman.",
+   "words": [
+    {
+     "w": "Bu"
+    },
+    {
+     "w": "modelni"
+    },
+    {
+     "w": "qachonki"
+    },
+    {
+     "w": "bag,"
+    },
+    {
+     "w": "errorlarni"
+    },
+    {
+     "w": "topishda"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "qanaqadir"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "qiyin"
+    },
+    {
+     "w": "masala"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "dizaynlarni"
+    },
+    {
+     "w": "yaratishda"
+    },
+    {
+     "w": "ishlataman."
+    }
+   ]
+  },
+  {
+   "text": "Keyingisi esa bu Fable, bugungi kundagi eng kuchli va eng qimmat boʻlgan sunʼiy intellekt modeli.",
+   "words": [
+    {
+     "w": "Keyingisi"
+    },
+    {
+     "w": "esa"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "Fable,"
+    },
+    {
+     "w": "bugungi"
+    },
+    {
+     "w": "kundagi"
+    },
+    {
+     "w": "eng"
+    },
+    {
+     "w": "kuchli"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "eng"
+    },
+    {
+     "w": "qimmat"
+    },
+    {
+     "w": "boʻlgan"
+    },
+    {
+     "w": "sunʼiy"
+    },
+    {
+     "w": "intellekt"
+    },
+    {
+     "w": "modeli."
+    }
+   ]
+  },
+  {
+   "text": "Qachonki siz katta-katta proyektlarni arxitekturasini tuzmoqchi boʻlsangiz, mana shu modeldan foydalanishni maslahat beraman.",
+   "words": [
+    {
+     "w": "Qachonki"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "katta-katta"
+    },
+    {
+     "w": "proyektlarni"
+    },
+    {
+     "w": "arxitekturasini"
+    },
+    {
+     "w": "tuzmoqchi"
+    },
+    {
+     "w": "boʻlsangiz,"
+    },
+    {
+     "w": "mana"
+    },
+    {
+     "w": "shu"
+    },
+    {
+     "w": "modeldan"
+    },
+    {
+     "w": "foydalanishni"
+    },
+    {
+     "w": "maslahat"
+    },
+    {
+     "w": "beraman."
+    }
+   ]
+  },
+  {
+   "text": "Men oʻzim esa har doim plan tuzayotganda Fabledan foydalanaman.",
+   "words": [
+    {
+     "w": "Men"
+    },
+    {
+     "w": "oʻzim"
+    },
+    {
+     "w": "esa"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "doim"
+    },
+    {
+     "w": "plan"
+    },
+    {
+     "w": "tuzayotganda"
+    },
+    {
+     "w": "Fabledan"
+    },
+    {
+     "w": "foydalanaman."
+    }
+   ]
+  },
+  {
+   "text": "Claude uchun shunaqa qiziq videolar uchun menga obuna boʻlib qoʻying.",
+   "words": [
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "uchun"
+    },
+    {
+     "w": "shunaqa"
+    },
+    {
+     "w": "qiziq"
+    },
+    {
+     "w": "videolar"
+    },
+    {
+     "w": "uchun"
+    },
+    {
+     "w": "menga"
+    },
+    {
+     "w": "obuna"
+    },
+    {
+     "w": "boʻlib"
+    },
+    {
+     "w": "qoʻying."
+    }
+   ]
+  }
+ ]
+}

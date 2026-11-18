@@ -1,0 +1,161 @@
+{
+ "music": {
+  "present": true,
+  "style": "Electronic, ambient, slightly driving",
+  "mood": "Techy, modern, neutral",
+  "instruments": "Synth bass, electronic drums, synth arpeggios",
+  "bpm": 115,
+  "level_vs_voice": "About 20-25 dB under the voice",
+  "ducking": "No obvious ducking, stays consistently low",
+  "changes": "Stays consistent throughout",
+  "start_end": "Starts immediately, fades out at the end"
+ },
+ "sfx": [
+  {
+   "t": 1.85,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft airy whoosh",
+   "loudness": "quieter",
+   "on_screen": "Subscriptions card slides up"
+  },
+  {
+   "t": 3.15,
+   "dur": 0.8,
+   "type": "cash register",
+   "sound": "classic cha-ching",
+   "loudness": "similar",
+   "on_screen": "Total changes to $0"
+  },
+  {
+   "t": 4.05,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft airy whoosh",
+   "loudness": "quieter",
+   "on_screen": "GitHub page slides up"
+  },
+  {
+   "t": 5.25,
+   "dur": 0.8,
+   "type": "scratch",
+   "sound": "marker squeaking on paper",
+   "loudness": "quieter",
+   "on_screen": "Text is highlighted blue"
+  },
+  {
+   "t": 6.55,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft airy whoosh",
+   "loudness": "quieter",
+   "on_screen": "'11 skills' card slides up"
+  },
+  {
+   "t": 8.6,
+   "dur": 0.9,
+   "type": "scratch",
+   "sound": "marker squeaking on paper",
+   "loudness": "quieter",
+   "on_screen": "Text is highlighted blue"
+  },
+  {
+   "t": 11.6,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft airy whoosh",
+   "loudness": "quieter",
+   "on_screen": "Terminal window slides up"
+  },
+  {
+   "t": 12.0,
+   "dur": 2.5,
+   "type": "keyboard typing",
+   "sound": "mechanical keyboard clicks",
+   "loudness": "quieter",
+   "on_screen": "Commands typed in terminal"
+  },
+  {
+   "t": 14.6,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft airy whoosh",
+   "loudness": "quieter",
+   "on_screen": "Calendly map slides up"
+  },
+  {
+   "t": 15.6,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft airy whoosh",
+   "loudness": "quieter",
+   "on_screen": "App Store reviews slide up"
+  },
+  {
+   "t": 17.6,
+   "dur": 0.9,
+   "type": "scratch",
+   "sound": "marker squeaking on paper",
+   "loudness": "quieter",
+   "on_screen": "Text is highlighted red"
+  },
+  {
+   "t": 18.6,
+   "dur": 0.4,
+   "type": "whoosh",
+   "sound": "soft airy whoosh",
+   "loudness": "quieter",
+   "on_screen": "Review cards stack up"
+  },
+  {
+   "t": 21.6,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft airy whoosh",
+   "loudness": "quieter",
+   "on_screen": "Wireframes slide up"
+  },
+  {
+   "t": 26.6,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft airy whoosh",
+   "loudness": "quieter",
+   "on_screen": "Terminal checklist slides up"
+  },
+  {
+   "t": 27.0,
+   "dur": 2.0,
+   "type": "ding/chime",
+   "sound": "series of high-pitched dings",
+   "loudness": "quieter",
+   "on_screen": "Checkmarks appear in terminal"
+  },
+  {
+   "t": 29.6,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft airy whoosh",
+   "loudness": "quieter",
+   "on_screen": "Branding screen slides up"
+  },
+  {
+   "t": 30.5,
+   "dur": 0.5,
+   "type": "keyboard typing",
+   "sound": "mechanical keyboard clicks",
+   "loudness": "quieter",
+   "on_screen": "'Slotted' is typed"
+  },
+  {
+   "t": 31.6,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft airy whoosh",
+   "loudness": "quieter",
+   "on_screen": "Final app screen slides up"
+  }
+ ],
+ "voice": "The voice is clean, well-EQ'd, and compressed, with no obvious room tone or noise floor. It is edited with very tight jump cuts, removing most breaths and silence between phrases.",
+ "overall": "The mix strategy prioritizes the voice, keeping the music as a subtle, consistent bed underneath. SFX are used frequently but are generally kept quieter than the voice to avoid distraction. Visual events like UI cards sliding in consistently trigger whoosh sounds, while text highlighting and typing are accompanied by literal marker and keyboard sounds. The cash register sound is a notable exception, mixed slightly louder for emphasis."
+}

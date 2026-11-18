@@ -1,0 +1,124 @@
+# gemini model=gemini-3.1-pro-preview duration=38.10 chunks=[0.0, 32.58, 38.1]
+
+## [0:00.00–0:04.00] Claude kodga mana bu buyruqni yozish orqali siz limitingizni ancha tejab qolasiz.
+[0:00.00–0:00.30] Claude
+[0:00.30–0:00.60] kodga
+[0:00.60–0:00.80] mana
+[0:00.80–0:00.90] bu
+[0:00.90–0:01.30] buyruqni
+[0:01.30–0:01.60] yozish
+[0:01.60–0:02.00] orqali
+[0:02.00–0:02.20] siz
+[0:02.20–0:02.80] limitingizni
+[0:02.80–0:03.10] ancha
+[0:03.10–0:03.50] tejab
+[0:03.50–0:04.00] qolasiz.
+
+## [0:04.00–0:05.60] Uni nomi slash advisor.
+[0:04.00–0:04.30] Uni
+[0:04.30–0:04.60] nomi
+[0:04.60–0:05.10] slash
+[0:05.10–0:05.60] advisor.
+
+## [0:05.60–0:07.20] Xoʻp, bu oʻzi qanaqa ishlaydi?
+[0:05.60–0:05.90] Xoʻp,
+[0:05.90–0:06.10] bu
+[0:06.10–0:06.30] oʻzi
+[0:06.30–0:06.70] qanaqa
+[0:06.70–0:07.20] ishlaydi?
+
+## [0:07.20–0:10.60] Arzon model, misol uchun Sonnet, oʻzi oson vazifalarni bajaradi.
+[0:07.20–0:07.60] Arzon
+[0:07.60–0:08.00] model,
+[0:08.00–0:08.40] misol
+[0:08.40–0:08.60] uchun
+[0:08.60–0:09.00] Sonnet,
+[0:09.00–0:09.20] oʻzi
+[0:09.20–0:09.60] oson
+[0:09.60–0:10.20] vazifalarni
+[0:10.20–0:10.60] bajaradi.
+
+## [0:10.60–0:14.60] Fayllar nomini oʻzgartirish, faylni oʻqish, qanaqadir tugmani rangini oʻzgartirish.
+[0:10.60–0:11.10] Fayllar
+[0:11.10–0:11.50] nomini
+[0:11.50–0:12.00] oʻzgartirish,
+[0:12.00–0:12.40] faylni
+[0:12.40–0:12.80] oʻqish,
+[0:12.80–0:13.30] qanaqadir
+[0:13.30–0:13.70] tugmani
+[0:13.70–0:14.10] rangini
+[0:14.10–0:14.60] oʻzgartirish.
+
+## [0:14.60–0:18.80] Va qachonki qiyin vazifa kelsa, u avtomatik tarzda Opus modelini chaqiradi.
+[0:14.60–0:14.80] Va
+[0:14.80–0:15.20] qachonki
+[0:15.20–0:15.60] qiyin
+[0:15.60–0:16.00] vazifa
+[0:16.00–0:16.40] kelsa,
+[0:16.40–0:16.60] u
+[0:16.60–0:17.10] avtomatik
+[0:17.10–0:17.50] tarzda
+[0:17.50–0:17.90] Opus
+[0:17.90–0:18.30] modelini
+[0:18.30–0:18.80] chaqiradi.
+
+## [0:18.80–0:24.00] Misol uchun database qanaqa ishlashi kerak, yangi funksiyani siz qanaqa qoʻshmoqchisiz, hammasini planlashtiradi.
+[0:18.80–0:19.20] Misol
+[0:19.20–0:19.40] uchun
+[0:19.40–0:19.90] database
+[0:19.90–0:20.30] qanaqa
+[0:20.30–0:20.70] ishlashi
+[0:20.70–0:21.00] kerak,
+[0:21.00–0:21.40] yangi
+[0:21.40–0:21.90] funksiyani
+[0:21.90–0:22.10] siz
+[0:22.10–0:22.50] qanaqa
+[0:22.50–0:23.00] qoʻshmoqchisiz,
+[0:23.00–0:23.50] hammasini
+[0:23.50–0:24.00] planlashtiradi.
+
+## [0:24.00–0:27.20] Va bu yerda Opus modeli xuddi menejer sifatida ishlaydi.
+[0:24.00–0:24.20] Va
+[0:24.20–0:24.40] bu
+[0:24.40–0:24.70] yerda
+[0:24.70–0:25.10] Opus
+[0:25.10–0:25.50] modeli
+[0:25.50–0:25.90] xuddi
+[0:25.90–0:26.30] menejer
+[0:26.30–0:26.70] sifatida
+[0:26.70–0:27.20] ishlaydi.
+
+## [0:27.20–0:32.58] Shu orqali siz muhim vazifalar va savollardan Opusdan, a oddiy ishlovchilar uchun esa Sonnetdan foydalanasiz.
+[0:27.20–0:27.50] Shu
+[0:27.50–0:27.90] orqali
+[0:27.90–0:28.10] siz
+[0:28.10–0:28.50] muhim
+[0:28.50–0:29.00] vazifalar
+[0:29.00–0:29.20] va
+[0:29.20–0:29.70] savollardan
+[0:29.70–0:30.20] Opusdan,
+[0:30.20–0:30.40] a
+[0:30.40–0:30.80] oddiy
+[0:30.80–0:31.20] ishlovchilar
+[0:31.20–0:31.50] uchun
+[0:31.50–0:31.80] esa
+[0:31.80–0:32.30] Sonnetdan
+[0:32.30–0:32.58] foydalanasiz.
+
+## [0:32.58–0:37.58] Ishlatish uchun esa siz Claude ga oʻtib, slash advisor deb yozasiz va Opus modelini tanlaysiz boʻldi.
+[0:32.58–0:32.88] Ishlatish
+[0:32.88–0:33.08] uchun
+[0:33.08–0:33.28] esa
+[0:33.28–0:33.48] siz
+[0:33.48–0:33.88] Claude
+[0:33.88–0:34.08] ga
+[0:34.08–0:34.38] oʻtib
+[0:34.38–0:34.78] slash
+[0:34.78–0:35.28] advisor
+[0:35.28–0:35.48] deb
+[0:35.48–0:35.98] yozasiz
+[0:35.98–0:36.18] va
+[0:36.18–0:36.58] Opus
+[0:36.58–0:36.98] modelini
+[0:36.98–0:37.38] tanlaysiz
+[0:37.38–0:37.58] boʻldi

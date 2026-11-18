@@ -1,0 +1,50 @@
+[0.00-0.98]  Bu video uzu kim uchun?
+    Bu(0.00, p=0.06) video(0.10, p=0.82) uzu(0.36, p=0.61) kim(0.54, p=0.82) uchun?(0.68, p=0.82)
+[1.02-5.06]  Agar suz freelance bolub, Instagramde AI botla kuru berib sotmokch bolsiz.
+    Agar(1.02, p=0.86) suz(1.42, p=0.51) freelance(1.62, p=0.78) bolub,(1.88, p=0.65) Instagramde(2.38, p=0.37) AI(3.10, p=0.81) botla(3.54, p=0.89) kuru(3.96, p=0.42) berib(4.16, p=0.84) sotmokch(4.38, p=0.61) bolsiz.(4.76, p=0.44)
+[5.24-10.54]  Yoki, uzi izi vlogi izi, kampani izi Instagram akauntini suni intelektiki olab koymokch bolsiz.
+    Yoki,(5.24, p=0.73) uzi(5.62, p=0.46) izi(6.16, p=0.55) vlogi(6.38, p=0.65) izi,(6.72, p=0.83) kampani(7.00, p=0.78) izi(7.40, p=0.89) Instagram(7.66, p=0.73) akauntini(7.92, p=0.67) suni(8.66, p=0.83) intelektiki(9.14, p=0.71) olab(9.58, p=0.44) koymokch(9.82, p=0.83) bolsiz.(10.18, p=0.98)
+[10.62-12.02]  Ma bu video aynan suz uchun.
+    Ma(10.62, p=0.83) bu(10.78, p=0.84) video(10.98, p=0.97) aynan(11.24, p=0.84) suz(11.52, p=0.83) uchun.(11.74, p=0.91)
+[12.02-19.28]  Chuki bu videoda man suzgi kanak klip, cloud, GPT, Yoki, Gemini, boski suni inteleklarini Instagramgen kadem-a-kadem ulazshi korsi beraman.
+    Chuki(12.02, p=0.71) bu(12.26, p=0.95) videoda(12.42, p=0.76) man(12.80, p=0.60) suzgi(12.96, p=0.63) kanak(13.32, p=0.65) klip,(13.64, p=0.34) cloud,(14.02, p=0.76) GPT,(14.42, p=0.96) Yoki,(15.00, p=0.56) Gemini,(15.36, p=0.85) boski(15.82, p=0.50) suni(16.06, p=0.99) inteleklarini(16.28, p=0.70) Instagramgen(16.90, p=0.58) kadem(17.74, p=0.56) -a(18.12, p=0.31) -kadem(18.20, p=0.84) ulazshi(18.38, p=0.62) korsi(18.64, p=0.59) beraman.(18.94, p=0.39)
+[19.44-24.38]  Han etkenci bu videodan kenin suzgi chkanaqa chat place, mini chat, yoki boski sunaka platformali kerey bolmidi.
+    Han(19.44, p=0.28) etkenci(19.68, p=0.67) bu(20.02, p=0.86) videodan(20.14, p=0.94) kenin(20.52, p=0.21) suzgi(20.78, p=0.73) chkanaqa(21.00, p=0.58) chat(21.36, p=0.95) place,(21.56, p=0.32) mini(22.00, p=0.87) chat,(22.18, p=0.99) yoki(22.46, p=0.83) boski(22.62, p=0.95) sunaka(22.92, p=0.69) platformali(23.20, p=0.73) kerey(23.78, p=0.89) bolmidi.(24.04, p=0.64)
+[24.38-30.24]  chunki ulaqiladigan ishi enda bizani AI agent botimizi Instagramda chidi bemalan qilagiladi.
+    chunki(24.38, p=0.47) ulaqiladigan(24.94, p=0.57) ishi(25.56, p=0.62) enda(25.88, p=0.54) bizani(26.36, p=0.85) AI(26.64, p=0.76) agent(27.00, p=0.71) botimizi(27.52, p=0.49) Instagramda(28.04, p=0.43) chidi(28.90, p=0.51) bemalan(29.12, p=0.27) qilagiladi.(29.60, p=0.49)
+[30.24-32.08]  Va bu, suzgi toluq tekin geyim tushadi.
+    Va(30.24, p=0.36) bu,(30.48, p=0.85) suzgi(30.70, p=0.71) toluq(30.92, p=0.73) tekin(31.34, p=0.57) geyim(31.58, p=0.51) tushadi.(31.80, p=0.72)
+[32.18-36.06]  Videonu basilisda aldin videoga like va mangi abona borisi unutmayin va biza basiladik.
+    Videonu(32.18, p=0.45) basilisda(32.52, p=0.45) aldin(32.94, p=0.72) videoga(33.18, p=0.64) like(33.46, p=0.86) va(33.70, p=0.16) mangi(33.86, p=0.83) abona(34.06, p=0.60) borisi(34.46, p=0.35) unutmayin(34.68, p=0.91) va(35.16, p=0.55) biza(35.26, p=0.53) basiladik.(35.50, p=0.78)
+[36.16-42.58]  Ban bu videoda aldin qanix qilab Cloud Suni Intellectini Telegramdaki oz dizi shaksi profilizgi ulaq korsi bergandim
+    Ban(36.16, p=0.68) bu(36.32, p=0.96) videoda(36.46, p=0.79) aldin(36.78, p=0.86) qanix(37.22, p=0.49) qilab(37.48, p=0.68) Cloud(37.86, p=0.73) Suni(38.08, p=0.47) Intellectini(38.44, p=0.82) Telegramdaki(38.94, p=0.90) oz(39.68, p=0.55) dizi(39.90, p=0.51) shaksi(40.08, p=0.65) profilizgi(40.48, p=0.81) ulaq(41.02, p=0.77) korsi(41.66, p=0.61) bergandim(42.00, p=0.73)
+[42.58-48.98]  va kopchilik ushi 20 minuti darsi korib, ozlarina Telegram akauntigi Cloud Suni Intellectini ulaq bemalan shatikandib.
+    va(42.58, p=0.40) kopchilik(42.84, p=0.53) ushi(43.46, p=0.62) 20(43.72, p=0.52) minuti(43.92, p=0.57) darsi(44.30, p=0.74) korib,(44.56, p=0.79) ozlarina(44.98, p=0.68) Telegram(45.40, p=0.98) akauntigi(45.78, p=0.66) Cloud(46.30, p=0.99) Suni(46.60, p=1.00) Intellectini(46.88, p=0.97) ulaq(47.34, p=0.79) bemalan(47.66, p=0.90) shatikandib.(48.28, p=0.45)
+[49.02-53.36]  Lekin bu video sal qira baladi chunki Instagram akaunti Suni Intellectiki ulaq chun
+    Lekin(49.02, p=0.82) bu(49.34, p=0.97) video(49.46, p=0.93) sal(49.74, p=0.95) qira(49.90, p=0.55) baladi(50.24, p=0.45) chunki(50.62, p=0.74) Instagram(50.96, p=0.99) akaunti(51.42, p=0.84) Suni(52.10, p=0.99) Intellectiki(52.32, p=0.80) ulaq(52.76, p=0.97) chun(53.08, p=0.71)
+[53.36-55.90]  qyun bize meta platformasdan ruhsat olishmiza kerey.
+    qyun(53.36, p=0.02) bize(53.36, p=0.13) meta(53.58, p=0.59) platformasdan(54.02, p=0.64) ruhsat(54.78, p=0.77) olishmiza(55.20, p=0.59) kerey.(55.62, p=0.66)
+[55.98-59.08]  U ruhsat olishlisi salpat qiroz ziyan bolaydi.
+    U(55.98, p=0.55) ruhsat(56.34, p=0.98) olishlisi(56.68, p=0.57) salpat(57.10, p=0.30) qiroz(58.10, p=0.47) ziyan(58.52, p=0.37) bolaydi.(58.72, p=0.78)
+[59.12-61.18]  Liken u ruhsati bize bittima bittta
+    Liken(59.12, p=0.67) u(59.54, p=0.76) ruhsati(59.68, p=0.85) bize(60.16, p=0.83) bittima(60.40, p=0.48) bittta(60.78, p=0.44)
+[61.18-63.36]  knop galani basib qitu otirmimizi
+    knop(61.18, p=0.53) galani(61.56, p=0.65) basib(61.88, p=0.58) qitu(62.40, p=0.31) otirmimizi(62.84, p=0.42)
+[63.36-66.36]  wa ulan hammasini bizani chaji pichi yoyki
+    wa(63.36, p=0.20) ulan(63.74, p=0.71) hammasini(64.16, p=0.77) bizani(64.72, p=0.66) chaji(65.44, p=0.39) pichi(65.78, p=0.34) yoyki(66.04, p=0.45)
+[66.36-70.14]  Cloud Sony Intellectimize remote control digan funksiyasi orqali qilaydi.
+    Cloud(66.36, p=0.48) Sony(66.60, p=0.66) Intellectimize(66.82, p=0.51) remote(67.36, p=0.49) control(68.02, p=0.95) digan(68.56, p=0.80) funksiyasi(69.04, p=0.87) orqali(69.48, p=0.83) qilaydi.(69.74, p=0.72)
+[70.16-72.28]  Remote control funksiyasi uzubu nimadisisiz,
+    Remote(70.16, p=0.95) control(70.36, p=0.78) funksiyasi(70.76, p=0.99) uzubu(71.26, p=0.59) nimadisisiz,(71.60, p=0.55)
+[72.28-73.86]  remote control funksiyasi orqali,
+    remote(72.28, p=0.98) control(72.44, p=1.00) funksiyasi(72.88, p=0.99) orqali,(73.38, p=0.86)
+[74.00-75.34]  sizzi Sony Intellectis,
+    sizzi(74.00, p=0.51) Sony(74.42, p=0.94) Intellectis,(74.68, p=0.73)
+[75.44-76.80]  bemolol kompytorizizi,
+    bemolol(75.44, p=0.37) kompytorizizi,(76.16, p=0.51)
+[76.94-77.72]  brauzorizizi,
+    brauzorizizi,(76.94, p=0.82)
+[77.80-81.02]  luboy bittti ilovalarizizi boshqara olaydi.
+    luboy(77.80, p=0.67) bittti(78.08, p=0.76) ilovalarizizi(78.54, p=0.82) boshqara(80.12, p=0.64) olaydi.(80.54, p=0.97)
+[81.02-89.82]  Shini uchun biza remote control funksiyasini yokamizi ve suni intelektiye uzi toluq meta account yaradishi, Instagrami ulazishi uziye koyu veramizi.
+    Shini(81.02, p=0.23) uchun(81.46, p=0.36) biza(81.72, p=0.42) remote(81.94, p=0.60) control(82.22, p=0.94) funksiyasini(82.54, p=0.92) yokamizi(83.14, p=0.57) ve(83.68, p=0.15) suni(83.92, p=0.30) intelektiye(85.22, p=0.71) uzi(85.64, p=0.54) toluq(85.92, p=0.49) meta(86.32, p=0.72) account(86.84, p=0.52) yaradishi,(87.12, p=0.65) Instagrami(87.80, p=0.43) ulazishi(88.32, p=0.56) uziye(88.76, p=0.43) koyu(89.22, p=0.59) veramizi.(89.48, p=0.84)

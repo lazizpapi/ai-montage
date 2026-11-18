@@ -1,0 +1,225 @@
+{
+ "music": {
+  "present": true,
+  "style": "Lo-fi hip hop / chillhop",
+  "mood": "Chill, relaxed, upbeat",
+  "instruments": "Electric piano (Rhodes), synth bass, drum machine (kick, snare, hi-hat)",
+  "bpm": 88,
+  "level_vs_voice": "About 20-25 dB under the voice",
+  "ducking": "No ducking, consistent level",
+  "changes": "Loops consistently throughout",
+  "start_end": "Starts immediately, fades out at the end"
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "dur": 0.5,
+   "type": "keyboard typing",
+   "sound": "fast mechanical keyboard typing",
+   "loudness": "quieter",
+   "on_screen": "'Run Your' text appears"
+  },
+  {
+   "t": 0.01,
+   "dur": 1.0,
+   "type": "keyboard typing",
+   "sound": "fast mechanical keyboard typing",
+   "loudness": "quieter",
+   "on_screen": "text typed in terminal"
+  },
+  {
+   "t": 0.03,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "list of 4 plugins appears"
+  },
+  {
+   "t": 0.04,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "checkmarks appear"
+  },
+  {
+   "t": 0.05,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft air whoosh",
+   "loudness": "quieter",
+   "on_screen": "'Plugin Number One' text slides in"
+  },
+  {
+   "t": 0.06,
+   "dur": 1.5,
+   "type": "keyboard typing",
+   "sound": "fast mechanical keyboard typing",
+   "loudness": "quieter",
+   "on_screen": "text typed in terminal"
+  },
+  {
+   "t": 0.08,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "map UI appears"
+  },
+  {
+   "t": 0.1,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "CSV table appears"
+  },
+  {
+   "t": 0.13,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft air whoosh",
+   "loudness": "quieter",
+   "on_screen": "'Plugin Number Two' text slides in"
+  },
+  {
+   "t": 0.16,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "dashboard UI appears"
+  },
+  {
+   "t": 0.16,
+   "dur": 0.5,
+   "type": "tick/counter",
+   "sound": "rapid digital ticking",
+   "loudness": "quieter",
+   "on_screen": "number counts up to 232"
+  },
+  {
+   "t": 0.18,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "Sales Outreach Agent UI appears"
+  },
+  {
+   "t": 0.2,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "Core Capabilities UI appears"
+  },
+  {
+   "t": 0.22,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "code snippet UI appears"
+  },
+  {
+   "t": 0.23,
+   "dur": 0.5,
+   "type": "tick/counter",
+   "sound": "rapid digital ticking",
+   "loudness": "quieter",
+   "on_screen": "stars count up to 163k"
+  },
+  {
+   "t": 0.25,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft air whoosh",
+   "loudness": "quieter",
+   "on_screen": "'Plugin Number Three' text slides in"
+  },
+  {
+   "t": 0.27,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "12 skills image appears"
+  },
+  {
+   "t": 0.29,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "LinkedIn post UI appears"
+  },
+  {
+   "t": 0.3,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "reply UI appears"
+  },
+  {
+   "t": 0.31,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "messages UI appears"
+  },
+  {
+   "t": 0.34,
+   "dur": 0.3,
+   "type": "whoosh",
+   "sound": "soft air whoosh",
+   "loudness": "quieter",
+   "on_screen": "'Plugin Number Four' text slides in"
+  },
+  {
+   "t": 0.36,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "OpenSEO alternative text appears"
+  },
+  {
+   "t": 0.38,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "keyword research tool UI appears"
+  },
+  {
+   "t": 0.4,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "rank tracking tool UI appears"
+  },
+  {
+   "t": 0.4,
+   "dur": 0.5,
+   "type": "tick/counter",
+   "sound": "rapid digital ticking",
+   "loudness": "quieter",
+   "on_screen": "rank counts up to +14"
+  },
+  {
+   "t": 0.44,
+   "dur": 0.1,
+   "type": "pop",
+   "sound": "short mouth pop",
+   "loudness": "quieter",
+   "on_screen": "'Agency' text appears"
+  }
+ ],
+ "voice": "The voice is recorded close to the microphone, resulting in a dry and clear sound. It is processed with EQ to enhance clarity and compression to maintain a consistent level. There is no noticeable room tone or noise floor. The editing is tight, with jump cuts and silence removed between phrases to keep a fast pace.",
+ "overall": "The mix is highly voice-centric, with a subtle lo-fi music bed providing a relaxed background without interfering with the speech. Sound effects are used consistently and densely to highlight visual events, such as UI elements appearing (pops), text sliding in (whooshes), and numbers counting up (ticks). The SFX are kept relatively quiet, ensuring they support the visuals without distracting from the primary voiceover."
+}

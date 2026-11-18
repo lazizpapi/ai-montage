@@ -1,0 +1,10 @@
+[0.00-6.22]  Bu haqid ozu video onqilishim kereymasi, likin kubchirigisi orad ova trenddi bogerligi uchun silagiye osi skillini berdim.
+    Bu(0.00, p=0.40) haqid(0.42, p=0.50) ozu(0.72, p=0.48) video(0.94, p=0.56) onqilishim(1.16, p=0.71) kereymasi,(1.66, p=0.41) likin(2.22, p=0.77) kubchirigisi(2.48, p=0.38) orad(2.94, p=0.55) ova(3.18, p=0.65) trenddi(3.38, p=0.52) bogerligi(3.72, p=0.44) uchun(4.16, p=0.91) silagiye(4.46, p=0.40) osi(5.16, p=0.44) skillini(5.42, p=0.53) berdim.(5.86, p=0.92)
+[6.58-12.26]  Chunkki skill bu silagiye en kereyli boli digan narsi, sababi onu ozu sizgi prompt yoz verali idi.
+    Chunkki(6.58, p=0.32) skill(7.18, p=0.97) bu(7.46, p=0.68) silagiye(7.68, p=0.74) en(8.20, p=0.89) kereyli(8.44, p=0.90) boli(8.82, p=0.76) digan(8.98, p=0.60) narsi,(9.24, p=0.67) sababi(9.60, p=0.82) onu(9.96, p=0.61) ozu(10.16, p=0.71) sizgi(10.92, p=0.94) prompt(11.22, p=0.83) yoz(11.52, p=0.66) verali(11.78, p=0.31) idi.(12.06, p=0.81)
+[12.34-18.48]  U prompt sizi to oluk, okhuri gechi ozu sizxaligandi video chukarisi ge yordan beradigan yegana narsi.
+    U(12.34, p=0.69) prompt(12.62, p=0.95) sizi(12.94, p=0.29) to(13.14, p=0.73) oluk,(13.44, p=0.33) okhuri(13.72, p=0.36) gechi(13.98, p=0.75) ozu(14.30, p=0.77) sizxaligandi(14.88, p=0.32) video(15.52, p=0.98) chukarisi(15.78, p=0.47) ge(16.18, p=0.61) yordan(16.34, p=0.71) beradigan(16.96, p=0.56) yegana(17.48, p=0.48) narsi.(18.22, p=0.75)
+[18.58-21.70]  Agar sizgi video oqqanmosi, videoga like va mangi abona bas qoyin.
+    Agar(18.58, p=0.84) sizgi(18.88, p=0.93) video(19.12, p=0.99) oqqanmosi,(19.32, p=0.59) videoga(19.86, p=0.45) like(20.16, p=0.92) va(20.46, p=0.24) mangi(20.60, p=0.81) abona(20.80, p=0.51) bas(21.20, p=0.88) qoyin.(21.32, p=0.72)
+[21.78-24.16]  Kengi videolidi korushkunchi, xayir, salamat bolin.
+    Kengi(21.78, p=0.76) videolidi(22.26, p=0.37) korushkunchi,(22.60, p=0.55) xayir,(23.16, p=0.75) salamat(23.56, p=0.97) bolin.(23.88, p=0.91)

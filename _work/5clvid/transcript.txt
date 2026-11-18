@@ -1,0 +1,75 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.42–0:06.34] Bu haqida oʻzi video qilishim kerak emasdi, lekin koʻpchilik orasida trendda boʻlganligi uchun silarga oʻsha skillni berdim.
+[0:00.42–0:00.48] Bu
+[0:00.56–0:00.84] haqida
+[0:00.88–0:01.00] oʻzi
+[0:01.08–0:01.34] video
+[0:01.44–0:01.70] qilishim
+[0:01.76–0:01.92] kerak
+[0:01.92–0:02.24] emasdi
+[0:02.30–0:02.50] lekin
+[0:02.54–0:02.90] koʻpchilik
+[0:03.02–0:03.36] orasida
+[0:03.44–0:03.76] trendda
+[0:03.80–0:04.22] boʻlganligi
+[0:04.26–0:04.50] uchun
+[0:04.84–0:05.20] silarga
+[0:05.30–0:05.46] oʻsha
+[0:05.56–0:05.92] skillni
+[0:05.96–0:06.34] berdim
+
+## [0:07.00–0:12.35] Chunki skill bu silarga eng kerakli boʻladigan narsa, sababi u oʻzi sizga prompt yozib beradi.
+[0:07.00–0:07.22] Chunki
+[0:07.30–0:07.61] skill
+[0:07.67–0:07.73] bu
+[0:07.95–0:08.23] silarga
+[0:08.45–0:08.57] eng
+[0:08.59–0:08.89] kerakli
+[0:08.91–0:09.31] boʻladigan
+[0:09.35–0:09.63] narsa
+[0:09.71–0:10.03] sababi
+[0:10.67–0:10.69] u
+[0:10.87–0:11.03] oʻzi
+[0:11.09–0:11.31] sizga
+[0:11.39–0:11.65] prompt
+[0:11.71–0:11.89] yozib
+[0:11.91–0:12.35] beradi
+
+## [0:12.67–0:18.59] U prompt sizni toʻliq, oxirigacha oʻzi siz xohlagan video chiqarishga yordam beradigan yagona narsa.
+[0:12.67–0:12.69] U
+[0:12.77–0:13.05] prompt
+[0:13.07–0:13.27] sizni
+[0:13.39–0:13.73] toʻliq
+[0:13.83–0:14.37] oxirigacha
+[0:14.51–0:14.73] oʻzi
+[0:15.05–0:15.17] siz
+[0:15.21–0:15.55] xohlagan
+[0:15.67–0:15.87] video
+[0:15.91–0:16.43] chiqarishga
+[0:16.81–0:17.09] yordam
+[0:17.13–0:17.61] beradigan
+[0:17.91–0:18.25] yagona
+[0:18.31–0:18.59] narsa
+
+## [0:18.75–0:21.80] Agar sizga video yoqqan boʻlsa, videoga like va menga obuna boʻlib qoʻying.
+[0:18.75–0:18.95] Agar
+[0:18.97–0:19.17] sizga
+[0:19.21–0:19.41] video
+[0:19.41–0:19.67] yoqqan
+[0:19.69–0:19.89] boʻlsa
+[0:19.95–0:20.25] videoga
+[0:20.34–0:20.57] like
+[0:20.59–0:20.64] va
+[0:20.70–0:20.91] menga
+[0:21.02–0:21.25] obuna
+[0:21.30–0:21.50] boʻlib
+[0:21.52–0:21.80] qoʻying
+
+## [0:22.08–0:24.26] Keyingi videolarda koʻrishguncha, xayr, salomat boʻling.
+[0:22.08–0:22.32] Keyingi
+[0:22.34–0:22.70] videolarda
+[0:22.76–0:23.20] koʻrishguncha
+[0:23.26–0:23.60] xayr
+[0:23.66–0:24.00] salomat
+[0:24.06–0:24.26] boʻling

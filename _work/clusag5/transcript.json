@@ -1,0 +1,816 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Va oxirgi lifehackimizda bu Claudeʼning pik soatlari.",
+   "start": 0.04,
+   "end": 3.041,
+   "words": [
+    {
+     "w": "Va",
+     "start": 0.04,
+     "end": 0.08
+    },
+    {
+     "w": "oxirgi",
+     "start": 0.22,
+     "end": 0.56
+    },
+    {
+     "w": "lifehackimizda",
+     "start": 0.62,
+     "end": 1.26
+    },
+    {
+     "w": "bu",
+     "start": 1.36,
+     "end": 1.42
+    },
+    {
+     "w": "Claudeʼning",
+     "start": 1.54,
+     "end": 2.08
+    },
+    {
+     "w": "pik",
+     "start": 2.24,
+     "end": 2.441
+    },
+    {
+     "w": "soatlari.",
+     "start": 2.541,
+     "end": 3.041
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, Claude ayrim kunlarda va kunning ayrim soatlarida oʻzining limitini juda ham tez ketkazib yuboradi.",
+   "start": 3.221,
+   "end": 9.362,
+   "words": [
+    {
+     "w": "Xoʻp,",
+     "start": 3.221,
+     "end": 3.381
+    },
+    {
+     "w": "Claude",
+     "start": 3.481,
+     "end": 3.861
+    },
+    {
+     "w": "ayrim",
+     "start": 4.101,
+     "end": 4.321
+    },
+    {
+     "w": "kunlarda",
+     "start": 4.401,
+     "end": 4.821
+    },
+    {
+     "w": "va",
+     "start": 5.021,
+     "end": 5.081
+    },
+    {
+     "w": "kunning",
+     "start": 5.181,
+     "end": 5.481
+    },
+    {
+     "w": "ayrim",
+     "start": 5.641,
+     "end": 5.881
+    },
+    {
+     "w": "soatlarida",
+     "start": 5.961,
+     "end": 6.621
+    },
+    {
+     "w": "oʻzining",
+     "start": 7.042,
+     "end": 7.442
+    },
+    {
+     "w": "limitini",
+     "start": 7.462,
+     "end": 7.902
+    },
+    {
+     "w": "juda",
+     "start": 7.982,
+     "end": 8.162
+    },
+    {
+     "w": "ham",
+     "start": 8.222,
+     "end": 8.382
+    },
+    {
+     "w": "tez",
+     "start": 8.462,
+     "end": 8.662
+    },
+    {
+     "w": "ketkazib",
+     "start": 8.722,
+     "end": 9.042
+    },
+    {
+     "w": "yuboradi.",
+     "start": 9.042,
+     "end": 9.362
+    }
+   ]
+  },
+  {
+   "text": "Bu haqida Claude Twitterda oʻzi ofitsial post joylagan, yaʼni mana shu mana shu vaqtlarida Claudeʼning limiti juda ham tez ketadi.",
+   "start": 9.722,
+   "end": 16.864,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 9.722,
+     "end": 9.782
+    },
+    {
+     "w": "haqida",
+     "start": 9.882,
+     "end": 10.202
+    },
+    {
+     "w": "Claude",
+     "start": 10.282,
+     "end": 10.642
+    },
+    {
+     "w": "Twitterda",
+     "start": 10.722,
+     "end": 11.202
+    },
+    {
+     "w": "oʻzi",
+     "start": 11.323,
+     "end": 11.483
+    },
+    {
+     "w": "ofitsial",
+     "start": 11.563,
+     "end": 12.003
+    },
+    {
+     "w": "post",
+     "start": 12.063,
+     "end": 12.243
+    },
+    {
+     "w": "joylagan,",
+     "start": 12.283,
+     "end": 12.743
+    },
+    {
+     "w": "yaʼni",
+     "start": 13.023,
+     "end": 13.203
+    },
+    {
+     "w": "mana",
+     "start": 13.283,
+     "end": 13.463
+    },
+    {
+     "w": "shu",
+     "start": 13.503,
+     "end": 13.583
+    },
+    {
+     "w": "mana",
+     "start": 13.603,
+     "end": 13.763
+    },
+    {
+     "w": "shu",
+     "start": 13.823,
+     "end": 13.903
+    },
+    {
+     "w": "vaqtlarida",
+     "start": 13.943,
+     "end": 14.443
+    },
+    {
+     "w": "Claudeʼning",
+     "start": 14.603,
+     "end": 15.023
+    },
+    {
+     "w": "limiti",
+     "start": 15.023,
+     "end": 15.363
+    },
+    {
+     "w": "juda",
+     "start": 15.663,
+     "end": 15.844
+    },
+    {
+     "w": "ham",
+     "start": 15.884,
+     "end": 16.024
+    },
+    {
+     "w": "tez",
+     "start": 16.084,
+     "end": 16.264
+    },
+    {
+     "w": "ketadi.",
+     "start": 16.344,
+     "end": 16.864
+    }
+   ]
+  },
+  {
+   "text": "Bu vaqtlar oʻzi qachon, agar biz Toshkent vaqti bilan oladigan boʻlsak, dushanba kunidan juma kunigacha, soat oʻn yettidan kechqurun soat yigirma birgacha, sizning limitingiz ancha tezroq ketadi.",
+   "start": 17.124,
+   "end": 28.786,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 17.124,
+     "end": 17.184
+    },
+    {
+     "w": "vaqtlar",
+     "start": 17.204,
+     "end": 17.444
+    },
+    {
+     "w": "oʻzi",
+     "start": 17.444,
+     "end": 17.584
+    },
+    {
+     "w": "qachon,",
+     "start": 17.624,
+     "end": 17.984
+    },
+    {
+     "w": "agar",
+     "start": 18.184,
+     "end": 18.424
+    },
+    {
+     "w": "biz",
+     "start": 18.464,
+     "end": 18.564
+    },
+    {
+     "w": "Toshkent",
+     "start": 18.644,
+     "end": 18.944
+    },
+    {
+     "w": "vaqti",
+     "start": 18.944,
+     "end": 19.164
+    },
+    {
+     "w": "bilan",
+     "start": 19.184,
+     "end": 19.344
+    },
+    {
+     "w": "oladigan",
+     "start": 19.384,
+     "end": 19.764
+    },
+    {
+     "w": "boʻlsak,",
+     "start": 19.804,
+     "end": 20.184
+    },
+    {
+     "w": "dushanba",
+     "start": 20.505,
+     "end": 20.825
+    },
+    {
+     "w": "kunidan",
+     "start": 20.885,
+     "end": 21.205
+    },
+    {
+     "w": "juma",
+     "start": 21.265,
+     "end": 21.465
+    },
+    {
+     "w": "kunigacha,",
+     "start": 21.545,
+     "end": 22.005
+    },
+    {
+     "w": "soat",
+     "start": 22.185,
+     "end": 22.465
+    },
+    {
+     "w": "oʻn",
+     "start": 22.565,
+     "end": 22.665
+    },
+    {
+     "w": "yettidan",
+     "start": 22.705,
+     "end": 23.725
+    },
+    {
+     "w": "kechqurun",
+     "start": 24.025,
+     "end": 24.385
+    },
+    {
+     "w": "soat",
+     "start": 24.445,
+     "end": 24.665
+    },
+    {
+     "w": "yigirma",
+     "start": 24.705,
+     "end": 24.966
+    },
+    {
+     "w": "birgacha,",
+     "start": 24.966,
+     "end": 25.926
+    },
+    {
+     "w": "sizning",
+     "start": 26.286,
+     "end": 26.546
+    },
+    {
+     "w": "limitingiz",
+     "start": 26.546,
+     "end": 27.626
+    },
+    {
+     "w": "ancha",
+     "start": 27.726,
+     "end": 27.906
+    },
+    {
+     "w": "tezroq",
+     "start": 27.906,
+     "end": 28.306
+    },
+    {
+     "w": "ketadi.",
+     "start": 28.386,
+     "end": 28.786
+    }
+   ]
+  },
+  {
+   "text": "Shuni siz esingizga olib qoʻying, agar siz qanaqadir bunaqa vazifalarni bajarayotgan boʻlsangizda, sizning Claudeʼingiz har doimgidan tezroq limitingizni yeb qoʻysa, bu siz xato vaqtda ishlatayotganingizdan boʻlishi mumkin.",
+   "start": 29.226,
+   "end": 40.569,
+   "words": [
+    {
+     "w": "Shuni",
+     "start": 29.226,
+     "end": 29.407
+    },
+    {
+     "w": "siz",
+     "start": 29.467,
+     "end": 29.627
+    },
+    {
+     "w": "esingizga",
+     "start": 29.727,
+     "end": 30.047
+    },
+    {
+     "w": "olib",
+     "start": 30.127,
+     "end": 30.227
+    },
+    {
+     "w": "qoʻying,",
+     "start": 30.307,
+     "end": 30.607
+    },
+    {
+     "w": "agar",
+     "start": 30.687,
+     "end": 30.927
+    },
+    {
+     "w": "siz",
+     "start": 30.987,
+     "end": 31.107
+    },
+    {
+     "w": "qanaqadir",
+     "start": 31.147,
+     "end": 31.507
+    },
+    {
+     "w": "bunaqa",
+     "start": 31.547,
+     "end": 31.827
+    },
+    {
+     "w": "vazifalarni",
+     "start": 31.867,
+     "end": 32.267
+    },
+    {
+     "w": "bajarayotgan",
+     "start": 32.267,
+     "end": 32.827
+    },
+    {
+     "w": "boʻlsangizda,",
+     "start": 32.847,
+     "end": 33.287
+    },
+    {
+     "w": "sizning",
+     "start": 33.607,
+     "end": 33.828
+    },
+    {
+     "w": "Claudeʼingiz",
+     "start": 33.848,
+     "end": 34.408
+    },
+    {
+     "w": "har",
+     "start": 35.048,
+     "end": 35.228
+    },
+    {
+     "w": "doimgidan",
+     "start": 35.268,
+     "end": 35.688
+    },
+    {
+     "w": "tezroq",
+     "start": 35.728,
+     "end": 36.028
+    },
+    {
+     "w": "limitingizni",
+     "start": 36.188,
+     "end": 36.568
+    },
+    {
+     "w": "yeb",
+     "start": 36.588,
+     "end": 36.708
+    },
+    {
+     "w": "qoʻysa,",
+     "start": 36.748,
+     "end": 37.068
+    },
+    {
+     "w": "bu",
+     "start": 37.428,
+     "end": 37.508
+    },
+    {
+     "w": "siz",
+     "start": 37.668,
+     "end": 37.868
+    },
+    {
+     "w": "xato",
+     "start": 37.988,
+     "end": 38.228
+    },
+    {
+     "w": "vaqtda",
+     "start": 38.289,
+     "end": 38.529
+    },
+    {
+     "w": "ishlatayotganingizdan",
+     "start": 38.609,
+     "end": 39.509
+    },
+    {
+     "w": "boʻlishi",
+     "start": 39.609,
+     "end": 39.929
+    },
+    {
+     "w": "mumkin.",
+     "start": 40.229,
+     "end": 40.569
+    }
+   ]
+  },
+  {
+   "text": "Oʻylaymanki endi siz mana shu sakkizta lifehackdan foydalanib, Claude limitingizni unchi-munchiga yeb qoʻymaysiz.",
+   "start": 40.789,
+   "end": 46.55,
+   "words": [
+    {
+     "w": "Oʻylaymanki",
+     "start": 40.789,
+     "end": 41.269
+    },
+    {
+     "w": "endi",
+     "start": 41.349,
+     "end": 41.609
+    },
+    {
+     "w": "siz",
+     "start": 41.749,
+     "end": 41.949
+    },
+    {
+     "w": "mana",
+     "start": 41.989,
+     "end": 42.149
+    },
+    {
+     "w": "shu",
+     "start": 42.169,
+     "end": 42.269
+    },
+    {
+     "w": "sakkizta",
+     "start": 42.309,
+     "end": 42.729
+    },
+    {
+     "w": "lifehackdan",
+     "start": 42.749,
+     "end": 43.25
+    },
+    {
+     "w": "foydalanib,",
+     "start": 43.27,
+     "end": 43.81
+    },
+    {
+     "w": "Claude",
+     "start": 44.09,
+     "end": 44.37
+    },
+    {
+     "w": "limitingizni",
+     "start": 44.41,
+     "end": 44.89
+    },
+    {
+     "w": "unchi-munchiga",
+     "start": 45.07,
+     "end": 45.71
+    },
+    {
+     "w": "yeb",
+     "start": 45.81,
+     "end": 45.97
+    },
+    {
+     "w": "qoʻymaysiz.",
+     "start": 46.05,
+     "end": 46.55
+    }
+   ]
+  },
+  {
+   "text": "Toʻgʻri, oʻzi bundan ham murakkabroq yoʻllar bor, misol uchun Claude em di bilan ishlash, skilllar bilan ishlash, men bu haqida ham video qilaman, agar sizga bu qiziq boʻlsa, kommentariyada yozib qoldiring.",
+   "start": 46.69,
+   "end": 56.493,
+   "words": [
+    {
+     "w": "Toʻgʻri,",
+     "start": 46.69,
+     "end": 46.99
+    },
+    {
+     "w": "oʻzi",
+     "start": 47.09,
+     "end": 47.25
+    },
+    {
+     "w": "bundan",
+     "start": 47.291,
+     "end": 47.551
+    },
+    {
+     "w": "ham",
+     "start": 47.591,
+     "end": 47.731
+    },
+    {
+     "w": "murakkabroq",
+     "start": 47.771,
+     "end": 48.311
+    },
+    {
+     "w": "yoʻllar",
+     "start": 48.371,
+     "end": 48.671
+    },
+    {
+     "w": "bor,",
+     "start": 48.731,
+     "end": 48.951
+    },
+    {
+     "w": "misol",
+     "start": 49.031,
+     "end": 49.291
+    },
+    {
+     "w": "uchun",
+     "start": 49.351,
+     "end": 49.511
+    },
+    {
+     "w": "Claude",
+     "start": 49.591,
+     "end": 49.891
+    },
+    {
+     "w": "em",
+     "start": 49.931,
+     "end": 50.011
+    },
+    {
+     "w": "di",
+     "start": 50.071,
+     "end": 50.131
+    },
+    {
+     "w": "bilan",
+     "start": 50.171,
+     "end": 50.371
+    },
+    {
+     "w": "ishlash,",
+     "start": 50.391,
+     "end": 50.711
+    },
+    {
+     "w": "skilllar",
+     "start": 51.011,
+     "end": 51.351
+    },
+    {
+     "w": "bilan",
+     "start": 51.351,
+     "end": 51.551
+    },
+    {
+     "w": "ishlash,",
+     "start": 51.591,
+     "end": 51.912
+    },
+    {
+     "w": "men",
+     "start": 52.152,
+     "end": 52.292
+    },
+    {
+     "w": "bu",
+     "start": 52.332,
+     "end": 52.392
+    },
+    {
+     "w": "haqida",
+     "start": 52.452,
+     "end": 52.752
+    },
+    {
+     "w": "ham",
+     "start": 52.792,
+     "end": 52.912
+    },
+    {
+     "w": "video",
+     "start": 52.952,
+     "end": 53.132
+    },
+    {
+     "w": "qilaman,",
+     "start": 53.172,
+     "end": 53.512
+    },
+    {
+     "w": "agar",
+     "start": 53.852,
+     "end": 54.072
+    },
+    {
+     "w": "sizga",
+     "start": 54.112,
+     "end": 54.292
+    },
+    {
+     "w": "bu",
+     "start": 54.352,
+     "end": 54.412
+    },
+    {
+     "w": "qiziq",
+     "start": 54.472,
+     "end": 54.692
+    },
+    {
+     "w": "boʻlsa,",
+     "start": 54.732,
+     "end": 54.952
+    },
+    {
+     "w": "kommentariyada",
+     "start": 55.072,
+     "end": 55.692
+    },
+    {
+     "w": "yozib",
+     "start": 55.772,
+     "end": 56.032
+    },
+    {
+     "w": "qoldiring.",
+     "start": 56.092,
+     "end": 56.493
+    }
+   ]
+  },
+  {
+   "text": "Videoni oxirigacha koʻrganingiz uchun rahmat, keyingi videolarda koʻrishguncha xayr, sogʻ boʻling.",
+   "start": 56.713,
+   "end": 60.713,
+   "words": [
+    {
+     "w": "Videoni",
+     "start": 56.713,
+     "end": 56.973
+    },
+    {
+     "w": "oxirigacha",
+     "start": 56.993,
+     "end": 57.353
+    },
+    {
+     "w": "koʻrganingiz",
+     "start": 57.393,
+     "end": 57.813
+    },
+    {
+     "w": "uchun",
+     "start": 57.813,
+     "end": 57.933
+    },
+    {
+     "w": "rahmat,",
+     "start": 57.973,
+     "end": 58.333
+    },
+    {
+     "w": "keyingi",
+     "start": 58.513,
+     "end": 58.753
+    },
+    {
+     "w": "videolarda",
+     "start": 58.793,
+     "end": 59.173
+    },
+    {
+     "w": "koʻrishguncha",
+     "start": 59.233,
+     "end": 59.713
+    },
+    {
+     "w": "xayr,",
+     "start": 59.753,
+     "end": 60.113
+    },
+    {
+     "w": "sogʻ",
+     "start": 60.253,
+     "end": 60.433
+    },
+    {
+     "w": "boʻling.",
+     "start": 60.473,
+     "end": 60.713
+    }
+   ]
+  }
+ ]
+}

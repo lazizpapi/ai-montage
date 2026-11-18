@@ -1,0 +1,116 @@
+# clusag reel cut (cut.py): MMS word times from clusag1-5, remapped onto the cut
+
+## [0:00.07–0:09.21] Bilasizmi, toʻqson foiz odamga keladigan xayol, bu Claudeʼga, men agar boʻlib boʻlib oʻzimning vazifamni bersam, Claude shu orqali tezroq va yaxshiroq ishlaydi deb oʻylaydi.
+[0:00.07–0:00.47] Bilasizmi,
+[0:00.49–0:00.81] toʻqson
+[0:00.85–0:01.09] foiz
+[0:01.15–0:01.47] odamga
+[0:01.55–0:01.95] keladigan
+[0:01.97–0:02.33] xayol,
+[0:02.49–0:02.57] bu
+[0:02.73–0:03.25] Claudeʼga,
+[0:03.39–0:03.53] men
+[0:03.61–0:03.83] agar
+[0:03.91–0:04.19] boʻlib
+[0:04.25–0:04.49] boʻlib
+[0:04.55–0:04.89] oʻzimning
+[0:05.23–0:05.71] vazifamni
+[0:05.75–0:06.13] bersam,
+[0:06.41–0:06.69] Claude
+[0:06.69–0:06.75] shu
+[0:06.83–0:07.15] orqali
+[0:07.23–0:07.65] tezroq
+[0:07.73–0:07.77] va
+[0:07.85–0:08.25] yaxshiroq
+[0:08.27–0:08.55] ishlaydi
+[0:08.59–0:08.71] deb
+[0:08.83–0:09.21] oʻylaydi.
+
+## [0:09.43–0:10.41] Lekin yoʻq, unaqa emas.
+[0:09.43–0:09.67] Lekin
+[0:09.71–0:09.89] yoʻq,
+[0:09.91–0:10.15] unaqa
+[0:10.19–0:10.41] emas.
+
+## [0:10.61–0:25.29] Siz Claudeʼga buyruq berganingizda, iloji boricha, hamma vazifalarni, toʻliq kontekstni birdan bersangiz, Claude umumiy kontekstga qarab, siz nimani xohlayotganingizni birdan tushunib oladi, va kamroq token ishlatib, siz xohlagan natijani tezroq ishlab chiqarib beradi.
+[0:10.61–0:10.75] Siz
+[0:10.81–0:11.21] Claudeʼga
+[0:11.25–0:11.51] buyruq
+[0:11.57–0:12.19] berganingizda,
+[0:12.37–0:12.67] iloji
+[0:12.71–0:13.07] boricha,
+[0:13.15–0:13.41] hamma
+[0:13.47–0:14.15] vazifalarni,
+[0:14.23–0:14.51] toʻliq
+[0:14.57–0:15.03] kontekstni
+[0:15.09–0:15.35] birdan
+[0:15.39–0:15.79] bersangiz,
+[0:16.13–0:16.52] Claude
+[0:16.54–0:16.77] umumiy
+[0:16.85–0:17.32] kontekstga
+[0:17.38–0:17.66] qarab,
+[0:17.71–0:17.91] siz
+[0:17.99–0:18.32] nimani
+[0:18.35–0:19.05] xohlayotganingizni
+[0:19.27–0:19.57] birdan
+[0:19.57–0:19.83] tushunib
+[0:19.85–0:20.13] oladi,
+[0:20.26–0:20.33] va
+[0:20.46–0:20.88] kamroq
+[0:21.16–0:21.46] token
+[0:21.52–0:21.96] ishlatib,
+[0:22.26–0:22.41] siz
+[0:22.49–0:22.91] xohlagan
+[0:22.96–0:23.46] natijani
+[0:23.57–0:24.02] tezroq
+[0:24.32–0:24.47] ishlab
+[0:24.47–0:24.93] chiqarib
+[0:24.97–0:25.29] beradi.
+
+## [0:25.55–0:31.34] Shuning uchun, agar siz qandaydir prompt bersangiz, hamma vazifalarni bitta promptga sigʻdirishga harakat qiling.
+[0:25.55–0:25.82] Shuning
+[0:25.83–0:26.10] uchun,
+[0:26.19–0:26.40] agar
+[0:26.43–0:26.54] siz
+[0:26.57–0:26.93] qandaydir
+[0:26.99–0:27.26] prompt
+[0:27.29–0:27.74] bersangiz,
+[0:28.02–0:28.26] hamma
+[0:28.32–0:28.91] vazifalarni
+[0:29.02–0:29.26] bitta
+[0:29.32–0:29.97] promptga
+[0:30.05–0:30.55] sigʻdirishga
+[0:30.62–0:31.04] harakat
+[0:31.10–0:31.34] qiling.
+
+## [0:31.62–0:35.02] Shu bilan Claude kontekst reloadini ikki uch barobarga kamaytiradi.
+[0:31.62–0:31.72] Shu
+[0:31.80–0:32.02] bilan
+[0:32.08–0:32.48] Claude
+[0:32.54–0:32.94] kontekst
+[0:33.02–0:33.54] reloadini
+[0:33.68–0:33.84] ikki
+[0:33.88–0:33.98] uch
+[0:34.02–0:34.42] barobarga
+[0:34.48–0:35.02] kamaytiradi.
+
+## [0:35.32–0:43.08] Yaʼni, sizning kontekstingizni ikki uch barobar kamroq qaytadan oʻqib chiqadi, va bu bilan, sizning Claudeʼingiz ancha limitingizni tejab qoladi.
+[0:35.32–0:35.48] Yaʼni,
+[0:35.56–0:35.82] sizning
+[0:35.84–0:36.54] kontekstingizni
+[0:36.86–0:37.02] ikki
+[0:37.06–0:37.16] uch
+[0:37.22–0:37.44] barobar
+[0:37.50–0:38.02] kamroq
+[0:38.14–0:38.64] qaytadan
+[0:38.74–0:38.90] oʻqib
+[0:38.96–0:39.32] chiqadi,
+[0:39.70–0:39.76] va
+[0:39.88–0:39.96] bu
+[0:40.04–0:40.34] bilan,
+[0:40.46–0:40.72] sizning
+[0:40.74–0:41.22] Claudeʼingiz
+[0:41.46–0:41.76] ancha
+[0:41.80–0:42.30] limitingizni
+[0:42.40–0:42.70] tejab
+[0:42.74–0:43.08] qoladi.

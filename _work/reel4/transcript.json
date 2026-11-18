@@ -1,0 +1,596 @@
+{
+ "model": "mms_fa (text from gemini-3.1-pro-preview)",
+ "sentences": [
+  {
+   "text": "Endi siz har qanaqa dasturni Claude Code bilan nusxalay olasiz.",
+   "start": 0.14,
+   "end": 3.481,
+   "words": [
+    {
+     "w": "Endi",
+     "start": 0.14,
+     "end": 0.32
+    },
+    {
+     "w": "siz",
+     "start": 0.38,
+     "end": 0.56
+    },
+    {
+     "w": "har",
+     "start": 0.62,
+     "end": 0.76
+    },
+    {
+     "w": "qanaqa",
+     "start": 0.8,
+     "end": 1.06
+    },
+    {
+     "w": "dasturni",
+     "start": 1.12,
+     "end": 1.58
+    },
+    {
+     "w": "Claude",
+     "start": 1.76,
+     "end": 2.08
+    },
+    {
+     "w": "Code",
+     "start": 2.1,
+     "end": 2.34
+    },
+    {
+     "w": "bilan",
+     "start": 2.34,
+     "end": 2.56
+    },
+    {
+     "w": "nusxalay",
+     "start": 2.64,
+     "end": 3.041
+    },
+    {
+     "w": "olasiz.",
+     "start": 3.121,
+     "end": 3.481
+    }
+   ]
+  },
+  {
+   "text": "Shtobi keyingi oy unga oylik obuna toʻlamaslik uchun.",
+   "start": 3.541,
+   "end": 6.221,
+   "words": [
+    {
+     "w": "Shtobi",
+     "start": 3.541,
+     "end": 3.801
+    },
+    {
+     "w": "keyingi",
+     "start": 3.841,
+     "end": 4.161
+    },
+    {
+     "w": "oy",
+     "start": 4.241,
+     "end": 4.341
+    },
+    {
+     "w": "unga",
+     "start": 4.421,
+     "end": 4.621
+    },
+    {
+     "w": "oylik",
+     "start": 4.801,
+     "end": 5.081
+    },
+    {
+     "w": "obuna",
+     "start": 5.201,
+     "end": 5.441
+    },
+    {
+     "w": "toʻlamaslik",
+     "start": 5.481,
+     "end": 5.981
+    },
+    {
+     "w": "uchun.",
+     "start": 6.001,
+     "end": 6.221
+    }
+   ]
+  },
+  {
+   "text": "Uning uchun sizga Replika degan skill kerak boʻladi.",
+   "start": 6.501,
+   "end": 9.262,
+   "words": [
+    {
+     "w": "Uning",
+     "start": 6.501,
+     "end": 6.661
+    },
+    {
+     "w": "uchun",
+     "start": 6.681,
+     "end": 6.861
+    },
+    {
+     "w": "sizga",
+     "start": 6.901,
+     "end": 7.221
+    },
+    {
+     "w": "Replika",
+     "start": 7.421,
+     "end": 7.841
+    },
+    {
+     "w": "degan",
+     "start": 7.901,
+     "end": 8.201
+    },
+    {
+     "w": "skill",
+     "start": 8.301,
+     "end": 8.542
+    },
+    {
+     "w": "kerak",
+     "start": 8.622,
+     "end": 8.882
+    },
+    {
+     "w": "boʻladi.",
+     "start": 8.922,
+     "end": 9.262
+    }
+   ]
+  },
+  {
+   "text": "Bu skill siz biladigan boshqa skilllarga umuman oʻxshamaydi.",
+   "start": 9.482,
+   "end": 12.502,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 9.482,
+     "end": 9.562
+    },
+    {
+     "w": "skill",
+     "start": 9.642,
+     "end": 9.902
+    },
+    {
+     "w": "siz",
+     "start": 9.982,
+     "end": 10.122
+    },
+    {
+     "w": "biladigan",
+     "start": 10.162,
+     "end": 10.542
+    },
+    {
+     "w": "boshqa",
+     "start": 10.582,
+     "end": 10.822
+    },
+    {
+     "w": "skilllarga",
+     "start": 10.862,
+     "end": 11.342
+    },
+    {
+     "w": "umuman",
+     "start": 11.542,
+     "end": 11.902
+    },
+    {
+     "w": "oʻxshamaydi.",
+     "start": 12.002,
+     "end": 12.502
+    }
+   ]
+  },
+  {
+   "text": "Sababi buni ichida oʻn bir xil siz xohlagan dasturni yaratadigan skilllar turibdi.",
+   "start": 12.842,
+   "end": 17.243,
+   "words": [
+    {
+     "w": "Sababi",
+     "start": 12.842,
+     "end": 13.182
+    },
+    {
+     "w": "buni",
+     "start": 13.282,
+     "end": 13.422
+    },
+    {
+     "w": "ichida",
+     "start": 13.442,
+     "end": 13.722
+    },
+    {
+     "w": "oʻn",
+     "start": 13.862,
+     "end": 13.962
+    },
+    {
+     "w": "bir",
+     "start": 14.003,
+     "end": 14.103
+    },
+    {
+     "w": "xil",
+     "start": 14.163,
+     "end": 14.363
+    },
+    {
+     "w": "siz",
+     "start": 14.463,
+     "end": 14.623
+    },
+    {
+     "w": "xohlagan",
+     "start": 14.703,
+     "end": 15.103
+    },
+    {
+     "w": "dasturni",
+     "start": 15.143,
+     "end": 15.543
+    },
+    {
+     "w": "yaratadigan",
+     "start": 15.563,
+     "end": 16.183
+    },
+    {
+     "w": "skilllar",
+     "start": 16.483,
+     "end": 16.863
+    },
+    {
+     "w": "turibdi.",
+     "start": 16.883,
+     "end": 17.243
+    }
+   ]
+  },
+  {
+   "text": "Siz buni Claude Codega oʻrnatib, prompt sifatida qanaqadir bitta dasturni nomini yozsangiz, Claude Code oʻsha dasturni toʻliq analiz qilib chiqib, userlarni xulosasini koʻrib, oʻsha dasturni sizga nusxalab beradi.",
+   "start": 17.563,
+   "end": 28.705,
+   "words": [
+    {
+     "w": "Siz",
+     "start": 17.563,
+     "end": 17.703
+    },
+    {
+     "w": "buni",
+     "start": 17.743,
+     "end": 17.903
+    },
+    {
+     "w": "Claude",
+     "start": 17.943,
+     "end": 18.243
+    },
+    {
+     "w": "Codega",
+     "start": 18.263,
+     "end": 18.543
+    },
+    {
+     "w": "oʻrnatib,",
+     "start": 18.623,
+     "end": 19.183
+    },
+    {
+     "w": "prompt",
+     "start": 19.303,
+     "end": 19.543
+    },
+    {
+     "w": "sifatida",
+     "start": 19.543,
+     "end": 19.904
+    },
+    {
+     "w": "qanaqadir",
+     "start": 19.944,
+     "end": 20.304
+    },
+    {
+     "w": "bitta",
+     "start": 20.344,
+     "end": 20.564
+    },
+    {
+     "w": "dasturni",
+     "start": 20.624,
+     "end": 21.044
+    },
+    {
+     "w": "nomini",
+     "start": 21.104,
+     "end": 21.404
+    },
+    {
+     "w": "yozsangiz,",
+     "start": 21.444,
+     "end": 22.044
+    },
+    {
+     "w": "Claude",
+     "start": 22.364,
+     "end": 22.724
+    },
+    {
+     "w": "Code",
+     "start": 22.744,
+     "end": 22.984
+    },
+    {
+     "w": "oʻsha",
+     "start": 23.064,
+     "end": 23.244
+    },
+    {
+     "w": "dasturni",
+     "start": 23.284,
+     "end": 23.664
+    },
+    {
+     "w": "toʻliq",
+     "start": 23.724,
+     "end": 24.004
+    },
+    {
+     "w": "analiz",
+     "start": 24.124,
+     "end": 24.444
+    },
+    {
+     "w": "qilib",
+     "start": 24.484,
+     "end": 24.644
+    },
+    {
+     "w": "chiqib,",
+     "start": 24.664,
+     "end": 24.964
+    },
+    {
+     "w": "userlarni",
+     "start": 25.585,
+     "end": 26.025
+    },
+    {
+     "w": "xulosasini",
+     "start": 26.065,
+     "end": 26.625
+    },
+    {
+     "w": "koʻrib,",
+     "start": 26.685,
+     "end": 26.945
+    },
+    {
+     "w": "oʻsha",
+     "start": 27.085,
+     "end": 27.265
+    },
+    {
+     "w": "dasturni",
+     "start": 27.305,
+     "end": 27.665
+    },
+    {
+     "w": "sizga",
+     "start": 27.705,
+     "end": 27.885
+    },
+    {
+     "w": "nusxalab",
+     "start": 27.945,
+     "end": 28.345
+    },
+    {
+     "w": "beradi.",
+     "start": 28.385,
+     "end": 28.705
+    }
+   ]
+  },
+  {
+   "text": "Va oxirida xohlasangiz dasturni dizaynini oʻzgartirib, nusxalangan dasturni xuddi oʻzingizniki qilib oʻzlashtirib olsangiz ham boʻladi.",
+   "start": 28.965,
+   "end": 35.266,
+   "words": [
+    {
+     "w": "Va",
+     "start": 28.965,
+     "end": 29.025
+    },
+    {
+     "w": "oxirida",
+     "start": 29.125,
+     "end": 29.525
+    },
+    {
+     "w": "xohlasangiz",
+     "start": 29.565,
+     "end": 30.225
+    },
+    {
+     "w": "dasturni",
+     "start": 30.325,
+     "end": 30.725
+    },
+    {
+     "w": "dizaynini",
+     "start": 30.745,
+     "end": 31.106
+    },
+    {
+     "w": "oʻzgartirib",
+     "start": 31.206,
+     "end": 31.786
+    },
+    {
+     "w": "nusxalangan",
+     "start": 31.886,
+     "end": 32.406
+    },
+    {
+     "w": "dasturni",
+     "start": 32.446,
+     "end": 32.806
+    },
+    {
+     "w": "xuddi",
+     "start": 32.846,
+     "end": 33.086
+    },
+    {
+     "w": "oʻzingizniki",
+     "start": 33.186,
+     "end": 33.646
+    },
+    {
+     "w": "qilib",
+     "start": 33.686,
+     "end": 33.826
+    },
+    {
+     "w": "oʻzlashtirib",
+     "start": 33.946,
+     "end": 34.386
+    },
+    {
+     "w": "olsangiz",
+     "start": 34.406,
+     "end": 34.686
+    },
+    {
+     "w": "ham",
+     "start": 34.726,
+     "end": 34.886
+    },
+    {
+     "w": "boʻladi",
+     "start": 34.926,
+     "end": 35.266
+    }
+   ]
+  },
+  {
+   "text": "Xuddi shu skillni test qilib koʻrmoqchi boʻlsangiz, kommentga plyus deb yozib qoldiring va men sizga skillni joʻnatib qoʻyaman.",
+   "start": 35.446,
+   "end": 40.487,
+   "words": [
+    {
+     "w": "Xuddi",
+     "start": 35.446,
+     "end": 35.666
+    },
+    {
+     "w": "shu",
+     "start": 35.726,
+     "end": 35.826
+    },
+    {
+     "w": "skillni",
+     "start": 35.886,
+     "end": 36.206
+    },
+    {
+     "w": "test",
+     "start": 36.266,
+     "end": 36.427
+    },
+    {
+     "w": "qilib",
+     "start": 36.447,
+     "end": 36.627
+    },
+    {
+     "w": "koʻrmoqchi",
+     "start": 36.647,
+     "end": 37.027
+    },
+    {
+     "w": "boʻlsangiz",
+     "start": 37.047,
+     "end": 37.367
+    },
+    {
+     "w": "kommentga",
+     "start": 37.447,
+     "end": 37.807
+    },
+    {
+     "w": "plyus",
+     "start": 37.867,
+     "end": 38.107
+    },
+    {
+     "w": "deb",
+     "start": 38.127,
+     "end": 38.247
+    },
+    {
+     "w": "yozib",
+     "start": 38.267,
+     "end": 38.487
+    },
+    {
+     "w": "qoldiring",
+     "start": 38.487,
+     "end": 38.847
+    },
+    {
+     "w": "va",
+     "start": 38.887,
+     "end": 38.947
+    },
+    {
+     "w": "men",
+     "start": 39.027,
+     "end": 39.167
+    },
+    {
+     "w": "sizga",
+     "start": 39.207,
+     "end": 39.427
+    },
+    {
+     "w": "skillni",
+     "start": 39.467,
+     "end": 39.767
+    },
+    {
+     "w": "joʻnatib",
+     "start": 39.807,
+     "end": 40.127
+    },
+    {
+     "w": "qoʻyaman",
+     "start": 40.147,
+     "end": 40.487
+    }
+   ]
+  }
+ ]
+}

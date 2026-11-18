@@ -1,0 +1,66 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.16–0:00.76] Bu nima degani?
+[0:00.16–0:00.22] Bu
+[0:00.30–0:00.42] nima
+[0:00.46–0:00.76] digani
+
+## [0:00.90–0:06.96] Agar sizning akkauntingizda ChatPlace, ManyChat shunaqa oldin ishlatgan boʻlsangiz, sizning u Instagram akkauntingizga ulangan boʻlib qoladi.
+[0:00.90–0:01.16] Agar
+[0:01.22–0:01.48] sizning
+[0:01.52–0:02.06] akauntingizda
+[0:02.14–0:02.76] chatpleys
+[0:02.82–0:03.22] menichat
+[0:03.24–0:03.48] shunaqa
+[0:03.50–0:03.74] oldin
+[0:03.78–0:04.16] ishlatgan
+[0:04.20–0:04.60] boʻlsangiz
+[0:04.92–0:05.14] sizning
+[0:05.14–0:05.16] u
+[0:05.22–0:05.58] instagram
+[0:05.60–0:06.06] akauntingizga
+[0:06.12–0:06.44] ulangan
+[0:06.46–0:06.61] boʻlib
+[0:06.64–0:06.96] qoladi
+
+## [0:07.08–0:14.13] Misol uchun, men oʻzim toʻrt-besh oydan beri ChatPlace'dan foydalanib, unga oyiga 220 mingmi toʻlardim, 200 mingmi, adashmasam.
+[0:07.08–0:07.33] Misol
+[0:07.34–0:07.46] uchun
+[0:07.49–0:07.62] men
+[0:07.68–0:07.99] oʻzim
+[0:08.45–0:08.79] toʻrtbesh
+[0:08.85–0:09.09] oydan
+[0:09.13–0:09.33] beri
+[0:09.75–0:10.25] chatpleysdan
+[0:10.29–0:10.81] foydalanib
+[0:10.89–0:11.13] unga
+[0:11.27–0:11.61] oyiga
+[0:11.85–0:12.35] ikkiyuzyigirma
+[0:12.43–0:12.65] mingmi
+[0:12.73–0:13.13] toʻlardim
+[0:13.19–0:13.45] ikkiyuz
+[0:13.47–0:13.63] mingmi
+[0:13.67–0:14.13] adashmasam
+
+## [0:14.23–0:21.15] Va endi men bu OpenReply'dan tekin foydalanmoqchi boʻlsam, men u yerdan ChatPlace'ni birinchi chiqarib yuborishim kerak, oʻchirib qoʻyishim kerak Instagram akkauntdan.
+[0:14.23–0:14.33] Va
+[0:14.65–0:14.89] endi
+[0:15.01–0:15.15] men
+[0:15.19–0:15.27] bu
+[0:15.63–0:16.29] openreplaydan
+[0:16.33–0:16.57] tekin
+[0:16.61–0:17.15] foydalanmoqchi
+[0:17.19–0:17.49] boʻlsam
+[0:17.77–0:17.91] men
+[0:17.97–0:17.99] u
+[0:18.03–0:18.25] yerdan
+[0:18.29–0:18.71] chatpleysni
+[0:18.71–0:18.95] birinchi
+[0:18.97–0:19.21] chiqari
+[0:19.23–0:19.45] vorishim
+[0:19.47–0:19.63] kerak
+[0:19.69–0:19.93] oʻchirib
+[0:19.95–0:20.21] qoʻyishim
+[0:20.25–0:20.41] kerak
+[0:20.45–0:20.79] instagram
+[0:20.85–0:21.15] akauntdan

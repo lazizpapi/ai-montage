@@ -1,0 +1,517 @@
+[0:00.00-0:04.68] In this video, I'm going to show you how I used Fable 5.2 to edit this stunning viral Instagram
+[0:04.68-0:09.24] reel using nothing but AI. And no, you don't need Hicksfield. And no, you don't need to know
+[0:09.24-0:13.40] anything complex about video editing. All you need is the cloud subscription. In this video,
+[0:13.48-0:17.64] I'll first show you the four principles to creating viral talking head edits. Then I'll
+[0:17.64-0:21.66] show you how you can train cloud on any style and create a short form editor skill yourself.
+[0:21.98-0:26.28] And finally, I'll show you how to use this skill to turn a raw video into this premium edit inside
+[0:26.28-0:30.10] of cloud. And by the end of this video, you'll know everything there is to creating stunning
+[0:30.10-0:34.86] viral edits like these using cloud. If you would like to learn how to edit stunning viral videos
+[0:34.86-0:39.72] in 2026 like these, we have step-by-step beginner-friendly masterclasses in Ultimate
+[0:39.72-0:44.54] Editors 2.0. But you won't be able to buy access to them after November 15th. So click the link
+[0:44.54-0:48.06] down below before it closes down forever. But with all this being said, before we start creating
+[0:48.06-0:52.10] viral edits using AI, let's first start by understanding how a viral talking head video
+[0:52.10-0:56.18] is even edited. The better we can understand how good talking head videos are edited,
+[0:56.28-1:00.70] the better we can guide the AI to create a stunning edit. If we take this premium editing
+[1:00.70-1:05.30] style and break it down, we're going to notice it's really just made up of four major principles.
+[1:05.56-1:09.96] These four principles are the secret to creating stunning viral talking head videos just like
+[1:09.96-1:14.14] these. The first principle is the colors and the fonts. The most special thing about this
+[1:14.14-1:18.40] editing style is the complexity of the color theory and the fonts. It's what really makes
+[1:18.40-1:22.24] these edits feel so premium. So after breaking down all of these videos, I'm going to try and
+[1:22.24-1:25.84] explain it to you in the simplest way. In order to pick the colors, you start by looking at your
+[1:26.28-1:30.40] footage. And the first thing you do is collect your accent color sources. Look at the scene and
+[1:30.40-1:34.78] ask yourself, what colors can I see? The speaker shirt, the lamp in the background, the blue window,
+[1:34.90-1:38.68] or the color of the background. These are all accent colors that you can use. Now you need to
+[1:38.68-1:42.20] pick one of those accent colors. For me, I'm choosing the yellow lamp. And then you need to
+[1:42.20-1:46.88] extract a vibrant, bright version of that accent color, which would be the gold. And a dark, rich
+[1:46.88-1:51.66] version of it, which would be the orange. Then you need to grab a white and a black and tint both
+[1:51.66-1:55.70] of them to the shade of your accent color, which in my case means making both of them more warm.
+[1:55.70-1:59.56] These four colors will be used throughout your edit for the backgrounds, the elements, and the
+[1:59.56-2:04.28] texts based on its color theme. Now this is just scratching the surface, but what about the fonts?
+[2:04.48-2:08.60] For the fonts, there are two main families always being used. The first one is the regular text,
+[2:08.78-2:13.40] which is usually a sans font, like PP New Montreal or Urbanist. And the second is for
+[2:13.40-2:17.60] special words. And it could be anything between a script font, a serif font, or in my favorite
+[2:17.60-2:21.80] case, just a bolder version of the sans font. As for the font properties, throughout the A-roll
+[2:21.80-2:25.50] and the full screen animations, for your thin text, we're using a weight of 300 to 400.
+[2:25.70-2:30.46] And for any special words, we're using a weight of 600 to 700. Now I know these sound very basic,
+[2:30.52-2:33.88] but when you see how we're going to be using them throughout the edit, you're going to notice just
+[2:33.88-2:37.64] how important they are. The second principle is how we handle the A-roll and the subtitles.
+[2:37.96-2:42.14] The most common type of scene in this editing style are the text scenes. So how do we build
+[2:42.14-2:46.18] them? First, there's a special way of editing hook animations in this talking head style. You always
+[2:46.18-2:50.10] place your character in the upper half. This helps the viewer connect to the speaker and see who it
+[2:50.10-2:54.26] is. Then in the lower half, this area here is reserved for your hook text. Now the way your hook
+[2:55.70-2:58.76] is done is to look at the hook that you're saying and identify the phrase that is most attractive.
+[2:58.90-3:03.32] It could be a negative word or a big question. Then you place that phrase in a special font in
+[3:03.32-3:06.92] the center. This is going to help the viewer instantly read the statement that makes him
+[3:06.92-3:10.46] hooked to the video. After that, you can place the rest of the words using your regular font
+[3:10.46-3:14.76] around your main text. To finalize your hook, there's one last element that needs to be added.
+[3:14.94-3:18.28] In the bottom left of the screen, you add a callout introducing the speaker,
+[3:18.40-3:22.28] a main title saying his name, and a subtitle describing his position. There are many designs
+[3:22.28-3:25.68] that you could choose from in here. This is how you create good hooks in this editing style.
+[3:25.70-3:29.10] But what about the text for the rest of the edit? It's also very simple.
+[3:29.24-3:33.76] You simply subtitle six to eight words for every scene or one phrase. Then for each scene,
+[3:33.84-3:38.32] you find a special word, place it in a special font, and align the sands around it in a way
+[3:38.32-3:42.32] that you find fitting. There are many ways to creatively subtitle your video, but if you use
+[3:42.32-3:46.48] this strategy with the right colors and the right fonts, you're going to have very nice subtitles.
+[3:46.86-3:51.34] The third principle is the B-roll scenes. These are where the style really shines. Oftentimes in
+[3:51.34-3:55.22] the video, you're going to want to show B-roll or images, and this style allows you to do that in
+[3:55.22-3:59.42] a very artistic way. You can show the full clip, have a rough texture effect on it to emphasize it,
+[3:59.44-4:02.74] a darken and blur effect on the edges, and a cinematic text design in the middle to deliver
+[4:02.74-4:06.80] the message. Or you could swap the cinematic text for an arrow and text design pointing to
+[4:06.80-4:10.50] the subject. If there is a certain element you want to highlight, you can even use a tracked
+[4:10.50-4:14.44] selector box around the element. And if you just want to showcase text, you can simply use leading
+[4:14.44-4:17.64] lines with a camera pan animation to introduce the text and lead out of the scene.
+[4:17.72-4:21.90] As for the images, these are even more artistic. You can create a side-by-side layout where you
+[4:21.90-4:25.08] showcase the subject on one side of the screen in an image, and then you lay out
+[4:25.08-4:29.02] the cinematic text on the other side, sometimes even behind the subject to describe the scene.
+[4:29.14-4:32.90] This always works if you want to show both the viewer and an image, but also want to explain.
+[4:33.02-4:36.08] The second way you could go about it is incorporating the design into the image.
+[4:36.26-4:39.86] If your main subject is in the center, you can add cinematic text behind the subject,
+[4:39.96-4:43.40] or even add graphic lines and textures around your subject to emphasize them.
+[4:43.48-4:46.32] This is really useful if your subject is tied to the center of the screen.
+[4:46.42-4:50.68] So anytime you want to show B-roll and images, you can use these rules to stylize them well.
+[4:50.78-4:54.24] Finally, this brings us to the big fourth principle, the full screen animations.
+[4:54.24-4:57.40] These are the real bread and butter of the editing style.
+[4:57.56-5:00.48] The first major kind of scene setup that we see is two object alignments.
+[5:00.62-5:03.18] In side-by-side alignments, the object is placed on one side,
+[5:03.26-5:06.78] typically with a casted shadow, and the other side is used to align cinematic text.
+[5:06.92-5:10.58] Then finally, you're going to find blurred and faded designs on the edges that make the scene more cinematic.
+[5:10.88-5:14.28] You can also create upper and lower alignment where you can find cinematic text in the top,
+[5:14.32-5:18.30] and a design element that takes up the lower third into the center, with filler elements around it.
+[5:18.40-5:21.86] These scenes are used anytime the subject talks about one singular thing,
+[5:21.94-5:23.46] and you want the viewer to focus on that.
+[5:23.52-5:24.22] The second kind that you could go about,
+[5:24.24-5:26.02] you're going to find is the graphs and number scenes.
+[5:26.28-5:30.28] In these, you can have graphs in the center of your screen with text around it describing it,
+[5:30.34-5:34.66] or you can have a bar graph in the lower half of the screen with clean text up top describing it.
+[5:34.74-5:36.78] Or you can create patterns of buildups using illustrations.
+[5:37.20-5:40.98] These are great anytime your subject speaks about increases or decreases in numbers.
+[5:41.18-5:44.26] The third kind of scene you're going to find is real elements incorporated into animations.
+[5:44.56-5:46.84] In here, you can have a scene with real images or
+[5:46.84-5:50.08] videos snapping to a background with this clean stroke effect around it.
+[5:50.18-5:53.46] You can even split them apart in the layout and place good text in the center,
+[5:53.46-5:57.14] or even lay them out horizontally and place a subject under them with text above.
+[5:57.34-6:00.10] These are really good anytime your subject talks about an experience
+[6:00.10-6:02.04] or something that the viewer should see and understand.
+[6:02.30-6:05.02] And the fourth kind of scene that you're going to find is the one object centered scenes,
+[6:05.18-6:08.48] where you can showcase a singular element in the middle with a casted shadow like this,
+[6:08.54-6:10.00] and depth elements on the edges like so.
+[6:10.14-6:12.86] Or you can have an illustration take up the center of the screen in a clean way,
+[6:12.94-6:16.54] or simply place an object showcased in a realistic 3D scene like this one with text.
+[6:16.72-6:20.12] And these are always good if you only want the viewer to see a singular object.
+[6:20.34-6:23.44] These four kinds of scenes really stand out when good design is needed.
+[6:23.46-6:28.26] But you can use them accordingly depending on what your subject is saying throughout the edit.
+[6:28.40-6:31.46] And these four principles that you just learned, the color fonts, the captions,
+[6:31.66-6:33.60] the b-roll on images, and the full screen animations,
+[6:33.78-6:37.32] all come together to form the stunning editing style that you know and love.
+[6:37.48-6:40.08] Now you might be wondering, if we're going to be editing this video with AI,
+[6:40.28-6:43.32] why does it matter if I understand how the style is made or not?
+[6:43.52-6:45.86] Because simply put, if you don't know how to make good edits,
+[6:45.94-6:48.70] you're simply going to be using AI to make more bad edits.
+[6:48.88-6:52.36] This applies to design, content psychology, and creating stunning scenes.
+[6:52.36-6:53.90] Now if you're new to video editing,
+[6:54.00-6:57.42] perhaps you've noticed the new editing styles coming up, AI video editing rising,
+[6:57.56-7:00.40] and now AI video editing reaching new levels like never before.
+[7:00.56-7:04.34] Maybe you feel confused or overwhelmed and you're not sure where you can learn all this stuff.
+[7:04.50-7:06.86] This is why we built Ultimate Editors 2.0,
+[7:06.96-7:08.96] the step-by-step program to learn viral editing,
+[7:09.12-7:12.48] master AI video editing, and make $2,000 per month as a video editor.
+[7:12.60-7:15.24] And this program is closing down forever in just a few days.
+[7:15.34-7:17.00] So listen up while you still can.
+[7:17.12-7:21.16] Inside, you're going to get five step-by-step masterclasses on the viral editing styles of 2026.
+[7:21.38-7:22.32] Cinematic short film,
+[7:22.36-7:23.42] minimal animations,
+[7:23.60-7:24.40] SaaS trailers,
+[7:24.56-7:25.94] viral animation breakdowns,
+[7:25.94-7:29.22] and even the viral talking head editing style we're teaching you in this video.
+[7:29.34-7:31.96] We're even going to teach you the design fundamentals and content psychology
+[7:31.96-7:34.22] so you fully understand how good videos are made.
+[7:34.36-7:35.20] As for AI editing,
+[7:35.32-7:37.96] our AI editing fundamentals course will walk you through the tools,
+[7:38.04-7:39.50] Claude, Remotion, and Hicksfield,
+[7:39.58-7:41.88] from A to Z even if you've never seen them before.
+[7:42.00-7:44.12] Then we're going to show you how to edit Imangaji-style videos,
+[7:44.32-7:45.08] Vox documentaries,
+[7:45.32-7:46.84] and viral short-form edits using AI.
+[7:46.96-7:48.08] And here is the best part.
+[7:48.26-7:51.68] I've been editing my short-form content and these very long-form videos using AI
+[7:51.68-7:52.34] for the last year.
+[7:52.36-7:53.04] Last month or so.
+[7:53.10-7:56.02] So I decided to create the Joseph AI editing masterclass
+[7:56.02-7:59.86] where I give you my Joseph short-form editing skills that I use to edit viral videos from
+[7:59.86-8:00.24] my Instagram
+[8:00.24-8:04.08] and my Joseph long-form editing skills that edit the very video you're watching right now.
+[8:04.14-8:06.40] And even step-by-step courses teaching you how to use it.
+[8:06.44-8:08.70] Again, there's so much in Ultimate Editors 2.0,
+[8:08.74-8:10.84] but it closes down forever in just a few days.
+[8:11.00-8:12.32] So while it's still available,
+[8:12.46-8:15.64] if you're a beginner editor that wants to learn how to edit viral videos in 2026
+[8:15.64-8:17.46] and get a head start on AI video editing,
+[8:17.62-8:20.34] click the link down below and join Ultimate Editors 2.0.
+[8:20.38-8:22.16] But now that we've broken down all the principles
+[8:22.16-8:24.40] that make up this premium talking head editing style,
+[8:24.56-8:28.60] let's go ahead and see how we can train Claude to create stunning edits in this style.
+[8:28.72-8:31.82] Now, I've done this over and over to multiple different editing styles.
+[8:31.94-8:35.70] And honestly, the best workflow that I found to train Claude on any new editing style
+[8:35.70-8:37.46] is this one that I'm going to show you right now.
+[8:37.58-8:39.28] Step one, you need to collect references.
+[8:39.60-8:42.26] You need to find full edits made in the style that you like
+[8:42.26-8:44.16] and collect at least 10 good references.
+[8:44.44-8:47.06] For our style, I found this guy named Dope Motion Zone.
+[8:47.20-8:48.76] Drop him a follow, by the way, he's a sick editor.
+[8:48.94-8:52.14] And I went through his personal brand and selected the 10 best videos that I found.
+[8:52.14-8:54.84] I downloaded them and placed them in a reference folder like so.
+[8:54.94-8:57.96] Step two is to then turn your reference style into an inspiration board.
+[8:58.06-8:59.96] This is where you need to load up a program like Figma
+[8:59.96-9:02.32] and load up the reference videos you just downloaded.
+[9:02.48-9:03.94] Then, as you're watching through the videos,
+[9:04.02-9:05.76] every single time you see a well-designed scene,
+[9:05.90-9:08.12] you screenshot it and you drag it onto the Figma board.
+[9:08.26-9:11.26] You do this for text scenes, B-roll scenes, and even full animations.
+[9:11.56-9:14.20] And you do this for every single scene in those 10 stunning videos.
+[9:14.50-9:16.66] By the end, you should have a full inspiration board
+[9:16.66-9:18.34] of what your editing style is made up of.
+[9:18.38-9:19.74] And this is where the magic happens.
+[9:19.98-9:21.76] Step three is now you need to break down
+[9:21.76-9:22.42] the editing style.
+[9:22.58-9:25.12] You begin by looking at the inspiration board and searching for patterns.
+[9:25.32-9:28.66] For example, I noticed that all these scenes had one thing in common.
+[9:28.76-9:30.44] They were simply A-roll and subtitles.
+[9:30.68-9:31.94] So I collected them here.
+[9:32.02-9:33.42] Then I started by breaking them down.
+[9:33.54-9:35.62] I noticed the batch is how the text looks in the hook.
+[9:35.70-9:37.36] So I added a section called hook text design.
+[9:37.56-9:39.70] I drag all the hook text references here on the left.
+[9:39.74-9:42.10] And I take one that I like and break down what it's made up of.
+[9:42.16-9:44.02] The text, the blur, the lower thirds introduction.
+[9:44.22-9:46.26] And I add a quick written breakdown of how it's created.
+[9:46.48-9:48.04] Next, I noticed that the rest of the inspiration
+[9:48.04-9:49.92] is all about how the text is made in the body.
+[9:50.00-9:51.56] So I drag that down into the body.
+[9:51.56-9:52.02] Text design.
+[9:52.20-9:54.04] Take a few special ones, break them down, too,
+[9:54.12-9:55.84] and write a detailed description on how it's built.
+[9:55.92-9:57.14] Then we looked at the inspiration board
+[9:57.14-9:59.00] and noticed that there's a lot of sections with B-roll.
+[9:59.06-9:59.94] So we collected them.
+[10:00.00-10:02.34] And then we learned that there's four kinds of B-roll scenes with footage
+[10:02.34-10:04.18] and two kinds of B-roll scenes with images.
+[10:04.38-10:06.22] And finally, we collected the rest of the inspiration
+[10:06.22-10:07.86] into the full screen animation section,
+[10:08.02-10:10.40] where we broke down all scenes with two objects.
+[10:10.50-10:11.90] We broke down all graphs and numbers,
+[10:12.00-10:14.84] all real elements and animations and all one object centered scenes.
+[10:15.04-10:16.84] And this is where things start to come together.
+[10:16.98-10:18.80] You now have a reference folder with your style
+[10:18.80-10:21.00] and a Figma board that essentially breaks down
+[10:21.00-10:23.60] the editing style into every little element that makes it up.
+[10:23.68-10:24.92] So now we head into Cloud Code
+[10:24.92-10:27.76] and start by uploading our reference folder with our ten edits.
+[10:27.92-10:30.34] Then we upload our Figma board with the editing style breakdown.
+[10:30.48-10:33.38] And then this is the prompt that we write to get it to study the full style.
+[10:33.50-10:35.42] I want you to learn this premium minimal editing style.
+[10:35.58-10:38.16] We've uploaded ten references of what this editing style looks like
+[10:38.16-10:40.84] and a full Figma board breaking down its design fundamentals.
+[10:41.24-10:43.60] First, take the references and do a frame by frame breakdown
+[10:43.60-10:46.18] with a word by word transcript on each of the ten videos.
+[10:46.38-10:47.86] Then study three things.
+[10:48.04-10:50.36] First, analyze the designs, colors, layouts,
+[10:50.52-10:50.82] effects,
+[10:50.90-10:50.98] and the design.
+[10:51.00-10:51.82] Proportions and fonts.
+[10:51.98-10:54.34] Then analyze the animation logic, types of animations,
+[10:54.64-10:56.24] timing, speed, and motion curve.
+[10:56.34-10:59.38] And finally, analyze the animation behavior in relation to the script.
+[10:59.52-11:02.72] After you do all of that, I want you to scan the Figma board we uploaded
+[11:02.72-11:05.38] and use the full breakdown we've given you of every scene
+[11:05.38-11:07.98] to write a complete rulebook of this editing style.
+[11:08.14-11:10.82] And after doing all of this, create the minimal short form editing skill,
+[11:10.92-11:12.34] the skill that can take raw videos,
+[11:12.46-11:14.04] and with our help in planning the edit,
+[11:14.10-11:16.48] create the stunning edits in this exact editing style.
+[11:16.60-11:18.96] Then I just click on enter and wait to see the result.
+[11:19.08-11:20.42] Now, here's what's happening in the background.
+[11:20.56-11:20.98] Plot takes
+[11:20.98-11:21.78] all ten videos,
+[11:21.96-11:23.14] breaks them down frame by frame,
+[11:23.20-11:24.62] and transcribes each scene script.
+[11:24.88-11:25.98] Then he looks at each animation,
+[11:26.24-11:27.02] studies the design,
+[11:27.18-11:28.06] pulls the color palette,
+[11:28.26-11:28.74] the fonts,
+[11:28.88-11:29.38] the shapes,
+[11:29.46-11:29.92] the proportions,
+[11:30.10-11:30.56] and everything.
+[11:30.74-11:33.06] And he does this for every single animation in the video
+[11:33.06-11:37.72] until he ends up with a folder with all 235 animations broken down step by step.
+[11:37.82-11:40.66] Then he takes our Figma board and scans through every element on it.
+[11:40.74-11:44.88] He learns the breakdowns and puts together a full rulebook of what this style is made up of
+[11:44.88-11:46.20] and how every scene is designed.
+[11:46.36-11:49.52] And using the breakdowns he created and the knowledge he learned from the Figma file,
+[11:49.62-11:50.96] he puts together a skill file
+[11:50.96-11:53.00] that knows everything there is to this editing style.
+[11:53.16-11:54.72] But what's this skill file made of?
+[11:54.82-11:59.08] How does it know how all these designs are made and how all these animations behave in one file?
+[11:59.28-12:00.12] If you double click on it,
+[12:00.20-12:01.84] the first thing you're going to find is your breakdown file.
+[12:01.96-12:06.14] This contains the raw, deep, frame by frame study of each of the reference edits sent in.
+[12:06.18-12:07.48] Then you're going to find the inspiration guide.
+[12:07.56-12:09.78] This folder contains 14 categories of scene types,
+[12:09.90-12:12.74] each containing every animation in the scene type found in the video.
+[12:12.82-12:14.98] And every animation broken down into a design still,
+[12:15.12-12:15.78] a keyframe sheet,
+[12:15.92-12:17.26] and a breakdown file of how it's made.
+[12:17.36-12:20.80] This is done for a total of 235 animations that make up this style.
+[12:20.80-12:22.50] Under that file, we find the lookbook file,
+[12:22.58-12:25.90] which contains the breakdown of every color palette and font style for this style
+[12:25.90-12:27.58] and how the skill is meant to use it.
+[12:27.64-12:29.76] Then under all of that, we have the skill file.
+[12:29.86-12:32.78] The actual file responsible for taking all of this information
+[12:32.78-12:35.22] and using it to create a stunning edit in this style.
+[12:35.34-12:39.30] So not only do you have a reference of every single animation in this editing style,
+[12:39.48-12:42.80] deep studies on the typography, color theory, and animation theory of the style,
+[12:42.90-12:45.88] but you also have a skill that knows how to use all of that information
+[12:45.88-12:48.04] to create stunning edits in this style.
+[12:48.14-12:50.70] And this is how you build a skill that creates stunning short form edits.
+[12:50.80-12:51.48] That look amazing.
+[12:51.70-12:52.54] And now I know what you're thinking.
+[12:52.68-12:54.54] This sounds like such a complex process.
+[12:54.66-12:57.34] Do I need to do this every single time I want to train Claude on a skill?
+[12:57.46-12:59.36] You actually don't need to worry about any of that.
+[12:59.48-13:03.18] Since I spent so long training Claude on new editing style for these videos,
+[13:03.32-13:07.38] we package each one into a full skill pack that you can upload to your own Claude.
+[13:07.52-13:09.28] Now for the skills that you're seeing right now,
+[13:09.36-13:12.70] we're reserving the skill for our AI editor program that's releasing soon.
+[13:12.80-13:13.98] But inside Ultimate Editors,
+[13:14.10-13:16.68] I've already released five stunning editing style skills
+[13:16.68-13:19.64] that our editors have been using to create stunning edits.
+[13:19.80-13:20.78] The Imangaji editing skill,
+[13:20.80-13:22.60] the Vox documentary skill pack,
+[13:22.72-13:24.32] the short form viral editor skill pack,
+[13:24.42-13:28.58] and the two skills that edit my own short form content and long form content YouTube videos.
+[13:28.78-13:31.38] Those last two come with the Joseph AI editing masterclass,
+[13:31.48-13:34.16] where you're going to get step by step courses on how I train these skills
+[13:34.16-13:37.28] and how I use them to create edits for my short form and long form content.
+[13:37.44-13:40.08] Again, there's just a few more days until it closes down forever.
+[13:40.24-13:43.04] So click the link down below and get the AI skills while you still can.
+[13:43.12-13:45.28] Now that we've created the short form editor skill pack,
+[13:45.42-13:48.20] it's finally time to put it to the test by taking a raw video
+[13:48.20-13:50.06] and editing it in this stunning style,
+[13:50.06-13:51.44] entirely inside of Clot.
+[13:51.54-13:52.24] Let's go ahead and do it.
+[13:52.32-13:54.36] Now this is the raw clip I'm going to be editing.
+[13:54.50-13:57.40] It's clipped out of a podcast with Chris Williamson and Andrew Huberman,
+[13:57.50-13:59.54] and it starts off with Chris asking a question
+[13:59.54-14:01.56] and then Andrew Huberman answering it.
+[14:01.64-14:03.32] This is the same format as our references.
+[14:03.44-14:04.80] So let's go ahead and edit it.
+[14:04.86-14:08.06] First, I load up Clot and set the model to the new Fable 5.2
+[14:08.06-14:10.08] and set the effort to high for this edit.
+[14:10.20-14:12.02] Then I upload the raw clip into Clot.
+[14:12.12-14:15.68] Now this clip is horizontal and has all kinds of silences that need to be removed.
+[14:15.84-14:19.28] So let's start by turning our raw video into a clip that can be edited.
+[14:19.44-14:19.62] First,
+[14:20.06-14:22.52] Clot to do a word-by-word millisecond level transcript.
+[14:22.66-14:24.98] Then create a frame-by-frame breakdown of the video.
+[14:25.08-14:28.46] Cut out all the silences from the clip and bring it down to 60 seconds long.
+[14:28.58-14:31.50] Then turn it into a vertical 9x16 video for Instagram,
+[14:31.66-14:33.58] always keeping the speaker in the center of the screen.
+[14:33.66-14:35.18] To ensure that no one gets out of the screen,
+[14:35.26-14:37.60] simply track the nose of the speaker and always keep it aligned
+[14:37.60-14:40.10] with the vertical center of the screen by tracking the speaker.
+[14:40.22-14:42.28] Then deliver the full raw clip ready to be edited.
+[14:42.40-14:44.74] After that, Clot goes and transcribes the entire video
+[14:44.74-14:47.90] and creates a word-by-word transcript and frame-by-frame breakdown.
+[14:48.08-14:50.04] Using the transcript, it analyzes where the silences
+[14:50.04-14:51.60] are and anything that needs to be removed,
+[14:51.80-14:53.88] cuts it out and turns it into a raw clip.
+[14:54.04-14:55.32] Then it looks at the frame-by-frame breakdown,
+[14:55.56-14:57.86] crops it so that the subject is always in the center of the screen
+[14:57.86-14:59.66] and tracks him through every single cut.
+[14:59.78-15:02.48] After that, it'll send me back the full raw cut-up video
+[15:02.48-15:03.58] that should look like this.
+[15:03.72-15:06.50] It's 9x16, the subject is always tracked and the cuts are clear.
+[15:06.58-15:09.20] Now we can move into the most important part of the video, the planning.
+[15:09.28-15:11.42] Now I'll prompt Clot, asking it to use the transcript
+[15:11.42-15:14.00] it just created to create a planning document for me.
+[15:14.06-15:16.02] On the right side, I want to see each line of the script
+[15:16.02-15:17.66] and on the left side, I want empty boxes
+[15:17.66-15:20.02] where I can plan out what my scene needs to look like.
+[15:20.04-15:21.40] Then I just click on enter.
+[15:21.50-15:23.00] One thing that I learned by editing with AI
+[15:23.00-15:26.14] is humans are still better at planning how the edit should go
+[15:26.14-15:28.30] and what the viewer needs to see on the screen.
+[15:28.38-15:29.86] And I always get better results that way.
+[15:29.94-15:31.04] So how do I do my plan?
+[15:31.16-15:31.72] Take a look at this.
+[15:31.88-15:33.64] The first part of the planning document asks me
+[15:33.64-15:35.88] what color palette I want to use in font family.
+[15:36.02-15:37.76] I chose to go with a gold and orange color palette
+[15:37.76-15:38.92] and a sans font family.
+[15:39.04-15:39.68] These look the best.
+[15:39.86-15:41.68] Now the first clip we get started with has this.
+[15:41.92-15:44.08] What's your best advice for improving memory and focus?
+[15:44.42-15:45.80] Chris starts by asking the question.
+[15:45.96-15:47.84] In this style, every time a speaker starts,
+[15:48.02-15:49.22] we write out the words in the hook
+[15:49.22-15:50.02] and introduce the speaker.
+[15:50.04-15:50.66] In the lower thirds.
+[15:50.74-15:52.74] So I plan to write the captions on the screen,
+[15:52.86-15:55.24] emphasize the words improving memory and focus
+[15:55.24-15:57.86] and have a clean white character introduction in the bottom left.
+[15:58.04-15:59.12] Our next clip says this.
+[15:59.36-16:01.54] Brain fog is not a specific thing.
+[16:01.66-16:02.86] It's an inability to focus.
+[16:03.00-16:04.54] Again, when a new speaker is on the screen,
+[16:04.68-16:07.30] captions in the middle and speaker introduction in the lower third.
+[16:07.46-16:09.34] Then for the first scene, Andrew says this.
+[16:09.56-16:12.74] People with severe clinical grade ADHD can focus
+[16:12.74-16:14.56] if they're doing something they really like.
+[16:14.66-16:17.58] I chose to hook our viewer in by popping up three different images
+[16:17.58-16:19.44] of a character focusing, working,
+[16:19.44-16:20.64] and doing something he loves.
+[16:20.76-16:22.90] Each one using a selector box to highlight the character
+[16:22.90-16:25.44] with an arrow pointing to it and text describing the scene.
+[16:25.54-16:27.92] An animation early like this in a video is going to make the viewer
+[16:27.92-16:30.56] really think that this video is about to be amazing to watch.
+[16:30.78-16:32.30] Then Andrew Huberman says this.
+[16:32.58-16:34.66] The dopamine, norepinephrine, epinephrine are there.
+[16:35.12-16:38.16] They're functional, but the threshold to access them is too high.
+[16:38.32-16:40.72] So I chose to go with a full screen animation to visualize this.
+[16:40.84-16:41.84] Three circles pop up.
+[16:41.92-16:42.94] Each one contains the molecule,
+[16:43.16-16:44.28] cast a shadow on each circle,
+[16:44.34-16:45.52] and design elements on the edges.
+[16:45.72-16:47.54] And then Andrew Huberman says this.
+[16:47.80-16:48.36] What does that mean?
+[16:48.48-16:49.36] What it means is that,
+[16:49.36-16:51.50] people can learn to focus.
+[16:51.60-16:52.64] This is a transitional statement,
+[16:52.80-16:54.58] and it's a good idea to keep these as A-roll
+[16:54.58-16:57.10] with subtitles to help transition the viewer into the next scene.
+[16:57.18-16:59.86] Now I'm not going to bore you by showing you how I planned every single scene,
+[16:59.94-17:01.64] but here's a macro view of what we did.
+[17:01.78-17:03.70] When Andrew Huberman breaks down the components of focus,
+[17:03.86-17:05.22] we chose to go with the B-roll scene
+[17:05.22-17:07.46] and design elements around the character with text.
+[17:07.58-17:08.60] Another transitional statement,
+[17:08.72-17:09.66] so we went back to A-roll.
+[17:09.72-17:10.52] When we talk about sleep,
+[17:10.64-17:12.80] we create a sleeping in the cloud scene like this.
+[17:12.88-17:13.96] And when we talk about exercise,
+[17:14.00-17:15.76] an exercise B-roll with text and graphics.
+[17:15.92-17:18.04] When Andrew Huberman talks about how it increases the molecules,
+[17:18.28-17:19.22] we pop them up on the screen,
+[17:19.22-17:19.94] in a pattern showcase.
+[17:20.24-17:21.56] And when he breaks down the type of exercise,
+[17:21.74-17:23.26] we go back to B-roll and text again.
+[17:23.40-17:24.62] Then finally, when he says the conclusion,
+[17:24.82-17:26.92] we showcase the same molecule animation and threshold,
+[17:27.08-17:28.92] but the molecules slide up and break through the shadow.
+[17:29.06-17:30.92] And finally, we end the video on A-roll as Faye.
+[17:31.02-17:33.42] One thing to note is in order to plan a good video,
+[17:33.48-17:36.32] you still need to have some solid experience in editing good videos,
+[17:36.38-17:39.90] so that you can understand what the viewer should see and feel based on each section.
+[17:40.02-17:42.00] This is a very special skill that you need to build,
+[17:42.06-17:43.74] especially with AI rising so fast.
+[17:43.96-17:45.30] Now that the full plan is built,
+[17:45.38-17:48.68] we can copy it and drop it on cloud and tell it to edit the video.
+[17:48.78-17:49.20] And boom!
+[17:49.22-17:49.98] This is the best.
+[17:50.04-17:51.30] All of our manual work is done,
+[17:51.36-17:53.76] so we could just sit back and just watch cloud do all the work.
+[17:53.86-17:55.56] First, cloud starts by collecting the assets.
+[17:55.72-17:57.22] It looks through all the planned out scenes
+[17:57.22-17:59.54] and puts together a list of assets it needs to collect.
+[17:59.70-18:00.78] Then using the Chrome extension,
+[18:00.94-18:02.92] it goes into Chrome and downloads anything it needs.
+[18:03.18-18:05.28] Images, illustrations, B-roll and icons.
+[18:05.54-18:06.92] After it has collected the asset list,
+[18:07.02-18:09.72] it will then start by building out our captions and subtitles.
+[18:09.84-18:13.24] It uses our font studies and creates the captions for the entire video,
+[18:13.34-18:14.28] and then sends us this.
+[18:14.44-18:16.88] This design sheet shows what our captions look like
+[18:16.88-18:19.16] and gives us the opportunity to tell cloud to fix anything.
+[18:19.16-18:21.30] And check out these caption designs.
+[18:21.52-18:23.26] Just look at how good they all look.
+[18:23.40-18:25.32] After that, it starts working on the B-roll segment
+[18:25.32-18:27.54] and creates the designs with the selectors.
+[18:27.64-18:29.28] Just look at how high quality these all look.
+[18:29.38-18:31.36] And then it builds out the design for these molecule pop-up scenes
+[18:31.36-18:33.82] using the foundation studies it did on our style earlier.
+[18:34.00-18:34.70] And this looks perfect.
+[18:34.90-18:37.68] Then it builds the two focus scenes with the graphics and sends them in.
+[18:37.72-18:39.52] They both look perfect and are perfectly nailed.
+[18:39.66-18:42.16] And after that, it goes and builds the sleep scene, which looks solid.
+[18:42.30-18:44.68] Then it builds out the exercise scene that also looks perfect.
+[18:44.78-18:47.78] After that, it builds out the molecule showcase scene, which also looks perfect.
+[18:47.94-18:48.94] And finally, it creates
+[18:48.94-18:52.46] the breakthrough molecule scene for the final segment, which looks awesome.
+[18:52.62-18:54.98] After wrapping up all the animations in about 45 minutes,
+[18:55.10-18:58.74] it puts them together into the video and begins what's called the final render.
+[18:58.92-19:02.32] Now, the final render just exports all the animations into the final 1080p video
+[19:02.32-19:03.96] and syncs them up with the voices too.
+[19:04.06-19:06.22] And finally, it sends us this, the final export.
+[19:06.44-19:10.42] This is our opportunity to watch through it and confirm that it looks good before we proceed.
+[19:10.54-19:11.98] So I watched through it and it looked perfect,
+[19:12.16-19:14.00] which now meant that there was one last thing to do,
+[19:14.00-19:15.48] and that's the sound design and music.
+[19:15.64-19:18.54] Now, I've already trained cloud on the sound design workflow for this style,
+[19:18.54-19:21.04] so I just ask it to begin the sound design process,
+[19:21.24-19:23.90] and that's when it starts by doing an audit for the full video.
+[19:24.02-19:26.64] It breaks down what happens on the screen and at what time
+[19:26.64-19:28.98] and what corresponding sound effects should be used for it.
+[19:29.08-19:31.62] After it does that, it adds the sound effects into the video
+[19:31.62-19:33.42] at the right time and volume accordingly.
+[19:33.64-19:36.28] After doing that, it'll pick out 10 soundtracks that fit the video
+[19:36.28-19:39.12] and send me 10 second previews of what each one would sound like.
+[19:39.18-19:41.74] I listen through the 10 soundtracks and I choose the best fitting one.
+[19:41.82-19:43.84] It adds it in, renders the 1080p master,
+[19:44.02-19:48.38] and this is the final result that you end up with after training cloud on the minimal podcast.
+[19:49.14-19:51.40] What's your best advice for improving memory and focus?
+[19:51.74-19:53.94] Brain fog is not a specific thing.
+[19:54.06-19:55.28] It's an inability to focus.
+[19:55.38-20:00.40] People with severe clinical grade ADHD can focus if they're doing something they really like.
+[20:00.52-20:02.68] The dopamine, norepinephrine, epinephrine are there.
+[20:03.08-20:06.18] They're functional, but the threshold to access them is too high.
+[20:06.34-20:06.96] What does that mean?
+[20:07.10-20:10.16] What it means is that people can learn to focus,
+[20:10.18-20:14.64] and they can get assistance in doing that by pushing on one of two ends or both.
+[20:14.76-20:18.52] If somebody wants to learn, you want to focus and get rid of brain fog,
+[20:18.52-20:19.78] then here are the key steps.
+[20:20.04-20:22.40] You need to focus, obviously, to learn.
+[20:22.52-20:23.66] To focus, you need to be alert.
+[20:23.82-20:25.58] To get alert, there are many things you can do.
+[20:25.66-20:29.30] There are foundational things like sleep that's going to help you get alert and focused,
+[20:29.46-20:31.22] but there are also things like exercise.
+[20:31.34-20:34.10] Exercise makes you better at learning for two reasons.
+[20:34.34-20:38.26] One, it increases the catecholamines, dopamine, epinephrine, and norepinephrine.
+[20:38.32-20:41.98] 45 to 75 minutes of hard training, not taken to extreme.
+[20:42.12-20:45.38] You're going to come out of that more alert because you have more adrenaline in your body,
+[20:45.44-20:47.42] more norepinephrine being released in your brain,
+[20:47.50-20:48.40] and more dopamine.
+[20:48.40-20:52.52] And dopamine is a critical component for learning, okay?
+[20:52.66-20:55.00] If there's one big takeaway from this video, it's this.
+[20:55.16-20:58.62] As a video editor, you need to understand how good content is edited in 2026,
+[20:58.86-21:00.84] and you need to learn how you could do that using AI.
+[21:01.00-21:05.22] Because in 2027, the editors who learn AI video editing are going to be so far ahead
+[21:05.22-21:08.34] that for the editors who didn't, it's going to be way too late for you to catch up.
+[21:08.44-21:13.14] This is why, with only a few days left, this is the best time to join Ultimate Editors 2.0.
+[21:13.22-21:17.08] Inside, you get five step-by-step masterclasses on the viral editing styles of 2026,
+[21:17.32-21:18.08] the cinematic style,
+[21:18.08-21:19.36] the minimal animation style,
+[21:19.48-21:20.66] the sass trailer masterclass,
+[21:20.80-21:22.06] the viral animation breakdowns,
+[21:22.06-21:23.42] and the viral talking head masterclass.
+[21:23.58-21:28.10] The AI Editing Fundamentals course will teach you everything you need to know about AI as a video editor from A to Z.
+[21:28.22-21:31.82] And then the Joseph AI Editing Masterclass will give you access to the skills I use
+[21:31.82-21:36.22] to create viral short-form edits on my Instagram and the very YouTube videos you're watching right now.
+[21:36.30-21:38.94] On top of this, we offer a $2,000 per month editor blueprint
+[21:38.94-21:44.92] where we teach you the secret techniques that editors have been using to make $2,000 per month with video editing in 2026.
+[21:45.16-21:47.90] And this is how we've helped editors make a total of $280.
+[21:48.08-21:50.20] $82,000 over the last nine months.
+[21:50.34-21:55.88] Look, all of this closes down forever on November 15th, and you can now get lifetime access for just $299.
+[21:56.36-21:59.18] This includes all the AI modules and all the skills that you need.
+[21:59.26-22:01.54] This is officially your last chance, so take it while you can.
+[22:01.64-22:02.92] Join Ultimate Editors 2.0.
+[22:03.02-22:03.98] The link is down below.
+[22:04.10-22:04.82] I'll see you inside.

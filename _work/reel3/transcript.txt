@@ -1,0 +1,149 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.06–0:04.14] Claudeda qachon qaysi modelni ishlatishni bilmayotgan boʻlsangiz, mana bu video siz uchun.
+[0:00.06–0:00.48] Claudeda
+[0:00.58–0:00.94] qachon
+[0:01.02–0:01.26] qaysi
+[0:01.32–0:01.62] modelni
+[0:01.66–0:02.04] ishlatishni
+[0:02.10–0:02.54] bilmayotgan
+[0:02.58–0:02.92] boʻlsangiz,
+[0:03.04–0:03.24] mana
+[0:03.24–0:03.32] bu
+[0:03.40–0:03.60] video
+[0:03.70–0:03.86] siz
+[0:03.90–0:04.14] uchun.
+
+## [0:04.32–0:06.40] Videoni yoʻqotib qoʻymaslik uchun buni saqlab qoʻying.
+[0:04.32–0:04.60] Videoni
+[0:04.60–0:04.88] yoʻqotib
+[0:04.90–0:05.26] qoʻymaslik
+[0:05.32–0:05.50] uchun
+[0:05.56–0:05.72] buni
+[0:05.78–0:06.10] saqlab
+[0:06.14–0:06.40] qoʻying.
+
+## [0:06.52–0:12.42] Sonnet modeli har kuni ishlatadigan kundalik modelimiz, bu model juda ham tez va umumiy mavzularda yaxshi javob bera oladi.
+[0:06.52–0:06.82] Sonnet
+[0:06.86–0:07.12] modeli
+[0:07.18–0:07.34] har
+[0:07.38–0:07.52] kuni
+[0:07.54–0:08.10] ishlatadigan
+[0:08.16–0:08.56] kundalik
+[0:08.62–0:09.10] modelimiz,
+[0:09.20–0:09.26] bu
+[0:09.32–0:09.56] model
+[0:09.62–0:09.78] juda
+[0:09.82–0:09.96] ham
+[0:10.02–0:10.26] tez
+[0:10.36–0:10.42] va
+[0:10.54–0:10.80] umumiy
+[0:10.86–0:11.36] mavzularda
+[0:11.42–0:11.68] yaxshi
+[0:11.72–0:11.94] javob
+[0:11.96–0:12.10] bera
+[0:12.14–0:12.42] oladi.
+
+## [0:12.60–0:17.91] Oddiy savollarmi yoki qanaqadir bitta ilovadagi bagni tekshirish kerakmi, bu model juda ham zoʻr eplaydi.
+[0:12.60–0:12.82] Oddiy
+[0:12.88–0:13.46] savollarmi
+[0:13.52–0:13.70] yoki
+[0:13.74–0:14.12] qanaqadir
+[0:14.18–0:14.42] bitta
+[0:14.52–0:15.04] ilovadagi
+[0:15.14–0:15.46] bagni
+[0:15.50–0:15.87] tekshirish
+[0:15.90–0:16.23] kerakmi,
+[0:16.36–0:16.43] bu
+[0:16.52–0:16.80] model
+[0:16.86–0:17.00] juda
+[0:17.07–0:17.20] ham
+[0:17.25–0:17.43] zoʻr
+[0:17.52–0:17.91] eplaydi.
+
+## [0:18.07–0:22.41] Lekin qachonki Claude bilan ishimiz sal jiddiyroq boʻlsa, Opus modelini ishlatishni tavsiya qilaman.
+[0:18.07–0:18.27] Lekin
+[0:18.30–0:18.70] qachonki
+[0:18.77–0:18.95] Claude
+[0:18.98–0:19.15] bilan
+[0:19.19–0:19.49] ishimiz
+[0:19.53–0:19.73] sal
+[0:19.79–0:20.13] jiddiyroq
+[0:20.15–0:20.43] boʻlsa,
+[0:20.67–0:20.93] Opus
+[0:20.99–0:21.33] modelini
+[0:21.37–0:21.77] ishlatishni
+[0:21.81–0:22.05] tavsiya
+[0:22.11–0:22.41] qilaman.
+
+## [0:22.47–0:28.61] Bu modelni qachonki bag, errorlarni topishda yoki qanaqadir bitta qiyin masala yoki dizaynlarni yaratishda ishlataman.
+[0:22.47–0:22.53] Bu
+[0:22.59–0:22.95] modelni
+[0:23.01–0:23.41] qachonki
+[0:23.49–0:23.75] bag,
+[0:23.87–0:24.33] errorlarni
+[0:24.37–0:24.77] topishda
+[0:24.85–0:25.05] yoki
+[0:25.13–0:25.53] qanaqadir
+[0:25.59–0:25.79] bitta
+[0:25.89–0:26.17] qiyin
+[0:26.23–0:26.59] masala
+[0:26.73–0:26.93] yoki
+[0:26.99–0:27.53] dizaynlarni
+[0:27.59–0:28.07] yaratishda
+[0:28.15–0:28.61] ishlataman.
+
+## [0:28.65–0:33.67] Keyingisi esa bu Fable, bugungi kundagi eng kuchli va eng qimmat boʻlgan sunʼiy intellekt modeli.
+[0:28.65–0:29.03] Keyingisi
+[0:29.05–0:29.27] esa
+[0:29.33–0:29.39] bu
+[0:29.53–0:29.93] Fable,
+[0:30.07–0:30.41] bugungi
+[0:30.47–0:30.85] kundagi
+[0:30.97–0:31.11] eng
+[0:31.21–0:31.55] kuchli
+[0:31.71–0:31.79] va
+[0:31.97–0:32.11] eng
+[0:32.17–0:32.45] qimmat
+[0:32.51–0:32.73] boʻlgan
+[0:32.77–0:32.97] sunʼiy
+[0:32.97–0:33.31] intellekt
+[0:33.33–0:33.67] modeli.
+
+## [0:33.77–0:39.77] Qachonki siz katta-katta proyektlarni arxitekturasini tuzmoqchi boʻlsangiz, mana shu modeldan foydalanishni maslahat beraman.
+[0:33.77–0:34.13] Qachonki
+[0:34.17–0:34.33] siz
+[0:34.39–0:34.83] katta-katta
+[0:34.89–0:35.45] proyektlarni
+[0:35.57–0:36.41] arxitekturasini
+[0:36.45–0:36.85] tuzmoqchi
+[0:36.89–0:37.25] boʻlsangiz,
+[0:37.57–0:37.73] mana
+[0:37.77–0:37.87] shu
+[0:37.91–0:38.29] modeldan
+[0:38.33–0:38.91] foydalanishni
+[0:38.97–0:39.37] maslahat
+[0:39.41–0:39.77] beraman.
+
+## [0:39.83–0:43.23] Men oʻzim esa har doim plan tuzayotganda Fabledan foydalanaman.
+[0:39.83–0:39.95] Men
+[0:40.07–0:40.25] oʻzim
+[0:40.27–0:40.65] esa
+[0:40.89–0:41.07] har
+[0:41.11–0:41.29] doim
+[0:41.33–0:41.53] plan
+[0:41.55–0:42.09] tuzayotganda
+[0:42.21–0:42.61] Fabledan
+[0:42.65–0:43.23] foydalanaman.
+
+## [0:43.33–0:46.23] Claude uchun shunaqa qiziq videolar uchun menga obuna boʻlib qoʻying.
+[0:43.33–0:43.63] Claude
+[0:43.67–0:43.83] uchun
+[0:43.87–0:44.13] shunaqa
+[0:44.19–0:44.41] qiziq
+[0:44.45–0:44.79] videolar
+[0:44.81–0:45.05] uchun
+[0:45.13–0:45.37] menga
+[0:45.43–0:45.65] obuna
+[0:45.69–0:45.89] boʻlib
+[0:45.93–0:46.23] qoʻying.

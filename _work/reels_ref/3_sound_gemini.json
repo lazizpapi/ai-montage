@@ -1,0 +1,169 @@
+{
+ "music": {
+  "present": true,
+  "style": "Lo-fi hip hop / chillhop",
+  "mood": "Chill, relaxed, upbeat",
+  "instruments": "Electric piano (Rhodes), synth bass, drum machine (kick, snare, hi-hat)",
+  "bpm": 88,
+  "level_vs_voice": "Quiet, about 15-20 dB under the voice",
+  "ducking": "No noticeable ducking",
+  "changes": "Stays consistent throughout",
+  "start_end": "Starts immediately at 0:00, fades out quickly at the end (0:34)"
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "dur": 1.5,
+   "type": "keyboard typing",
+   "sound": "mechanical keyboard typing",
+   "loudness": "quieter",
+   "on_screen": "typing in a terminal window"
+  },
+  {
+   "t": 1.8,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "UI card slides in"
+  },
+  {
+   "t": 3.0,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "timeline UI appears"
+  },
+  {
+   "t": 4.0,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "timeline zooms"
+  },
+  {
+   "t": 5.8,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "timeline UI appears"
+  },
+  {
+   "t": 11.8,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "Tool Number One appears"
+  },
+  {
+   "t": 12.8,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "Openverse UI appears"
+  },
+  {
+   "t": 13.8,
+   "dur": 1.0,
+   "type": "keyboard typing",
+   "sound": "mechanical keyboard typing",
+   "loudness": "quieter",
+   "on_screen": "typing in a terminal window"
+  },
+  {
+   "t": 15.0,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "5M appears"
+  },
+  {
+   "t": 16.0,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "search results appear"
+  },
+  {
+   "t": 18.2,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "Tool Number Two appears"
+  },
+  {
+   "t": 19.0,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "Real SFX UI appears"
+  },
+  {
+   "t": 20.0,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "timeline UI appears"
+  },
+  {
+   "t": 24.2,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "Tool Number Three appears"
+  },
+  {
+   "t": 25.0,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "Openverse search appears"
+  },
+  {
+   "t": 26.2,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "Earshot UI appears"
+  },
+  {
+   "t": 27.8,
+   "dur": 1.0,
+   "type": "keyboard typing",
+   "sound": "mechanical keyboard typing",
+   "loudness": "quieter",
+   "on_screen": "typing in a terminal window"
+  },
+  {
+   "t": 29.0,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "Earshot kit appears"
+  },
+  {
+   "t": 30.0,
+   "dur": 0.5,
+   "type": "swoosh",
+   "sound": "soft swoosh",
+   "loudness": "quieter",
+   "on_screen": "Earshot kit changes"
+  }
+ ],
+ "voice": "The voice is processed well with good EQ, clear articulation, and compression. There is no noticeable room tone or noise floor. Jump cuts are present, with silence removed between phrases to keep the pacing fast.",
+ "overall": "The mix is highly voice-forward, with the music acting as a quiet, unobtrusive bed. SFX are used sparingly and kept at a low volume, primarily highlighting major visual transitions (like UI cards sliding in/out) and terminal typing. Many smaller visual animations do not have accompanying sound effects, ensuring the sound design does not distract from the spoken content."
+}

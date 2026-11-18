@@ -1,0 +1,222 @@
+
+## [0:00.00-0:04.06] Your cloud code can now run your entire agency or business for you if you install these four
+[0:00.00-0:00.08] Your
+[0:00.08-0:00.28] cloud
+[0:00.28-0:00.48] code
+[0:00.48-0:00.68] can
+[0:00.68-0:00.84] now
+[0:00.84-0:01.04] run
+[0:01.04-0:01.16] your
+[0:01.16-0:01.42] entire
+[0:01.42-0:01.98] agency
+[0:01.98-0:02.16] or
+[0:02.16-0:02.38] business
+[0:02.38-0:02.66] for
+[0:02.66-0:02.88] you
+[0:02.88-0:03.18] if
+[0:03.18-0:03.38] you
+[0:03.38-0:03.70] install
+[0:03.70-0:03.88] these
+[0:03.88-0:04.06] four
+
+## [0:04.06-0:04.64] free plugins.
+[0:04.06-0:04.32] free
+[0:04.32-0:04.64] plugins.
+
+## [0:04.88-0:06.24] The first is Google Maps Scraper.
+[0:04.88-0:05.02] The
+[0:05.02-0:05.22] first
+[0:05.22-0:05.36] is
+[0:05.36-0:05.56] Google
+[0:05.56-0:05.80] Maps
+[0:05.80-0:06.24] Scraper.
+
+## [0:06.36-0:09.14] You just tell it the city and the type of business you want to target, and it'll scrape
+[0:06.36-0:06.48] You
+[0:06.48-0:06.62] just
+[0:06.62-0:06.80] tell
+[0:06.80-0:06.94] it
+[0:06.94-0:07.02] the
+[0:07.02-0:07.26] city
+[0:07.26-0:07.38] and
+[0:07.38-0:07.50] the
+[0:07.50-0:07.64] type
+[0:07.64-0:07.76] of
+[0:07.76-0:07.98] business
+[0:07.98-0:08.16] you
+[0:08.16-0:08.24] want
+[0:08.24-0:08.34] to
+[0:08.34-0:08.60] target,
+[0:08.68-0:08.78] and
+[0:08.78-0:08.94] it'll
+[0:08.94-0:09.14] scrape
+
+## [0:09.14-0:13.10] every lead in your area with their name, phone, email address into a clean list.
+[0:09.14-0:09.48] every
+[0:09.48-0:09.78] lead
+[0:09.78-0:09.94] in
+[0:09.94-0:10.06] your
+[0:10.06-0:10.34] area
+[0:10.34-0:10.56] with
+[0:10.56-0:10.72] their
+[0:10.72-0:11.10] name,
+[0:11.10-0:11.36] phone,
+[0:11.52-0:11.74] email
+[0:11.74-0:12.10] address
+[0:12.10-0:12.50] into
+[0:12.50-0:12.70] a
+[0:12.70-0:12.88] clean
+[0:12.88-0:13.10] list.
+
+## [0:13.30-0:17.62] Second is Agency Agents, which turns your cloud code into a full agency with 200 AI
+[0:13.30-0:13.60] Second
+[0:13.60-0:13.74] is
+[0:13.74-0:14.02] Agency
+[0:14.02-0:14.58] Agents,
+[0:14.60-0:14.76] which
+[0:14.76-0:15.02] turns
+[0:15.02-0:15.18] your
+[0:15.18-0:15.36] cloud
+[0:15.36-0:15.56] code
+[0:15.56-0:15.84] into
+[0:15.84-0:15.98] a
+[0:15.98-0:16.18] full
+[0:16.18-0:16.56] agency
+[0:16.56-0:16.88] with
+[0:16.88-0:17.20] 200
+[0:17.20-0:17.62] AI
+
+## [0:17.62-0:21.86] employees, where your sales agents write cold emails, marketers plan your campaigns, engineers
+[0:17.62-0:17.98] employees,
+[0:18.28-0:18.48] where
+[0:18.48-0:18.64] your
+[0:18.64-0:18.90] sales
+[0:18.90-0:19.20] agents
+[0:19.20-0:19.44] write
+[0:19.44-0:19.60] cold
+[0:19.60-0:19.92] emails,
+[0:20.16-0:20.48] marketers
+[0:20.48-0:20.76] plan
+[0:20.76-0:20.94] your
+[0:20.94-0:21.30] campaigns,
+[0:21.56-0:21.86] engineers
+
+## [0:21.86-0:25.56] build your actual work, and it's already crossed 160,000 stars on GitHub.
+[0:21.86-0:22.24] build
+[0:22.24-0:22.42] your
+[0:22.42-0:22.70] actual
+[0:22.70-0:23.06] work,
+[0:23.14-0:23.38] and
+[0:23.38-0:23.52] it's
+[0:23.52-0:23.68] already
+[0:23.68-0:23.98] crossed
+[0:23.98-0:24.30] 160
+[0:24.30-0:24.90] ,000
+[0:24.90-0:25.14] stars
+[0:25.14-0:25.30] on
+[0:25.30-0:25.56] GitHub.
+
+## [0:25.66-0:29.48] The third is LinkedIn Skills, which is a pack of 12 skills to write your posts, comment
+[0:25.66-0:25.76] The
+[0:25.76-0:25.92] third
+[0:25.92-0:26.06] is
+[0:26.06-0:26.36] LinkedIn
+[0:26.36-0:26.70] Skills,
+[0:26.90-0:27.08] which
+[0:27.08-0:27.20] is
+[0:27.20-0:27.34] a
+[0:27.34-0:27.52] pack
+[0:27.52-0:27.68] of
+[0:27.68-0:27.88] 12
+[0:27.88-0:28.20] skills
+[0:28.20-0:28.48] to
+[0:28.48-0:28.64] write
+[0:28.64-0:28.78] your
+[0:28.78-0:29.10] posts,
+[0:29.18-0:29.48] comment
+
+## [0:29.48-0:32.94] for you, and even reply in your own voice so clients can start coming to you instead
+[0:29.48-0:29.68] for
+[0:29.68-0:29.92] you,
+[0:29.96-0:30.04] and
+[0:30.04-0:30.18] even
+[0:30.18-0:30.42] reply
+[0:30.42-0:30.62] in
+[0:30.62-0:30.70] your
+[0:30.70-0:30.84] own
+[0:30.84-0:31.10] voice
+[0:31.10-0:31.32] so
+[0:31.32-0:31.70] clients
+[0:31.70-0:31.84] can
+[0:31.84-0:32.02] start
+[0:32.02-0:32.20] coming
+[0:32.20-0:32.40] to
+[0:32.40-0:32.60] you
+[0:32.60-0:32.94] instead
+
+## [0:32.94-0:33.92] of you having to chase them.
+[0:32.94-0:33.10] of
+[0:33.10-0:33.18] you
+[0:33.18-0:33.40] having
+[0:33.40-0:33.54] to
+[0:33.54-0:33.72] chase
+[0:33.72-0:33.92] them.
+
+## [0:34.06-0:38.50] And finally, there's OpenSEO, an open-source alternative to Ahrefs and SEMrush that handles
+[0:34.06-0:34.16] And
+[0:34.16-0:34.52] finally,
+[0:34.54-0:34.72] there's
+[0:34.72-0:35.38] OpenSEO,
+[0:35.50-0:35.64] an
+[0:35.64-0:35.86] open
+[0:35.86-0:36.04] -source
+[0:36.04-0:36.40] alternative
+[0:36.40-0:36.86] to
+[0:36.86-0:37.32] Ahrefs
+[0:37.32-0:37.52] and
+[0:37.52-0:37.94] SEMrush
+[0:37.94-0:38.16] that
+[0:38.16-0:38.50] handles
+
+## [0:38.50-0:42.14] all your keyword research and rank tracking so your business can rank way higher in search
+[0:38.50-0:38.66] all
+[0:38.66-0:38.82] your
+[0:38.82-0:39.10] keyword
+[0:39.10-0:39.44] research
+[0:39.44-0:39.64] and
+[0:39.64-0:39.84] rank
+[0:39.84-0:40.10] tracking
+[0:40.10-0:40.60] so
+[0:40.60-0:40.76] your
+[0:40.76-0:40.96] business
+[0:40.96-0:41.16] can
+[0:41.16-0:41.36] rank
+[0:41.36-0:41.54] way
+[0:41.54-0:41.86] higher
+[0:41.86-0:42.00] in
+[0:42.00-0:42.14] search
+
+## [0:42.14-0:42.48] results.
+[0:42.14-0:42.48] results.
+
+## [0:42.66-0:43.66] Want to try this for yourselves?
+[0:42.66-0:42.78] Want
+[0:42.78-0:42.90] to
+[0:42.90-0:43.04] try
+[0:43.04-0:43.20] this
+[0:43.20-0:43.32] for
+[0:43.32-0:43.66] yourselves?
+
+## [0:43.88-0:46.44] Just comment Agency down below, and I'll send you the links directly.
+[0:43.88-0:44.14] Just
+[0:44.14-0:44.40] comment
+[0:44.40-0:44.70] Agency
+[0:44.70-0:45.04] down
+[0:45.04-0:45.34] below,
+[0:45.42-0:45.60] and
+[0:45.60-0:45.74] I'll
+[0:45.74-0:45.86] send
+[0:45.86-0:45.96] you
+[0:45.96-0:46.06] the
+[0:46.06-0:46.22] links
+[0:46.22-0:46.44] directly.

@@ -1,0 +1,243 @@
+{
+ "model": "mms_fa (text from gemini)",
+ "sentences": [
+  {
+   "text": "Oʻzi bu video qanaqa yaratiladi, man sizga qisqacha tushuntirib beraman.",
+   "start": 0.16,
+   "end": 2.941,
+   "words": [
+    {
+     "w": "Oʻzi",
+     "start": 0.16,
+     "end": 0.3
+    },
+    {
+     "w": "bu",
+     "start": 0.34,
+     "end": 0.4
+    },
+    {
+     "w": "video",
+     "start": 0.46,
+     "end": 0.64
+    },
+    {
+     "w": "qanaqa",
+     "start": 0.68,
+     "end": 0.94
+    },
+    {
+     "w": "yaratiladi",
+     "start": 0.96,
+     "end": 1.421
+    },
+    {
+     "w": "man",
+     "start": 1.461,
+     "end": 1.561
+    },
+    {
+     "w": "sizga",
+     "start": 1.601,
+     "end": 1.721
+    },
+    {
+     "w": "qisqacha",
+     "start": 1.901,
+     "end": 2.241
+    },
+    {
+     "w": "tushuntirib",
+     "start": 2.261,
+     "end": 2.581
+    },
+    {
+     "w": "beraman",
+     "start": 2.601,
+     "end": 2.941
+    }
+   ]
+  },
+  {
+   "text": "Bu videoni bu kod shaklida yozadi.",
+   "start": 3.241,
+   "end": 4.982,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 3.241,
+     "end": 3.301
+    },
+    {
+     "w": "videoni",
+     "start": 3.381,
+     "end": 3.721
+    },
+    {
+     "w": "bu",
+     "start": 3.781,
+     "end": 3.841
+    },
+    {
+     "w": "kod",
+     "start": 3.921,
+     "end": 4.122
+    },
+    {
+     "w": "shaklida",
+     "start": 4.162,
+     "end": 4.542
+    },
+    {
+     "w": "yozadi",
+     "start": 4.602,
+     "end": 4.982
+    }
+   ]
+  },
+  {
+   "text": "Kod shaklida yozganidan keyin, oʻzi brauzerga oʻtib, oʻsha videoni koʻradi.",
+   "start": 5.362,
+   "end": 8.603,
+   "words": [
+    {
+     "w": "Kod",
+     "start": 5.362,
+     "end": 5.522
+    },
+    {
+     "w": "shaklida",
+     "start": 5.542,
+     "end": 5.862
+    },
+    {
+     "w": "yozganidan",
+     "start": 5.902,
+     "end": 6.322
+    },
+    {
+     "w": "keyin",
+     "start": 6.362,
+     "end": 6.522
+    },
+    {
+     "w": "oʻzi",
+     "start": 6.582,
+     "end": 6.742
+    },
+    {
+     "w": "brauzerga",
+     "start": 6.782,
+     "end": 7.243
+    },
+    {
+     "w": "oʻtib",
+     "start": 7.303,
+     "end": 7.523
+    },
+    {
+     "w": "oʻsha",
+     "start": 7.603,
+     "end": 7.763
+    },
+    {
+     "w": "videoni",
+     "start": 7.843,
+     "end": 8.163
+    },
+    {
+     "w": "koʻradi",
+     "start": 8.223,
+     "end": 8.603
+    }
+   ]
+  },
+  {
+   "text": "Videoni koʻrgandan soʻng, qani qanaqadir bitta xatolari boʻlsa, oʻziga yoqmidigan joylari boʻlsa, ana oʻshani ustida ishlaydi.",
+   "start": 8.963,
+   "end": 14.385,
+   "words": [
+    {
+     "w": "Videoni",
+     "start": 8.963,
+     "end": 9.263
+    },
+    {
+     "w": "koʻrgandan",
+     "start": 9.303,
+     "end": 9.784
+    },
+    {
+     "w": "soʻng",
+     "start": 9.824,
+     "end": 10.044
+    },
+    {
+     "w": "qani",
+     "start": 10.084,
+     "end": 10.204
+    },
+    {
+     "w": "qanaqadir",
+     "start": 10.244,
+     "end": 10.644
+    },
+    {
+     "w": "bitta",
+     "start": 10.684,
+     "end": 10.844
+    },
+    {
+     "w": "xatolari",
+     "start": 10.904,
+     "end": 11.364
+    },
+    {
+     "w": "boʻlsa",
+     "start": 11.404,
+     "end": 11.624
+    },
+    {
+     "w": "oʻziga",
+     "start": 11.684,
+     "end": 11.904
+    },
+    {
+     "w": "yoqmidigan",
+     "start": 11.924,
+     "end": 12.405
+    },
+    {
+     "w": "joylari",
+     "start": 12.425,
+     "end": 12.765
+    },
+    {
+     "w": "boʻlsa",
+     "start": 12.785,
+     "end": 13.005
+    },
+    {
+     "w": "ana",
+     "start": 13.405,
+     "end": 13.525
+    },
+    {
+     "w": "oʻshani",
+     "start": 13.585,
+     "end": 13.765
+    },
+    {
+     "w": "ustida",
+     "start": 13.765,
+     "end": 13.985
+    },
+    {
+     "w": "ishlaydi",
+     "start": 14.045,
+     "end": 14.385
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Xoʻp, botga keladigan boʻlsak, bizning botimiz oʻzi toʻliq tayyor.",
+   "start": 0.04,
+   "end": 2.841,
+   "words": [
+    {
+     "w": "xop",
+     "start": 0.04,
+     "end": 0.18
+    },
+    {
+     "w": "botga",
+     "start": 0.2,
+     "end": 0.46
+    },
+    {
+     "w": "keladigan",
+     "start": 0.5,
+     "end": 0.88
+    },
+    {
+     "w": "boʻlsak",
+     "start": 0.9,
+     "end": 1.08
+    },
+    {
+     "w": "bizning",
+     "start": 1.1,
+     "end": 1.38
+    },
+    {
+     "w": "botimiz",
+     "start": 1.38,
+     "end": 1.701
+    },
+    {
+     "w": "oʻzi",
+     "start": 1.781,
+     "end": 1.961
+    },
+    {
+     "w": "toʻliq",
+     "start": 2.181,
+     "end": 2.461
+    },
+    {
+     "w": "tayyor",
+     "start": 2.501,
+     "end": 2.841
+    }
+   ]
+  },
+  {
+   "text": "Prosto siz Claude'ga yozasiz: mening botim tayyor, uni online qilishni qanaqa qilsa boʻladi, deysiz.",
+   "start": 3.101,
+   "end": 8.043,
+   "words": [
+    {
+     "w": "prosto",
+     "start": 3.101,
+     "end": 3.361
+    },
+    {
+     "w": "siz",
+     "start": 3.421,
+     "end": 3.541
+    },
+    {
+     "w": "klodga",
+     "start": 3.601,
+     "end": 3.941
+    },
+    {
+     "w": "yozasiz",
+     "start": 3.941,
+     "end": 4.401
+    },
+    {
+     "w": "mening",
+     "start": 4.481,
+     "end": 4.882
+    },
+    {
+     "w": "botim",
+     "start": 4.922,
+     "end": 5.182
+    },
+    {
+     "w": "tayyor",
+     "start": 5.222,
+     "end": 5.562
+    },
+    {
+     "w": "uni",
+     "start": 5.882,
+     "end": 6.022
+    },
+    {
+     "w": "onlayn",
+     "start": 6.182,
+     "end": 6.482
+    },
+    {
+     "w": "qilishni",
+     "start": 6.542,
+     "end": 6.882
+    },
+    {
+     "w": "qanaqa",
+     "start": 6.982,
+     "end": 7.242
+    },
+    {
+     "w": "qilsa",
+     "start": 7.262,
+     "end": 7.402
+    },
+    {
+     "w": "boʻladi",
+     "start": 7.502,
+     "end": 7.742
+    },
+    {
+     "w": "deysiz",
+     "start": 7.742,
+     "end": 8.043
+    }
+   ]
+  },
+  {
+   "text": "Bizning promptimizni berganligimiz sababli, prompt sizga qadam-baqadam oʻzi tushuntirib beradi, qanaqa online qilishingiz mumkin, nimalarni bosishingiz kerak.",
+   "start": 8.343,
+   "end": 15.505,
+   "words": [
+    {
+     "w": "Bizning",
+     "start": 8.343,
+     "end": 8.643
+    },
+    {
+     "w": "promptimizni",
+     "start": 8.663,
+     "end": 9.143
+    },
+    {
+     "w": "berganligimiz",
+     "start": 9.203,
+     "end": 9.763
+    },
+    {
+     "w": "sababli",
+     "start": 9.863,
+     "end": 10.263
+    },
+    {
+     "w": "prompt",
+     "start": 10.643,
+     "end": 10.884
+    },
+    {
+     "w": "sizga",
+     "start": 10.924,
+     "end": 11.124
+    },
+    {
+     "w": "qadam-baqadam",
+     "start": 11.224,
+     "end": 11.844
+    },
+    {
+     "w": "oʻzi",
+     "start": 11.884,
+     "end": 11.984
+    },
+    {
+     "w": "tushuntirib",
+     "start": 11.984,
+     "end": 12.304
+    },
+    {
+     "w": "beradi",
+     "start": 12.324,
+     "end": 12.584
+    },
+    {
+     "w": "qanaqa",
+     "start": 12.624,
+     "end": 12.924
+    },
+    {
+     "w": "onlayn",
+     "start": 13.104,
+     "end": 13.364
+    },
+    {
+     "w": "qilishingiz",
+     "start": 13.384,
+     "end": 13.704
+    },
+    {
+     "w": "mumkin",
+     "start": 13.704,
+     "end": 13.984
+    },
+    {
+     "w": "nimalarni",
+     "start": 14.525,
+     "end": 14.905
+    },
+    {
+     "w": "bosishingiz",
+     "start": 14.945,
+     "end": 15.225
+    },
+    {
+     "w": "kerak",
+     "start": 15.245,
+     "end": 15.505
+    }
+   ]
+  },
+  {
+   "text": "Agar siz nimadir qiyinchilik boʻladigan boʻlsa, Claude'ning oʻziga aytasiz, brauzer funksiyasidan foydalanib, oʻzingiz oʻsha ishniyam bajara olasizmi,",
+   "start": 15.825,
+   "end": 23.768,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 15.825,
+     "end": 16.045
+    },
+    {
+     "w": "siz",
+     "start": 16.125,
+     "end": 16.265
+    },
+    {
+     "w": "nimadir",
+     "start": 16.305,
+     "end": 16.585
+    },
+    {
+     "w": "qiyinchilik",
+     "start": 16.665,
+     "end": 17.126
+    },
+    {
+     "w": "boʻladigan",
+     "start": 17.146,
+     "end": 17.546
+    },
+    {
+     "w": "boʻlsa",
+     "start": 17.586,
+     "end": 17.786
+    },
+    {
+     "w": "klodning",
+     "start": 18.086,
+     "end": 18.446
+    },
+    {
+     "w": "oʻziga",
+     "start": 18.466,
+     "end": 18.646
+    },
+    {
+     "w": "aytasiz",
+     "start": 18.686,
+     "end": 19.126
+    },
+    {
+     "w": "brauzer",
+     "start": 19.546,
+     "end": 19.906
+    },
+    {
+     "w": "funksiyasidan",
+     "start": 19.946,
+     "end": 20.447
+    },
+    {
+     "w": "foydalanib",
+     "start": 20.487,
+     "end": 21.107
+    },
+    {
+     "w": "oʻzingiz",
+     "start": 21.867,
+     "end": 22.127
+    },
+    {
+     "w": "oʻsha",
+     "start": 22.147,
+     "end": 22.347
+    },
+    {
+     "w": "ishniyam",
+     "start": 22.787,
+     "end": 23.107
+    },
+    {
+     "w": "bajara",
+     "start": 23.107,
+     "end": 23.388
+    },
+    {
+     "w": "olasizmi",
+     "start": 23.388,
+     "end": 23.768
+    }
+   ]
+  },
+  {
+   "text": "oʻzi sizning kompyuteringizni bemalol boshqarib, oʻtib, online ham qilib beradi.",
+   "start": 24.128,
+   "end": 28.329,
+   "words": [
+    {
+     "w": "oʻzi",
+     "start": 24.128,
+     "end": 24.328
+    },
+    {
+     "w": "sizning",
+     "start": 24.508,
+     "end": 24.728
+    },
+    {
+     "w": "kompyuteringizni",
+     "start": 24.728,
+     "end": 25.168
+    },
+    {
+     "w": "bemalol",
+     "start": 25.508,
+     "end": 25.768
+    },
+    {
+     "w": "boshqarib",
+     "start": 25.808,
+     "end": 26.248
+    },
+    {
+     "w": "oʻtib",
+     "start": 27.049,
+     "end": 27.309
+    },
+    {
+     "w": "onlayn",
+     "start": 27.569,
+     "end": 27.829
+    },
+    {
+     "w": "ham",
+     "start": 27.829,
+     "end": 27.909
+    },
+    {
+     "w": "qilib",
+     "start": 27.909,
+     "end": 28.029
+    },
+    {
+     "w": "beradi",
+     "start": 28.049,
+     "end": 28.329
+    }
+   ]
+  },
+  {
+   "text": "Hech qanaqa muammosi boʻlmaydi.",
+   "start": 28.349,
+   "end": 29.409,
+   "words": [
+    {
+     "w": "Hech",
+     "start": 28.349,
+     "end": 28.449
+    },
+    {
+     "w": "qanaqa",
+     "start": 28.469,
+     "end": 28.689
+    },
+    {
+     "w": "muammosi",
+     "start": 28.749,
+     "end": 29.109
+    },
+    {
+     "w": "boʻlmaydi",
+     "start": 29.129,
+     "end": 29.409
+    }
+   ]
+  }
+ ]
+}

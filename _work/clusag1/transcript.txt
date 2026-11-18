@@ -1,0 +1,421 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.08–0:05.50] Bilarmidingiz siz Claudeʼga yozgan oʻninchi xabar birinchi yozgan xabaringizdan oʻn bir marta qimmat ekanini.
+[0:00.08–0:00.56] Bilarmidingiz
+[0:00.60–0:00.76] siz
+[0:00.82–0:01.16] Claudeʼga
+[0:01.20–0:01.56] yozgan
+[0:01.70–0:02.02] oʻninchi
+[0:02.06–0:02.38] xabar
+[0:02.50–0:02.86] birinchi
+[0:02.88–0:03.16] yozgan
+[0:03.20–0:03.84] xabaringizdan
+[0:04.04–0:04.16] oʻn
+[0:04.20–0:04.34] bir
+[0:04.38–0:04.62] marta
+[0:04.66–0:04.94] qimmat
+[0:04.98–0:05.50] ekanini.
+
+## [0:05.74–0:06.74] Yoʻq, gap promptda emas.
+[0:05.74–0:05.90] Yoʻq,
+[0:06.00–0:06.16] gap
+[0:06.20–0:06.50] promptda
+[0:06.52–0:06.74] emas.
+
+## [0:06.88–0:16.58] Balki, Claude yangi xabaringizni oʻqish uchun boshida yozgan har bitta xabaringizni qaytadan oʻqib chiqadi va shu orqali sizning limitingiz, yaʼni tezda juda ham tez ketib qoladi.
+[0:06.88–0:07.18] Balki,
+[0:07.32–0:07.76] Claude
+[0:07.88–0:08.12] yangi
+[0:08.16–0:08.56] xabaringizni
+[0:08.56–0:08.74] oʻqish
+[0:08.82–0:09.06] uchun
+[0:09.26–0:09.54] boshida
+[0:09.58–0:09.94] yozgan
+[0:09.98–0:10.20] har
+[0:10.24–0:10.44] bitta
+[0:10.50–0:11.24] xabaringizni
+[0:11.28–0:11.80] qaytadan
+[0:11.86–0:12.02] oʻqib
+[0:12.04–0:12.38] chiqadi
+[0:12.70–0:12.76] va
+[0:12.86–0:12.96] shu
+[0:13.08–0:13.46] orqali
+[0:13.54–0:13.82] sizning
+[0:13.86–0:14.34] limitingiz,
+[0:14.42–0:14.62] yaʼni
+[0:14.70–0:14.98] tezda
+[0:15.32–0:15.52] juda
+[0:15.58–0:15.70] ham
+[0:15.76–0:15.94] tez
+[0:16.00–0:16.20] ketib
+[0:16.22–0:16.58] qoladi.
+
+## [0:16.84–0:25.08] Avvallari Claude limitimni har kun tugatib qoʻyardim, lekin keyin ayrim bir amallardan foydalana boshlaganimdan soʻng, Claudeʼdan soatlab foydalanaman.
+[0:16.84–0:17.40] Avvallari
+[0:17.56–0:17.86] Claude
+[0:17.86–0:18.34] limitimni
+[0:18.46–0:18.68] har
+[0:18.74–0:18.86] kun
+[0:18.90–0:19.18] tugatib
+[0:19.18–0:19.60] qoʻyardim,
+[0:19.76–0:20.00] lekin
+[0:20.08–0:20.40] keyin
+[0:20.56–0:20.84] ayrim
+[0:20.90–0:21.02] bir
+[0:21.14–0:21.46] amallardan
+[0:21.46–0:21.86] foydalana
+[0:21.86–0:22.58] boshlaganimdan
+[0:22.62–0:22.86] soʻng,
+[0:23.16–0:23.72] Claudeʼdan
+[0:23.80–0:24.28] soatlab
+[0:24.34–0:25.08] foydalanaman.
+
+## [0:25.20–0:33.60] Bugun men sizga oʻrgatadigan sakkizta lifehackʼdan keyin, siz yigirma dollarlik Claude obunasidan, xuddi yuz dollarlik obunadan foydalangandek foydalanasiz.
+[0:25.20–0:25.38] Bugun
+[0:25.42–0:25.54] men
+[0:25.56–0:25.76] sizga
+[0:25.82–0:26.44] oʻrgatadigan
+[0:26.52–0:26.92] sakkizta
+[0:26.98–0:27.62] lifehackʼdan
+[0:27.68–0:27.98] keyin,
+[0:28.30–0:28.48] siz
+[0:28.50–0:28.80] yigirma
+[0:28.86–0:29.41] dollarlik
+[0:29.46–0:29.79] Claude
+[0:29.82–0:30.48] obunasidan,
+[0:30.59–0:30.84] xuddi
+[0:30.93–0:31.07] yuz
+[0:31.11–0:31.48] dollarlik
+[0:31.55–0:31.96] obunadan
+[0:32.01–0:32.78] foydalangandek
+[0:32.88–0:33.60] foydalanasiz.
+
+## [0:33.66–0:38.99] Sababi shu lifehacklarni siz toʻgʻri foydalansangiz, Claude limitingizni siz unchi-munchiga urib qoʻymaysiz.
+[0:33.66–0:33.98] Sababi
+[0:34.06–0:34.16] shu
+[0:34.28–0:34.89] lifehacklarni
+[0:34.93–0:35.09] siz
+[0:35.17–0:35.43] toʻgʻri
+[0:35.47–0:36.13] foydalansangiz,
+[0:36.23–0:36.59] Claude
+[0:36.59–0:37.09] limitingizni
+[0:37.09–0:37.23] siz
+[0:37.35–0:37.99] unchi-munchiga
+[0:38.23–0:38.41] urib
+[0:38.47–0:38.99] qoʻymaysiz.
+
+## [0:39.17–0:43.63] Videoni boshlashdan oldin, siz videoga like va menga obuna boʻlib qoʻying, va biz boshladik.
+[0:39.17–0:39.45] Videoni
+[0:39.49–0:39.89] boshlashdan
+[0:39.93–0:40.15] oldin,
+[0:40.17–0:40.31] siz
+[0:40.35–0:40.67] videoga
+[0:40.73–0:41.01] like
+[0:41.07–0:41.13] va
+[0:41.19–0:41.41] menga
+[0:41.53–0:41.77] obuna
+[0:41.81–0:41.95] boʻlib
+[0:41.99–0:42.29] qoʻying,
+[0:42.57–0:42.63] va
+[0:42.71–0:42.83] biz
+[0:43.15–0:43.63] boshladik.
+
+## [0:43.85–0:47.79] Okey, keling, birinchi navbatda Claude oʻzi qanaqasiga limitini ketkazishini tushunamiz.
+[0:43.85–0:44.05] Okey,
+[0:44.07–0:44.31] keling,
+[0:44.33–0:44.59] birinchi
+[0:44.61–0:45.03] navbatda
+[0:45.15–0:45.45] Claude
+[0:45.47–0:45.61] oʻzi
+[0:45.65–0:46.05] qanaqasiga
+[0:46.11–0:46.53] limitini
+[0:46.59–0:47.17] ketkazishini
+[0:47.17–0:47.79] tushunamiz.
+
+## [0:47.91–0:50.23] Chunki sunʼiy intellektda soʻz degan tushuncha yoʻq.
+[0:47.91–0:48.11] Chunki
+[0:48.19–0:48.41] sunʼiy
+[0:48.41–0:48.93] intellektda
+[0:49.09–0:49.31] soʻz
+[0:49.37–0:49.63] degan
+[0:49.65–0:49.99] tushuncha
+[0:50.05–0:50.23] yoʻq.
+
+## [0:50.41–0:51.97] Balki, ularda token deyiladi.
+[0:50.41–0:50.67] Balki,
+[0:50.75–0:51.01] ularda
+[0:51.15–0:51.51] token
+[0:51.55–0:51.97] deyiladi.
+
+## [0:52.19–0:56.23] Misol uchun, men bugun darsga bordim degan gap, toʻrtta soʻzdan iborat.
+[0:52.19–0:52.47] Misol
+[0:52.51–0:52.71] uchun,
+[0:52.89–0:53.07] men
+[0:53.17–0:53.47] bugun
+[0:53.55–0:53.85] darsga
+[0:53.93–0:54.23] bordim
+[0:54.33–0:54.59] degan
+[0:54.65–0:54.83] gap,
+[0:55.15–0:55.45] toʻrtta
+[0:55.53–0:55.83] soʻzdan
+[0:55.89–0:56.23] iborat.
+
+## [0:56.43–0:58.81] Lekin, Claude uchun bu oltita token hisoblanadi.
+[0:56.43–0:56.65] Lekin,
+[0:56.73–0:57.07] Claude
+[0:57.09–0:57.29] uchun
+[0:57.35–0:57.41] bu
+[0:57.57–0:57.89] oltita
+[0:57.93–0:58.21] token
+[0:58.25–0:58.81] hisoblanadi.
+
+## [0:58.97–1:05.85] Umumiy qilib aytganda, bizning oʻnta soʻzimiz Claude uchun oʻn oʻn beshta token, va aynan shu asosida Claude oʻzining limitini yeydi.
+[0:58.97–0:59.23] Umumiy
+[0:59.27–0:59.47] qilib
+[0:59.51–0:59.89] aytganda,
+[0:59.95–1:00.29] bizning
+[1:00.35–1:00.57] oʻnta
+[1:00.65–1:01.11] soʻzimiz
+[1:01.23–1:01.53] Claude
+[1:01.55–1:01.81] uchun
+[1:01.93–1:02.03] oʻn
+[1:02.15–1:02.39] oʻn
+[1:02.41–1:02.63] beshta
+[1:02.67–1:02.99] token,
+[1:03.31–1:03.37] va
+[1:03.43–1:03.67] aynan
+[1:03.73–1:03.81] shu
+[1:03.91–1:04.37] asosida
+[1:04.51–1:04.81] Claude
+[1:04.85–1:05.13] oʻzining
+[1:05.15–1:05.55] limitini
+[1:05.61–1:05.85] yeydi.
+
+## [1:06.11–1:13.79] Har doim siz Claudeʼga xabar yozganingizda, Claude boshidan boʻlgan har bitta xabarni oʻqib chiqib, shunga yarasha tokenni sarflab, sizga javobini beradi.
+[1:06.11–1:06.27] Har
+[1:06.31–1:06.49] doim
+[1:06.57–1:06.77] siz
+[1:06.83–1:07.19] Claudeʼga
+[1:07.25–1:07.51] xabar
+[1:07.55–1:08.13] yozganingizda,
+[1:08.33–1:08.75] Claude
+[1:08.75–1:09.13] boshidan
+[1:09.13–1:09.37] boʻlgan
+[1:09.43–1:09.61] har
+[1:09.65–1:09.89] bitta
+[1:09.99–1:10.41] xabarni
+[1:10.49–1:10.65] oʻqib
+[1:10.71–1:11.03] chiqib,
+[1:11.25–1:11.47] shunga
+[1:11.49–1:11.77] yarasha
+[1:11.81–1:12.15] tokenni
+[1:12.21–1:12.67] sarflab,
+[1:12.75–1:12.99] sizga
+[1:13.05–1:13.39] javobini
+[1:13.45–1:13.79] beradi.
+
+## [1:14.09–1:20.15] Shuning uchun, hattoki sizning birinchi xabaringizga uch yuzta token ketsa, keyingi xabarlaringizga toʻrt besh minglab tokenlar sarflanadi.
+[1:14.09–1:14.31] Shuning
+[1:14.33–1:14.53] uchun,
+[1:14.59–1:14.79] hattoki
+[1:14.79–1:15.01] sizning
+[1:15.01–1:15.29] birinchi
+[1:15.31–1:15.79] xabaringizga
+[1:15.93–1:16.05] uch
+[1:16.05–1:16.25] yuzta
+[1:16.31–1:16.57] token
+[1:16.63–1:16.95] ketsa,
+[1:17.33–1:17.57] keyingi
+[1:17.61–1:18.23] xabarlaringizga
+[1:18.31–1:18.59] toʻrt
+[1:18.63–1:18.79] besh
+[1:18.85–1:19.11] minglab
+[1:19.15–1:19.53] tokenlar
+[1:19.57–1:20.15] sarflanadi.
+
+## [1:20.33–1:27.39] Agar token oʻzi nimaligini tushungan boʻlsangiz juda zoʻr, endi esa men sizga koʻrsatadigan lifehacklarim xuddi shu tushuncha asosida boʻladi.
+[1:20.33–1:20.55] Agar
+[1:20.61–1:20.95] token
+[1:21.01–1:21.19] oʻzi
+[1:21.23–1:21.63] nimaligini
+[1:21.65–1:22.07] tushungan
+[1:22.11–1:22.37] boʻlsangiz
+[1:22.43–1:22.73] juda
+[1:22.89–1:23.13] zoʻr,
+[1:23.29–1:23.49] endi
+[1:23.55–1:23.69] esa
+[1:23.75–1:23.89] men
+[1:23.93–1:24.35] sizga
+[1:24.61–1:25.07] koʻrsatadigan
+[1:25.13–1:25.73] lifehacklarim
+[1:25.99–1:26.19] xuddi
+[1:26.23–1:26.31] shu
+[1:26.31–1:26.57] tushuncha
+[1:26.65–1:27.03] asosida
+[1:27.07–1:27.39] boʻladi.
+
+## [1:27.63–1:29.91] Birinchi lifehack, ketma-ket xabarlarni yozish.
+[1:27.63–1:27.89] Birinchi
+[1:27.93–1:28.31] lifehack,
+[1:28.47–1:28.97] ketma-ket
+[1:29.01–1:29.51] xabarlarni
+[1:29.57–1:29.91] yozish.
+
+## [1:30.03–1:38.32] Koʻpchilik qiladigan eng katta xato, bu sunʼiy intellekt qachonki xato javob bersa yoki xato qilsa, uni oʻsha joyda qaytadan toʻgʻrilab, yana xabar yozishi.
+[1:30.03–1:30.43] Koʻpchilik
+[1:30.47–1:30.87] qiladigan
+[1:31.01–1:31.14] eng
+[1:31.16–1:31.39] katta
+[1:31.45–1:31.73] xato,
+[1:31.94–1:32.02] bu
+[1:32.19–1:32.44] sunʼiy
+[1:32.44–1:32.80] intellekt
+[1:32.80–1:33.38] qachonki
+[1:33.44–1:33.67] xato
+[1:33.73–1:33.97] javob
+[1:34.02–1:34.30] bersa
+[1:34.38–1:34.58] yoki
+[1:34.64–1:34.86] xato
+[1:34.92–1:35.19] qilsa,
+[1:35.56–1:35.69] uni
+[1:35.78–1:35.95] oʻsha
+[1:35.95–1:36.08] joyda
+[1:36.16–1:36.59] qaytadan
+[1:36.66–1:37.08] toʻgʻrilab,
+[1:37.31–1:37.48] yana
+[1:37.54–1:37.78] xabar
+[1:37.92–1:38.32] yozishi.
+
+## [1:38.50–1:40.22] Yoʻq, men uni qil demadim, buni qil.
+[1:38.50–1:38.68] Yoʻq,
+[1:38.72–1:38.86] men
+[1:38.88–1:39.00] uni
+[1:39.06–1:39.18] qil
+[1:39.22–1:39.60] demadim,
+[1:39.68–1:39.86] buni
+[1:39.92–1:40.22] qil.
+
+## [1:40.36–1:41.80] Bu men xohlagan narsa emas.
+[1:40.36–1:40.44] Bu
+[1:40.54–1:40.68] men
+[1:40.70–1:41.04] xohlagan
+[1:41.08–1:41.34] narsa
+[1:41.40–1:41.80] emas.
+
+## [1:41.96–1:43.00] Boshqa fayl ishlat.
+[1:41.96–1:42.22] Boshqa
+[1:42.30–1:42.54] fayl
+[1:42.64–1:43.00] ishlat.
+
+## [1:43.06–1:44.32] Menga bu faylni oʻzgartir.
+[1:43.06–1:43.22] Menga
+[1:43.26–1:43.32] bu
+[1:43.42–1:43.74] faylni
+[1:43.82–1:44.32] oʻzgartir.
+
+## [1:44.80–1:46.82] Biz ketma-ket xabarlarni doim yuboramiz.
+[1:44.80–1:44.90] Biz
+[1:45.06–1:45.62] ketma-ket
+[1:45.66–1:46.16] xabarlarni
+[1:46.20–1:46.40] doim
+[1:46.42–1:46.82] yuboramiz.
+
+## [1:46.88–1:53.26] Sunʼiy intellekt xato yozadi, va biz oʻsha xatoni toʻgʻrilash maqsadida yana ketma-ket xabarlarni berib boramiz, oʻsha xatoni toʻgʻrilash uchun.
+[1:46.88–1:47.04] Sunʼiy
+[1:47.06–1:47.42] intellekt
+[1:47.42–1:47.64] xato
+[1:47.70–1:48.06] yozadi,
+[1:48.28–1:48.34] va
+[1:48.40–1:48.52] biz
+[1:48.64–1:48.78] oʻsha
+[1:48.82–1:49.14] xatoni
+[1:49.18–1:49.54] toʻgʻrilash
+[1:49.58–1:50.08] maqsadida
+[1:50.14–1:50.32] yana
+[1:50.40–1:50.88] ketma-ket
+[1:50.90–1:51.40] xabarlarni
+[1:51.46–1:51.60] berib
+[1:51.62–1:51.94] boramiz,
+[1:52.04–1:52.18] oʻsha
+[1:52.22–1:52.54] xatoni
+[1:52.58–1:52.98] toʻgʻrilash
+[1:53.06–1:53.26] uchun.
+
+## [1:53.38–2:02.80] Shu qadar, bizning berib borgan xabarlarimiz juda ham koʻpayib ketadi, va har bitta xabarimizni Claude boshidan qaytadan oʻqib chiqqani tufayli, bizning limitimiz juda ham tez ketib qoladi.
+[1:53.38–1:53.46] Shu
+[1:53.56–1:53.82] qadar,
+[1:53.92–1:54.24] bizning
+[1:54.26–1:54.40] berib
+[1:54.42–1:54.62] borgan
+[1:54.66–1:55.28] xabarlarimiz
+[1:55.42–1:55.62] juda
+[1:55.66–1:55.76] ham
+[1:55.82–1:56.16] koʻpayib
+[1:56.18–1:56.50] ketadi,
+[1:56.54–1:56.58] va
+[1:56.64–1:56.80] har
+[1:56.82–1:56.98] bitta
+[1:57.04–1:57.62] xabarimizni
+[1:57.72–1:58.08] Claude
+[1:58.08–1:58.52] boshidan
+[1:58.60–1:59.10] qaytadan
+[1:59.18–1:59.34] oʻqib
+[1:59.36–1:59.66] chiqqani
+[1:59.78–2:00.16] tufayli,
+[2:00.48–2:00.86] bizning
+[2:00.86–2:01.30] limitimiz
+[2:01.50–2:01.76] juda
+[2:01.84–2:01.98] ham
+[2:02.04–2:02.22] tez
+[2:02.26–2:02.46] ketib
+[2:02.48–2:02.80] qoladi.
+
+## [2:03.08–2:12.34] Bunaqa holatda eng zoʻr yechim, bu biz yozgan xabarimizni qaytadan oʻsha edit tugmasi, qalamcha tugmasini bosish orqali, oʻzgartirib, tahrirlab qaytadan joʻnatish.
+[2:03.08–2:03.34] Bunaqa
+[2:03.38–2:03.74] holatda
+[2:03.90–2:04.04] eng
+[2:04.08–2:04.24] zoʻr
+[2:04.30–2:04.62] yechim,
+[2:04.68–2:04.76] bu
+[2:04.94–2:05.06] biz
+[2:05.18–2:05.48] yozgan
+[2:05.54–2:06.22] xabarimizni
+[2:06.58–2:07.16] qaytadan
+[2:07.30–2:07.50] oʻsha
+[2:07.68–2:07.92] edit
+[2:07.94–2:08.30] tugmasi,
+[2:08.38–2:08.74] qalamcha
+[2:08.78–2:09.22] tugmasini
+[2:09.26–2:09.52] bosish
+[2:09.56–2:09.94] orqali,
+[2:10.30–2:10.84] oʻzgartirib,
+[2:10.90–2:11.36] tahrirlab
+[2:11.42–2:11.86] qaytadan
+[2:11.88–2:12.34] joʻnatish.
+
+## [2:12.60–2:22.34] Shu orqali, biz yangi Claudeʼga koʻproq prompt bermaymiz, oʻsha oʻzimiz bergan promptni tahrirlab, qayta oʻsha promptni beramiz, va shu orqali Claude oʻz tokenlarini tejab qoladi.
+[2:12.60–2:12.68] Shu
+[2:12.78–2:13.10] orqali,
+[2:13.20–2:13.32] biz
+[2:13.36–2:13.68] yangi
+[2:13.76–2:14.22] Claudeʼga
+[2:14.32–2:14.72] koʻproq
+[2:14.78–2:15.02] prompt
+[2:15.06–2:15.46] bermaymiz,
+[2:16.02–2:16.20] oʻsha
+[2:16.28–2:16.56] oʻzimiz
+[2:16.60–2:16.88] bergan
+[2:16.92–2:17.26] promptni
+[2:17.32–2:18.00] tahrirlab,
+[2:18.48–2:18.72] qayta
+[2:18.76–2:18.90] oʻsha
+[2:18.96–2:19.24] promptni
+[2:19.30–2:19.66] beramiz,
+[2:19.78–2:19.84] va
+[2:19.90–2:19.98] shu
+[2:20.06–2:20.36] orqali
+[2:20.46–2:20.76] Claude
+[2:20.80–2:20.88] oʻz
+[2:21.02–2:21.58] tokenlarini
+[2:21.64–2:21.94] tejab
+[2:22.00–2:22.34] qoladi.

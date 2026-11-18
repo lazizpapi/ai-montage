@@ -1,0 +1,590 @@
+{
+ "model": "gemini-3.1-pro-preview",
+ "chunks": [
+  0.0,
+  31.125,
+  36.3093125
+ ],
+ "sentences": [
+  {
+   "text": "Endi siz Claude kodni tekinga ishlatsangiz boʻladi.",
+   "start": 0.0,
+   "end": 2.6,
+   "words": [
+    {
+     "w": "Endi",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "w": "siz",
+     "start": 0.2,
+     "end": 0.4
+    },
+    {
+     "w": "Claude",
+     "start": 0.4,
+     "end": 0.8
+    },
+    {
+     "w": "kodni",
+     "start": 0.8,
+     "end": 1.1
+    },
+    {
+     "w": "tekinga",
+     "start": 1.1,
+     "end": 1.6
+    },
+    {
+     "w": "ishlatsangiz",
+     "start": 1.6,
+     "end": 2.2
+    },
+    {
+     "w": "boʻladi.",
+     "start": 2.2,
+     "end": 2.6
+    }
+   ]
+  },
+  {
+   "text": "Ha, toʻgʻri eshitdingiz, tekinga.",
+   "start": 2.6,
+   "end": 4.4,
+   "words": [
+    {
+     "w": "Ha,",
+     "start": 2.6,
+     "end": 2.9
+    },
+    {
+     "w": "toʻgʻri",
+     "start": 2.9,
+     "end": 3.3
+    },
+    {
+     "w": "eshitdingiz,",
+     "start": 3.3,
+     "end": 3.8
+    },
+    {
+     "w": "tekinga.",
+     "start": 3.8,
+     "end": 4.4
+    }
+   ]
+  },
+  {
+   "text": "Uning uchun sizga Omni-rot degan plagin kerak boʻladi.",
+   "start": 4.4,
+   "end": 7.3,
+   "words": [
+    {
+     "w": "Uning",
+     "start": 4.4,
+     "end": 4.7
+    },
+    {
+     "w": "uchun",
+     "start": 4.7,
+     "end": 4.9
+    },
+    {
+     "w": "sizga",
+     "start": 4.9,
+     "end": 5.2
+    },
+    {
+     "w": "Omni-rot",
+     "start": 5.2,
+     "end": 5.8
+    },
+    {
+     "w": "degan",
+     "start": 5.8,
+     "end": 6.1
+    },
+    {
+     "w": "plagin",
+     "start": 6.1,
+     "end": 6.5
+    },
+    {
+     "w": "kerak",
+     "start": 6.5,
+     "end": 6.9
+    },
+    {
+     "w": "boʻladi.",
+     "start": 6.9,
+     "end": 7.3
+    }
+   ]
+  },
+  {
+   "text": "Chunki bu plagin sizni Claude kodingizni ikki yuzdan ortiq eng zoʻr sunʼiy intellekt modellariga ulab qoʻyadi.",
+   "start": 7.3,
+   "end": 13.2,
+   "words": [
+    {
+     "w": "Chunki",
+     "start": 7.3,
+     "end": 7.6
+    },
+    {
+     "w": "bu",
+     "start": 7.6,
+     "end": 7.8
+    },
+    {
+     "w": "plagin",
+     "start": 7.8,
+     "end": 8.2
+    },
+    {
+     "w": "sizni",
+     "start": 8.2,
+     "end": 8.5
+    },
+    {
+     "w": "Claude",
+     "start": 8.5,
+     "end": 8.9
+    },
+    {
+     "w": "kodingizni",
+     "start": 8.9,
+     "end": 9.5
+    },
+    {
+     "w": "ikki",
+     "start": 9.5,
+     "end": 9.8
+    },
+    {
+     "w": "yuzdan",
+     "start": 9.8,
+     "end": 10.2
+    },
+    {
+     "w": "ortiq",
+     "start": 10.2,
+     "end": 10.6
+    },
+    {
+     "w": "eng",
+     "start": 10.6,
+     "end": 10.8
+    },
+    {
+     "w": "zoʻr",
+     "start": 10.8,
+     "end": 11.1
+    },
+    {
+     "w": "sunʼiy",
+     "start": 11.1,
+     "end": 11.5
+    },
+    {
+     "w": "intellekt",
+     "start": 11.5,
+     "end": 12.0
+    },
+    {
+     "w": "modellariga",
+     "start": 12.0,
+     "end": 12.5
+    },
+    {
+     "w": "ulab",
+     "start": 12.5,
+     "end": 12.8
+    },
+    {
+     "w": "qoʻyadi.",
+     "start": 12.8,
+     "end": 13.2
+    }
+   ]
+  },
+  {
+   "text": "Va sizga har oy bir yarim milliard bepul token beradi.",
+   "start": 13.2,
+   "end": 16.2,
+   "words": [
+    {
+     "w": "Va",
+     "start": 13.2,
+     "end": 13.4
+    },
+    {
+     "w": "sizga",
+     "start": 13.4,
+     "end": 13.7
+    },
+    {
+     "w": "har",
+     "start": 13.7,
+     "end": 13.9
+    },
+    {
+     "w": "oy",
+     "start": 13.9,
+     "end": 14.1
+    },
+    {
+     "w": "bir",
+     "start": 14.1,
+     "end": 14.3
+    },
+    {
+     "w": "yarim",
+     "start": 14.3,
+     "end": 14.6
+    },
+    {
+     "w": "milliard",
+     "start": 14.6,
+     "end": 15.0
+    },
+    {
+     "w": "bepul",
+     "start": 15.0,
+     "end": 15.4
+    },
+    {
+     "w": "token",
+     "start": 15.4,
+     "end": 15.8
+    },
+    {
+     "w": "beradi.",
+     "start": 15.8,
+     "end": 16.2
+    }
+   ]
+  },
+  {
+   "text": "Bu degani Claudeni limiti qachonki tugab qolsa, plagin avtomatik tarzda Claudeni boshqa keyingi eng zoʻr boʻlgan sunʼiy intellekt modeliga ulab qoʻyadi.",
+   "start": 16.2,
+   "end": 23.6,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 16.2,
+     "end": 16.4
+    },
+    {
+     "w": "degani",
+     "start": 16.4,
+     "end": 16.8
+    },
+    {
+     "w": "Claudeni",
+     "start": 16.8,
+     "end": 17.2
+    },
+    {
+     "w": "limiti",
+     "start": 17.2,
+     "end": 17.6
+    },
+    {
+     "w": "qachonki",
+     "start": 17.6,
+     "end": 18.0
+    },
+    {
+     "w": "tugab",
+     "start": 18.0,
+     "end": 18.3
+    },
+    {
+     "w": "qolsa,",
+     "start": 18.3,
+     "end": 18.6
+    },
+    {
+     "w": "plagin",
+     "start": 18.6,
+     "end": 19.0
+    },
+    {
+     "w": "avtomatik",
+     "start": 19.0,
+     "end": 19.5
+    },
+    {
+     "w": "tarzda",
+     "start": 19.5,
+     "end": 19.8
+    },
+    {
+     "w": "Claudeni",
+     "start": 19.8,
+     "end": 20.2
+    },
+    {
+     "w": "boshqa",
+     "start": 20.2,
+     "end": 20.6
+    },
+    {
+     "w": "keyingi",
+     "start": 20.6,
+     "end": 20.9
+    },
+    {
+     "w": "eng",
+     "start": 20.9,
+     "end": 21.1
+    },
+    {
+     "w": "zoʻr",
+     "start": 21.1,
+     "end": 21.4
+    },
+    {
+     "w": "boʻlgan",
+     "start": 21.4,
+     "end": 21.7
+    },
+    {
+     "w": "sunʼiy",
+     "start": 21.7,
+     "end": 22.1
+    },
+    {
+     "w": "intellekt",
+     "start": 22.1,
+     "end": 22.5
+    },
+    {
+     "w": "modeliga",
+     "start": 22.5,
+     "end": 22.9
+    },
+    {
+     "w": "ulab",
+     "start": 22.9,
+     "end": 23.2
+    },
+    {
+     "w": "qoʻyadi.",
+     "start": 23.2,
+     "end": 23.6
+    }
+   ]
+  },
+  {
+   "text": "Va shu orqali siz sessiyani oʻrtasida toʻxtab qolmaysiz.",
+   "start": 23.6,
+   "end": 26.4,
+   "words": [
+    {
+     "w": "Va",
+     "start": 23.6,
+     "end": 23.8
+    },
+    {
+     "w": "shu",
+     "start": 23.8,
+     "end": 24.0
+    },
+    {
+     "w": "orqali",
+     "start": 24.0,
+     "end": 24.3
+    },
+    {
+     "w": "siz",
+     "start": 24.3,
+     "end": 24.5
+    },
+    {
+     "w": "sessiyani",
+     "start": 24.5,
+     "end": 25.0
+    },
+    {
+     "w": "oʻrtasida",
+     "start": 25.0,
+     "end": 25.4
+    },
+    {
+     "w": "toʻxtab",
+     "start": 25.4,
+     "end": 25.8
+    },
+    {
+     "w": "qolmaysiz.",
+     "start": 25.8,
+     "end": 26.4
+    }
+   ]
+  },
+  {
+   "text": "Eng qizigʻi esa bu plagin sizni promptlaringizni qisqartirib, tokenlarni tejashga ham harakat qiladi.",
+   "start": 26.4,
+   "end": 31.12,
+   "words": [
+    {
+     "w": "Eng",
+     "start": 26.4,
+     "end": 26.7
+    },
+    {
+     "w": "qizigʻi",
+     "start": 26.7,
+     "end": 27.1
+    },
+    {
+     "w": "esa",
+     "start": 27.1,
+     "end": 27.4
+    },
+    {
+     "w": "bu",
+     "start": 27.4,
+     "end": 27.6
+    },
+    {
+     "w": "plagin",
+     "start": 27.6,
+     "end": 28.0
+    },
+    {
+     "w": "sizni",
+     "start": 28.0,
+     "end": 28.3
+    },
+    {
+     "w": "promptlaringizni",
+     "start": 28.3,
+     "end": 28.9
+    },
+    {
+     "w": "qisqartirib,",
+     "start": 28.9,
+     "end": 29.5
+    },
+    {
+     "w": "tokenlarni",
+     "start": 29.5,
+     "end": 30.1
+    },
+    {
+     "w": "tejashga",
+     "start": 30.1,
+     "end": 30.6
+    },
+    {
+     "w": "ham",
+     "start": 30.6,
+     "end": 30.8
+    },
+    {
+     "w": "harakat",
+     "start": 30.8,
+     "end": 31.12
+    },
+    {
+     "w": "qiladi.",
+     "start": 31.2,
+     "end": 31.12
+    }
+   ]
+  },
+  {
+   "text": "Claudeni bepul ishlatib koʻrmoqchimisiz?",
+   "start": 31.12,
+   "end": 32.92,
+   "words": [
+    {
+     "w": "Claudeni",
+     "start": 31.12,
+     "end": 31.52
+    },
+    {
+     "w": "bepul",
+     "start": 31.52,
+     "end": 31.93
+    },
+    {
+     "w": "ishlatib",
+     "start": 31.93,
+     "end": 32.33
+    },
+    {
+     "w": "koʻrmoqchimisiz",
+     "start": 32.33,
+     "end": 32.92
+    }
+   ]
+  },
+  {
+   "text": "Kommentga plyus qoldiring va men sizga shu plagin linkini tashlab beraman.",
+   "start": 32.92,
+   "end": 36.31,
+   "words": [
+    {
+     "w": "Kommentga",
+     "start": 32.92,
+     "end": 33.42
+    },
+    {
+     "w": "plyus",
+     "start": 33.42,
+     "end": 33.73
+    },
+    {
+     "w": "qoldiring",
+     "start": 33.73,
+     "end": 34.23
+    },
+    {
+     "w": "va",
+     "start": 34.23,
+     "end": 34.42
+    },
+    {
+     "w": "men",
+     "start": 34.42,
+     "end": 34.62
+    },
+    {
+     "w": "sizga",
+     "start": 34.62,
+     "end": 34.92
+    },
+    {
+     "w": "shu",
+     "start": 34.92,
+     "end": 35.12
+    },
+    {
+     "w": "plagin",
+     "start": 35.12,
+     "end": 35.52
+    },
+    {
+     "w": "linkini",
+     "start": 35.52,
+     "end": 35.92
+    },
+    {
+     "w": "tashlab",
+     "start": 35.92,
+     "end": 36.23
+    },
+    {
+     "w": "beraman",
+     "start": 36.23,
+     "end": 36.31
+    }
+   ]
+  }
+ ]
+}

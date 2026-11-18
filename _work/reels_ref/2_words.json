@@ -1,0 +1,1132 @@
+[
+ {
+  "text": "People are now hacking their TVs with Cloud Code to remove all the bloatware and the ads,",
+  "start": 0.0,
+  "end": 3.36,
+  "words": [
+   {
+    "w": "People",
+    "start": 0.0,
+    "end": 0.1,
+    "p": 0.9
+   },
+   {
+    "w": "are",
+    "start": 0.1,
+    "end": 0.22,
+    "p": 1.0
+   },
+   {
+    "w": "now",
+    "start": 0.22,
+    "end": 0.36,
+    "p": 1.0
+   },
+   {
+    "w": "hacking",
+    "start": 0.36,
+    "end": 0.66,
+    "p": 1.0
+   },
+   {
+    "w": "their",
+    "start": 0.66,
+    "end": 0.86,
+    "p": 1.0
+   },
+   {
+    "w": "TVs",
+    "start": 0.86,
+    "end": 1.16,
+    "p": 1.0
+   },
+   {
+    "w": "with",
+    "start": 1.16,
+    "end": 1.4,
+    "p": 1.0
+   },
+   {
+    "w": "Cloud",
+    "start": 1.4,
+    "end": 1.62,
+    "p": 0.58
+   },
+   {
+    "w": "Code",
+    "start": 1.62,
+    "end": 1.8,
+    "p": 0.66
+   },
+   {
+    "w": "to",
+    "start": 1.8,
+    "end": 1.98,
+    "p": 1.0
+   },
+   {
+    "w": "remove",
+    "start": 1.98,
+    "end": 2.14,
+    "p": 1.0
+   },
+   {
+    "w": "all",
+    "start": 2.14,
+    "end": 2.28,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 2.28,
+    "end": 2.4,
+    "p": 1.0
+   },
+   {
+    "w": "bloatware",
+    "start": 2.4,
+    "end": 2.74,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 2.74,
+    "end": 2.94,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 2.94,
+    "end": 3.08,
+    "p": 1.0
+   },
+   {
+    "w": "ads,",
+    "start": 3.08,
+    "end": 3.36,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "and it's blowing up on the internet right now.",
+  "start": 3.44,
+  "end": 4.92,
+  "words": [
+   {
+    "w": "and",
+    "start": 3.44,
+    "end": 3.54,
+    "p": 1.0
+   },
+   {
+    "w": "it's",
+    "start": 3.54,
+    "end": 3.74,
+    "p": 1.0
+   },
+   {
+    "w": "blowing",
+    "start": 3.74,
+    "end": 3.92,
+    "p": 1.0
+   },
+   {
+    "w": "up",
+    "start": 3.92,
+    "end": 4.12,
+    "p": 1.0
+   },
+   {
+    "w": "on",
+    "start": 4.12,
+    "end": 4.24,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 4.24,
+    "end": 4.32,
+    "p": 1.0
+   },
+   {
+    "w": "internet",
+    "start": 4.32,
+    "end": 4.54,
+    "p": 0.99
+   },
+   {
+    "w": "right",
+    "start": 4.54,
+    "end": 4.74,
+    "p": 1.0
+   },
+   {
+    "w": "now.",
+    "start": 4.74,
+    "end": 4.92,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "It started when someone on Twitter gave Cloud Code their TV's model number.",
+  "start": 5.0,
+  "end": 7.68,
+  "words": [
+   {
+    "w": "It",
+    "start": 5.0,
+    "end": 5.06,
+    "p": 1.0
+   },
+   {
+    "w": "started",
+    "start": 5.06,
+    "end": 5.22,
+    "p": 1.0
+   },
+   {
+    "w": "when",
+    "start": 5.22,
+    "end": 5.38,
+    "p": 1.0
+   },
+   {
+    "w": "someone",
+    "start": 5.38,
+    "end": 5.6,
+    "p": 1.0
+   },
+   {
+    "w": "on",
+    "start": 5.6,
+    "end": 5.78,
+    "p": 1.0
+   },
+   {
+    "w": "Twitter",
+    "start": 5.78,
+    "end": 5.98,
+    "p": 1.0
+   },
+   {
+    "w": "gave",
+    "start": 5.98,
+    "end": 6.2,
+    "p": 1.0
+   },
+   {
+    "w": "Cloud",
+    "start": 6.2,
+    "end": 6.42,
+    "p": 1.0
+   },
+   {
+    "w": "Code",
+    "start": 6.42,
+    "end": 6.6,
+    "p": 1.0
+   },
+   {
+    "w": "their",
+    "start": 6.6,
+    "end": 6.8,
+    "p": 1.0
+   },
+   {
+    "w": "TV's",
+    "start": 6.8,
+    "end": 7.18,
+    "p": 1.0
+   },
+   {
+    "w": "model",
+    "start": 7.18,
+    "end": 7.38,
+    "p": 1.0
+   },
+   {
+    "w": "number.",
+    "start": 7.38,
+    "end": 7.68,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "It found the TV on Wi-Fi, removed all 25 of the bloatware apps and sponsored ads and all",
+  "start": 7.8,
+  "end": 11.98,
+  "words": [
+   {
+    "w": "It",
+    "start": 7.8,
+    "end": 7.86,
+    "p": 0.99
+   },
+   {
+    "w": "found",
+    "start": 7.86,
+    "end": 8.04,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 8.04,
+    "end": 8.14,
+    "p": 1.0
+   },
+   {
+    "w": "TV",
+    "start": 8.14,
+    "end": 8.32,
+    "p": 1.0
+   },
+   {
+    "w": "on",
+    "start": 8.32,
+    "end": 8.5,
+    "p": 1.0
+   },
+   {
+    "w": "Wi",
+    "start": 8.5,
+    "end": 8.64,
+    "p": 0.99
+   },
+   {
+    "w": "-Fi,",
+    "start": 8.64,
+    "end": 8.96,
+    "p": 1.0
+   },
+   {
+    "w": "removed",
+    "start": 9.02,
+    "end": 9.22,
+    "p": 1.0
+   },
+   {
+    "w": "all",
+    "start": 9.22,
+    "end": 9.44,
+    "p": 1.0
+   },
+   {
+    "w": "25",
+    "start": 9.44,
+    "end": 9.78,
+    "p": 1.0
+   },
+   {
+    "w": "of",
+    "start": 9.78,
+    "end": 10.12,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 10.12,
+    "end": 10.18,
+    "p": 1.0
+   },
+   {
+    "w": "bloatware",
+    "start": 10.18,
+    "end": 10.54,
+    "p": 1.0
+   },
+   {
+    "w": "apps",
+    "start": 10.54,
+    "end": 10.84,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 10.84,
+    "end": 11.04,
+    "p": 0.97
+   },
+   {
+    "w": "sponsored",
+    "start": 11.04,
+    "end": 11.42,
+    "p": 1.0
+   },
+   {
+    "w": "ads",
+    "start": 11.42,
+    "end": 11.74,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 11.74,
+    "end": 11.86,
+    "p": 1.0
+   },
+   {
+    "w": "all",
+    "start": 11.86,
+    "end": 11.98,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "the tracking codes, and even built a new home screen entirely from scratch.",
+  "start": 11.98,
+  "end": 15.1,
+  "words": [
+   {
+    "w": "the",
+    "start": 11.98,
+    "end": 12.1,
+    "p": 1.0
+   },
+   {
+    "w": "tracking",
+    "start": 12.1,
+    "end": 12.34,
+    "p": 1.0
+   },
+   {
+    "w": "codes,",
+    "start": 12.34,
+    "end": 12.66,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 12.76,
+    "end": 12.96,
+    "p": 0.97
+   },
+   {
+    "w": "even",
+    "start": 12.96,
+    "end": 13.12,
+    "p": 1.0
+   },
+   {
+    "w": "built",
+    "start": 13.12,
+    "end": 13.36,
+    "p": 1.0
+   },
+   {
+    "w": "a",
+    "start": 13.36,
+    "end": 13.48,
+    "p": 1.0
+   },
+   {
+    "w": "new",
+    "start": 13.48,
+    "end": 13.62,
+    "p": 1.0
+   },
+   {
+    "w": "home",
+    "start": 13.62,
+    "end": 13.88,
+    "p": 1.0
+   },
+   {
+    "w": "screen",
+    "start": 13.88,
+    "end": 14.16,
+    "p": 1.0
+   },
+   {
+    "w": "entirely",
+    "start": 14.16,
+    "end": 14.46,
+    "p": 1.0
+   },
+   {
+    "w": "from",
+    "start": 14.46,
+    "end": 14.82,
+    "p": 1.0
+   },
+   {
+    "w": "scratch.",
+    "start": 14.82,
+    "end": 15.1,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "And it turned into a free GitHub repo that now lets anyone do the same with over 16,000",
+  "start": 15.28,
+  "end": 19.46,
+  "words": [
+   {
+    "w": "And",
+    "start": 15.28,
+    "end": 15.4,
+    "p": 1.0
+   },
+   {
+    "w": "it",
+    "start": 15.4,
+    "end": 15.48,
+    "p": 1.0
+   },
+   {
+    "w": "turned",
+    "start": 15.48,
+    "end": 15.64,
+    "p": 1.0
+   },
+   {
+    "w": "into",
+    "start": 15.64,
+    "end": 15.8,
+    "p": 1.0
+   },
+   {
+    "w": "a",
+    "start": 15.8,
+    "end": 15.96,
+    "p": 1.0
+   },
+   {
+    "w": "free",
+    "start": 15.96,
+    "end": 16.18,
+    "p": 1.0
+   },
+   {
+    "w": "GitHub",
+    "start": 16.18,
+    "end": 16.48,
+    "p": 1.0
+   },
+   {
+    "w": "repo",
+    "start": 16.48,
+    "end": 16.78,
+    "p": 1.0
+   },
+   {
+    "w": "that",
+    "start": 16.78,
+    "end": 17.04,
+    "p": 1.0
+   },
+   {
+    "w": "now",
+    "start": 17.04,
+    "end": 17.16,
+    "p": 1.0
+   },
+   {
+    "w": "lets",
+    "start": 17.16,
+    "end": 17.38,
+    "p": 1.0
+   },
+   {
+    "w": "anyone",
+    "start": 17.38,
+    "end": 17.66,
+    "p": 1.0
+   },
+   {
+    "w": "do",
+    "start": 17.66,
+    "end": 17.9,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 17.9,
+    "end": 18.04,
+    "p": 1.0
+   },
+   {
+    "w": "same",
+    "start": 18.04,
+    "end": 18.24,
+    "p": 1.0
+   },
+   {
+    "w": "with",
+    "start": 18.24,
+    "end": 18.42,
+    "p": 1.0
+   },
+   {
+    "w": "over",
+    "start": 18.42,
+    "end": 18.56,
+    "p": 1.0
+   },
+   {
+    "w": "16",
+    "start": 18.56,
+    "end": 18.92,
+    "p": 1.0
+   },
+   {
+    "w": ",000",
+    "start": 18.92,
+    "end": 19.46,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "stars.",
+  "start": 19.46,
+  "end": 19.74,
+  "words": [
+   {
+    "w": "stars.",
+    "start": 19.46,
+    "end": 19.74,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "Just paste one prompt into Cloud Code with your TV model, and it'll remove everything",
+  "start": 19.92,
+  "end": 23.4,
+  "words": [
+   {
+    "w": "Just",
+    "start": 19.92,
+    "end": 20.1,
+    "p": 1.0
+   },
+   {
+    "w": "paste",
+    "start": 20.1,
+    "end": 20.32,
+    "p": 1.0
+   },
+   {
+    "w": "one",
+    "start": 20.32,
+    "end": 20.54,
+    "p": 1.0
+   },
+   {
+    "w": "prompt",
+    "start": 20.54,
+    "end": 20.88,
+    "p": 1.0
+   },
+   {
+    "w": "into",
+    "start": 20.88,
+    "end": 21.04,
+    "p": 1.0
+   },
+   {
+    "w": "Cloud",
+    "start": 21.04,
+    "end": 21.28,
+    "p": 1.0
+   },
+   {
+    "w": "Code",
+    "start": 21.28,
+    "end": 21.5,
+    "p": 1.0
+   },
+   {
+    "w": "with",
+    "start": 21.5,
+    "end": 21.74,
+    "p": 1.0
+   },
+   {
+    "w": "your",
+    "start": 21.74,
+    "end": 21.84,
+    "p": 1.0
+   },
+   {
+    "w": "TV",
+    "start": 21.84,
+    "end": 22.08,
+    "p": 1.0
+   },
+   {
+    "w": "model,",
+    "start": 22.08,
+    "end": 22.36,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 22.5,
+    "end": 22.62,
+    "p": 1.0
+   },
+   {
+    "w": "it'll",
+    "start": 22.62,
+    "end": 22.76,
+    "p": 1.0
+   },
+   {
+    "w": "remove",
+    "start": 22.76,
+    "end": 23.0,
+    "p": 1.0
+   },
+   {
+    "w": "everything",
+    "start": 23.0,
+    "end": 23.4,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "you don't want, then install a clean home screen that looks just like Apple TV, or you",
+  "start": 23.4,
+  "end": 27.36,
+  "words": [
+   {
+    "w": "you",
+    "start": 23.4,
+    "end": 23.66,
+    "p": 1.0
+   },
+   {
+    "w": "don't",
+    "start": 23.66,
+    "end": 23.84,
+    "p": 1.0
+   },
+   {
+    "w": "want,",
+    "start": 23.84,
+    "end": 24.0,
+    "p": 1.0
+   },
+   {
+    "w": "then",
+    "start": 24.12,
+    "end": 24.3,
+    "p": 1.0
+   },
+   {
+    "w": "install",
+    "start": 24.3,
+    "end": 24.66,
+    "p": 1.0
+   },
+   {
+    "w": "a",
+    "start": 24.66,
+    "end": 24.84,
+    "p": 1.0
+   },
+   {
+    "w": "clean",
+    "start": 24.84,
+    "end": 25.12,
+    "p": 1.0
+   },
+   {
+    "w": "home",
+    "start": 25.12,
+    "end": 25.4,
+    "p": 1.0
+   },
+   {
+    "w": "screen",
+    "start": 25.4,
+    "end": 25.64,
+    "p": 1.0
+   },
+   {
+    "w": "that",
+    "start": 25.64,
+    "end": 25.82,
+    "p": 1.0
+   },
+   {
+    "w": "looks",
+    "start": 25.82,
+    "end": 25.98,
+    "p": 1.0
+   },
+   {
+    "w": "just",
+    "start": 25.98,
+    "end": 26.12,
+    "p": 1.0
+   },
+   {
+    "w": "like",
+    "start": 26.12,
+    "end": 26.34,
+    "p": 1.0
+   },
+   {
+    "w": "Apple",
+    "start": 26.34,
+    "end": 26.6,
+    "p": 1.0
+   },
+   {
+    "w": "TV,",
+    "start": 26.6,
+    "end": 26.9,
+    "p": 1.0
+   },
+   {
+    "w": "or",
+    "start": 27.06,
+    "end": 27.22,
+    "p": 1.0
+   },
+   {
+    "w": "you",
+    "start": 27.22,
+    "end": 27.36,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "can even code your own.",
+  "start": 27.36,
+  "end": 28.12,
+  "words": [
+   {
+    "w": "can",
+    "start": 27.36,
+    "end": 27.5,
+    "p": 1.0
+   },
+   {
+    "w": "even",
+    "start": 27.5,
+    "end": 27.64,
+    "p": 1.0
+   },
+   {
+    "w": "code",
+    "start": 27.64,
+    "end": 27.84,
+    "p": 1.0
+   },
+   {
+    "w": "your",
+    "start": 27.84,
+    "end": 27.98,
+    "p": 1.0
+   },
+   {
+    "w": "own.",
+    "start": 27.98,
+    "end": 28.12,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "It already works with over 170 TV models, and if you don't like it, you can restore",
+  "start": 28.12,
+  "end": 31.8,
+  "words": [
+   {
+    "w": "It",
+    "start": 28.12,
+    "end": 28.24,
+    "p": 0.91
+   },
+   {
+    "w": "already",
+    "start": 28.24,
+    "end": 28.44,
+    "p": 1.0
+   },
+   {
+    "w": "works",
+    "start": 28.44,
+    "end": 28.72,
+    "p": 1.0
+   },
+   {
+    "w": "with",
+    "start": 28.72,
+    "end": 28.9,
+    "p": 1.0
+   },
+   {
+    "w": "over",
+    "start": 28.9,
+    "end": 29.06,
+    "p": 1.0
+   },
+   {
+    "w": "170",
+    "start": 29.06,
+    "end": 29.4,
+    "p": 0.96
+   },
+   {
+    "w": "TV",
+    "start": 29.4,
+    "end": 30.08,
+    "p": 0.96
+   },
+   {
+    "w": "models,",
+    "start": 30.08,
+    "end": 30.4,
+    "p": 0.98
+   },
+   {
+    "w": "and",
+    "start": 30.58,
+    "end": 30.7,
+    "p": 1.0
+   },
+   {
+    "w": "if",
+    "start": 30.7,
+    "end": 30.78,
+    "p": 1.0
+   },
+   {
+    "w": "you",
+    "start": 30.78,
+    "end": 30.86,
+    "p": 1.0
+   },
+   {
+    "w": "don't",
+    "start": 30.86,
+    "end": 31.02,
+    "p": 1.0
+   },
+   {
+    "w": "like",
+    "start": 31.02,
+    "end": 31.14,
+    "p": 1.0
+   },
+   {
+    "w": "it,",
+    "start": 31.14,
+    "end": 31.34,
+    "p": 1.0
+   },
+   {
+    "w": "you",
+    "start": 31.38,
+    "end": 31.42,
+    "p": 1.0
+   },
+   {
+    "w": "can",
+    "start": 31.42,
+    "end": 31.54,
+    "p": 1.0
+   },
+   {
+    "w": "restore",
+    "start": 31.54,
+    "end": 31.8,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "everything back with just one command.",
+  "start": 31.8,
+  "end": 33.08,
+  "words": [
+   {
+    "w": "everything",
+    "start": 31.8,
+    "end": 32.02,
+    "p": 1.0
+   },
+   {
+    "w": "back",
+    "start": 32.02,
+    "end": 32.32,
+    "p": 1.0
+   },
+   {
+    "w": "with",
+    "start": 32.32,
+    "end": 32.54,
+    "p": 1.0
+   },
+   {
+    "w": "just",
+    "start": 32.54,
+    "end": 32.66,
+    "p": 1.0
+   },
+   {
+    "w": "one",
+    "start": 32.66,
+    "end": 32.82,
+    "p": 1.0
+   },
+   {
+    "w": "command.",
+    "start": 32.82,
+    "end": 33.08,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "So if you want to try it for yourself, just comment TV down below and I'll DM you the",
+  "start": 33.24,
+  "end": 36.3,
+  "words": [
+   {
+    "w": "So",
+    "start": 33.24,
+    "end": 33.34,
+    "p": 1.0
+   },
+   {
+    "w": "if",
+    "start": 33.34,
+    "end": 33.44,
+    "p": 0.97
+   },
+   {
+    "w": "you",
+    "start": 33.44,
+    "end": 33.48,
+    "p": 1.0
+   },
+   {
+    "w": "want",
+    "start": 33.48,
+    "end": 33.56,
+    "p": 0.9
+   },
+   {
+    "w": "to",
+    "start": 33.56,
+    "end": 33.64,
+    "p": 1.0
+   },
+   {
+    "w": "try",
+    "start": 33.64,
+    "end": 33.8,
+    "p": 1.0
+   },
+   {
+    "w": "it",
+    "start": 33.8,
+    "end": 33.86,
+    "p": 1.0
+   },
+   {
+    "w": "for",
+    "start": 33.86,
+    "end": 33.98,
+    "p": 1.0
+   },
+   {
+    "w": "yourself,",
+    "start": 33.98,
+    "end": 34.18,
+    "p": 1.0
+   },
+   {
+    "w": "just",
+    "start": 34.34,
+    "end": 34.46,
+    "p": 1.0
+   },
+   {
+    "w": "comment",
+    "start": 34.46,
+    "end": 34.7,
+    "p": 1.0
+   },
+   {
+    "w": "TV",
+    "start": 34.7,
+    "end": 35.0,
+    "p": 0.98
+   },
+   {
+    "w": "down",
+    "start": 35.0,
+    "end": 35.28,
+    "p": 1.0
+   },
+   {
+    "w": "below",
+    "start": 35.28,
+    "end": 35.56,
+    "p": 1.0
+   },
+   {
+    "w": "and",
+    "start": 35.56,
+    "end": 35.78,
+    "p": 0.62
+   },
+   {
+    "w": "I'll",
+    "start": 35.78,
+    "end": 35.9,
+    "p": 0.99
+   },
+   {
+    "w": "DM",
+    "start": 35.9,
+    "end": 36.04,
+    "p": 1.0
+   },
+   {
+    "w": "you",
+    "start": 36.04,
+    "end": 36.22,
+    "p": 1.0
+   },
+   {
+    "w": "the",
+    "start": 36.22,
+    "end": 36.3,
+    "p": 1.0
+   }
+  ]
+ },
+ {
+  "text": "link directly.",
+  "start": 36.3,
+  "end": 36.68,
+  "words": [
+   {
+    "w": "link",
+    "start": 36.3,
+    "end": 36.42,
+    "p": 1.0
+   },
+   {
+    "w": "directly.",
+    "start": 36.42,
+    "end": 36.68,
+    "p": 1.0
+   }
+  ]
+ }
+]

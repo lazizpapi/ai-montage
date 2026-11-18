@@ -1,0 +1,148 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Biz birinchi marta oʻsha botni tekshirib koʻrish uchun testoviy akkauntdan asosiy akkauntga yozib koʻramiz.",
+"words": [
+{
+"w": "Biz",
+"shown": "Biz"
+},
+{
+"w": "birinchi",
+"shown": "birinchi"
+},
+{
+"w": "marta",
+"shown": "marta"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "botni",
+"shown": "botni"
+},
+{
+"w": "tekshirib",
+"shown": "tekshirib"
+},
+{
+"w": "koʻrish",
+"shown": "koʻrish"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "testoviy",
+"shown": "testoviy"
+},
+{
+"w": "akauntdan",
+"shown": "akkauntdan"
+},
+{
+"w": "asosiy",
+"shown": "asosiy"
+},
+{
+"w": "akauntga",
+"shown": "akkauntga"
+},
+{
+"w": "yozib",
+"shown": "yozib"
+},
+{
+"w": "koʻramiz",
+"shown": "koʻramiz"
+}
+]
+},
+{
+"text": "Misol uchun Salom deymiz va javob qaytaradimi yoʻqmi shuni bilish uchun.",
+"words": [
+{
+"w": "Misol",
+"shown": "Misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "Salom",
+"shown": "Salom"
+},
+{
+"w": "deymiz",
+"shown": "deymiz"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "javob",
+"shown": "javob"
+},
+{
+"w": "qaytaradimi",
+"shown": "qaytaradimi"
+},
+{
+"w": "yoʻqmi",
+"shown": "yoʻqmi"
+},
+{
+"w": "shuni",
+"shown": "shuni"
+},
+{
+"w": "bilish",
+"shown": "bilish"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+}
+]
+},
+{
+"text": "Va bizdagi oʻsha ikkalasiniyam yuzerdayam ikkalaya boʻladi.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "bizdagi",
+"shown": "bizdagi"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "ikkalasiniyam",
+"shown": "ikkalasiniyam"
+},
+{
+"w": "yuzerdayam",
+"shown": "yuzerdayam"
+},
+{
+"w": "ikkalaya",
+"shown": "ikkalaya"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+}
+]
+}

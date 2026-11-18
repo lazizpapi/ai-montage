@@ -1,0 +1,290 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Bu sizga qanaqa foyda beradi?",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "foyda",
+"shown": "foyda"
+},
+{
+"w": "beradi",
+"shown": "beradi"
+}
+]
+},
+{
+"text": "Misol uchun, hozir bizning botimiz faqat kompyuterimiz ichida yashab oʻtiribdi, va qachonki mening kompyuterim yoniq boʻlsa, oʻsha bot ishlaydi.",
+"words": [
+{
+"w": "Misol",
+"shown": "Misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "hozir",
+"shown": "hozir"
+},
+{
+"w": "bizni",
+"shown": "bizning"
+},
+{
+"w": "botimiz",
+"shown": "botimiz"
+},
+{
+"w": "faqat",
+"shown": "faqat"
+},
+{
+"w": "kompyuterimizni",
+"shown": "kompyuterimiz"
+},
+{
+"w": "ichida",
+"shown": "ichida"
+},
+{
+"w": "yashab",
+"shown": "yashab"
+},
+{
+"w": "otdi",
+"shown": "oʻtiribdi"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "qachonki",
+"shown": "qachonki"
+},
+{
+"w": "meni",
+"shown": "mening"
+},
+{
+"w": "kompyuterim",
+"shown": "kompyuterim"
+},
+{
+"w": "yoniq",
+"shown": "yoniq"
+},
+{
+"w": "boʻlsa",
+"shown": "boʻlsa"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "bot",
+"shown": "bot"
+},
+{
+"w": "ishlaydi",
+"shown": "ishlaydi"
+}
+]
+},
+{
+"text": "Ammo qachonki kompyuterimni oʻchirsam, u bot ham oʻchib qoladi.",
+"words": [
+{
+"w": "Ammo",
+"shown": "Ammo"
+},
+{
+"w": "qachonki",
+"shown": "qachonki"
+},
+{
+"w": "kompyuterimni",
+"shown": "kompyuterimni"
+},
+{
+"w": "oʻchirsam",
+"shown": "oʻchirsam"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "bot",
+"shown": "bot"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "oʻchib",
+"shown": "oʻchib"
+},
+{
+"w": "qoladi",
+"shown": "qoladi"
+}
+]
+},
+{
+"text": "Agar biz mana shu Railwayga oʻxshagan hosting platformalarida host qilsak, u bot biz kompyuterimizni oʻchirsak ham, bemalol ishlayveradi.",
+"words": [
+{
+"w": "Agar",
+"shown": "Agar"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "reylveyga",
+"shown": "Railwayga"
+},
+{
+"w": "oʻxshagan",
+"shown": "oʻxshagan"
+},
+{
+"w": "hosting",
+"shown": "hosting"
+},
+{
+"w": "platformalarida",
+"shown": "platformalarida"
+},
+{
+"w": "xost",
+"shown": "host"
+},
+{
+"w": "qilsak",
+"shown": "qilsak"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "bot",
+"shown": "bot"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "kompyuterimizni",
+"shown": "kompyuterimizni"
+},
+{
+"w": "oʻchirsak",
+"shown": "oʻchirsak"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "bemalol",
+"shown": "bemalol"
+},
+{
+"w": "ishlayveradi",
+"shown": "ishlayveradi"
+}
+]
+},
+{
+"text": "Shuning uchun, mana shu railway.com degan websaytga oʻtasiz, oʻzingizni Google akkauntingiz bilan roʻyxatdan oʻtvolasiz,",
+"words": [
+{
+"w": "Shuning",
+"shown": "Shuning"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "reylveydotkom",
+"shown": "railway.com"
+},
+{
+"w": "degan",
+"shown": "degan"
+},
+{
+"w": "vebsaytga",
+"shown": "websaytga"
+},
+{
+"w": "oʻtasiz",
+"shown": "oʻtasiz"
+},
+{
+"w": "oʻzingizni",
+"shown": "oʻzingizni"
+},
+{
+"w": "gugl",
+"shown": "Google"
+},
+{
+"w": "akkauntingiz",
+"shown": "akkauntingiz"
+},
+{
+"w": "bilan",
+"shown": "bilan"
+},
+{
+"w": "roʻyxatdan",
+"shown": "roʻyxatdan"
+},
+{
+"w": "oʻtvolasiz",
+"shown": "oʻtvolasiz"
+}
+]
+}
+]
+}

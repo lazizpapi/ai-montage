@@ -1,0 +1,161 @@
+{
+ "music": {
+  "present": true,
+  "style": "ambient electronic / synthwave",
+  "mood": "neutral, tech-focused, driving",
+  "instruments": "synthesizers, subtle electronic percussion",
+  "bpm": 115,
+  "level_vs_voice": "very quiet, about -25dB to -30dB under the voice",
+  "ducking": "no ducking, remains at a constant low level throughout",
+  "changes": "no significant changes, loops continuously as a background bed",
+  "start_end": "starts immediately at 0:00, fades out quickly at the end of the video"
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "First UI card slides up"
+  },
+  {
+   "t": 2.0,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "'BEFORE' card slides up"
+  },
+  {
+   "t": 3.5,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "'AFTER' card slides up"
+  },
+  {
+   "t": 5.0,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "Twitter post card slides up"
+  },
+  {
+   "t": 7.5,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "Terminal window slides up"
+  },
+  {
+   "t": 9.0,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "'Disabling 25 packages' window slides up"
+  },
+  {
+   "t": 13.0,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "New home screen UI slides up"
+  },
+  {
+   "t": 15.0,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "GitHub repo card slides up"
+  },
+  {
+   "t": 17.0,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "'About' section of repo slides up"
+  },
+  {
+   "t": 19.5,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "Prompt text card slides up"
+  },
+  {
+   "t": 20.5,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "Claude Code terminal slides up"
+  },
+  {
+   "t": 22.0,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "App selection list slides up"
+  },
+  {
+   "t": 24.0,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "'Installing launcher' screen slides up"
+  },
+  {
+   "t": 25.0,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "New Apple TV-like home screen slides up"
+  },
+  {
+   "t": 26.5,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "'What people built' card slides up"
+  },
+  {
+   "t": 28.0,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "List of TV models slides up"
+  },
+  {
+   "t": 30.0,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "Restore terminal window slides up"
+  },
+  {
+   "t": 31.5,
+   "dur": 0.5,
+   "type": "whoosh",
+   "sound": "clean, mid-frequency whoosh",
+   "loudness": "quieter",
+   "on_screen": "'Back the way it was' card slides up"
+  }
+ ],
+ "voice": "The voiceover is recorded clearly, likely with the dynamic microphone visible in the shot. It is heavily processed with compression to maintain a consistent, upfront level, and EQ'd for clarity and presence. The noise floor is imperceptible. The editing is tight, with jump cuts and silences removed between phrases to maintain a fast, engaging pace.",
+ "overall": "The mix is highly voice-centric, typical of informational social media reels. The music acts as a very subtle, unobtrusive bed to fill dead air without distracting from the speech. Sound effects are used sparingly and consistently; only the major visual transitions (new cards sliding up) receive a whoosh sound. Smaller visual elements like text highlights, number counters, and minor UI changes are left silent to avoid cluttering the audio track."
+}

@@ -1,0 +1,498 @@
+{
+ "model": "whisper large-v3, corrected by hand",
+ "sentences": [
+  {
+   "text": "Va oxirgi lifehackimizda bu Claudeʼning pik soatlari.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "oxirgi"
+    },
+    {
+     "w": "lifehackimizda"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "Claudeʼning"
+    },
+    {
+     "w": "pik"
+    },
+    {
+     "w": "soatlari."
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, Claude ayrim kunlarda va kunning ayrim soatlarida oʻzining limitini juda ham tez ketkazib yuboradi.",
+   "words": [
+    {
+     "w": "Xoʻp,"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "ayrim"
+    },
+    {
+     "w": "kunlarda"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "kunning"
+    },
+    {
+     "w": "ayrim"
+    },
+    {
+     "w": "soatlarida"
+    },
+    {
+     "w": "oʻzining"
+    },
+    {
+     "w": "limitini"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "tez"
+    },
+    {
+     "w": "ketkazib"
+    },
+    {
+     "w": "yuboradi."
+    }
+   ]
+  },
+  {
+   "text": "Bu haqida Claude Twitterda oʻzi ofitsial post joylagan, yaʼni mana shu mana shu vaqtlarida Claudeʼning limiti juda ham tez ketadi.",
+   "words": [
+    {
+     "w": "Bu"
+    },
+    {
+     "w": "haqida"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "Twitterda"
+    },
+    {
+     "w": "oʻzi"
+    },
+    {
+     "w": "ofitsial"
+    },
+    {
+     "w": "post"
+    },
+    {
+     "w": "joylagan,"
+    },
+    {
+     "w": "yaʼni"
+    },
+    {
+     "w": "mana"
+    },
+    {
+     "w": "shu"
+    },
+    {
+     "w": "mana"
+    },
+    {
+     "w": "shu"
+    },
+    {
+     "w": "vaqtlarida"
+    },
+    {
+     "w": "Claudeʼning"
+    },
+    {
+     "w": "limiti"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "tez"
+    },
+    {
+     "w": "ketadi."
+    }
+   ]
+  },
+  {
+   "text": "Bu vaqtlar oʻzi qachon, agar biz Toshkent vaqti bilan oladigan boʻlsak, dushanba kunidan juma kunigacha, soat oʻn yettidan kechqurun soat yigirma birgacha, sizning limitingiz ancha tezroq ketadi.",
+   "words": [
+    {
+     "w": "Bu"
+    },
+    {
+     "w": "vaqtlar"
+    },
+    {
+     "w": "oʻzi"
+    },
+    {
+     "w": "qachon,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "biz"
+    },
+    {
+     "w": "Toshkent"
+    },
+    {
+     "w": "vaqti"
+    },
+    {
+     "w": "bilan"
+    },
+    {
+     "w": "oladigan"
+    },
+    {
+     "w": "boʻlsak,"
+    },
+    {
+     "w": "dushanba"
+    },
+    {
+     "w": "kunidan"
+    },
+    {
+     "w": "juma"
+    },
+    {
+     "w": "kunigacha,"
+    },
+    {
+     "w": "soat"
+    },
+    {
+     "w": "oʻn"
+    },
+    {
+     "w": "yettidan"
+    },
+    {
+     "w": "kechqurun"
+    },
+    {
+     "w": "soat"
+    },
+    {
+     "w": "yigirma"
+    },
+    {
+     "w": "birgacha,"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "limitingiz"
+    },
+    {
+     "w": "ancha"
+    },
+    {
+     "w": "tezroq"
+    },
+    {
+     "w": "ketadi."
+    }
+   ]
+  },
+  {
+   "text": "Shuni siz esingizga olib qoʻying, agar siz qanaqadir bunaqa vazifalarni bajarayotgan boʻlsangizda, sizning Claudeʼingiz har doimgidan tezroq limitingizni yeb qoʻysa, bu siz xato vaqtda ishlatayotganingizdan boʻlishi mumkin.",
+   "words": [
+    {
+     "w": "Shuni"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "esingizga"
+    },
+    {
+     "w": "olib"
+    },
+    {
+     "w": "qoʻying,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "qanaqadir"
+    },
+    {
+     "w": "bunaqa"
+    },
+    {
+     "w": "vazifalarni"
+    },
+    {
+     "w": "bajarayotgan"
+    },
+    {
+     "w": "boʻlsangizda,"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "Claudeʼingiz"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "doimgidan"
+    },
+    {
+     "w": "tezroq"
+    },
+    {
+     "w": "limitingizni"
+    },
+    {
+     "w": "yeb"
+    },
+    {
+     "w": "qoʻysa,"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "xato"
+    },
+    {
+     "w": "vaqtda"
+    },
+    {
+     "w": "ishlatayotganingizdan"
+    },
+    {
+     "w": "boʻlishi"
+    },
+    {
+     "w": "mumkin."
+    }
+   ]
+  },
+  {
+   "text": "Oʻylaymanki endi siz mana shu sakkizta lifehackdan foydalanib, Claude limitingizni unchi-munchiga yeb qoʻymaysiz.",
+   "words": [
+    {
+     "w": "Oʻylaymanki"
+    },
+    {
+     "w": "endi"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "mana"
+    },
+    {
+     "w": "shu"
+    },
+    {
+     "w": "sakkizta"
+    },
+    {
+     "w": "lifehackdan"
+    },
+    {
+     "w": "foydalanib,"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "limitingizni"
+    },
+    {
+     "w": "unchi-munchiga"
+    },
+    {
+     "w": "yeb"
+    },
+    {
+     "w": "qoʻymaysiz."
+    }
+   ]
+  },
+  {
+   "text": "Toʻgʻri, oʻzi bundan ham murakkabroq yoʻllar bor, misol uchun Claude em di bilan ishlash, skilllar bilan ishlash, men bu haqida ham video qilaman, agar sizga bu qiziq boʻlsa, kommentariyada yozib qoldiring.",
+   "words": [
+    {
+     "w": "Toʻgʻri,"
+    },
+    {
+     "w": "oʻzi"
+    },
+    {
+     "w": "bundan"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "murakkabroq"
+    },
+    {
+     "w": "yoʻllar"
+    },
+    {
+     "w": "bor,"
+    },
+    {
+     "w": "misol"
+    },
+    {
+     "w": "uchun"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "em"
+    },
+    {
+     "w": "di"
+    },
+    {
+     "w": "bilan"
+    },
+    {
+     "w": "ishlash,"
+    },
+    {
+     "w": "skilllar"
+    },
+    {
+     "w": "bilan"
+    },
+    {
+     "w": "ishlash,"
+    },
+    {
+     "w": "men"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "haqida"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "video"
+    },
+    {
+     "w": "qilaman,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "qiziq"
+    },
+    {
+     "w": "boʻlsa,"
+    },
+    {
+     "w": "kommentariyada"
+    },
+    {
+     "w": "yozib"
+    },
+    {
+     "w": "qoldiring."
+    }
+   ]
+  },
+  {
+   "text": "Videoni oxirigacha koʻrganingiz uchun rahmat, keyingi videolarda koʻrishguncha xayr, sogʻ boʻling.",
+   "words": [
+    {
+     "w": "Videoni"
+    },
+    {
+     "w": "oxirigacha"
+    },
+    {
+     "w": "koʻrganingiz"
+    },
+    {
+     "w": "uchun"
+    },
+    {
+     "w": "rahmat,"
+    },
+    {
+     "w": "keyingi"
+    },
+    {
+     "w": "videolarda"
+    },
+    {
+     "w": "koʻrishguncha"
+    },
+    {
+     "w": "xayr,"
+    },
+    {
+     "w": "sogʻ"
+    },
+    {
+     "w": "boʻling."
+    }
+   ]
+  }
+ ]
+}

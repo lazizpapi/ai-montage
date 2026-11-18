@@ -1,0 +1,556 @@
+{
+ "model": "mms_fa (text from gemini-3.1-pro-preview)",
+ "sentences": [
+  {
+   "text": "Mana qanaqa qilib siz xuddi shunaqa, hozir trendda yurgan AI videolarni Claude bilan tekinga yaratasiz.",
+   "start": 0.14,
+   "end": 5.303,
+   "words": [
+    {
+     "w": "Mana",
+     "start": 0.14,
+     "end": 0.34
+    },
+    {
+     "w": "qanaqa",
+     "start": 0.38,
+     "end": 0.66
+    },
+    {
+     "w": "qilib",
+     "start": 0.72,
+     "end": 0.941
+    },
+    {
+     "w": "siz",
+     "start": 0.981,
+     "end": 1.101
+    },
+    {
+     "w": "xuddi",
+     "start": 1.161,
+     "end": 1.401
+    },
+    {
+     "w": "shunaqa,",
+     "start": 1.441,
+     "end": 1.781
+    },
+    {
+     "w": "hozir",
+     "start": 1.921,
+     "end": 2.201
+    },
+    {
+     "w": "trendda",
+     "start": 2.261,
+     "end": 2.542
+    },
+    {
+     "w": "yurgan",
+     "start": 2.562,
+     "end": 2.802
+    },
+    {
+     "w": "AI",
+     "start": 3.002,
+     "end": 3.082
+    },
+    {
+     "w": "videolarni",
+     "start": 3.122,
+     "end": 3.622
+    },
+    {
+     "w": "Claude",
+     "start": 3.722,
+     "end": 4.083
+    },
+    {
+     "w": "bilan",
+     "start": 4.103,
+     "end": 4.323
+    },
+    {
+     "w": "tekinga",
+     "start": 4.403,
+     "end": 4.783
+    },
+    {
+     "w": "yaratasiz.",
+     "start": 4.783,
+     "end": 5.303
+    }
+   ]
+  },
+  {
+   "text": "Birinchi boʻlib siz Claudega mana bu skillni oʻrnatib olasiz.",
+   "start": 5.463,
+   "end": 8.005,
+   "words": [
+    {
+     "w": "Birinchi",
+     "start": 5.463,
+     "end": 5.744
+    },
+    {
+     "w": "boʻlib",
+     "start": 5.764,
+     "end": 5.964
+    },
+    {
+     "w": "siz",
+     "start": 6.024,
+     "end": 6.184
+    },
+    {
+     "w": "Claudega",
+     "start": 6.244,
+     "end": 6.604
+    },
+    {
+     "w": "mana",
+     "start": 6.704,
+     "end": 6.884
+    },
+    {
+     "w": "bu",
+     "start": 6.904,
+     "end": 6.964
+    },
+    {
+     "w": "skillni",
+     "start": 7.004,
+     "end": 7.305
+    },
+    {
+     "w": "oʻrnatib",
+     "start": 7.345,
+     "end": 7.645
+    },
+    {
+     "w": "olasiz.",
+     "start": 7.685,
+     "end": 8.005
+    }
+   ]
+  },
+  {
+   "text": "Chunki bu skillni ichida Claudega beriladigan oltmish olti xil video stil animatsiyalari yotibdi.",
+   "start": 8.085,
+   "end": 13.188,
+   "words": [
+    {
+     "w": "Chunki",
+     "start": 8.085,
+     "end": 8.305
+    },
+    {
+     "w": "bu",
+     "start": 8.405,
+     "end": 8.485
+    },
+    {
+     "w": "skillni",
+     "start": 8.565,
+     "end": 8.886
+    },
+    {
+     "w": "ichida",
+     "start": 8.906,
+     "end": 9.206
+    },
+    {
+     "w": "Claudega",
+     "start": 9.506,
+     "end": 9.886
+    },
+    {
+     "w": "beriladigan",
+     "start": 9.926,
+     "end": 10.527
+    },
+    {
+     "w": "oltmish",
+     "start": 10.647,
+     "end": 10.947
+    },
+    {
+     "w": "olti",
+     "start": 11.007,
+     "end": 11.187
+    },
+    {
+     "w": "xil",
+     "start": 11.227,
+     "end": 11.387
+    },
+    {
+     "w": "video",
+     "start": 11.507,
+     "end": 11.747
+    },
+    {
+     "w": "stil",
+     "start": 11.887,
+     "end": 12.048
+    },
+    {
+     "w": "animatsiyalari",
+     "start": 12.148,
+     "end": 12.788
+    },
+    {
+     "w": "yotibdi.",
+     "start": 12.828,
+     "end": 13.188
+    }
+   ]
+  },
+  {
+   "text": "Soʻngra oʻzingiz xohlayotgan stilni tanlab, qanaqa video xohlayotganingizni Claudega toʻliq tushuntirib berasiz.",
+   "start": 13.468,
+   "end": 18.131,
+   "words": [
+    {
+     "w": "Soʻngra",
+     "start": 13.468,
+     "end": 13.749
+    },
+    {
+     "w": "oʻzingiz",
+     "start": 13.809,
+     "end": 14.029
+    },
+    {
+     "w": "xohlayotgan",
+     "start": 14.069,
+     "end": 14.489
+    },
+    {
+     "w": "stilni",
+     "start": 14.589,
+     "end": 14.829
+    },
+    {
+     "w": "tanlab,",
+     "start": 14.869,
+     "end": 15.23
+    },
+    {
+     "w": "qanaqa",
+     "start": 15.39,
+     "end": 15.71
+    },
+    {
+     "w": "video",
+     "start": 15.79,
+     "end": 15.99
+    },
+    {
+     "w": "xohlayotganingizni",
+     "start": 16.01,
+     "end": 16.65
+    },
+    {
+     "w": "Claudega",
+     "start": 16.731,
+     "end": 17.091
+    },
+    {
+     "w": "toʻliq",
+     "start": 17.151,
+     "end": 17.431
+    },
+    {
+     "w": "tushuntirib",
+     "start": 17.451,
+     "end": 17.771
+    },
+    {
+     "w": "berasiz.",
+     "start": 17.791,
+     "end": 18.131
+    }
+   ]
+  },
+  {
+   "text": "Va Claude videoni oʻzi yaratadi.",
+   "start": 18.191,
+   "end": 19.712,
+   "words": [
+    {
+     "w": "Va",
+     "start": 18.191,
+     "end": 18.251
+    },
+    {
+     "w": "Claude",
+     "start": 18.332,
+     "end": 18.612
+    },
+    {
+     "w": "videoni",
+     "start": 18.652,
+     "end": 18.972
+    },
+    {
+     "w": "oʻzi",
+     "start": 19.072,
+     "end": 19.212
+    },
+    {
+     "w": "yaratadi.",
+     "start": 19.252,
+     "end": 19.712
+    }
+   ]
+  },
+  {
+   "text": "Agar siz unga ElevenLabsni ulab qoʻysangiz, u bemalol sound effect va ovozli video qilib yaratib, sizga videoni toʻliq MP toʻrt formatda render ham qilib beradi.",
+   "start": 19.872,
+   "end": 28.658,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 19.872,
+     "end": 20.113
+    },
+    {
+     "w": "siz",
+     "start": 20.173,
+     "end": 20.333
+    },
+    {
+     "w": "unga",
+     "start": 20.373,
+     "end": 20.573
+    },
+    {
+     "w": "ElevenLabsni",
+     "start": 20.673,
+     "end": 21.393
+    },
+    {
+     "w": "ulab",
+     "start": 21.453,
+     "end": 21.654
+    },
+    {
+     "w": "qoʻysangiz,",
+     "start": 21.694,
+     "end": 22.154
+    },
+    {
+     "w": "u",
+     "start": 22.294,
+     "end": 22.314
+    },
+    {
+     "w": "bemalol",
+     "start": 22.414,
+     "end": 22.814
+    },
+    {
+     "w": "sound",
+     "start": 22.874,
+     "end": 23.135
+    },
+    {
+     "w": "effect",
+     "start": 23.155,
+     "end": 23.475
+    },
+    {
+     "w": "va",
+     "start": 23.495,
+     "end": 23.555
+    },
+    {
+     "w": "ovozli",
+     "start": 23.715,
+     "end": 24.115
+    },
+    {
+     "w": "video",
+     "start": 24.355,
+     "end": 24.575
+    },
+    {
+     "w": "qilib",
+     "start": 24.635,
+     "end": 24.836
+    },
+    {
+     "w": "yaratib,",
+     "start": 24.856,
+     "end": 25.236
+    },
+    {
+     "w": "sizga",
+     "start": 25.476,
+     "end": 25.696
+    },
+    {
+     "w": "videoni",
+     "start": 25.756,
+     "end": 26.056
+    },
+    {
+     "w": "toʻliq",
+     "start": 26.136,
+     "end": 26.437
+    },
+    {
+     "w": "MP",
+     "start": 26.657,
+     "end": 26.757
+    },
+    {
+     "w": "toʻrt",
+     "start": 26.897,
+     "end": 27.097
+    },
+    {
+     "w": "formatda",
+     "start": 27.137,
+     "end": 27.537
+    },
+    {
+     "w": "render",
+     "start": 27.657,
+     "end": 27.938
+    },
+    {
+     "w": "ham",
+     "start": 27.978,
+     "end": 28.098
+    },
+    {
+     "w": "qilib",
+     "start": 28.158,
+     "end": 28.338
+    },
+    {
+     "w": "beradi.",
+     "start": 28.358,
+     "end": 28.658
+    }
+   ]
+  },
+  {
+   "text": "Man bu haqida toʻliq video darslik tayyorladim,",
+   "start": 28.878,
+   "end": 30.959,
+   "words": [
+    {
+     "w": "Man",
+     "start": 28.878,
+     "end": 29.038
+    },
+    {
+     "w": "bu",
+     "start": 29.078,
+     "end": 29.118
+    },
+    {
+     "w": "haqida",
+     "start": 29.158,
+     "end": 29.499
+    },
+    {
+     "w": "toʻliq",
+     "start": 29.579,
+     "end": 29.859
+    },
+    {
+     "w": "video",
+     "start": 29.899,
+     "end": 30.079
+    },
+    {
+     "w": "darslik",
+     "start": 30.119,
+     "end": 30.399
+    },
+    {
+     "w": "tayyorladim,",
+     "start": 30.419,
+     "end": 30.959
+    }
+   ]
+  },
+  {
+   "text": "darslikni tekinga olish uchun kommentga plyus belgisini qoʻysangiz, man sizga darslikni tashlab beraman.",
+   "start": 31.06,
+   "end": 35.742,
+   "words": [
+    {
+     "w": "darslikni",
+     "start": 31.06,
+     "end": 31.54
+    },
+    {
+     "w": "tekinga",
+     "start": 31.6,
+     "end": 31.94
+    },
+    {
+     "w": "olish",
+     "start": 32.0,
+     "end": 32.2
+    },
+    {
+     "w": "uchun",
+     "start": 32.2,
+     "end": 32.4
+    },
+    {
+     "w": "kommentga",
+     "start": 32.46,
+     "end": 32.821
+    },
+    {
+     "w": "plyus",
+     "start": 32.881,
+     "end": 33.081
+    },
+    {
+     "w": "belgisini",
+     "start": 33.121,
+     "end": 33.501
+    },
+    {
+     "w": "qoʻysangiz,",
+     "start": 33.521,
+     "end": 33.961
+    },
+    {
+     "w": "man",
+     "start": 34.041,
+     "end": 34.201
+    },
+    {
+     "w": "sizga",
+     "start": 34.242,
+     "end": 34.522
+    },
+    {
+     "w": "darslikni",
+     "start": 34.722,
+     "end": 35.122
+    },
+    {
+     "w": "tashlab",
+     "start": 35.162,
+     "end": 35.402
+    },
+    {
+     "w": "beraman.",
+     "start": 35.422,
+     "end": 35.742
+    }
+   ]
+  }
+ ]
+}

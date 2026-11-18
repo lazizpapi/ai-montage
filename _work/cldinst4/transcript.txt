@@ -1,0 +1,39 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.16–0:04.45] Biz birinchi marta oʻsha botni tekshirib koʻrish uchun testoviy akkauntdan asosiy akkauntga yozib koʻramiz.
+[0:00.16–0:00.24] Biz
+[0:00.32–0:00.66] birinchi
+[0:00.68–0:00.84] marta
+[0:00.88–0:01.02] oʻsha
+[0:01.04–0:01.32] botni
+[0:01.38–0:01.68] tekshirib
+[0:01.68–0:01.90] koʻrish
+[0:01.90–0:02.10] uchun
+[0:02.20–0:02.60] testoviy
+[0:02.60–0:03.10] akauntdan
+[0:03.25–0:03.57] asosiy
+[0:03.59–0:03.91] akauntga
+[0:03.93–0:04.11] yozib
+[0:04.15–0:04.45] koʻramiz
+
+## [0:04.79–0:07.33] Misol uchun Salom deymiz va javob qaytaradimi yoʻqmi shuni bilish uchun.
+[0:04.79–0:04.97] Misol
+[0:04.99–0:05.11] uchun
+[0:05.13–0:05.39] Salom
+[0:05.41–0:05.67] deymiz
+[0:05.85–0:05.89] va
+[0:05.95–0:06.13] javob
+[0:06.15–0:06.57] qaytaradimi
+[0:06.59–0:06.73] yoʻqmi
+[0:06.75–0:06.89] shuni
+[0:06.93–0:07.13] bilish
+[0:07.15–0:07.33] uchun
+
+## [0:07.53–0:09.64] Va bizdagi oʻsha ikkalasiniyam yuzerdayam ikkalaya boʻladi.
+[0:07.53–0:07.57] Va
+[0:07.61–0:07.85] bizdagi
+[0:07.91–0:08.05] oʻsha
+[0:08.09–0:08.62] ikkalasiniyam
+[0:08.65–0:09.04] yuzerdayam
+[0:09.05–0:09.36] ikkalaya
+[0:09.38–0:09.64] boʻladi

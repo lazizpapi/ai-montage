@@ -1,0 +1,186 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Biz birinchi marta oʻsha botni tekshirib koʻrish uchun testoviy akkauntdan asosiy akkauntga yozib koʻramiz.",
+   "start": 0.16,
+   "end": 4.447,
+   "words": [
+    {
+     "w": "Biz",
+     "start": 0.16,
+     "end": 0.24
+    },
+    {
+     "w": "birinchi",
+     "start": 0.321,
+     "end": 0.661
+    },
+    {
+     "w": "marta",
+     "start": 0.681,
+     "end": 0.841
+    },
+    {
+     "w": "oʻsha",
+     "start": 0.881,
+     "end": 1.022
+    },
+    {
+     "w": "botni",
+     "start": 1.042,
+     "end": 1.322
+    },
+    {
+     "w": "tekshirib",
+     "start": 1.382,
+     "end": 1.683
+    },
+    {
+     "w": "koʻrish",
+     "start": 1.683,
+     "end": 1.903
+    },
+    {
+     "w": "uchun",
+     "start": 1.903,
+     "end": 2.104
+    },
+    {
+     "w": "testoviy",
+     "start": 2.204,
+     "end": 2.604
+    },
+    {
+     "w": "akauntdan",
+     "start": 2.604,
+     "end": 3.105
+    },
+    {
+     "w": "asosiy",
+     "start": 3.245,
+     "end": 3.566
+    },
+    {
+     "w": "akauntga",
+     "start": 3.586,
+     "end": 3.907
+    },
+    {
+     "w": "yozib",
+     "start": 3.927,
+     "end": 4.107
+    },
+    {
+     "w": "koʻramiz",
+     "start": 4.147,
+     "end": 4.447
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun Salom deymiz va javob qaytaradimi yoʻqmi shuni bilish uchun.",
+   "start": 4.788,
+   "end": 7.332,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 4.788,
+     "end": 4.968
+    },
+    {
+     "w": "uchun",
+     "start": 4.988,
+     "end": 5.109
+    },
+    {
+     "w": "Salom",
+     "start": 5.129,
+     "end": 5.389
+    },
+    {
+     "w": "deymiz",
+     "start": 5.409,
+     "end": 5.67
+    },
+    {
+     "w": "va",
+     "start": 5.85,
+     "end": 5.89
+    },
+    {
+     "w": "javob",
+     "start": 5.95,
+     "end": 6.13
+    },
+    {
+     "w": "qaytaradimi",
+     "start": 6.15,
+     "end": 6.571
+    },
+    {
+     "w": "yoʻqmi",
+     "start": 6.591,
+     "end": 6.731
+    },
+    {
+     "w": "shuni",
+     "start": 6.751,
+     "end": 6.892
+    },
+    {
+     "w": "bilish",
+     "start": 6.932,
+     "end": 7.132
+    },
+    {
+     "w": "uchun",
+     "start": 7.152,
+     "end": 7.332
+    }
+   ]
+  },
+  {
+   "text": "Va bizdagi oʻsha ikkalasiniyam yuzerdayam ikkalaya boʻladi.",
+   "start": 7.533,
+   "end": 9.636,
+   "words": [
+    {
+     "w": "Va",
+     "start": 7.533,
+     "end": 7.573
+    },
+    {
+     "w": "bizdagi",
+     "start": 7.613,
+     "end": 7.853
+    },
+    {
+     "w": "oʻsha",
+     "start": 7.913,
+     "end": 8.054
+    },
+    {
+     "w": "ikkalasiniyam",
+     "start": 8.094,
+     "end": 8.615
+    },
+    {
+     "w": "yuzerdayam",
+     "start": 8.655,
+     "end": 9.035
+    },
+    {
+     "w": "ikkalaya",
+     "start": 9.055,
+     "end": 9.356
+    },
+    {
+     "w": "boʻladi",
+     "start": 9.376,
+     "end": 9.636
+    }
+   ]
+  }
+ ]
+}

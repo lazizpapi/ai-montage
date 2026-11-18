@@ -1,0 +1,154 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "…ganda shaxsiy profilimizdagi kimdir yozganda, biz unga javob berishimiz uchun, yaʼni oʻzimiz emas, sunʼiy intellekt javob beradi.",
+   "start": 0.06,
+   "end": 6.391,
+   "words": [
+    {
+     "w": "ganda",
+     "start": 0.06,
+     "end": 0.3
+    },
+    {
+     "w": "shaxsiy",
+     "start": 0.401,
+     "end": 0.741
+    },
+    {
+     "w": "profilimizdagi",
+     "start": 1.062,
+     "end": 1.763
+    },
+    {
+     "w": "kimdir",
+     "start": 1.863,
+     "end": 2.124
+    },
+    {
+     "w": "yozganda",
+     "start": 2.184,
+     "end": 2.644
+    },
+    {
+     "w": "biz",
+     "start": 3.005,
+     "end": 3.105
+    },
+    {
+     "w": "unga",
+     "start": 3.185,
+     "end": 3.466
+    },
+    {
+     "w": "javob",
+     "start": 3.606,
+     "end": 3.826
+    },
+    {
+     "w": "berishimiz",
+     "start": 3.866,
+     "end": 4.247
+    },
+    {
+     "w": "uchun",
+     "start": 4.367,
+     "end": 4.608
+    },
+    {
+     "w": "yaʼni",
+     "start": 4.728,
+     "end": 4.868
+    },
+    {
+     "w": "oʻzimiz",
+     "start": 4.948,
+     "end": 5.209
+    },
+    {
+     "w": "emas",
+     "start": 5.229,
+     "end": 5.349
+    },
+    {
+     "w": "sunʼiy",
+     "start": 5.389,
+     "end": 5.549
+    },
+    {
+     "w": "intellekt",
+     "start": 5.549,
+     "end": 5.87
+    },
+    {
+     "w": "javob",
+     "start": 5.87,
+     "end": 6.05
+    },
+    {
+     "w": "beradi",
+     "start": 6.07,
+     "end": 6.391
+    }
+   ]
+  },
+  {
+   "text": "Iya, agar oʻsha sunʼiy intellekt qanaqa sunʼiy intellekt boʻlishini soʻra…",
+   "start": 6.731,
+   "end": 10.017,
+   "words": [
+    {
+     "w": "Iya",
+     "start": 6.731,
+     "end": 6.851
+    },
+    {
+     "w": "agar",
+     "start": 6.951,
+     "end": 7.192
+    },
+    {
+     "w": "oʻsha",
+     "start": 7.853,
+     "end": 8.013
+    },
+    {
+     "w": "sunʼiy",
+     "start": 8.073,
+     "end": 8.234
+    },
+    {
+     "w": "intellekt",
+     "start": 8.254,
+     "end": 8.614
+    },
+    {
+     "w": "qanaqa",
+     "start": 8.634,
+     "end": 8.875
+    },
+    {
+     "w": "sunʼiy",
+     "start": 8.915,
+     "end": 9.075
+    },
+    {
+     "w": "intellekt",
+     "start": 9.075,
+     "end": 9.355
+    },
+    {
+     "w": "boʻlishini",
+     "start": 9.375,
+     "end": 9.696
+    },
+    {
+     "w": "soʻrot",
+     "start": 9.716,
+     "end": 10.017
+    }
+   ]
+  }
+ ]
+}

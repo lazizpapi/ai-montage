@@ -1,0 +1,617 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Birinchi boʻlib, u oʻsha mana brauzerdagi mana shu page'ni koʻradi-yu, oʻziga rasmga tushirib oladi, qaysi tugmani bosish kerakligini qaytib sunʼiy intellektga beradi.",
+   "start": 0.02,
+   "end": 7.522,
+   "words": [
+    {
+     "w": "Birinchi",
+     "start": 0.02,
+     "end": 0.26
+    },
+    {
+     "w": "boʻlib",
+     "start": 0.3,
+     "end": 0.54
+    },
+    {
+     "w": "u",
+     "start": 0.68,
+     "end": 0.7
+    },
+    {
+     "w": "oʻsha",
+     "start": 0.82,
+     "end": 1.0
+    },
+    {
+     "w": "mana",
+     "start": 1.32,
+     "end": 1.48
+    },
+    {
+     "w": "brauzerdagi",
+     "start": 1.541,
+     "end": 2.041
+    },
+    {
+     "w": "mana",
+     "start": 2.061,
+     "end": 2.201
+    },
+    {
+     "w": "shu",
+     "start": 2.201,
+     "end": 2.281
+    },
+    {
+     "w": "peyjni",
+     "start": 2.301,
+     "end": 2.561
+    },
+    {
+     "w": "koʻradi-yu",
+     "start": 2.601,
+     "end": 2.961
+    },
+    {
+     "w": "oʻziga",
+     "start": 3.321,
+     "end": 3.561
+    },
+    {
+     "w": "rasmga",
+     "start": 3.641,
+     "end": 3.881
+    },
+    {
+     "w": "tushirib",
+     "start": 3.881,
+     "end": 4.141
+    },
+    {
+     "w": "oladi",
+     "start": 4.161,
+     "end": 4.542
+    },
+    {
+     "w": "qaysi",
+     "start": 4.662,
+     "end": 4.902
+    },
+    {
+     "w": "tugmani",
+     "start": 4.942,
+     "end": 5.202
+    },
+    {
+     "w": "bosish",
+     "start": 5.202,
+     "end": 5.422
+    },
+    {
+     "w": "kerakligini",
+     "start": 5.462,
+     "end": 6.002
+    },
+    {
+     "w": "qaytib",
+     "start": 6.302,
+     "end": 6.542
+    },
+    {
+     "w": "sunʼiy",
+     "start": 6.582,
+     "end": 6.762
+    },
+    {
+     "w": "intellektga",
+     "start": 6.762,
+     "end": 7.182
+    },
+    {
+     "w": "beradi",
+     "start": 7.222,
+     "end": 7.522
+    }
+   ]
+  },
+  {
+   "text": "Sunʼiy intellekt aytadi: mana shu tugmani bos, misol uchun Testing degan tugmani bos deydi, keyin mishkani olib kelib, oʻsha kursorini olib kelib, Testing'ni bosadi, yana qaytib skrinshot oladi.",
+   "start": 7.803,
+   "end": 15.865,
+   "words": [
+    {
+     "w": "Sunʼiy",
+     "start": 7.803,
+     "end": 7.983
+    },
+    {
+     "w": "intellekt",
+     "start": 7.983,
+     "end": 8.323
+    },
+    {
+     "w": "aytadi",
+     "start": 8.363,
+     "end": 8.643
+    },
+    {
+     "w": "mana",
+     "start": 8.743,
+     "end": 8.923
+    },
+    {
+     "w": "shu",
+     "start": 8.943,
+     "end": 9.023
+    },
+    {
+     "w": "tugmani",
+     "start": 9.063,
+     "end": 9.403
+    },
+    {
+     "w": "bos",
+     "start": 9.423,
+     "end": 9.583
+    },
+    {
+     "w": "misol",
+     "start": 9.643,
+     "end": 9.863
+    },
+    {
+     "w": "uchun",
+     "start": 9.883,
+     "end": 10.003
+    },
+    {
+     "w": "Testing",
+     "start": 10.063,
+     "end": 10.363
+    },
+    {
+     "w": "degan",
+     "start": 10.383,
+     "end": 10.543
+    },
+    {
+     "w": "tugmani",
+     "start": 10.564,
+     "end": 10.864
+    },
+    {
+     "w": "bos",
+     "start": 10.904,
+     "end": 11.044
+    },
+    {
+     "w": "deydi",
+     "start": 11.064,
+     "end": 11.264
+    },
+    {
+     "w": "kin",
+     "start": 11.644,
+     "end": 11.764
+    },
+    {
+     "w": "mishkani",
+     "start": 11.804,
+     "end": 12.104
+    },
+    {
+     "w": "olib",
+     "start": 12.144,
+     "end": 12.224
+    },
+    {
+     "w": "kelib",
+     "start": 12.264,
+     "end": 12.504
+    },
+    {
+     "w": "oʻsha",
+     "start": 12.664,
+     "end": 12.804
+    },
+    {
+     "w": "kursorini",
+     "start": 12.844,
+     "end": 13.184
+    },
+    {
+     "w": "olib",
+     "start": 13.204,
+     "end": 13.284
+    },
+    {
+     "w": "kelib",
+     "start": 13.324,
+     "end": 13.544
+    },
+    {
+     "w": "testingni",
+     "start": 13.585,
+     "end": 13.925
+    },
+    {
+     "w": "bosadi",
+     "start": 13.965,
+     "end": 14.345
+    },
+    {
+     "w": "yana",
+     "start": 14.705,
+     "end": 14.865
+    },
+    {
+     "w": "qaytib",
+     "start": 14.905,
+     "end": 15.125
+    },
+    {
+     "w": "skrinshot",
+     "start": 15.145,
+     "end": 15.485
+    },
+    {
+     "w": "oladi",
+     "start": 15.625,
+     "end": 15.865
+    }
+   ]
+  },
+  {
+   "text": "Va shu holatda sizning limitingiz bir tez ketib qoladi, juda ham tez ketadi.",
+   "start": 16.165,
+   "end": 19.486,
+   "words": [
+    {
+     "w": "Va",
+     "start": 16.165,
+     "end": 16.225
+    },
+    {
+     "w": "shu",
+     "start": 16.285,
+     "end": 16.365
+    },
+    {
+     "w": "holatda",
+     "start": 16.445,
+     "end": 16.806
+    },
+    {
+     "w": "sizning",
+     "start": 16.846,
+     "end": 17.106
+    },
+    {
+     "w": "limitingiz",
+     "start": 17.106,
+     "end": 17.486
+    },
+    {
+     "w": "bir",
+     "start": 17.526,
+     "end": 17.606
+    },
+    {
+     "w": "tez",
+     "start": 17.946,
+     "end": 18.146
+    },
+    {
+     "w": "ketib",
+     "start": 18.186,
+     "end": 18.366
+    },
+    {
+     "w": "qoladi",
+     "start": 18.386,
+     "end": 18.626
+    },
+    {
+     "w": "juda",
+     "start": 18.646,
+     "end": 18.806
+    },
+    {
+     "w": "ham",
+     "start": 18.826,
+     "end": 18.906
+    },
+    {
+     "w": "tez",
+     "start": 18.946,
+     "end": 19.086
+    },
+    {
+     "w": "ketadi",
+     "start": 19.126,
+     "end": 19.486
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun aytib qoʻyaman, agar siz mana shunaqa bot yaratmoqchi boʻlganingizda, birinchi martasida bitta limitingiz toʻliq ketib qoladi,",
+   "start": 20.307,
+   "end": 27.909,
+   "words": [
+    {
+     "w": "Shuning",
+     "start": 20.307,
+     "end": 20.507
+    },
+    {
+     "w": "uchun",
+     "start": 20.507,
+     "end": 20.627
+    },
+    {
+     "w": "aytib",
+     "start": 21.007,
+     "end": 21.147
+    },
+    {
+     "w": "qoʻyaman",
+     "start": 21.147,
+     "end": 21.647
+    },
+    {
+     "w": "agar",
+     "start": 21.787,
+     "end": 22.067
+    },
+    {
+     "w": "siz",
+     "start": 22.107,
+     "end": 22.267
+    },
+    {
+     "w": "mana",
+     "start": 22.307,
+     "end": 22.427
+    },
+    {
+     "w": "shunaqa",
+     "start": 22.427,
+     "end": 22.607
+    },
+    {
+     "w": "bot",
+     "start": 23.048,
+     "end": 23.228
+    },
+    {
+     "w": "yaratmoqchi",
+     "start": 23.268,
+     "end": 23.748
+    },
+    {
+     "w": "boʻlganingizda",
+     "start": 23.768,
+     "end": 24.328
+    },
+    {
+     "w": "birinchi",
+     "start": 24.728,
+     "end": 24.988
+    },
+    {
+     "w": "martasida",
+     "start": 25.028,
+     "end": 25.548
+    },
+    {
+     "w": "bitta",
+     "start": 26.269,
+     "end": 26.649
+    },
+    {
+     "w": "limitingiz",
+     "start": 26.709,
+     "end": 27.089
+    },
+    {
+     "w": "toʻliq",
+     "start": 27.089,
+     "end": 27.309
+    },
+    {
+     "w": "ketib",
+     "start": 27.369,
+     "end": 27.549
+    },
+    {
+     "w": "qoladi",
+     "start": 27.589,
+     "end": 27.909
+    }
+   ]
+  },
+  {
+   "text": "lekin bu oʻshanga arziydi, stoit, arziydi, sababi bir marta botni yasab olasiz va qaytib umuman pul toʻlashingiz kerak emas.",
+   "start": 28.269,
+   "end": 34.531,
+   "words": [
+    {
+     "w": "lekin",
+     "start": 28.269,
+     "end": 28.449
+    },
+    {
+     "w": "bu",
+     "start": 28.489,
+     "end": 28.549
+    },
+    {
+     "w": "oʻshanga",
+     "start": 28.71,
+     "end": 28.97
+    },
+    {
+     "w": "arziydi",
+     "start": 28.99,
+     "end": 29.29
+    },
+    {
+     "w": "stoit",
+     "start": 29.45,
+     "end": 29.83
+    },
+    {
+     "w": "arziydi",
+     "start": 30.19,
+     "end": 30.59
+    },
+    {
+     "w": "sababi",
+     "start": 30.69,
+     "end": 31.07
+    },
+    {
+     "w": "bir",
+     "start": 31.43,
+     "end": 31.53
+    },
+    {
+     "w": "marta",
+     "start": 31.59,
+     "end": 31.791
+    },
+    {
+     "w": "botni",
+     "start": 31.911,
+     "end": 32.151
+    },
+    {
+     "w": "yasab",
+     "start": 32.171,
+     "end": 32.431
+    },
+    {
+     "w": "olasiz",
+     "start": 32.431,
+     "end": 32.811
+    },
+    {
+     "w": "va",
+     "start": 32.851,
+     "end": 32.911
+    },
+    {
+     "w": "qaytib",
+     "start": 33.011,
+     "end": 33.311
+    },
+    {
+     "w": "umuman",
+     "start": 33.391,
+     "end": 33.691
+    },
+    {
+     "w": "pul",
+     "start": 33.711,
+     "end": 33.831
+    },
+    {
+     "w": "toʻlashingiz",
+     "start": 33.851,
+     "end": 34.211
+    },
+    {
+     "w": "kerak",
+     "start": 34.211,
+     "end": 34.331
+    },
+    {
+     "w": "emas",
+     "start": 34.331,
+     "end": 34.531
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun ChatPlace'ga har oy 200 mingmi toʻlaydi, endi umuman boshqa pul toʻlashingiz shartmas.",
+   "start": 35.352,
+   "end": 39.873,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 35.352,
+     "end": 35.592
+    },
+    {
+     "w": "uchun",
+     "start": 35.592,
+     "end": 35.712
+    },
+    {
+     "w": "chatpleysga",
+     "start": 35.812,
+     "end": 36.272
+    },
+    {
+     "w": "har",
+     "start": 36.332,
+     "end": 36.492
+    },
+    {
+     "w": "oy",
+     "start": 36.512,
+     "end": 36.592
+    },
+    {
+     "w": "ikkiyuz",
+     "start": 36.632,
+     "end": 36.912
+    },
+    {
+     "w": "mingmi",
+     "start": 36.932,
+     "end": 37.132
+    },
+    {
+     "w": "toʻlaydi",
+     "start": 37.172,
+     "end": 37.512
+    },
+    {
+     "w": "endi",
+     "start": 37.933,
+     "end": 38.173
+    },
+    {
+     "w": "umuman",
+     "start": 38.373,
+     "end": 38.673
+    },
+    {
+     "w": "boshqa",
+     "start": 38.693,
+     "end": 38.933
+    },
+    {
+     "w": "pul",
+     "start": 38.993,
+     "end": 39.093
+    },
+    {
+     "w": "toʻlashingiz",
+     "start": 39.133,
+     "end": 39.493
+    },
+    {
+     "w": "shartmas",
+     "start": 39.493,
+     "end": 39.873
+    }
+   ]
+  }
+ ]
+}

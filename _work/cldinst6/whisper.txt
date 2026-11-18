@@ -1,0 +1,12 @@
+[0.00-4.66]  Bu, sizge xana qafayda beradi. Misal uchum, xoz bizani botimiza faqat kempiturini chida yasha otdi,
+    Bu,(0.00, p=0.65) sizge(0.20, p=0.55) xana(0.44, p=0.55) qafayda(0.60, p=0.74) beradi.(0.94, p=0.58) Misal(1.36, p=0.65) uchum,(1.64, p=0.49) xoz(1.94, p=0.77) bizani(2.40, p=0.52) botimiza(2.68, p=0.44) faqat(3.16, p=0.67) kempiturini(3.42, p=0.55) chida(3.88, p=0.21) yasha(4.12, p=0.63) otdi,(4.34, p=0.58)
+[4.74-7.40]  va qaciun ki mani kempiturim yon olgolsa, uchi bot ishli idi.
+    va(4.74, p=0.48) qaciun(4.90, p=0.47) ki(5.42, p=0.38) mani(5.54, p=0.63) kempiturim(5.80, p=0.90) yon(6.22, p=0.57) olgolsa,(6.38, p=0.50) uchi(6.72, p=0.41) bot(6.86, p=0.98) ishli(6.98, p=0.63) idi.(7.26, p=0.33)
+[7.50-10.10]  Ma qaciun ki kempiturimi uchirsam, u botam uchib qaladi.
+    Ma(7.50, p=0.45) qaciun(8.06, p=0.98) ki(8.38, p=0.98) kempiturimi(8.50, p=0.96) uchirsam,(8.82, p=0.83) u(9.26, p=0.95) botam(9.34, p=0.74) uchib(9.62, p=0.77) qaladi.(9.88, p=0.60)
+[10.22-17.60]  Agar vize manishi Railwaygi oxishigan hosting platformalarida xoz kisi, u bot bizani kempiturimizdan uchirsagan, bi monol ishli uradi.
+    Agar(10.22, p=0.92) vize(10.76, p=0.69) manishi(10.98, p=0.41) Railwaygi(11.20, p=0.56) oxishigan(11.72, p=0.50) hosting(12.02, p=0.91) platformalarida(12.84, p=0.60) xoz(13.74, p=0.80) kisi,(13.98, p=0.47) u(14.40, p=0.98) bot(15.00, p=1.00) bizani(15.24, p=0.97) kempiturimizdan(15.62, p=0.86) uchirsagan,(16.22, p=0.86) bi(16.80, p=0.20) monol(16.90, p=0.21) ishli(17.22, p=0.84) uradi.(17.44, p=0.57)
+[17.74-23.40]  Xun uchum, manishi railwayi.com degani webisitka otdasiz, uz izi Google accountusmilari oxatda otvalasiz,
+    Xun(17.74, p=0.38) uchum,(18.12, p=0.53) manishi(18.40, p=0.92) railwayi(18.56, p=0.42) .com(19.06, p=0.92) degani(19.44, p=0.48) webisitka(19.74, p=0.37) otdasiz,(20.12, p=0.74) uz(20.68, p=0.35) izi(21.24, p=0.49) Google(21.50, p=0.74) accountusmilari(21.62, p=0.43) oxatda(22.42, p=0.63) otvalasiz,(22.74, p=0.78)
+[23.40-23.60]  va
+    va(23.40, p=0.31)

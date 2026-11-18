@@ -1,0 +1,123 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "…ganda shaxsiy profilimizdagi kimdir yozganda, biz unga javob berishimiz uchun, yaʼni oʻzimiz emas, sunʼiy intellekt javob beradi.",
+"words": [
+{
+"w": "ganda",
+"shown": "…ganda"
+},
+{
+"w": "shaxsiy",
+"shown": "shaxsiy"
+},
+{
+"w": "profilimizdagi",
+"shown": "profilimizdagi"
+},
+{
+"w": "kimdir",
+"shown": "kimdir"
+},
+{
+"w": "yozganda",
+"shown": "yozganda"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "unga",
+"shown": "unga"
+},
+{
+"w": "javob",
+"shown": "javob"
+},
+{
+"w": "berishimiz",
+"shown": "berishimiz"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "yaʼni",
+"shown": "yaʼni"
+},
+{
+"w": "oʻzimiz",
+"shown": "oʻzimiz"
+},
+{
+"w": "emas",
+"shown": "emas"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekt",
+"shown": "intellekt"
+},
+{
+"w": "javob",
+"shown": "javob"
+},
+{
+"w": "beradi",
+"shown": "beradi"
+}
+]
+},
+{
+"text": "Iya, agar oʻsha sunʼiy intellekt qanaqa sunʼiy intellekt boʻlishini soʻra…",
+"words": [
+{
+"w": "Iya",
+"shown": "Iya"
+},
+{
+"w": "agar",
+"shown": "agar"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekt",
+"shown": "intellekt"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekt",
+"shown": "intellekt"
+},
+{
+"w": "boʻlishini",
+"shown": "boʻlishini"
+},
+{
+"w": "soʻrot",
+"shown": "soʻra…"
+}
+]
+}
+]
+}

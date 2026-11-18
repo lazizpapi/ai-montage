@@ -1,0 +1,1155 @@
+{
+ "model": "whisper large-v3, corrected by hand",
+ "sentences": [
+  {
+   "text": "Xoʻp, keyingi degan lifehackimni koʻpchilik foydasini bilmaydi, lekin bu sizga anchagina ish samaradorligini oshirishi mumkin.",
+   "words": [
+    {
+     "w": "Xoʻp,"
+    },
+    {
+     "w": "keyingi"
+    },
+    {
+     "w": "degan"
+    },
+    {
+     "w": "lifehackimni"
+    },
+    {
+     "w": "koʻpchilik"
+    },
+    {
+     "w": "foydasini"
+    },
+    {
+     "w": "bilmaydi,"
+    },
+    {
+     "w": "lekin"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "anchagina"
+    },
+    {
+     "w": "ish"
+    },
+    {
+     "w": "samaradorligini"
+    },
+    {
+     "w": "oshirishi"
+    },
+    {
+     "w": "mumkin."
+    }
+   ]
+  },
+  {
+   "text": "Beshinchi lifehack, bu Claudeʼga ertalabdan salom berish.",
+   "words": [
+    {
+     "w": "Beshinchi"
+    },
+    {
+     "w": "lifehack,"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "Claudeʼga"
+    },
+    {
+     "w": "ertalabdan"
+    },
+    {
+     "w": "salom"
+    },
+    {
+     "w": "berish."
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, bu nima degani, ertalabdan siz Claudeʼga salom berasiz, yoki qanaqadir bitta message berasiz.",
+   "words": [
+    {
+     "w": "Xoʻp,"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "nima"
+    },
+    {
+     "w": "degani,"
+    },
+    {
+     "w": "ertalabdan"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "Claudeʼga"
+    },
+    {
+     "w": "salom"
+    },
+    {
+     "w": "berasiz,"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "qanaqadir"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "message"
+    },
+    {
+     "w": "berasiz."
+    }
+   ]
+  },
+  {
+   "text": "Bu sizga besh soatlik limitingizni boshlash, startini bosib beradi.",
+   "words": [
+    {
+     "w": "Bu"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "besh"
+    },
+    {
+     "w": "soatlik"
+    },
+    {
+     "w": "limitingizni"
+    },
+    {
+     "w": "boshlash,"
+    },
+    {
+     "w": "startini"
+    },
+    {
+     "w": "bosib"
+    },
+    {
+     "w": "beradi."
+    }
+   ]
+  },
+  {
+   "text": "Besh soatlik limitingizning starti boshlanganidan soʻng, siz ertalabdan hali ishingizni qilib, zavtrakingizni qilib, qaytib ishga kelguningizcha, sizga besh soatlik limitingizdan allaqachon uch soat yoki ikki soat qoladi.",
+   "words": [
+    {
+     "w": "Besh"
+    },
+    {
+     "w": "soatlik"
+    },
+    {
+     "w": "limitingizning"
+    },
+    {
+     "w": "starti"
+    },
+    {
+     "w": "boshlanganidan"
+    },
+    {
+     "w": "soʻng,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "ertalabdan"
+    },
+    {
+     "w": "hali"
+    },
+    {
+     "w": "ishingizni"
+    },
+    {
+     "w": "qilib,"
+    },
+    {
+     "w": "zavtrakingizni"
+    },
+    {
+     "w": "qilib,"
+    },
+    {
+     "w": "qaytib"
+    },
+    {
+     "w": "ishga"
+    },
+    {
+     "w": "kelguningizcha,"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "besh"
+    },
+    {
+     "w": "soatlik"
+    },
+    {
+     "w": "limitingizdan"
+    },
+    {
+     "w": "allaqachon"
+    },
+    {
+     "w": "uch"
+    },
+    {
+     "w": "soat"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "ikki"
+    },
+    {
+     "w": "soat"
+    },
+    {
+     "w": "qoladi."
+    }
+   ]
+  },
+  {
+   "text": "Va soʻng, siz oʻsha ikki soat, uch soat ichida bemalol Opus yoki Fable modellarini tanlab, qoʻyib ishlashingiz boʻladi.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "soʻng,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "ikki"
+    },
+    {
+     "w": "soat,"
+    },
+    {
+     "w": "uch"
+    },
+    {
+     "w": "soat"
+    },
+    {
+     "w": "ichida"
+    },
+    {
+     "w": "bemalol"
+    },
+    {
+     "w": "Opus"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "Fable"
+    },
+    {
+     "w": "modellarini"
+    },
+    {
+     "w": "tanlab,"
+    },
+    {
+     "w": "qoʻyib"
+    },
+    {
+     "w": "ishlashingiz"
+    },
+    {
+     "w": "boʻladi."
+    }
+   ]
+  },
+  {
+   "text": "Va shu orqali, siz produktivroq boʻlasiz.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "shu"
+    },
+    {
+     "w": "orqali,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "produktivroq"
+    },
+    {
+     "w": "boʻlasiz."
+    }
+   ]
+  },
+  {
+   "text": "Lekin, deylik, siz keldingiz, soat oʻnda ishga kelib, oʻsha Claudeʼingizga qanaqadir bitta vazifalarni berib boshladingiz.",
+   "words": [
+    {
+     "w": "Lekin,"
+    },
+    {
+     "w": "deylik,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "keldingiz,"
+    },
+    {
+     "w": "soat"
+    },
+    {
+     "w": "oʻnda"
+    },
+    {
+     "w": "ishga"
+    },
+    {
+     "w": "kelib,"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "Claudeʼingizga"
+    },
+    {
+     "w": "qanaqadir"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "vazifalarni"
+    },
+    {
+     "w": "berib"
+    },
+    {
+     "w": "boshladingiz."
+    }
+   ]
+  },
+  {
+   "text": "Va shunaqa vazifalarni berib boshlaganingizdan soʻng, sizga besh soatlik limitingiz oʻshanda boshlanadi.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "shunaqa"
+    },
+    {
+     "w": "vazifalarni"
+    },
+    {
+     "w": "berib"
+    },
+    {
+     "w": "boshlaganingizdan"
+    },
+    {
+     "w": "soʻng,"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "besh"
+    },
+    {
+     "w": "soatlik"
+    },
+    {
+     "w": "limitingiz"
+    },
+    {
+     "w": "oʻshanda"
+    },
+    {
+     "w": "boshlanadi."
+    }
+   ]
+  },
+  {
+   "text": "Yaʼni, siz ish boshlaganingizda, sizga besh soatlik limitingizning starti beriladi.",
+   "words": [
+    {
+     "w": "Yaʼni,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "ish"
+    },
+    {
+     "w": "boshlaganingizda,"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "besh"
+    },
+    {
+     "w": "soatlik"
+    },
+    {
+     "w": "limitingizning"
+    },
+    {
+     "w": "starti"
+    },
+    {
+     "w": "beriladi."
+    }
+   ]
+  },
+  {
+   "text": "Soʻngra, siz Claude limitini allaqachon ikki uch soatda yeb qoʻyasiz, keyin qolgan ikki soat ichida nima qilishni bilmay oʻtirasiz.",
+   "words": [
+    {
+     "w": "Soʻngra,"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "limitini"
+    },
+    {
+     "w": "allaqachon"
+    },
+    {
+     "w": "ikki"
+    },
+    {
+     "w": "uch"
+    },
+    {
+     "w": "soatda"
+    },
+    {
+     "w": "yeb"
+    },
+    {
+     "w": "qoʻyasiz,"
+    },
+    {
+     "w": "keyin"
+    },
+    {
+     "w": "qolgan"
+    },
+    {
+     "w": "ikki"
+    },
+    {
+     "w": "soat"
+    },
+    {
+     "w": "ichida"
+    },
+    {
+     "w": "nima"
+    },
+    {
+     "w": "qilishni"
+    },
+    {
+     "w": "bilmay"
+    },
+    {
+     "w": "oʻtirasiz."
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun, agar ertalabdan birdan koʻzingizni ochganingizda, Claudeʼga salom deb prosto yozib qoʻysangiz, oddiy modelni tanlab, bemalol ishga kelguningizcha Claudeʼingizda ikki uch soat vaqt boʻladi, keyin esa qimmatroq modelni qoʻyib, yaxshigina ishlatsangiz boʻladi.",
+   "words": [
+    {
+     "w": "Shuning"
+    },
+    {
+     "w": "uchun,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "ertalabdan"
+    },
+    {
+     "w": "birdan"
+    },
+    {
+     "w": "koʻzingizni"
+    },
+    {
+     "w": "ochganingizda,"
+    },
+    {
+     "w": "Claudeʼga"
+    },
+    {
+     "w": "salom"
+    },
+    {
+     "w": "deb"
+    },
+    {
+     "w": "prosto"
+    },
+    {
+     "w": "yozib"
+    },
+    {
+     "w": "qoʻysangiz,"
+    },
+    {
+     "w": "oddiy"
+    },
+    {
+     "w": "modelni"
+    },
+    {
+     "w": "tanlab,"
+    },
+    {
+     "w": "bemalol"
+    },
+    {
+     "w": "ishga"
+    },
+    {
+     "w": "kelguningizcha"
+    },
+    {
+     "w": "Claudeʼingizda"
+    },
+    {
+     "w": "ikki"
+    },
+    {
+     "w": "uch"
+    },
+    {
+     "w": "soat"
+    },
+    {
+     "w": "vaqt"
+    },
+    {
+     "w": "boʻladi,"
+    },
+    {
+     "w": "keyin"
+    },
+    {
+     "w": "esa"
+    },
+    {
+     "w": "qimmatroq"
+    },
+    {
+     "w": "modelni"
+    },
+    {
+     "w": "qoʻyib,"
+    },
+    {
+     "w": "yaxshigina"
+    },
+    {
+     "w": "ishlatsangiz"
+    },
+    {
+     "w": "boʻladi."
+    }
+   ]
+  },
+  {
+   "text": "Uning zoʻr varianti, bu cron jobs qoʻyish, agar Claudeʼning oʻzida automation degan joyga oʻtib, cron jobsini tanlasangiz va ertalab soat oltini yoki yettini tanlab qoʻysangiz, va oddiy bitta vazifani qilsin deb yozib qoʻysangiz.",
+   "words": [
+    {
+     "w": "Uning"
+    },
+    {
+     "w": "zoʻr"
+    },
+    {
+     "w": "varianti,"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "cron"
+    },
+    {
+     "w": "jobs"
+    },
+    {
+     "w": "qoʻyish,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "Claudeʼning"
+    },
+    {
+     "w": "oʻzida"
+    },
+    {
+     "w": "automation"
+    },
+    {
+     "w": "degan"
+    },
+    {
+     "w": "joyga"
+    },
+    {
+     "w": "oʻtib,"
+    },
+    {
+     "w": "cron"
+    },
+    {
+     "w": "jobsini"
+    },
+    {
+     "w": "tanlasangiz"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "ertalab"
+    },
+    {
+     "w": "soat"
+    },
+    {
+     "w": "oltini"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "yettini"
+    },
+    {
+     "w": "tanlab"
+    },
+    {
+     "w": "qoʻysangiz,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "oddiy"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "vazifani"
+    },
+    {
+     "w": "qilsin"
+    },
+    {
+     "w": "deb"
+    },
+    {
+     "w": "yozib"
+    },
+    {
+     "w": "qoʻysangiz."
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun, ertalab har doim qanaqadir kalendarni tekshirsin deb.",
+   "words": [
+    {
+     "w": "Misol"
+    },
+    {
+     "w": "uchun,"
+    },
+    {
+     "w": "ertalab"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "doim"
+    },
+    {
+     "w": "qanaqadir"
+    },
+    {
+     "w": "kalendarni"
+    },
+    {
+     "w": "tekshirsin"
+    },
+    {
+     "w": "deb."
+    }
+   ]
+  },
+  {
+   "text": "Va bu Claudeʼga ertalabdan qanaqadir bitta vazifa beradi, va vazifa berilgandan soʻng bizning besh soatlik sessiyamizni start beriladi.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "Claudeʼga"
+    },
+    {
+     "w": "ertalabdan"
+    },
+    {
+     "w": "qanaqadir"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "vazifa"
+    },
+    {
+     "w": "beradi,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "vazifa"
+    },
+    {
+     "w": "berilgandan"
+    },
+    {
+     "w": "soʻng"
+    },
+    {
+     "w": "bizning"
+    },
+    {
+     "w": "besh"
+    },
+    {
+     "w": "soatlik"
+    },
+    {
+     "w": "sessiyamizni"
+    },
+    {
+     "w": "start"
+    },
+    {
+     "w": "beriladi."
+    }
+   ]
+  },
+  {
+   "text": "Toki siz ishga kelguningizcha, yana bemalol sizda ikki uch soatlik vaqt boʻladi ishlay olishga.",
+   "words": [
+    {
+     "w": "Toki"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "ishga"
+    },
+    {
+     "w": "kelguningizcha,"
+    },
+    {
+     "w": "yana"
+    },
+    {
+     "w": "bemalol"
+    },
+    {
+     "w": "sizda"
+    },
+    {
+     "w": "ikki"
+    },
+    {
+     "w": "uch"
+    },
+    {
+     "w": "soatlik"
+    },
+    {
+     "w": "vaqt"
+    },
+    {
+     "w": "boʻladi"
+    },
+    {
+     "w": "ishlay"
+    },
+    {
+     "w": "olishga."
+    }
+   ]
+  },
+  {
+   "text": "Oltinchi lifehack, connector va plaginlar.",
+   "words": [
+    {
+     "w": "Oltinchi"
+    },
+    {
+     "w": "lifehack,"
+    },
+    {
+     "w": "connector"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "plaginlar."
+    }
+   ]
+  },
+  {
+   "text": "Koʻpchilik bunga eʼtibor qilmaydi, lekin Claudeʼingizda agar mana bu plus tugmasini bosib connectors qismiga oʻtsangiz, sizda har xil MCPʼli connectorlar mana shunaqa yoniq turgan boʻladi.",
+   "words": [
+    {
+     "w": "Koʻpchilik"
+    },
+    {
+     "w": "bunga"
+    },
+    {
+     "w": "eʼtibor"
+    },
+    {
+     "w": "qilmaydi,"
+    },
+    {
+     "w": "lekin"
+    },
+    {
+     "w": "Claudeʼingizda"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "mana"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "plus"
+    },
+    {
+     "w": "tugmasini"
+    },
+    {
+     "w": "bosib"
+    },
+    {
+     "w": "connectors"
+    },
+    {
+     "w": "qismiga"
+    },
+    {
+     "w": "oʻtsangiz,"
+    },
+    {
+     "w": "sizda"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "xil"
+    },
+    {
+     "w": "MCPʼli"
+    },
+    {
+     "w": "connectorlar"
+    },
+    {
+     "w": "mana"
+    },
+    {
+     "w": "shunaqa"
+    },
+    {
+     "w": "yoniq"
+    },
+    {
+     "w": "turgan"
+    },
+    {
+     "w": "boʻladi."
+    }
+   ]
+  },
+  {
+   "text": "Va buni yoniq turishining oʻziyam sizning anchagina limitingizni sarflab qoʻyadi, sababi ularning ichida oʻzining kodlari va vazifalari bor, prompt yozilgan boʻladi, har bitta yozgan xabaringizda Claude oʻzi borib har bitta toolning ichiga kirib oʻqib chiqadi, kerakmas maʼlumot boʻlsa ham.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "buni"
+    },
+    {
+     "w": "yoniq"
+    },
+    {
+     "w": "turishining"
+    },
+    {
+     "w": "oʻziyam"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "anchagina"
+    },
+    {
+     "w": "limitingizni"
+    },
+    {
+     "w": "sarflab"
+    },
+    {
+     "w": "qoʻyadi,"
+    },
+    {
+     "w": "sababi"
+    },
+    {
+     "w": "ularning"
+    },
+    {
+     "w": "ichida"
+    },
+    {
+     "w": "oʻzining"
+    },
+    {
+     "w": "kodlari"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "vazifalari"
+    },
+    {
+     "w": "bor,"
+    },
+    {
+     "w": "prompt"
+    },
+    {
+     "w": "yozilgan"
+    },
+    {
+     "w": "boʻladi,"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "yozgan"
+    },
+    {
+     "w": "xabaringizda"
+    },
+    {
+     "w": "Claude"
+    },
+    {
+     "w": "oʻzi"
+    },
+    {
+     "w": "borib"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "toolning"
+    },
+    {
+     "w": "ichiga"
+    },
+    {
+     "w": "kirib"
+    },
+    {
+     "w": "oʻqib"
+    },
+    {
+     "w": "chiqadi,"
+    },
+    {
+     "w": "kerakmas"
+    },
+    {
+     "w": "maʼlumot"
+    },
+    {
+     "w": "boʻlsa"
+    },
+    {
+     "w": "ham."
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun, agar sizga oʻsha toolni ishlatmayotgan boʻlsangiz, connectorni ishlatmayotgan boʻlsangiz, oʻchirib qoʻying, bemalol sizning Claudeʼingiz unchalik koʻp tokenini behudaga sarflab bermaydi.",
+   "words": [
+    {
+     "w": "Shuning"
+    },
+    {
+     "w": "uchun,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "toolni"
+    },
+    {
+     "w": "ishlatmayotgan"
+    },
+    {
+     "w": "boʻlsangiz,"
+    },
+    {
+     "w": "connectorni"
+    },
+    {
+     "w": "ishlatmayotgan"
+    },
+    {
+     "w": "boʻlsangiz,"
+    },
+    {
+     "w": "oʻchirib"
+    },
+    {
+     "w": "qoʻying,"
+    },
+    {
+     "w": "bemalol"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "Claudeʼingiz"
+    },
+    {
+     "w": "unchalik"
+    },
+    {
+     "w": "koʻp"
+    },
+    {
+     "w": "tokenini"
+    },
+    {
+     "w": "behudaga"
+    },
+    {
+     "w": "sarflab"
+    },
+    {
+     "w": "bermaydi."
+    }
+   ]
+  }
+ ]
+}

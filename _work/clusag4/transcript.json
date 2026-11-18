@@ -1,0 +1,2260 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Yettinchi lifehack, toʻgʻri modelni tanlash.",
+   "start": 0.04,
+   "end": 2.12,
+   "words": [
+    {
+     "w": "Yettinchi",
+     "start": 0.04,
+     "end": 0.4
+    },
+    {
+     "w": "lifehack,",
+     "start": 0.44,
+     "end": 0.86
+    },
+    {
+     "w": "toʻgʻri",
+     "start": 1.0,
+     "end": 1.3
+    },
+    {
+     "w": "modelni",
+     "start": 1.36,
+     "end": 1.72
+    },
+    {
+     "w": "tanlash.",
+     "start": 1.78,
+     "end": 2.12
+    }
+   ]
+  },
+  {
+   "text": "Men juda ham koʻpchilik odamni kuzataman, ular oddiy ishlarni ham Opus yoki Fable modellarni qoʻyib qilishadi.",
+   "start": 2.32,
+   "end": 8.261,
+   "words": [
+    {
+     "w": "Men",
+     "start": 2.32,
+     "end": 2.42
+    },
+    {
+     "w": "juda",
+     "start": 2.46,
+     "end": 2.64
+    },
+    {
+     "w": "ham",
+     "start": 2.66,
+     "end": 2.74
+    },
+    {
+     "w": "koʻpchilik",
+     "start": 2.8,
+     "end": 3.14
+    },
+    {
+     "w": "odamni",
+     "start": 3.2,
+     "end": 3.48
+    },
+    {
+     "w": "kuzataman,",
+     "start": 3.54,
+     "end": 4.101
+    },
+    {
+     "w": "ular",
+     "start": 4.261,
+     "end": 4.441
+    },
+    {
+     "w": "oddiy",
+     "start": 4.521,
+     "end": 4.781
+    },
+    {
+     "w": "ishlarni",
+     "start": 4.841,
+     "end": 5.201
+    },
+    {
+     "w": "ham",
+     "start": 5.281,
+     "end": 5.521
+    },
+    {
+     "w": "Opus",
+     "start": 5.761,
+     "end": 6.141
+    },
+    {
+     "w": "yoki",
+     "start": 6.241,
+     "end": 6.441
+    },
+    {
+     "w": "Fable",
+     "start": 6.521,
+     "end": 6.821
+    },
+    {
+     "w": "modellarni",
+     "start": 6.841,
+     "end": 7.321
+    },
+    {
+     "w": "qoʻyib",
+     "start": 7.381,
+     "end": 7.721
+    },
+    {
+     "w": "qilishadi.",
+     "start": 7.841,
+     "end": 8.261
+    }
+   ]
+  },
+  {
+   "text": "Va bu ularning juda ham koʻp tokenini sarflashiga toʻgʻri kelib qoladi.",
+   "start": 8.441,
+   "end": 12.822,
+   "words": [
+    {
+     "w": "Va",
+     "start": 8.441,
+     "end": 8.501
+    },
+    {
+     "w": "bu",
+     "start": 8.641,
+     "end": 8.721
+    },
+    {
+     "w": "ularning",
+     "start": 8.981,
+     "end": 9.301
+    },
+    {
+     "w": "juda",
+     "start": 9.381,
+     "end": 9.661
+    },
+    {
+     "w": "ham",
+     "start": 9.721,
+     "end": 9.861
+    },
+    {
+     "w": "koʻp",
+     "start": 9.961,
+     "end": 10.161
+    },
+    {
+     "w": "tokenini",
+     "start": 10.501,
+     "end": 10.881
+    },
+    {
+     "w": "sarflashiga",
+     "start": 10.961,
+     "end": 11.562
+    },
+    {
+     "w": "toʻgʻri",
+     "start": 11.882,
+     "end": 12.122
+    },
+    {
+     "w": "kelib",
+     "start": 12.182,
+     "end": 12.462
+    },
+    {
+     "w": "qoladi.",
+     "start": 12.502,
+     "end": 12.822
+    }
+   ]
+  },
+  {
+   "text": "Chunki juda ham koʻp odam oʻzi qaysi modelni qanaqa effort, yaʼni kuchi bilan ishlatishni bilmaydi.",
+   "start": 13.002,
+   "end": 17.722,
+   "words": [
+    {
+     "w": "Chunki",
+     "start": 13.002,
+     "end": 13.202
+    },
+    {
+     "w": "juda",
+     "start": 13.262,
+     "end": 13.462
+    },
+    {
+     "w": "ham",
+     "start": 13.482,
+     "end": 13.602
+    },
+    {
+     "w": "koʻp",
+     "start": 13.642,
+     "end": 13.822
+    },
+    {
+     "w": "odam",
+     "start": 13.882,
+     "end": 14.162
+    },
+    {
+     "w": "oʻzi",
+     "start": 14.262,
+     "end": 14.422
+    },
+    {
+     "w": "qaysi",
+     "start": 14.482,
+     "end": 14.802
+    },
+    {
+     "w": "modelni",
+     "start": 14.862,
+     "end": 15.282
+    },
+    {
+     "w": "qanaqa",
+     "start": 15.382,
+     "end": 15.722
+    },
+    {
+     "w": "effort,",
+     "start": 15.842,
+     "end": 16.202
+    },
+    {
+     "w": "yaʼni",
+     "start": 16.262,
+     "end": 16.422
+    },
+    {
+     "w": "kuchi",
+     "start": 16.502,
+     "end": 16.702
+    },
+    {
+     "w": "bilan",
+     "start": 16.722,
+     "end": 16.902
+    },
+    {
+     "w": "ishlatishni",
+     "start": 16.942,
+     "end": 17.362
+    },
+    {
+     "w": "bilmaydi.",
+     "start": 17.402,
+     "end": 17.722
+    }
+   ]
+  },
+  {
+   "text": "Keling, men sizga oddiy bitta jadval orqali, qaysi modelni qaysi kuchi orqali, qanday sharoitlarda ishlatishingizni tushuntirib beraman.",
+   "start": 18.082,
+   "end": 25.563,
+   "words": [
+    {
+     "w": "Keling,",
+     "start": 18.082,
+     "end": 18.342
+    },
+    {
+     "w": "men",
+     "start": 18.602,
+     "end": 18.742
+    },
+    {
+     "w": "sizga",
+     "start": 18.803,
+     "end": 19.063
+    },
+    {
+     "w": "oddiy",
+     "start": 19.223,
+     "end": 19.443
+    },
+    {
+     "w": "bitta",
+     "start": 19.483,
+     "end": 19.703
+    },
+    {
+     "w": "jadval",
+     "start": 19.763,
+     "end": 20.143
+    },
+    {
+     "w": "orqali,",
+     "start": 20.203,
+     "end": 20.563
+    },
+    {
+     "w": "qaysi",
+     "start": 20.943,
+     "end": 21.223
+    },
+    {
+     "w": "modelni",
+     "start": 21.263,
+     "end": 21.623
+    },
+    {
+     "w": "qaysi",
+     "start": 21.723,
+     "end": 22.023
+    },
+    {
+     "w": "kuchi",
+     "start": 22.083,
+     "end": 22.263
+    },
+    {
+     "w": "orqali,",
+     "start": 22.343,
+     "end": 22.743
+    },
+    {
+     "w": "qanday",
+     "start": 23.443,
+     "end": 23.663
+    },
+    {
+     "w": "sharoitlarda",
+     "start": 23.683,
+     "end": 24.163
+    },
+    {
+     "w": "ishlatishingizni",
+     "start": 24.243,
+     "end": 24.823
+    },
+    {
+     "w": "tushuntirib",
+     "start": 24.863,
+     "end": 25.223
+    },
+    {
+     "w": "beraman.",
+     "start": 25.243,
+     "end": 25.563
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, oʻzi siz agar Claudeʼning bepul tekin versiyasida boʻlsangiz, sizda faqat ikkita model bor.",
+   "start": 25.703,
+   "end": 30.784,
+   "words": [
+    {
+     "w": "Xoʻp,",
+     "start": 25.703,
+     "end": 25.883
+    },
+    {
+     "w": "oʻzi",
+     "start": 25.983,
+     "end": 26.143
+    },
+    {
+     "w": "siz",
+     "start": 26.223,
+     "end": 26.404
+    },
+    {
+     "w": "agar",
+     "start": 26.484,
+     "end": 26.684
+    },
+    {
+     "w": "Claudeʼning",
+     "start": 26.744,
+     "end": 27.584
+    },
+    {
+     "w": "bepul",
+     "start": 27.604,
+     "end": 27.924
+    },
+    {
+     "w": "tekin",
+     "start": 27.984,
+     "end": 28.244
+    },
+    {
+     "w": "versiyasida",
+     "start": 28.304,
+     "end": 28.764
+    },
+    {
+     "w": "boʻlsangiz,",
+     "start": 28.784,
+     "end": 29.144
+    },
+    {
+     "w": "sizda",
+     "start": 29.224,
+     "end": 29.444
+    },
+    {
+     "w": "faqat",
+     "start": 29.484,
+     "end": 29.724
+    },
+    {
+     "w": "ikkita",
+     "start": 29.804,
+     "end": 30.224
+    },
+    {
+     "w": "model",
+     "start": 30.284,
+     "end": 30.544
+    },
+    {
+     "w": "bor.",
+     "start": 30.604,
+     "end": 30.784
+    }
+   ]
+  },
+  {
+   "text": "Birinchisi bu Haiku, ikkinchisi bu Sonnet.",
+   "start": 30.864,
+   "end": 33.044,
+   "words": [
+    {
+     "w": "Birinchisi",
+     "start": 30.864,
+     "end": 31.264
+    },
+    {
+     "w": "bu",
+     "start": 31.304,
+     "end": 31.364
+    },
+    {
+     "w": "Haiku,",
+     "start": 31.444,
+     "end": 31.824
+    },
+    {
+     "w": "ikkinchisi",
+     "start": 32.084,
+     "end": 32.484
+    },
+    {
+     "w": "bu",
+     "start": 32.524,
+     "end": 32.604
+    },
+    {
+     "w": "Sonnet.",
+     "start": 32.704,
+     "end": 33.044
+    }
+   ]
+  },
+  {
+   "text": "Haiku modeli bu juda ham arzon va Claudeʼning eng tez modelidan biri.",
+   "start": 33.144,
+   "end": 36.665,
+   "words": [
+    {
+     "w": "Haiku",
+     "start": 33.144,
+     "end": 33.364
+    },
+    {
+     "w": "modeli",
+     "start": 33.444,
+     "end": 33.724
+    },
+    {
+     "w": "bu",
+     "start": 33.764,
+     "end": 33.824
+    },
+    {
+     "w": "juda",
+     "start": 33.865,
+     "end": 34.025
+    },
+    {
+     "w": "ham",
+     "start": 34.065,
+     "end": 34.165
+    },
+    {
+     "w": "arzon",
+     "start": 34.265,
+     "end": 34.625
+    },
+    {
+     "w": "va",
+     "start": 34.745,
+     "end": 34.805
+    },
+    {
+     "w": "Claudeʼning",
+     "start": 34.885,
+     "end": 35.405
+    },
+    {
+     "w": "eng",
+     "start": 35.585,
+     "end": 35.745
+    },
+    {
+     "w": "tez",
+     "start": 35.805,
+     "end": 35.965
+    },
+    {
+     "w": "modelidan",
+     "start": 36.025,
+     "end": 36.485
+    },
+    {
+     "w": "biri.",
+     "start": 36.505,
+     "end": 36.665
+    }
+   ]
+  },
+  {
+   "text": "A Sonnet modeli esa Haiku modelidan aqlliroq va undan sal sekinroq.",
+   "start": 37.085,
+   "end": 41.966,
+   "words": [
+    {
+     "w": "A",
+     "start": 37.085,
+     "end": 37.105
+    },
+    {
+     "w": "Sonnet",
+     "start": 37.205,
+     "end": 37.525
+    },
+    {
+     "w": "modeli",
+     "start": 37.565,
+     "end": 37.885
+    },
+    {
+     "w": "esa",
+     "start": 37.925,
+     "end": 38.125
+    },
+    {
+     "w": "Haiku",
+     "start": 38.265,
+     "end": 38.585
+    },
+    {
+     "w": "modelidan",
+     "start": 38.645,
+     "end": 39.165
+    },
+    {
+     "w": "aqlliroq",
+     "start": 39.325,
+     "end": 40.125
+    },
+    {
+     "w": "va",
+     "start": 40.585,
+     "end": 40.665
+    },
+    {
+     "w": "undan",
+     "start": 40.845,
+     "end": 41.105
+    },
+    {
+     "w": "sal",
+     "start": 41.185,
+     "end": 41.386
+    },
+    {
+     "w": "sekinroq.",
+     "start": 41.486,
+     "end": 41.966
+    }
+   ]
+  },
+  {
+   "text": "Lekin Haikudan koʻra ancha aqlliroq boʻlganligi tufayli siz Sonnetdan koʻproq foydalanishingiz kerak.",
+   "start": 42.226,
+   "end": 47.806,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 42.226,
+     "end": 42.466
+    },
+    {
+     "w": "Haikudan",
+     "start": 42.526,
+     "end": 43.006
+    },
+    {
+     "w": "koʻra",
+     "start": 43.086,
+     "end": 43.286
+    },
+    {
+     "w": "ancha",
+     "start": 43.446,
+     "end": 43.706
+    },
+    {
+     "w": "aqlliroq",
+     "start": 43.786,
+     "end": 44.266
+    },
+    {
+     "w": "boʻlganligi",
+     "start": 44.326,
+     "end": 44.786
+    },
+    {
+     "w": "tufayli",
+     "start": 44.826,
+     "end": 45.206
+    },
+    {
+     "w": "siz",
+     "start": 45.626,
+     "end": 45.766
+    },
+    {
+     "w": "Sonnetdan",
+     "start": 45.866,
+     "end": 46.426
+    },
+    {
+     "w": "koʻproq",
+     "start": 46.526,
+     "end": 46.866
+    },
+    {
+     "w": "foydalanishingiz",
+     "start": 46.926,
+     "end": 47.506
+    },
+    {
+     "w": "kerak.",
+     "start": 47.526,
+     "end": 47.806
+    }
+   ]
+  },
+  {
+   "text": "Lekin agar siz Claudeʼning yigirma dollarlik planini sotib olgan boʻlsangiz, sizga yana bitta yangi model qoʻshiladi.",
+   "start": 48.046,
+   "end": 53.787,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 48.046,
+     "end": 48.286
+    },
+    {
+     "w": "agar",
+     "start": 48.346,
+     "end": 48.586
+    },
+    {
+     "w": "siz",
+     "start": 48.686,
+     "end": 48.987
+    },
+    {
+     "w": "Claudeʼning",
+     "start": 49.107,
+     "end": 49.607
+    },
+    {
+     "w": "yigirma",
+     "start": 49.647,
+     "end": 49.947
+    },
+    {
+     "w": "dollarlik",
+     "start": 50.007,
+     "end": 50.447
+    },
+    {
+     "w": "planini",
+     "start": 50.487,
+     "end": 50.847
+    },
+    {
+     "w": "sotib",
+     "start": 50.907,
+     "end": 51.167
+    },
+    {
+     "w": "olgan",
+     "start": 51.167,
+     "end": 51.387
+    },
+    {
+     "w": "boʻlsangiz,",
+     "start": 51.427,
+     "end": 51.887
+    },
+    {
+     "w": "sizga",
+     "start": 52.047,
+     "end": 52.287
+    },
+    {
+     "w": "yana",
+     "start": 52.327,
+     "end": 52.487
+    },
+    {
+     "w": "bitta",
+     "start": 52.507,
+     "end": 52.687
+    },
+    {
+     "w": "yangi",
+     "start": 52.767,
+     "end": 53.027
+    },
+    {
+     "w": "model",
+     "start": 53.067,
+     "end": 53.307
+    },
+    {
+     "w": "qoʻshiladi.",
+     "start": 53.347,
+     "end": 53.787
+    }
+   ]
+  },
+  {
+   "text": "Va bu modelning nomi Opus modeli.",
+   "start": 54.147,
+   "end": 55.947,
+   "words": [
+    {
+     "w": "Va",
+     "start": 54.147,
+     "end": 54.207
+    },
+    {
+     "w": "bu",
+     "start": 54.287,
+     "end": 54.347
+    },
+    {
+     "w": "modelning",
+     "start": 54.427,
+     "end": 54.847
+    },
+    {
+     "w": "nomi",
+     "start": 54.867,
+     "end": 55.107
+    },
+    {
+     "w": "Opus",
+     "start": 55.287,
+     "end": 55.567
+    },
+    {
+     "w": "modeli.",
+     "start": 55.647,
+     "end": 55.947
+    }
+   ]
+  },
+  {
+   "text": "Opus modeli toʻgʻrisini aytganda, hozirgi aynan bugungi kundagi Opus besh besh modeli dunyodagi eng zoʻr top modellardan biri.",
+   "start": 56.408,
+   "end": 64.929,
+   "words": [
+    {
+     "w": "Opus",
+     "start": 56.408,
+     "end": 56.688
+    },
+    {
+     "w": "modeli",
+     "start": 56.768,
+     "end": 57.128
+    },
+    {
+     "w": "toʻgʻrisini",
+     "start": 57.428,
+     "end": 57.928
+    },
+    {
+     "w": "aytganda,",
+     "start": 58.048,
+     "end": 58.548
+    },
+    {
+     "w": "hozirgi",
+     "start": 58.648,
+     "end": 59.148
+    },
+    {
+     "w": "aynan",
+     "start": 59.308,
+     "end": 59.588
+    },
+    {
+     "w": "bugungi",
+     "start": 59.688,
+     "end": 60.048
+    },
+    {
+     "w": "kundagi",
+     "start": 60.108,
+     "end": 60.528
+    },
+    {
+     "w": "Opus",
+     "start": 60.948,
+     "end": 61.228
+    },
+    {
+     "w": "besh",
+     "start": 61.328,
+     "end": 61.488
+    },
+    {
+     "w": "besh",
+     "start": 61.588,
+     "end": 61.768
+    },
+    {
+     "w": "modeli",
+     "start": 61.808,
+     "end": 62.168
+    },
+    {
+     "w": "dunyodagi",
+     "start": 62.508,
+     "end": 63.008
+    },
+    {
+     "w": "eng",
+     "start": 63.168,
+     "end": 63.348
+    },
+    {
+     "w": "zoʻr",
+     "start": 63.468,
+     "end": 63.688
+    },
+    {
+     "w": "top",
+     "start": 63.828,
+     "end": 64.009
+    },
+    {
+     "w": "modellardan",
+     "start": 64.109,
+     "end": 64.729
+    },
+    {
+     "w": "biri.",
+     "start": 64.769,
+     "end": 64.929
+    }
+   ]
+  },
+  {
+   "text": "U model Haiku Sonnetdan ancha aqlliroq, lekin ishlashi ham juda ham sekin.",
+   "start": 65.229,
+   "end": 69.969,
+   "words": [
+    {
+     "w": "U",
+     "start": 65.229,
+     "end": 65.249
+    },
+    {
+     "w": "model",
+     "start": 65.329,
+     "end": 65.749
+    },
+    {
+     "w": "Haiku",
+     "start": 65.969,
+     "end": 66.289
+    },
+    {
+     "w": "Sonnetdan",
+     "start": 66.509,
+     "end": 67.049
+    },
+    {
+     "w": "ancha",
+     "start": 67.229,
+     "end": 67.509
+    },
+    {
+     "w": "aqlliroq,",
+     "start": 67.589,
+     "end": 68.249
+    },
+    {
+     "w": "lekin",
+     "start": 68.329,
+     "end": 68.549
+    },
+    {
+     "w": "ishlashi",
+     "start": 68.629,
+     "end": 69.009
+    },
+    {
+     "w": "ham",
+     "start": 69.029,
+     "end": 69.189
+    },
+    {
+     "w": "juda",
+     "start": 69.249,
+     "end": 69.429
+    },
+    {
+     "w": "ham",
+     "start": 69.489,
+     "end": 69.629
+    },
+    {
+     "w": "sekin.",
+     "start": 69.669,
+     "end": 69.969
+    }
+   ]
+  },
+  {
+   "text": "Undan keyingisi, agar siz Max yoki Ultra planda boʻlsangiz, sizga yana bitta yangi model Fable modeli qoʻshiladi.",
+   "start": 70.169,
+   "end": 76.15,
+   "words": [
+    {
+     "w": "Undan",
+     "start": 70.169,
+     "end": 70.369
+    },
+    {
+     "w": "keyingisi,",
+     "start": 70.429,
+     "end": 70.829
+    },
+    {
+     "w": "agar",
+     "start": 70.909,
+     "end": 71.149
+    },
+    {
+     "w": "siz",
+     "start": 71.209,
+     "end": 71.349
+    },
+    {
+     "w": "Max",
+     "start": 71.429,
+     "end": 71.63
+    },
+    {
+     "w": "yoki",
+     "start": 71.77,
+     "end": 71.99
+    },
+    {
+     "w": "Ultra",
+     "start": 72.09,
+     "end": 72.35
+    },
+    {
+     "w": "planda",
+     "start": 72.41,
+     "end": 72.75
+    },
+    {
+     "w": "boʻlsangiz,",
+     "start": 72.81,
+     "end": 73.19
+    },
+    {
+     "w": "sizga",
+     "start": 73.47,
+     "end": 73.67
+    },
+    {
+     "w": "yana",
+     "start": 73.75,
+     "end": 73.95
+    },
+    {
+     "w": "bitta",
+     "start": 73.99,
+     "end": 74.21
+    },
+    {
+     "w": "yangi",
+     "start": 74.29,
+     "end": 74.53
+    },
+    {
+     "w": "model",
+     "start": 74.57,
+     "end": 74.89
+    },
+    {
+     "w": "Fable",
+     "start": 75.03,
+     "end": 75.39
+    },
+    {
+     "w": "modeli",
+     "start": 75.43,
+     "end": 75.71
+    },
+    {
+     "w": "qoʻshiladi.",
+     "start": 75.73,
+     "end": 76.15
+    }
+   ]
+  },
+  {
+   "text": "Bu Claudeʼning eng kuchli sunʼiy intellekt model oilasi boʻlib, unda har doim agar yangi model chiqsa, hamma qolgan modellardan juda ham zoʻr boʻlib chiqadi va narxi ham juda ham qimmat va uni ishlashi ham juda ham sekin.",
+   "start": 76.29,
+   "end": 88.192,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 76.29,
+     "end": 76.35
+    },
+    {
+     "w": "Claudeʼning",
+     "start": 76.47,
+     "end": 76.93
+    },
+    {
+     "w": "eng",
+     "start": 77.01,
+     "end": 77.15
+    },
+    {
+     "w": "kuchli",
+     "start": 77.19,
+     "end": 77.45
+    },
+    {
+     "w": "sunʼiy",
+     "start": 77.51,
+     "end": 77.71
+    },
+    {
+     "w": "intellekt",
+     "start": 77.71,
+     "end": 78.09
+    },
+    {
+     "w": "model",
+     "start": 78.11,
+     "end": 78.39
+    },
+    {
+     "w": "oilasi",
+     "start": 78.51,
+     "end": 78.85
+    },
+    {
+     "w": "boʻlib,",
+     "start": 78.89,
+     "end": 79.151
+    },
+    {
+     "w": "unda",
+     "start": 79.251,
+     "end": 79.451
+    },
+    {
+     "w": "har",
+     "start": 79.511,
+     "end": 79.731
+    },
+    {
+     "w": "doim",
+     "start": 79.791,
+     "end": 80.031
+    },
+    {
+     "w": "agar",
+     "start": 80.111,
+     "end": 80.311
+    },
+    {
+     "w": "yangi",
+     "start": 80.351,
+     "end": 80.571
+    },
+    {
+     "w": "model",
+     "start": 80.611,
+     "end": 80.851
+    },
+    {
+     "w": "chiqsa,",
+     "start": 80.891,
+     "end": 81.151
+    },
+    {
+     "w": "hamma",
+     "start": 81.511,
+     "end": 81.751
+    },
+    {
+     "w": "qolgan",
+     "start": 81.791,
+     "end": 82.051
+    },
+    {
+     "w": "modellardan",
+     "start": 82.091,
+     "end": 82.671
+    },
+    {
+     "w": "juda",
+     "start": 82.731,
+     "end": 82.911
+    },
+    {
+     "w": "ham",
+     "start": 82.971,
+     "end": 83.111
+    },
+    {
+     "w": "zoʻr",
+     "start": 83.191,
+     "end": 83.371
+    },
+    {
+     "w": "boʻlib",
+     "start": 83.411,
+     "end": 83.571
+    },
+    {
+     "w": "chiqadi",
+     "start": 83.611,
+     "end": 83.891
+    },
+    {
+     "w": "va",
+     "start": 84.351,
+     "end": 84.431
+    },
+    {
+     "w": "narxi",
+     "start": 84.671,
+     "end": 85.031
+    },
+    {
+     "w": "ham",
+     "start": 85.071,
+     "end": 85.211
+    },
+    {
+     "w": "juda",
+     "start": 85.271,
+     "end": 85.431
+    },
+    {
+     "w": "ham",
+     "start": 85.471,
+     "end": 85.551
+    },
+    {
+     "w": "qimmat",
+     "start": 85.611,
+     "end": 85.931
+    },
+    {
+     "w": "va",
+     "start": 86.131,
+     "end": 86.191
+    },
+    {
+     "w": "uni",
+     "start": 86.271,
+     "end": 86.391
+    },
+    {
+     "w": "ishlashi",
+     "start": 86.451,
+     "end": 87.172
+    },
+    {
+     "w": "ham",
+     "start": 87.252,
+     "end": 87.452
+    },
+    {
+     "w": "juda",
+     "start": 87.512,
+     "end": 87.692
+    },
+    {
+     "w": "ham",
+     "start": 87.732,
+     "end": 87.872
+    },
+    {
+     "w": "sekin.",
+     "start": 87.932,
+     "end": 88.192
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, biz bilib oldik, bizda uch xil model bor.",
+   "start": 88.352,
+   "end": 90.472,
+   "words": [
+    {
+     "w": "Xoʻp,",
+     "start": 88.352,
+     "end": 88.512
+    },
+    {
+     "w": "biz",
+     "start": 88.552,
+     "end": 88.652
+    },
+    {
+     "w": "bilib",
+     "start": 88.752,
+     "end": 88.912
+    },
+    {
+     "w": "oldik,",
+     "start": 88.952,
+     "end": 89.212
+    },
+    {
+     "w": "bizda",
+     "start": 89.252,
+     "end": 89.532
+    },
+    {
+     "w": "uch",
+     "start": 89.652,
+     "end": 89.752
+    },
+    {
+     "w": "xil",
+     "start": 89.792,
+     "end": 89.912
+    },
+    {
+     "w": "model",
+     "start": 89.972,
+     "end": 90.252
+    },
+    {
+     "w": "bor.",
+     "start": 90.312,
+     "end": 90.472
+    }
+   ]
+  },
+  {
+   "text": "Va endi ularning oʻzining effort ham bor.",
+   "start": 90.612,
+   "end": 92.452,
+   "words": [
+    {
+     "w": "Va",
+     "start": 90.612,
+     "end": 90.652
+    },
+    {
+     "w": "endi",
+     "start": 90.772,
+     "end": 90.952
+    },
+    {
+     "w": "ularning",
+     "start": 91.012,
+     "end": 91.292
+    },
+    {
+     "w": "oʻzining",
+     "start": 91.372,
+     "end": 91.672
+    },
+    {
+     "w": "effort",
+     "start": 91.772,
+     "end": 92.092
+    },
+    {
+     "w": "ham",
+     "start": 92.152,
+     "end": 92.292
+    },
+    {
+     "w": "bor.",
+     "start": 92.332,
+     "end": 92.452
+    }
+   ]
+  },
+  {
+   "text": "Effort degani bu oʻsha model qancha bor kuchi bilan ishlashi.",
+   "start": 92.592,
+   "end": 95.953,
+   "words": [
+    {
+     "w": "Effort",
+     "start": 92.592,
+     "end": 92.932
+    },
+    {
+     "w": "degani",
+     "start": 92.932,
+     "end": 93.252
+    },
+    {
+     "w": "bu",
+     "start": 93.352,
+     "end": 93.452
+    },
+    {
+     "w": "oʻsha",
+     "start": 93.872,
+     "end": 94.053
+    },
+    {
+     "w": "model",
+     "start": 94.093,
+     "end": 94.373
+    },
+    {
+     "w": "qancha",
+     "start": 94.473,
+     "end": 94.773
+    },
+    {
+     "w": "bor",
+     "start": 94.853,
+     "end": 95.033
+    },
+    {
+     "w": "kuchi",
+     "start": 95.113,
+     "end": 95.313
+    },
+    {
+     "w": "bilan",
+     "start": 95.353,
+     "end": 95.553
+    },
+    {
+     "w": "ishlashi.",
+     "start": 95.613,
+     "end": 95.953
+    }
+   ]
+  },
+  {
+   "text": "Claudeʼda bizda besh xil effort bor.",
+   "start": 96.153,
+   "end": 97.933,
+   "words": [
+    {
+     "w": "Claudeʼda",
+     "start": 96.153,
+     "end": 96.553
+    },
+    {
+     "w": "bizda",
+     "start": 96.613,
+     "end": 96.873
+    },
+    {
+     "w": "besh",
+     "start": 96.933,
+     "end": 97.113
+    },
+    {
+     "w": "xil",
+     "start": 97.153,
+     "end": 97.273
+    },
+    {
+     "w": "effort",
+     "start": 97.353,
+     "end": 97.693
+    },
+    {
+     "w": "bor.",
+     "start": 97.733,
+     "end": 97.933
+    }
+   ]
+  },
+  {
+   "text": "Low bu eng pasti, yaʼni siz qachonki Lowni tanlab, misol uchun Sonnet modelini tanlaysiz, Sonnet modeli juda ham koʻp oʻzini harakat qilmasdan siz bergan vazifani bajaradi.",
+   "start": 98.193,
+   "end": 107.454,
+   "words": [
+    {
+     "w": "Low",
+     "start": 98.193,
+     "end": 98.373
+    },
+    {
+     "w": "bu",
+     "start": 98.453,
+     "end": 98.533
+    },
+    {
+     "w": "eng",
+     "start": 98.733,
+     "end": 98.873
+    },
+    {
+     "w": "pasti,",
+     "start": 98.913,
+     "end": 99.193
+    },
+    {
+     "w": "yaʼni",
+     "start": 99.413,
+     "end": 99.593
+    },
+    {
+     "w": "siz",
+     "start": 99.653,
+     "end": 99.793
+    },
+    {
+     "w": "qachonki",
+     "start": 99.833,
+     "end": 100.193
+    },
+    {
+     "w": "Lowni",
+     "start": 100.553,
+     "end": 100.833
+    },
+    {
+     "w": "tanlab,",
+     "start": 100.893,
+     "end": 101.293
+    },
+    {
+     "w": "misol",
+     "start": 101.313,
+     "end": 101.534
+    },
+    {
+     "w": "uchun",
+     "start": 101.554,
+     "end": 101.714
+    },
+    {
+     "w": "Sonnet",
+     "start": 101.754,
+     "end": 102.074
+    },
+    {
+     "w": "modelini",
+     "start": 102.114,
+     "end": 102.554
+    },
+    {
+     "w": "tanlaysiz,",
+     "start": 102.614,
+     "end": 103.114
+    },
+    {
+     "w": "Sonnet",
+     "start": 103.414,
+     "end": 103.694
+    },
+    {
+     "w": "modeli",
+     "start": 103.734,
+     "end": 104.034
+    },
+    {
+     "w": "juda",
+     "start": 104.094,
+     "end": 104.274
+    },
+    {
+     "w": "ham",
+     "start": 104.314,
+     "end": 104.394
+    },
+    {
+     "w": "koʻp",
+     "start": 104.454,
+     "end": 104.594
+    },
+    {
+     "w": "oʻzini",
+     "start": 104.694,
+     "end": 104.934
+    },
+    {
+     "w": "harakat",
+     "start": 104.994,
+     "end": 105.354
+    },
+    {
+     "w": "qilmasdan",
+     "start": 105.414,
+     "end": 105.894
+    },
+    {
+     "w": "siz",
+     "start": 106.154,
+     "end": 106.294
+    },
+    {
+     "w": "bergan",
+     "start": 106.334,
+     "end": 106.594
+    },
+    {
+     "w": "vazifani",
+     "start": 106.614,
+     "end": 106.994
+    },
+    {
+     "w": "bajaradi.",
+     "start": 107.034,
+     "end": 107.454
+    }
+   ]
+  },
+  {
+   "text": "Agar siz Opus modelini tanlab, High yoki Maxga qoʻyib qoʻysangiz, Opus modeli koʻp vaqtini sarflab, oʻsha mavzuning ichiga koʻproq kirib, vazifani yaxshiroq bajarishga harakat qiladi, va juda ham koʻp oʻylaydi.",
+   "start": 107.774,
+   "end": 120.096,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 107.774,
+     "end": 108.014
+    },
+    {
+     "w": "siz",
+     "start": 108.094,
+     "end": 108.314
+    },
+    {
+     "w": "Opus",
+     "start": 108.434,
+     "end": 108.694
+    },
+    {
+     "w": "modelini",
+     "start": 108.754,
+     "end": 109.135
+    },
+    {
+     "w": "tanlab,",
+     "start": 109.175,
+     "end": 109.555
+    },
+    {
+     "w": "High",
+     "start": 109.675,
+     "end": 109.955
+    },
+    {
+     "w": "yoki",
+     "start": 109.995,
+     "end": 110.255
+    },
+    {
+     "w": "Maxga",
+     "start": 110.555,
+     "end": 110.955
+    },
+    {
+     "w": "qoʻyib",
+     "start": 111.015,
+     "end": 111.175
+    },
+    {
+     "w": "qoʻysangiz,",
+     "start": 111.175,
+     "end": 111.495
+    },
+    {
+     "w": "Opus",
+     "start": 112.195,
+     "end": 112.435
+    },
+    {
+     "w": "modeli",
+     "start": 112.495,
+     "end": 112.775
+    },
+    {
+     "w": "koʻp",
+     "start": 112.955,
+     "end": 113.175
+    },
+    {
+     "w": "vaqtini",
+     "start": 113.235,
+     "end": 113.595
+    },
+    {
+     "w": "sarflab,",
+     "start": 113.635,
+     "end": 114.135
+    },
+    {
+     "w": "oʻsha",
+     "start": 114.235,
+     "end": 114.415
+    },
+    {
+     "w": "mavzuning",
+     "start": 114.655,
+     "end": 114.975
+    },
+    {
+     "w": "ichiga",
+     "start": 114.975,
+     "end": 115.215
+    },
+    {
+     "w": "koʻproq",
+     "start": 115.275,
+     "end": 115.675
+    },
+    {
+     "w": "kirib,",
+     "start": 115.735,
+     "end": 115.935
+    },
+    {
+     "w": "vazifani",
+     "start": 116.255,
+     "end": 116.716
+    },
+    {
+     "w": "yaxshiroq",
+     "start": 116.796,
+     "end": 117.196
+    },
+    {
+     "w": "bajarishga",
+     "start": 117.236,
+     "end": 117.596
+    },
+    {
+     "w": "harakat",
+     "start": 117.656,
+     "end": 117.976
+    },
+    {
+     "w": "qiladi,",
+     "start": 118.016,
+     "end": 118.296
+    },
+    {
+     "w": "va",
+     "start": 118.616,
+     "end": 118.676
+    },
+    {
+     "w": "juda",
+     "start": 118.776,
+     "end": 119.036
+    },
+    {
+     "w": "ham",
+     "start": 119.096,
+     "end": 119.256
+    },
+    {
+     "w": "koʻp",
+     "start": 119.336,
+     "end": 119.536
+    },
+    {
+     "w": "oʻylaydi.",
+     "start": 119.716,
+     "end": 120.096
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun, agar sizda berayotgan vazifangiz, qandaydir oddiy bitta dokumentni oʻqib chiqish, yoki oddiy bitta narsani, prosto rangini, yoki shaklini oʻzgartirish kerak boʻladigan boʻlsa, Sonnet modelini High effortga qoʻyib ishlatishni maslahat beraman, chunki bu sizning juda ham tokeningizni kam sarflaydi, va oʻzi juda ham tez.",
+   "start": 120.276,
+   "end": 136.638,
+   "words": [
+    {
+     "w": "Shuning",
+     "start": 120.276,
+     "end": 120.516
+    },
+    {
+     "w": "uchun,",
+     "start": 120.516,
+     "end": 120.736
+    },
+    {
+     "w": "agar",
+     "start": 120.836,
+     "end": 121.076
+    },
+    {
+     "w": "sizda",
+     "start": 121.116,
+     "end": 121.436
+    },
+    {
+     "w": "berayotgan",
+     "start": 121.696,
+     "end": 122.156
+    },
+    {
+     "w": "vazifangiz,",
+     "start": 122.216,
+     "end": 122.796
+    },
+    {
+     "w": "qandaydir",
+     "start": 122.996,
+     "end": 123.316
+    },
+    {
+     "w": "oddiy",
+     "start": 123.336,
+     "end": 123.536
+    },
+    {
+     "w": "bitta",
+     "start": 123.556,
+     "end": 123.736
+    },
+    {
+     "w": "dokumentni",
+     "start": 123.796,
+     "end": 124.237
+    },
+    {
+     "w": "oʻqib",
+     "start": 124.317,
+     "end": 124.497
+    },
+    {
+     "w": "chiqish,",
+     "start": 124.537,
+     "end": 124.857
+    },
+    {
+     "w": "yoki",
+     "start": 124.877,
+     "end": 125.057
+    },
+    {
+     "w": "oddiy",
+     "start": 125.157,
+     "end": 125.337
+    },
+    {
+     "w": "bitta",
+     "start": 125.357,
+     "end": 125.537
+    },
+    {
+     "w": "narsani,",
+     "start": 125.597,
+     "end": 126.017
+    },
+    {
+     "w": "prosto",
+     "start": 126.257,
+     "end": 126.537
+    },
+    {
+     "w": "rangini,",
+     "start": 126.617,
+     "end": 127.017
+    },
+    {
+     "w": "yoki",
+     "start": 127.077,
+     "end": 127.277
+    },
+    {
+     "w": "shaklini",
+     "start": 127.317,
+     "end": 127.717
+    },
+    {
+     "w": "oʻzgartirish",
+     "start": 127.777,
+     "end": 128.257
+    },
+    {
+     "w": "kerak",
+     "start": 128.297,
+     "end": 128.497
+    },
+    {
+     "w": "boʻladigan",
+     "start": 128.537,
+     "end": 128.937
+    },
+    {
+     "w": "boʻlsa,",
+     "start": 128.957,
+     "end": 129.177
+    },
+    {
+     "w": "Sonnet",
+     "start": 129.557,
+     "end": 129.837
+    },
+    {
+     "w": "modelini",
+     "start": 129.877,
+     "end": 130.337
+    },
+    {
+     "w": "High",
+     "start": 130.497,
+     "end": 130.777
+    },
+    {
+     "w": "effortga",
+     "start": 131.037,
+     "end": 131.477
+    },
+    {
+     "w": "qoʻyib",
+     "start": 131.557,
+     "end": 131.838
+    },
+    {
+     "w": "ishlatishni",
+     "start": 131.878,
+     "end": 132.278
+    },
+    {
+     "w": "maslahat",
+     "start": 132.318,
+     "end": 132.678
+    },
+    {
+     "w": "beraman,",
+     "start": 132.698,
+     "end": 133.038
+    },
+    {
+     "w": "chunki",
+     "start": 133.298,
+     "end": 133.518
+    },
+    {
+     "w": "bu",
+     "start": 133.578,
+     "end": 133.638
+    },
+    {
+     "w": "sizning",
+     "start": 133.718,
+     "end": 133.978
+    },
+    {
+     "w": "juda",
+     "start": 134.018,
+     "end": 134.198
+    },
+    {
+     "w": "ham",
+     "start": 134.238,
+     "end": 134.318
+    },
+    {
+     "w": "tokeningizni",
+     "start": 134.358,
+     "end": 134.738
+    },
+    {
+     "w": "kam",
+     "start": 134.738,
+     "end": 134.898
+    },
+    {
+     "w": "sarflaydi,",
+     "start": 134.938,
+     "end": 135.438
+    },
+    {
+     "w": "va",
+     "start": 135.598,
+     "end": 135.678
+    },
+    {
+     "w": "oʻzi",
+     "start": 135.858,
+     "end": 136.018
+    },
+    {
+     "w": "juda",
+     "start": 136.078,
+     "end": 136.238
+    },
+    {
+     "w": "ham",
+     "start": 136.298,
+     "end": 136.398
+    },
+    {
+     "w": "tez.",
+     "start": 136.478,
+     "end": 136.638
+    }
+   ]
+  },
+  {
+   "text": "Agar sizda qandaydir qiyinroq vazifa boʻlsa, umumiy plan tuzish, arxitektura qilish kerak boʻladigan boʻlsa, Fable yoki Opus modellarini Extraga qoʻyib, yoki da High effortga qoʻyib ishlatish, juda ham sizga zoʻr tushadi, chunki u modellar oʻzi koʻproq oʻylashga moslashgan.",
+   "start": 137.078,
+   "end": 153.0,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 137.078,
+     "end": 137.298
+    },
+    {
+     "w": "sizda",
+     "start": 137.358,
+     "end": 137.538
+    },
+    {
+     "w": "qandaydir",
+     "start": 137.578,
+     "end": 137.938
+    },
+    {
+     "w": "qiyinroq",
+     "start": 138.018,
+     "end": 138.418
+    },
+    {
+     "w": "vazifa",
+     "start": 138.618,
+     "end": 138.958
+    },
+    {
+     "w": "boʻlsa,",
+     "start": 139.018,
+     "end": 139.299
+    },
+    {
+     "w": "umumiy",
+     "start": 139.459,
+     "end": 139.739
+    },
+    {
+     "w": "plan",
+     "start": 139.839,
+     "end": 140.079
+    },
+    {
+     "w": "tuzish,",
+     "start": 140.119,
+     "end": 140.439
+    },
+    {
+     "w": "arxitektura",
+     "start": 140.819,
+     "end": 141.419
+    },
+    {
+     "w": "qilish",
+     "start": 141.479,
+     "end": 141.679
+    },
+    {
+     "w": "kerak",
+     "start": 141.719,
+     "end": 141.919
+    },
+    {
+     "w": "boʻladigan",
+     "start": 141.959,
+     "end": 142.339
+    },
+    {
+     "w": "boʻlsa,",
+     "start": 142.379,
+     "end": 142.579
+    },
+    {
+     "w": "Fable",
+     "start": 142.959,
+     "end": 143.319
+    },
+    {
+     "w": "yoki",
+     "start": 143.359,
+     "end": 143.559
+    },
+    {
+     "w": "Opus",
+     "start": 143.679,
+     "end": 143.919
+    },
+    {
+     "w": "modellarini",
+     "start": 143.979,
+     "end": 144.659
+    },
+    {
+     "w": "Extraga",
+     "start": 145.119,
+     "end": 145.639
+    },
+    {
+     "w": "qoʻyib,",
+     "start": 145.699,
+     "end": 145.999
+    },
+    {
+     "w": "yoki",
+     "start": 146.059,
+     "end": 146.299
+    },
+    {
+     "w": "da",
+     "start": 146.359,
+     "end": 146.419
+    },
+    {
+     "w": "High",
+     "start": 147.04,
+     "end": 147.3
+    },
+    {
+     "w": "effortga",
+     "start": 147.4,
+     "end": 147.8
+    },
+    {
+     "w": "qoʻyib",
+     "start": 147.88,
+     "end": 148.08
+    },
+    {
+     "w": "ishlatish,",
+     "start": 148.14,
+     "end": 148.58
+    },
+    {
+     "w": "juda",
+     "start": 148.66,
+     "end": 148.82
+    },
+    {
+     "w": "ham",
+     "start": 148.84,
+     "end": 148.98
+    },
+    {
+     "w": "sizga",
+     "start": 149.02,
+     "end": 149.22
+    },
+    {
+     "w": "zoʻr",
+     "start": 149.3,
+     "end": 149.46
+    },
+    {
+     "w": "tushadi,",
+     "start": 149.52,
+     "end": 149.84
+    },
+    {
+     "w": "chunki",
+     "start": 150.14,
+     "end": 150.34
+    },
+    {
+     "w": "u",
+     "start": 150.4,
+     "end": 150.42
+    },
+    {
+     "w": "modellar",
+     "start": 150.48,
+     "end": 150.9
+    },
+    {
+     "w": "oʻzi",
+     "start": 151.04,
+     "end": 151.2
+    },
+    {
+     "w": "koʻproq",
+     "start": 151.26,
+     "end": 151.62
+    },
+    {
+     "w": "oʻylashga",
+     "start": 151.72,
+     "end": 152.2
+    },
+    {
+     "w": "moslashgan.",
+     "start": 152.38,
+     "end": 153.0
+    }
+   ]
+  },
+  {
+   "text": "Lekin siz umumiy oʻrtacha, agar vazifalar boʻlsa, Opus besh besh modelini Medium effortga qoʻyib, toʻqson foiz tasklarni bemalol bajara oladi.",
+   "start": 153.16,
+   "end": 161.581,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 153.16,
+     "end": 153.4
+    },
+    {
+     "w": "siz",
+     "start": 153.46,
+     "end": 153.74
+    },
+    {
+     "w": "umumiy",
+     "start": 154.241,
+     "end": 154.581
+    },
+    {
+     "w": "oʻrtacha,",
+     "start": 154.701,
+     "end": 155.081
+    },
+    {
+     "w": "agar",
+     "start": 155.361,
+     "end": 155.581
+    },
+    {
+     "w": "vazifalar",
+     "start": 155.621,
+     "end": 156.061
+    },
+    {
+     "w": "boʻlsa,",
+     "start": 156.081,
+     "end": 156.321
+    },
+    {
+     "w": "Opus",
+     "start": 156.681,
+     "end": 156.941
+    },
+    {
+     "w": "besh",
+     "start": 157.021,
+     "end": 157.181
+    },
+    {
+     "w": "besh",
+     "start": 157.261,
+     "end": 157.421
+    },
+    {
+     "w": "modelini",
+     "start": 157.461,
+     "end": 157.861
+    },
+    {
+     "w": "Medium",
+     "start": 157.961,
+     "end": 158.381
+    },
+    {
+     "w": "effortga",
+     "start": 158.521,
+     "end": 158.921
+    },
+    {
+     "w": "qoʻyib,",
+     "start": 158.921,
+     "end": 159.061
+    },
+    {
+     "w": "toʻqson",
+     "start": 159.221,
+     "end": 159.521
+    },
+    {
+     "w": "foiz",
+     "start": 159.581,
+     "end": 159.801
+    },
+    {
+     "w": "tasklarni",
+     "start": 159.861,
+     "end": 160.361
+    },
+    {
+     "w": "bemalol",
+     "start": 160.501,
+     "end": 160.941
+    },
+    {
+     "w": "bajara",
+     "start": 160.981,
+     "end": 161.281
+    },
+    {
+     "w": "oladi.",
+     "start": 161.341,
+     "end": 161.581
+    }
+   ]
+  }
+ ]
+}

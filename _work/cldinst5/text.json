@@ -1,0 +1,253 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Bu nima degani?",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "digani",
+"shown": "degani"
+}
+]
+},
+{
+"text": "Agar sizning akkauntingizda ChatPlace, ManyChat shunaqa oldin ishlatgan boʻlsangiz, sizning u Instagram akkauntingizga ulangan boʻlib qoladi.",
+"words": [
+{
+"w": "Agar",
+"shown": "Agar"
+},
+{
+"w": "sizning",
+"shown": "sizning"
+},
+{
+"w": "akauntingizda",
+"shown": "akkauntingizda"
+},
+{
+"w": "chatpleys",
+"shown": "ChatPlace"
+},
+{
+"w": "menichat",
+"shown": "ManyChat"
+},
+{
+"w": "shunaqa",
+"shown": "shunaqa"
+},
+{
+"w": "oldin",
+"shown": "oldin"
+},
+{
+"w": "ishlatgan",
+"shown": "ishlatgan"
+},
+{
+"w": "boʻlsangiz",
+"shown": "boʻlsangiz"
+},
+{
+"w": "sizning",
+"shown": "sizning"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "instagram",
+"shown": "Instagram"
+},
+{
+"w": "akauntingizga",
+"shown": "akkauntingizga"
+},
+{
+"w": "ulangan",
+"shown": "ulangan"
+},
+{
+"w": "boʻlib",
+"shown": "boʻlib"
+},
+{
+"w": "qoladi",
+"shown": "qoladi"
+}
+]
+},
+{
+"text": "Misol uchun, men oʻzim toʻrt-besh oydan beri ChatPlace'dan foydalanib, unga oyiga 220 mingmi toʻlardim, 200 mingmi, adashmasam.",
+"words": [
+{
+"w": "Misol",
+"shown": "Misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "men",
+"shown": "men"
+},
+{
+"w": "oʻzim",
+"shown": "oʻzim"
+},
+{
+"w": "toʻrtbesh",
+"shown": "toʻrt-besh"
+},
+{
+"w": "oydan",
+"shown": "oydan"
+},
+{
+"w": "beri",
+"shown": "beri"
+},
+{
+"w": "chatpleysdan",
+"shown": "ChatPlace'dan"
+},
+{
+"w": "foydalanib",
+"shown": "foydalanib"
+},
+{
+"w": "unga",
+"shown": "unga"
+},
+{
+"w": "oyiga",
+"shown": "oyiga"
+},
+{
+"w": "ikkiyuzyigirma",
+"shown": "220"
+},
+{
+"w": "mingmi",
+"shown": "mingmi"
+},
+{
+"w": "toʻlardim",
+"shown": "toʻlardim"
+},
+{
+"w": "ikkiyuz",
+"shown": "200"
+},
+{
+"w": "mingmi",
+"shown": "mingmi"
+},
+{
+"w": "adashmasam",
+"shown": "adashmasam"
+}
+]
+},
+{
+"text": "Va endi men bu OpenReply'dan tekin foydalanmoqchi boʻlsam, men u yerdan ChatPlace'ni birinchi chiqarib yuborishim kerak, oʻchirib qoʻyishim kerak Instagram akkauntdan.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "endi",
+"shown": "endi"
+},
+{
+"w": "men",
+"shown": "men"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "openreplaydan",
+"shown": "OpenReply'dan"
+},
+{
+"w": "tekin",
+"shown": "tekin"
+},
+{
+"w": "foydalanmoqchi",
+"shown": "foydalanmoqchi"
+},
+{
+"w": "boʻlsam",
+"shown": "boʻlsam"
+},
+{
+"w": "men",
+"shown": "men"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "yerdan",
+"shown": "yerdan"
+},
+{
+"w": "chatpleysni",
+"shown": "ChatPlace'ni"
+},
+{
+"w": "birinchi",
+"shown": "birinchi"
+},
+{
+"w": "chiqari",
+"shown": "chiqarib"
+},
+{
+"w": "vorishim",
+"shown": "yuborishim"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "oʻchirib",
+"shown": "oʻchirib"
+},
+{
+"w": "qoʻyishim",
+"shown": "qoʻyishim"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "instagram",
+"shown": "Instagram"
+},
+{
+"w": "akauntdan",
+"shown": "akkauntdan"
+}
+]
+}
+]
+}

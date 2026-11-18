@@ -1,0 +1,1378 @@
+{
+ "model": "whisper large-v3, corrected by hand",
+ "sentences": [
+  {
+   "text": "Yettinchi lifehack, toʻgʻri modelni tanlash.",
+   "words": [
+    {
+     "w": "Yettinchi"
+    },
+    {
+     "w": "lifehack,"
+    },
+    {
+     "w": "toʻgʻri"
+    },
+    {
+     "w": "modelni"
+    },
+    {
+     "w": "tanlash."
+    }
+   ]
+  },
+  {
+   "text": "Men juda ham koʻpchilik odamni kuzataman, ular oddiy ishlarni ham Opus yoki Fable modellarni qoʻyib qilishadi.",
+   "words": [
+    {
+     "w": "Men"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "koʻpchilik"
+    },
+    {
+     "w": "odamni"
+    },
+    {
+     "w": "kuzataman,"
+    },
+    {
+     "w": "ular"
+    },
+    {
+     "w": "oddiy"
+    },
+    {
+     "w": "ishlarni"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "Opus"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "Fable"
+    },
+    {
+     "w": "modellarni"
+    },
+    {
+     "w": "qoʻyib"
+    },
+    {
+     "w": "qilishadi."
+    }
+   ]
+  },
+  {
+   "text": "Va bu ularning juda ham koʻp tokenini sarflashiga toʻgʻri kelib qoladi.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "ularning"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "koʻp"
+    },
+    {
+     "w": "tokenini"
+    },
+    {
+     "w": "sarflashiga"
+    },
+    {
+     "w": "toʻgʻri"
+    },
+    {
+     "w": "kelib"
+    },
+    {
+     "w": "qoladi."
+    }
+   ]
+  },
+  {
+   "text": "Chunki juda ham koʻp odam oʻzi qaysi modelni qanaqa effort, yaʼni kuchi bilan ishlatishni bilmaydi.",
+   "words": [
+    {
+     "w": "Chunki"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "koʻp"
+    },
+    {
+     "w": "odam"
+    },
+    {
+     "w": "oʻzi"
+    },
+    {
+     "w": "qaysi"
+    },
+    {
+     "w": "modelni"
+    },
+    {
+     "w": "qanaqa"
+    },
+    {
+     "w": "effort,"
+    },
+    {
+     "w": "yaʼni"
+    },
+    {
+     "w": "kuchi"
+    },
+    {
+     "w": "bilan"
+    },
+    {
+     "w": "ishlatishni"
+    },
+    {
+     "w": "bilmaydi."
+    }
+   ]
+  },
+  {
+   "text": "Keling, men sizga oddiy bitta jadval orqali, qaysi modelni qaysi kuchi orqali, qanday sharoitlarda ishlatishingizni tushuntirib beraman.",
+   "words": [
+    {
+     "w": "Keling,"
+    },
+    {
+     "w": "men"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "oddiy"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "jadval"
+    },
+    {
+     "w": "orqali,"
+    },
+    {
+     "w": "qaysi"
+    },
+    {
+     "w": "modelni"
+    },
+    {
+     "w": "qaysi"
+    },
+    {
+     "w": "kuchi"
+    },
+    {
+     "w": "orqali,"
+    },
+    {
+     "w": "qanday"
+    },
+    {
+     "w": "sharoitlarda"
+    },
+    {
+     "w": "ishlatishingizni"
+    },
+    {
+     "w": "tushuntirib"
+    },
+    {
+     "w": "beraman."
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, oʻzi siz agar Claudeʼning bepul tekin versiyasida boʻlsangiz, sizda faqat ikkita model bor.",
+   "words": [
+    {
+     "w": "Xoʻp,"
+    },
+    {
+     "w": "oʻzi"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "Claudeʼning"
+    },
+    {
+     "w": "bepul"
+    },
+    {
+     "w": "tekin"
+    },
+    {
+     "w": "versiyasida"
+    },
+    {
+     "w": "boʻlsangiz,"
+    },
+    {
+     "w": "sizda"
+    },
+    {
+     "w": "faqat"
+    },
+    {
+     "w": "ikkita"
+    },
+    {
+     "w": "model"
+    },
+    {
+     "w": "bor."
+    }
+   ]
+  },
+  {
+   "text": "Birinchisi bu Haiku, ikkinchisi bu Sonnet.",
+   "words": [
+    {
+     "w": "Birinchisi"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "Haiku,"
+    },
+    {
+     "w": "ikkinchisi"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "Sonnet."
+    }
+   ]
+  },
+  {
+   "text": "Haiku modeli bu juda ham arzon va Claudeʼning eng tez modelidan biri.",
+   "words": [
+    {
+     "w": "Haiku"
+    },
+    {
+     "w": "modeli"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "arzon"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "Claudeʼning"
+    },
+    {
+     "w": "eng"
+    },
+    {
+     "w": "tez"
+    },
+    {
+     "w": "modelidan"
+    },
+    {
+     "w": "biri."
+    }
+   ]
+  },
+  {
+   "text": "A Sonnet modeli esa Haiku modelidan aqlliroq va undan sal sekinroq.",
+   "words": [
+    {
+     "w": "A"
+    },
+    {
+     "w": "Sonnet"
+    },
+    {
+     "w": "modeli"
+    },
+    {
+     "w": "esa"
+    },
+    {
+     "w": "Haiku"
+    },
+    {
+     "w": "modelidan"
+    },
+    {
+     "w": "aqlliroq"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "undan"
+    },
+    {
+     "w": "sal"
+    },
+    {
+     "w": "sekinroq."
+    }
+   ]
+  },
+  {
+   "text": "Lekin Haikudan koʻra ancha aqlliroq boʻlganligi tufayli siz Sonnetdan koʻproq foydalanishingiz kerak.",
+   "words": [
+    {
+     "w": "Lekin"
+    },
+    {
+     "w": "Haikudan"
+    },
+    {
+     "w": "koʻra"
+    },
+    {
+     "w": "ancha"
+    },
+    {
+     "w": "aqlliroq"
+    },
+    {
+     "w": "boʻlganligi"
+    },
+    {
+     "w": "tufayli"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "Sonnetdan"
+    },
+    {
+     "w": "koʻproq"
+    },
+    {
+     "w": "foydalanishingiz"
+    },
+    {
+     "w": "kerak."
+    }
+   ]
+  },
+  {
+   "text": "Lekin agar siz Claudeʼning yigirma dollarlik planini sotib olgan boʻlsangiz, sizga yana bitta yangi model qoʻshiladi.",
+   "words": [
+    {
+     "w": "Lekin"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "Claudeʼning"
+    },
+    {
+     "w": "yigirma"
+    },
+    {
+     "w": "dollarlik"
+    },
+    {
+     "w": "planini"
+    },
+    {
+     "w": "sotib"
+    },
+    {
+     "w": "olgan"
+    },
+    {
+     "w": "boʻlsangiz,"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "yana"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "yangi"
+    },
+    {
+     "w": "model"
+    },
+    {
+     "w": "qoʻshiladi."
+    }
+   ]
+  },
+  {
+   "text": "Va bu modelning nomi Opus modeli.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "modelning"
+    },
+    {
+     "w": "nomi"
+    },
+    {
+     "w": "Opus"
+    },
+    {
+     "w": "modeli."
+    }
+   ]
+  },
+  {
+   "text": "Opus modeli toʻgʻrisini aytganda, hozirgi aynan bugungi kundagi Opus besh besh modeli dunyodagi eng zoʻr top modellardan biri.",
+   "words": [
+    {
+     "w": "Opus"
+    },
+    {
+     "w": "modeli"
+    },
+    {
+     "w": "toʻgʻrisini"
+    },
+    {
+     "w": "aytganda,"
+    },
+    {
+     "w": "hozirgi"
+    },
+    {
+     "w": "aynan"
+    },
+    {
+     "w": "bugungi"
+    },
+    {
+     "w": "kundagi"
+    },
+    {
+     "w": "Opus"
+    },
+    {
+     "w": "besh"
+    },
+    {
+     "w": "besh"
+    },
+    {
+     "w": "modeli"
+    },
+    {
+     "w": "dunyodagi"
+    },
+    {
+     "w": "eng"
+    },
+    {
+     "w": "zoʻr"
+    },
+    {
+     "w": "top"
+    },
+    {
+     "w": "modellardan"
+    },
+    {
+     "w": "biri."
+    }
+   ]
+  },
+  {
+   "text": "U model Haiku Sonnetdan ancha aqlliroq, lekin ishlashi ham juda ham sekin.",
+   "words": [
+    {
+     "w": "U"
+    },
+    {
+     "w": "model"
+    },
+    {
+     "w": "Haiku"
+    },
+    {
+     "w": "Sonnetdan"
+    },
+    {
+     "w": "ancha"
+    },
+    {
+     "w": "aqlliroq,"
+    },
+    {
+     "w": "lekin"
+    },
+    {
+     "w": "ishlashi"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "sekin."
+    }
+   ]
+  },
+  {
+   "text": "Undan keyingisi, agar siz Max yoki Ultra planda boʻlsangiz, sizga yana bitta yangi model Fable modeli qoʻshiladi.",
+   "words": [
+    {
+     "w": "Undan"
+    },
+    {
+     "w": "keyingisi,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "Max"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "Ultra"
+    },
+    {
+     "w": "planda"
+    },
+    {
+     "w": "boʻlsangiz,"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "yana"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "yangi"
+    },
+    {
+     "w": "model"
+    },
+    {
+     "w": "Fable"
+    },
+    {
+     "w": "modeli"
+    },
+    {
+     "w": "qoʻshiladi."
+    }
+   ]
+  },
+  {
+   "text": "Bu Claudeʼning eng kuchli sunʼiy intellekt model oilasi boʻlib, unda har doim agar yangi model chiqsa, hamma qolgan modellardan juda ham zoʻr boʻlib chiqadi va narxi ham juda ham qimmat va uni ishlashi ham juda ham sekin.",
+   "words": [
+    {
+     "w": "Bu"
+    },
+    {
+     "w": "Claudeʼning"
+    },
+    {
+     "w": "eng"
+    },
+    {
+     "w": "kuchli"
+    },
+    {
+     "w": "sunʼiy"
+    },
+    {
+     "w": "intellekt"
+    },
+    {
+     "w": "model"
+    },
+    {
+     "w": "oilasi"
+    },
+    {
+     "w": "boʻlib,"
+    },
+    {
+     "w": "unda"
+    },
+    {
+     "w": "har"
+    },
+    {
+     "w": "doim"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "yangi"
+    },
+    {
+     "w": "model"
+    },
+    {
+     "w": "chiqsa,"
+    },
+    {
+     "w": "hamma"
+    },
+    {
+     "w": "qolgan"
+    },
+    {
+     "w": "modellardan"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "zoʻr"
+    },
+    {
+     "w": "boʻlib"
+    },
+    {
+     "w": "chiqadi"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "narxi"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "qimmat"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "uni"
+    },
+    {
+     "w": "ishlashi"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "sekin."
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, biz bilib oldik, bizda uch xil model bor.",
+   "words": [
+    {
+     "w": "Xoʻp,"
+    },
+    {
+     "w": "biz"
+    },
+    {
+     "w": "bilib"
+    },
+    {
+     "w": "oldik,"
+    },
+    {
+     "w": "bizda"
+    },
+    {
+     "w": "uch"
+    },
+    {
+     "w": "xil"
+    },
+    {
+     "w": "model"
+    },
+    {
+     "w": "bor."
+    }
+   ]
+  },
+  {
+   "text": "Va endi ularning oʻzining effort ham bor.",
+   "words": [
+    {
+     "w": "Va"
+    },
+    {
+     "w": "endi"
+    },
+    {
+     "w": "ularning"
+    },
+    {
+     "w": "oʻzining"
+    },
+    {
+     "w": "effort"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "bor."
+    }
+   ]
+  },
+  {
+   "text": "Effort degani bu oʻsha model qancha bor kuchi bilan ishlashi.",
+   "words": [
+    {
+     "w": "Effort"
+    },
+    {
+     "w": "degani"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "model"
+    },
+    {
+     "w": "qancha"
+    },
+    {
+     "w": "bor"
+    },
+    {
+     "w": "kuchi"
+    },
+    {
+     "w": "bilan"
+    },
+    {
+     "w": "ishlashi."
+    }
+   ]
+  },
+  {
+   "text": "Claudeʼda bizda besh xil effort bor.",
+   "words": [
+    {
+     "w": "Claudeʼda"
+    },
+    {
+     "w": "bizda"
+    },
+    {
+     "w": "besh"
+    },
+    {
+     "w": "xil"
+    },
+    {
+     "w": "effort"
+    },
+    {
+     "w": "bor."
+    }
+   ]
+  },
+  {
+   "text": "Low bu eng pasti, yaʼni siz qachonki Lowni tanlab, misol uchun Sonnet modelini tanlaysiz, Sonnet modeli juda ham koʻp oʻzini harakat qilmasdan siz bergan vazifani bajaradi.",
+   "words": [
+    {
+     "w": "Low"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "eng"
+    },
+    {
+     "w": "pasti,"
+    },
+    {
+     "w": "yaʼni"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "qachonki"
+    },
+    {
+     "w": "Lowni"
+    },
+    {
+     "w": "tanlab,"
+    },
+    {
+     "w": "misol"
+    },
+    {
+     "w": "uchun"
+    },
+    {
+     "w": "Sonnet"
+    },
+    {
+     "w": "modelini"
+    },
+    {
+     "w": "tanlaysiz,"
+    },
+    {
+     "w": "Sonnet"
+    },
+    {
+     "w": "modeli"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "koʻp"
+    },
+    {
+     "w": "oʻzini"
+    },
+    {
+     "w": "harakat"
+    },
+    {
+     "w": "qilmasdan"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "bergan"
+    },
+    {
+     "w": "vazifani"
+    },
+    {
+     "w": "bajaradi."
+    }
+   ]
+  },
+  {
+   "text": "Agar siz Opus modelini tanlab, High yoki Maxga qoʻyib qoʻysangiz, Opus modeli koʻp vaqtini sarflab, oʻsha mavzuning ichiga koʻproq kirib, vazifani yaxshiroq bajarishga harakat qiladi, va juda ham koʻp oʻylaydi.",
+   "words": [
+    {
+     "w": "Agar"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "Opus"
+    },
+    {
+     "w": "modelini"
+    },
+    {
+     "w": "tanlab,"
+    },
+    {
+     "w": "High"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "Maxga"
+    },
+    {
+     "w": "qoʻyib"
+    },
+    {
+     "w": "qoʻysangiz,"
+    },
+    {
+     "w": "Opus"
+    },
+    {
+     "w": "modeli"
+    },
+    {
+     "w": "koʻp"
+    },
+    {
+     "w": "vaqtini"
+    },
+    {
+     "w": "sarflab,"
+    },
+    {
+     "w": "oʻsha"
+    },
+    {
+     "w": "mavzuning"
+    },
+    {
+     "w": "ichiga"
+    },
+    {
+     "w": "koʻproq"
+    },
+    {
+     "w": "kirib,"
+    },
+    {
+     "w": "vazifani"
+    },
+    {
+     "w": "yaxshiroq"
+    },
+    {
+     "w": "bajarishga"
+    },
+    {
+     "w": "harakat"
+    },
+    {
+     "w": "qiladi,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "koʻp"
+    },
+    {
+     "w": "oʻylaydi."
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun, agar sizda berayotgan vazifangiz, qandaydir oddiy bitta dokumentni oʻqib chiqish, yoki oddiy bitta narsani, prosto rangini, yoki shaklini oʻzgartirish kerak boʻladigan boʻlsa, Sonnet modelini High effortga qoʻyib ishlatishni maslahat beraman, chunki bu sizning juda ham tokeningizni kam sarflaydi, va oʻzi juda ham tez.",
+   "words": [
+    {
+     "w": "Shuning"
+    },
+    {
+     "w": "uchun,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "sizda"
+    },
+    {
+     "w": "berayotgan"
+    },
+    {
+     "w": "vazifangiz,"
+    },
+    {
+     "w": "qandaydir"
+    },
+    {
+     "w": "oddiy"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "dokumentni"
+    },
+    {
+     "w": "oʻqib"
+    },
+    {
+     "w": "chiqish,"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "oddiy"
+    },
+    {
+     "w": "bitta"
+    },
+    {
+     "w": "narsani,"
+    },
+    {
+     "w": "prosto"
+    },
+    {
+     "w": "rangini,"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "shaklini"
+    },
+    {
+     "w": "oʻzgartirish"
+    },
+    {
+     "w": "kerak"
+    },
+    {
+     "w": "boʻladigan"
+    },
+    {
+     "w": "boʻlsa,"
+    },
+    {
+     "w": "Sonnet"
+    },
+    {
+     "w": "modelini"
+    },
+    {
+     "w": "High"
+    },
+    {
+     "w": "effortga"
+    },
+    {
+     "w": "qoʻyib"
+    },
+    {
+     "w": "ishlatishni"
+    },
+    {
+     "w": "maslahat"
+    },
+    {
+     "w": "beraman,"
+    },
+    {
+     "w": "chunki"
+    },
+    {
+     "w": "bu"
+    },
+    {
+     "w": "sizning"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "tokeningizni"
+    },
+    {
+     "w": "kam"
+    },
+    {
+     "w": "sarflaydi,"
+    },
+    {
+     "w": "va"
+    },
+    {
+     "w": "oʻzi"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "tez."
+    }
+   ]
+  },
+  {
+   "text": "Agar sizda qandaydir qiyinroq vazifa boʻlsa, umumiy plan tuzish, arxitektura qilish kerak boʻladigan boʻlsa, Fable yoki Opus modellarini Extraga qoʻyib, yoki da High effortga qoʻyib ishlatish, juda ham sizga zoʻr tushadi, chunki u modellar oʻzi koʻproq oʻylashga moslashgan.",
+   "words": [
+    {
+     "w": "Agar"
+    },
+    {
+     "w": "sizda"
+    },
+    {
+     "w": "qandaydir"
+    },
+    {
+     "w": "qiyinroq"
+    },
+    {
+     "w": "vazifa"
+    },
+    {
+     "w": "boʻlsa,"
+    },
+    {
+     "w": "umumiy"
+    },
+    {
+     "w": "plan"
+    },
+    {
+     "w": "tuzish,"
+    },
+    {
+     "w": "arxitektura"
+    },
+    {
+     "w": "qilish"
+    },
+    {
+     "w": "kerak"
+    },
+    {
+     "w": "boʻladigan"
+    },
+    {
+     "w": "boʻlsa,"
+    },
+    {
+     "w": "Fable"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "Opus"
+    },
+    {
+     "w": "modellarini"
+    },
+    {
+     "w": "Extraga"
+    },
+    {
+     "w": "qoʻyib,"
+    },
+    {
+     "w": "yoki"
+    },
+    {
+     "w": "da"
+    },
+    {
+     "w": "High"
+    },
+    {
+     "w": "effortga"
+    },
+    {
+     "w": "qoʻyib"
+    },
+    {
+     "w": "ishlatish,"
+    },
+    {
+     "w": "juda"
+    },
+    {
+     "w": "ham"
+    },
+    {
+     "w": "sizga"
+    },
+    {
+     "w": "zoʻr"
+    },
+    {
+     "w": "tushadi,"
+    },
+    {
+     "w": "chunki"
+    },
+    {
+     "w": "u"
+    },
+    {
+     "w": "modellar"
+    },
+    {
+     "w": "oʻzi"
+    },
+    {
+     "w": "koʻproq"
+    },
+    {
+     "w": "oʻylashga"
+    },
+    {
+     "w": "moslashgan."
+    }
+   ]
+  },
+  {
+   "text": "Lekin siz umumiy oʻrtacha, agar vazifalar boʻlsa, Opus besh besh modelini Medium effortga qoʻyib, toʻqson foiz tasklarni bemalol bajara oladi.",
+   "words": [
+    {
+     "w": "Lekin"
+    },
+    {
+     "w": "siz"
+    },
+    {
+     "w": "umumiy"
+    },
+    {
+     "w": "oʻrtacha,"
+    },
+    {
+     "w": "agar"
+    },
+    {
+     "w": "vazifalar"
+    },
+    {
+     "w": "boʻlsa,"
+    },
+    {
+     "w": "Opus"
+    },
+    {
+     "w": "besh"
+    },
+    {
+     "w": "besh"
+    },
+    {
+     "w": "modelini"
+    },
+    {
+     "w": "Medium"
+    },
+    {
+     "w": "effortga"
+    },
+    {
+     "w": "qoʻyib,"
+    },
+    {
+     "w": "toʻqson"
+    },
+    {
+     "w": "foiz"
+    },
+    {
+     "w": "tasklarni"
+    },
+    {
+     "w": "bemalol"
+    },
+    {
+     "w": "bajara"
+    },
+    {
+     "w": "oladi."
+    }
+   ]
+  }
+ ]
+}
