@@ -1,0 +1,391 @@
+[
+ {
+  "start": 0.0,
+  "end": 17.72,
+  "text": "Shuni uchun, environment, sizgiye shunaqa kulayli gibor, lekin, judeyam kogu qoladidi, sizgiye environment unamay kereymaz, buni dorsin etkende foydasiz judeyam kem roq, aga togur islat bilisiz albati foydasiz tey yandi, baya bizi xozirci, ot, beginner level-di, dis kompytur bosib, yeni uzimizdani kompyturimizdidi islatganimiza kulayib.",
+  "words": [
+   [
+    0.0,
+    0.4,
+    " Shuni"
+   ],
+   [
+    0.4,
+    0.74,
+    " uchun,"
+   ],
+   [
+    0.74,
+    1.08,
+    " environment,"
+   ],
+   [
+    1.4,
+    1.72,
+    " sizgiye"
+   ],
+   [
+    1.72,
+    2.1,
+    " shunaqa"
+   ],
+   [
+    2.1,
+    2.48,
+    " kulayli"
+   ],
+   [
+    2.48,
+    2.74,
+    " gibor,"
+   ],
+   [
+    2.82,
+    3.36,
+    " lekin,"
+   ],
+   [
+    3.5,
+    3.94,
+    " judeyam"
+   ],
+   [
+    3.94,
+    4.14,
+    " kogu"
+   ],
+   [
+    4.14,
+    4.52,
+    " qoladidi,"
+   ],
+   [
+    4.58,
+    4.92,
+    " sizgiye"
+   ],
+   [
+    4.92,
+    5.16,
+    " environment"
+   ],
+   [
+    5.16,
+    5.72,
+    " unamay"
+   ],
+   [
+    5.72,
+    6.16,
+    " kereymaz,"
+   ],
+   [
+    6.26,
+    6.42,
+    " buni"
+   ],
+   [
+    6.42,
+    7.14,
+    " dorsin"
+   ],
+   [
+    7.14,
+    7.44,
+    " etkende"
+   ],
+   [
+    7.44,
+    7.96,
+    " foydasiz"
+   ],
+   [
+    7.96,
+    8.28,
+    " judeyam"
+   ],
+   [
+    8.28,
+    8.5,
+    " kem"
+   ],
+   [
+    8.5,
+    8.8,
+    " roq,"
+   ],
+   [
+    8.9,
+    9.08,
+    " aga"
+   ],
+   [
+    9.08,
+    9.44,
+    " togur"
+   ],
+   [
+    9.44,
+    9.66,
+    " islat"
+   ],
+   [
+    9.66,
+    10.0,
+    " bilisiz"
+   ],
+   [
+    10.0,
+    10.3,
+    " albati"
+   ],
+   [
+    10.3,
+    10.76,
+    " foydasiz"
+   ],
+   [
+    10.76,
+    10.9,
+    " tey"
+   ],
+   [
+    10.9,
+    11.08,
+    " yandi,"
+   ],
+   [
+    11.16,
+    11.68,
+    " baya"
+   ],
+   [
+    11.68,
+    11.98,
+    " bizi"
+   ],
+   [
+    11.98,
+    12.56,
+    " xozirci,"
+   ],
+   [
+    12.6,
+    12.94,
+    " ot,"
+   ],
+   [
+    12.96,
+    13.36,
+    " beginner"
+   ],
+   [
+    13.36,
+    13.76,
+    " level"
+   ],
+   [
+    13.76,
+    13.94,
+    "-di,"
+   ],
+   [
+    14.02,
+    14.28,
+    " dis"
+   ],
+   [
+    14.28,
+    14.78,
+    " kompytur"
+   ],
+   [
+    14.78,
+    15.14,
+    " bosib,"
+   ],
+   [
+    15.18,
+    15.36,
+    " yeni"
+   ],
+   [
+    15.36,
+    15.82,
+    " uzimizdani"
+   ],
+   [
+    15.82,
+    16.54,
+    " kompyturimizdidi"
+   ],
+   [
+    16.54,
+    17.42,
+    " islatganimiza"
+   ],
+   [
+    17.42,
+    17.72,
+    " kulayib."
+   ]
+  ]
+ },
+ {
+  "start": 17.72,
+  "end": 29.78,
+  "text": "Unan kiynisi, bizi biyogi papka talajimiza kerey, yani bizdani kompyturimizdidi kodli yozol botdi, ushi ilovani kodini, agent kodini yozolsiz, vini manni kodini yozolsiz, ushi kodla kanagadur buti papkadi saklanish kerey.",
+  "words": [
+   [
+    17.72,
+    18.18,
+    " Unan"
+   ],
+   [
+    18.18,
+    18.54,
+    " kiynisi,"
+   ],
+   [
+    18.6,
+    18.86,
+    " bizi"
+   ],
+   [
+    18.86,
+    19.16,
+    " biyogi"
+   ],
+   [
+    19.16,
+    19.54,
+    " papka"
+   ],
+   [
+    19.54,
+    20.12,
+    " talajimiza"
+   ],
+   [
+    20.12,
+    20.42,
+    " kerey,"
+   ],
+   [
+    20.42,
+    20.84,
+    " yani"
+   ],
+   [
+    20.84,
+    21.14,
+    " bizdani"
+   ],
+   [
+    21.14,
+    21.8,
+    " kompyturimizdidi"
+   ],
+   [
+    21.8,
+    22.06,
+    " kodli"
+   ],
+   [
+    22.06,
+    22.32,
+    " yozol"
+   ],
+   [
+    22.32,
+    22.68,
+    " botdi,"
+   ],
+   [
+    22.76,
+    23.28,
+    " ushi"
+   ],
+   [
+    23.28,
+    23.68,
+    " ilovani"
+   ],
+   [
+    23.68,
+    24.04,
+    " kodini,"
+   ],
+   [
+    24.12,
+    24.88,
+    " agent"
+   ],
+   [
+    24.88,
+    25.36,
+    " kodini"
+   ],
+   [
+    25.36,
+    25.84,
+    " yozolsiz,"
+   ],
+   [
+    25.84,
+    25.96,
+    " vini"
+   ],
+   [
+    25.96,
+    26.2,
+    " manni"
+   ],
+   [
+    26.2,
+    26.46,
+    " kodini"
+   ],
+   [
+    26.46,
+    26.82,
+    " yozolsiz,"
+   ],
+   [
+    26.88,
+    27.72,
+    " ushi"
+   ],
+   [
+    27.72,
+    27.96,
+    " kodla"
+   ],
+   [
+    27.96,
+    28.42,
+    " kanagadur"
+   ],
+   [
+    28.42,
+    28.56,
+    " buti"
+   ],
+   [
+    28.56,
+    29.02,
+    " papkadi"
+   ],
+   [
+    29.02,
+    29.48,
+    " saklanish"
+   ],
+   [
+    29.48,
+    29.78,
+    " kerey."
+   ]
+  ]
+ }
+]

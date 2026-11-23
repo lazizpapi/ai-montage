@@ -1,0 +1,679 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Biz yozadigan kodlar, biz yozadigan, yasaydigan agentlar, app'lar, hammasi bizning kompyuterimizning ichida boʻladi.",
+   "start": 0.32,
+   "end": 7.142,
+   "words": [
+    {
+     "w": "Biz",
+     "start": 0.32,
+     "end": 0.42
+    },
+    {
+     "w": "yozadigan",
+     "start": 0.54,
+     "end": 1.0
+    },
+    {
+     "w": "kodlar",
+     "start": 1.08,
+     "end": 1.48
+    },
+    {
+     "w": "biz",
+     "start": 1.54,
+     "end": 1.641
+    },
+    {
+     "w": "yozadigan",
+     "start": 1.701,
+     "end": 2.221
+    },
+    {
+     "w": "yasaydigan",
+     "start": 2.841,
+     "end": 3.281
+    },
+    {
+     "w": "agentlar",
+     "start": 3.361,
+     "end": 3.901
+    },
+    {
+     "w": "eplar",
+     "start": 4.261,
+     "end": 4.601
+    },
+    {
+     "w": "hammasi",
+     "start": 4.641,
+     "end": 5.082
+    },
+    {
+     "w": "bizning",
+     "start": 5.442,
+     "end": 5.682
+    },
+    {
+     "w": "kompyuterimizning",
+     "start": 5.702,
+     "end": 6.422
+    },
+    {
+     "w": "ichida",
+     "start": 6.502,
+     "end": 6.762
+    },
+    {
+     "w": "boʻladi",
+     "start": 6.802,
+     "end": 7.142
+    }
+   ]
+  },
+  {
+   "text": "Va, misol uchun, men koʻchaga chiqib ketsam, yoki boshqa kompyuterim boʻlsa, xuddi boshqa Claude'im boʻlsa, boshqa kompyuterim boʻlsa,",
+   "start": 7.242,
+   "end": 13.304,
+   "words": [
+    {
+     "w": "Va",
+     "start": 7.242,
+     "end": 7.342
+    },
+    {
+     "w": "misol",
+     "start": 7.722,
+     "end": 7.963
+    },
+    {
+     "w": "uchun",
+     "start": 7.983,
+     "end": 8.143
+    },
+    {
+     "w": "men",
+     "start": 8.183,
+     "end": 8.303
+    },
+    {
+     "w": "koʻchaga",
+     "start": 9.103,
+     "end": 9.423
+    },
+    {
+     "w": "chiqib",
+     "start": 9.483,
+     "end": 9.643
+    },
+    {
+     "w": "ketsam",
+     "start": 9.663,
+     "end": 9.963
+    },
+    {
+     "w": "yoki",
+     "start": 10.003,
+     "end": 10.163
+    },
+    {
+     "w": "boshqa",
+     "start": 10.223,
+     "end": 10.443
+    },
+    {
+     "w": "kompyuterim",
+     "start": 10.483,
+     "end": 10.903
+    },
+    {
+     "w": "boʻlsa",
+     "start": 10.923,
+     "end": 11.164
+    },
+    {
+     "w": "xuddi",
+     "start": 11.504,
+     "end": 11.664
+    },
+    {
+     "w": "boshqa",
+     "start": 11.664,
+     "end": 11.884
+    },
+    {
+     "w": "klodim",
+     "start": 11.884,
+     "end": 12.184
+    },
+    {
+     "w": "boʻlsa",
+     "start": 12.204,
+     "end": 12.404
+    },
+    {
+     "w": "boshqa",
+     "start": 12.524,
+     "end": 12.744
+    },
+    {
+     "w": "kompyuterim",
+     "start": 12.764,
+     "end": 13.104
+    },
+    {
+     "w": "boʻlsa",
+     "start": 13.124,
+     "end": 13.304
+    }
+   ]
+  },
+  {
+   "text": "app'da oʻzgartirmoqchi boʻlsam, boshqa funksiya qoʻshmoqchi boʻlsam, men uni oʻzgartirolmayman.",
+   "start": 13.564,
+   "end": 17.305,
+   "words": [
+    {
+     "w": "epda",
+     "start": 13.564,
+     "end": 13.804
+    },
+    {
+     "w": "oʻzgartirmoqchi",
+     "start": 13.864,
+     "end": 14.425
+    },
+    {
+     "w": "boʻlsam",
+     "start": 14.445,
+     "end": 14.725
+    },
+    {
+     "w": "boshqa",
+     "start": 14.785,
+     "end": 15.005
+    },
+    {
+     "w": "funksiya",
+     "start": 15.045,
+     "end": 15.265
+    },
+    {
+     "w": "qoʻshmoqchi",
+     "start": 15.305,
+     "end": 15.645
+    },
+    {
+     "w": "boʻlsam",
+     "start": 15.665,
+     "end": 15.945
+    },
+    {
+     "w": "men",
+     "start": 16.365,
+     "end": 16.505
+    },
+    {
+     "w": "uni",
+     "start": 16.545,
+     "end": 16.645
+    },
+    {
+     "w": "oʻzgartirolmayman",
+     "start": 16.685,
+     "end": 17.305
+    }
+   ]
+  },
+  {
+   "text": "Chunki hamma kodlar, hamma narsa mening kompyuterimning ichida, yaʼni local'da yashaydi.",
+   "start": 17.325,
+   "end": 21.587,
+   "words": [
+    {
+     "w": "Chunki",
+     "start": 17.325,
+     "end": 17.546
+    },
+    {
+     "w": "hamma",
+     "start": 17.586,
+     "end": 17.786
+    },
+    {
+     "w": "kodlar",
+     "start": 17.826,
+     "end": 18.046
+    },
+    {
+     "w": "hamma",
+     "start": 18.066,
+     "end": 18.246
+    },
+    {
+     "w": "narsa",
+     "start": 18.286,
+     "end": 18.506
+    },
+    {
+     "w": "mening",
+     "start": 18.846,
+     "end": 19.106
+    },
+    {
+     "w": "kompyuterimning",
+     "start": 19.126,
+     "end": 19.786
+    },
+    {
+     "w": "ichida",
+     "start": 20.186,
+     "end": 20.426
+    },
+    {
+     "w": "yani",
+     "start": 20.466,
+     "end": 20.687
+    },
+    {
+     "w": "lokalda",
+     "start": 20.727,
+     "end": 21.087
+    },
+    {
+     "w": "yashaydi",
+     "start": 21.127,
+     "end": 21.587
+    }
+   ]
+  },
+  {
+   "text": "Va ikkinchisi bor, bizda bu Cloud degan.",
+   "start": 21.887,
+   "end": 24.308,
+   "words": [
+    {
+     "w": "Va",
+     "start": 21.887,
+     "end": 21.947
+    },
+    {
+     "w": "ikkinchisi",
+     "start": 22.007,
+     "end": 22.347
+    },
+    {
+     "w": "bor",
+     "start": 22.367,
+     "end": 22.507
+    },
+    {
+     "w": "bizda",
+     "start": 22.587,
+     "end": 22.887
+    },
+    {
+     "w": "bu",
+     "start": 23.027,
+     "end": 23.127
+    },
+    {
+     "w": "klaud",
+     "start": 23.747,
+     "end": 24.028
+    },
+    {
+     "w": "degan",
+     "start": 24.068,
+     "end": 24.308
+    }
+   ]
+  },
+  {
+   "text": "Cloud'da yaʼni nima boʻladi?",
+   "start": 24.608,
+   "end": 25.708,
+   "words": [
+    {
+     "w": "klaudda",
+     "start": 24.608,
+     "end": 24.948
+    },
+    {
+     "w": "yani",
+     "start": 24.968,
+     "end": 25.168
+    },
+    {
+     "w": "nima",
+     "start": 25.248,
+     "end": 25.368
+    },
+    {
+     "w": "boʻladi",
+     "start": 25.428,
+     "end": 25.708
+    }
+   ]
+  },
+  {
+   "text": "Bu Claude'ning oʻzini cloud'ida yozadi.",
+   "start": 25.768,
+   "end": 28.949,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 25.768,
+     "end": 25.848
+    },
+    {
+     "w": "klodning",
+     "start": 26.368,
+     "end": 26.808
+    },
+    {
+     "w": "oʻzini",
+     "start": 26.968,
+     "end": 27.329
+    },
+    {
+     "w": "klaudida",
+     "start": 28.149,
+     "end": 28.629
+    },
+    {
+     "w": "yozadi",
+     "start": 28.669,
+     "end": 28.949
+    }
+   ]
+  },
+  {
+   "text": "Cloud'da yozadigan, misol uchun, aytaylik, siz qanaqadir bitta kod yozasiz, va ularning hammasi Anthropic'ning oʻzini serverida joylangan boʻladi.",
+   "start": 29.229,
+   "end": 36.091,
+   "words": [
+    {
+     "w": "klaudda",
+     "start": 29.229,
+     "end": 29.589
+    },
+    {
+     "w": "yozadigan",
+     "start": 29.649,
+     "end": 30.149
+    },
+    {
+     "w": "misol",
+     "start": 30.209,
+     "end": 30.45
+    },
+    {
+     "w": "uchun",
+     "start": 30.47,
+     "end": 30.63
+    },
+    {
+     "w": "aytaylik",
+     "start": 30.63,
+     "end": 31.03
+    },
+    {
+     "w": "siz",
+     "start": 31.09,
+     "end": 31.21
+    },
+    {
+     "w": "qanaqadir",
+     "start": 31.23,
+     "end": 31.57
+    },
+    {
+     "w": "bitta",
+     "start": 31.61,
+     "end": 31.77
+    },
+    {
+     "w": "kod",
+     "start": 31.83,
+     "end": 31.99
+    },
+    {
+     "w": "yozasiz",
+     "start": 32.01,
+     "end": 32.41
+    },
+    {
+     "w": "va",
+     "start": 32.47,
+     "end": 32.51
+    },
+    {
+     "w": "ularning",
+     "start": 32.57,
+     "end": 32.85
+    },
+    {
+     "w": "hammasi",
+     "start": 32.87,
+     "end": 33.27
+    },
+    {
+     "w": "antropikning",
+     "start": 33.811,
+     "end": 34.371
+    },
+    {
+     "w": "oʻzini",
+     "start": 34.451,
+     "end": 34.691
+    },
+    {
+     "w": "serverida",
+     "start": 34.771,
+     "end": 35.271
+    },
+    {
+     "w": "joylangan",
+     "start": 35.331,
+     "end": 35.751
+    },
+    {
+     "w": "boʻladi",
+     "start": 35.791,
+     "end": 36.091
+    }
+   ]
+  },
+  {
+   "text": "Siz qanaqadir app yasaysizmi, qanaqadir agentlar yasaysizmi, ularning hammasi Anthropic'ning oʻzida, oʻsha kodlar Anthropic'ning oʻzini serverining ichida yashayotgan boʻladi.",
+   "start": 36.311,
+   "end": 44.494,
+   "words": [
+    {
+     "w": "Siz",
+     "start": 36.311,
+     "end": 36.431
+    },
+    {
+     "w": "qanaqadir",
+     "start": 36.471,
+     "end": 36.832
+    },
+    {
+     "w": "ep",
+     "start": 36.912,
+     "end": 37.012
+    },
+    {
+     "w": "yasaysizmi",
+     "start": 37.052,
+     "end": 37.712
+    },
+    {
+     "w": "qanaqadir",
+     "start": 37.812,
+     "end": 38.192
+    },
+    {
+     "w": "agentlar",
+     "start": 38.272,
+     "end": 38.612
+    },
+    {
+     "w": "yasaysizmi",
+     "start": 38.632,
+     "end": 39.192
+    },
+    {
+     "w": "ularning",
+     "start": 39.492,
+     "end": 39.773
+    },
+    {
+     "w": "hammasi",
+     "start": 39.793,
+     "end": 40.193
+    },
+    {
+     "w": "antropikning",
+     "start": 40.233,
+     "end": 40.773
+    },
+    {
+     "w": "oʻzida",
+     "start": 40.833,
+     "end": 41.133
+    },
+    {
+     "w": "oʻsha",
+     "start": 41.233,
+     "end": 41.373
+    },
+    {
+     "w": "kodlar",
+     "start": 41.413,
+     "end": 41.613
+    },
+    {
+     "w": "antropikning",
+     "start": 41.673,
+     "end": 42.153
+    },
+    {
+     "w": "oʻzini",
+     "start": 42.173,
+     "end": 42.393
+    },
+    {
+     "w": "serverining",
+     "start": 42.453,
+     "end": 42.954
+    },
+    {
+     "w": "ichida",
+     "start": 43.014,
+     "end": 43.294
+    },
+    {
+     "w": "yashayotgan",
+     "start": 43.714,
+     "end": 44.234
+    },
+    {
+     "w": "boʻladi",
+     "start": 44.254,
+     "end": 44.494
+    }
+   ]
+  },
+  {
+   "text": "Va bu narsa Cloud deyiladi.",
+   "start": 44.554,
+   "end": 45.954,
+   "words": [
+    {
+     "w": "Va",
+     "start": 44.554,
+     "end": 44.594
+    },
+    {
+     "w": "bu",
+     "start": 44.694,
+     "end": 44.754
+    },
+    {
+     "w": "narsa",
+     "start": 44.814,
+     "end": 45.074
+    },
+    {
+     "w": "klaud",
+     "start": 45.374,
+     "end": 45.614
+    },
+    {
+     "w": "deyiladi",
+     "start": 45.634,
+     "end": 45.954
+    }
+   ]
+  },
+  {
+   "text": "Buning sizga foydasi nima, a?",
+   "start": 46.215,
+   "end": 47.355,
+   "words": [
+    {
+     "w": "Buning",
+     "start": 46.215,
+     "end": 46.415
+    },
+    {
+     "w": "sizga",
+     "start": 46.415,
+     "end": 46.595
+    },
+    {
+     "w": "foydasi",
+     "start": 46.655,
+     "end": 47.035
+    },
+    {
+     "w": "nima",
+     "start": 47.075,
+     "end": 47.275
+    },
+    {
+     "w": "a",
+     "start": 47.335,
+     "end": 47.355
+    }
+   ]
+  },
+  {
+   "text": "Yaʼni Cloud'da ishlat",
+   "start": 47.415,
+   "end": 48.655,
+   "words": [
+    {
+     "w": "yani",
+     "start": 47.415,
+     "end": 47.575
+    },
+    {
+     "w": "klaudda",
+     "start": 48.015,
+     "end": 48.435
+    },
+    {
+     "w": "ishlat",
+     "start": 48.455,
+     "end": 48.655
+    }
+   ]
+  }
+ ]
+}

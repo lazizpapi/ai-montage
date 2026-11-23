@@ -1,0 +1,431 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Bu esa, misol uchun, Cloud'da boʻlsa,",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "esa",
+"shown": "esa"
+},
+{
+"w": "misol",
+"shown": "misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "klaudda",
+"shown": "Cloud'da"
+},
+{
+"w": "boʻlsa",
+"shown": "boʻlsa"
+}
+]
+},
+{
+"text": "qachonki mana shu proyektni ulab qoʻysangiz, u mana shu Cloud'da bemalol ishlashi mumkin.",
+"words": [
+{
+"w": "qachonki",
+"shown": "qachonki"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "proektni",
+"shown": "proyektni"
+},
+{
+"w": "ulab",
+"shown": "ulab"
+},
+{
+"w": "qoʻysangiz",
+"shown": "qoʻysangiz"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "klaudda",
+"shown": "Cloud'da"
+},
+{
+"w": "bemalol",
+"shown": "bemalol"
+},
+{
+"w": "ishlashi",
+"shown": "ishlashi"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+}
+]
+},
+{
+"text": "Va bu shunisi bilan qulay.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "shunisi",
+"shown": "shunisi"
+},
+{
+"w": "bilan",
+"shown": "bilan"
+},
+{
+"w": "qulay",
+"shown": "qulay"
+}
+]
+},
+{
+"text": "Misol uchun, siz, misol uchun, menda ham Windows bor, va koʻchada Mac'im bilan yuraman.",
+"words": [
+{
+"w": "Misol",
+"shown": "Misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "misol",
+"shown": "misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "menda",
+"shown": "menda"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "vindovs",
+"shown": "Windows"
+},
+{
+"w": "bor",
+"shown": "bor"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "koʻchada",
+"shown": "koʻchada"
+},
+{
+"w": "makim",
+"shown": "Mac'im"
+},
+{
+"w": "bilan",
+"shown": "bilan"
+},
+{
+"w": "yuraman",
+"shown": "yuraman"
+}
+]
+},
+{
+"text": "Va asosan agar oʻsha Windows'da, Mac'imda qanaqadir bitta ish qilishim kerak boʻladigan boʻlsa, uni Cloud'da ishlataman,",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "asosan",
+"shown": "asosan"
+},
+{
+"w": "agar",
+"shown": "agar"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "vindovsda",
+"shown": "Windows'da"
+},
+{
+"w": "makimda",
+"shown": "Mac'imda"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "ish",
+"shown": "ish"
+},
+{
+"w": "qilishim",
+"shown": "qilishim"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "boʻladigan",
+"shown": "boʻladigan"
+},
+{
+"w": "boʻlsa",
+"shown": "boʻlsa"
+},
+{
+"w": "uni",
+"shown": "uni"
+},
+{
+"w": "klaudda",
+"shown": "Cloud'da"
+},
+{
+"w": "ishlataman",
+"shown": "ishlataman"
+}
+]
+},
+{
+"text": "yaʼni Anthropic'ning oʻzini serverida ishlaydi, hamma kodlar oʻshatta yashaydi.",
+"words": [
+{
+"w": "yani",
+"shown": "yaʼni"
+},
+{
+"w": "antropikning",
+"shown": "Anthropic'ning"
+},
+{
+"w": "oʻzini",
+"shown": "oʻzini"
+},
+{
+"w": "serverida",
+"shown": "serverida"
+},
+{
+"w": "ishlaydi",
+"shown": "ishlaydi"
+},
+{
+"w": "hamma",
+"shown": "hamma"
+},
+{
+"w": "kodlar",
+"shown": "kodlar"
+},
+{
+"w": "oʻshatta",
+"shown": "oʻshatta"
+},
+{
+"w": "yashaydi",
+"shown": "yashaydi"
+}
+]
+},
+{
+"text": "Men oʻzim koʻchaga chiqib, oʻshatdagi kodni yozdirib ketaveraman.",
+"words": [
+{
+"w": "Men",
+"shown": "Men"
+},
+{
+"w": "oʻzim",
+"shown": "oʻzim"
+},
+{
+"w": "koʻchaga",
+"shown": "koʻchaga"
+},
+{
+"w": "chiqib",
+"shown": "chiqib"
+},
+{
+"w": "oʻshatdagi",
+"shown": "oʻshatdagi"
+},
+{
+"w": "kodni",
+"shown": "kodni"
+},
+{
+"w": "yozdirib",
+"shown": "yozdirib"
+},
+{
+"w": "ketaveraman",
+"shown": "ketaveraman"
+}
+]
+},
+{
+"text": "Bu xuddi shunaqa narsa.",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "xuddi",
+"shown": "xuddi"
+},
+{
+"w": "shunaqa",
+"shown": "shunaqa"
+},
+{
+"w": "narsa",
+"shown": "narsa"
+}
+]
+},
+{
+"text": "Bu koʻproq GitHub bilan bogʻliq, u haqida keyingi darslarimizda tanishib chiqamiz.",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "koʻproq",
+"shown": "koʻproq"
+},
+{
+"w": "githab",
+"shown": "GitHub"
+},
+{
+"w": "bilan",
+"shown": "bilan"
+},
+{
+"w": "bogʻliq",
+"shown": "bogʻliq"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "haqida",
+"shown": "haqida"
+},
+{
+"w": "keyingi",
+"shown": "keyingi"
+},
+{
+"w": "darslarimizda",
+"shown": "darslarimizda"
+},
+{
+"w": "tanishib",
+"shown": "tanishib"
+},
+{
+"w": "chiqamiz",
+"shown": "chiqamiz"
+}
+]
+},
+{
+"text": "GitHub boʻyicha esa hozircha mana shu narsa yetadi.",
+"words": [
+{
+"w": "githab",
+"shown": "GitHub"
+},
+{
+"w": "boʻyicha",
+"shown": "boʻyicha"
+},
+{
+"w": "esa",
+"shown": "esa"
+},
+{
+"w": "hozircha",
+"shown": "hozircha"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "narsa",
+"shown": "narsa"
+},
+{
+"w": "yetadi",
+"shown": "yetadi"
+}
+]
+}
+]
+}

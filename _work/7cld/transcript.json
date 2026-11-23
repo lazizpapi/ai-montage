@@ -1,0 +1,288 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Bu sizga nima foydasi tegishi mumkin? Bu shunaqa avtomatizatsiya.",
+   "start": 0.44,
+   "end": 3.881,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 0.44,
+     "end": 0.52
+    },
+    {
+     "w": "sizga",
+     "start": 0.86,
+     "end": 1.08
+    },
+    {
+     "w": "nima",
+     "start": 1.14,
+     "end": 1.3
+    },
+    {
+     "w": "foydasi",
+     "start": 1.54,
+     "end": 1.901
+    },
+    {
+     "w": "tegishi",
+     "start": 1.941,
+     "end": 2.221
+    },
+    {
+     "w": "mumkin",
+     "start": 2.221,
+     "end": 2.541
+    },
+    {
+     "w": "Bu",
+     "start": 2.641,
+     "end": 2.701
+    },
+    {
+     "w": "shunaqa",
+     "start": 2.801,
+     "end": 3.061
+    },
+    {
+     "w": "aftamatizatsiya",
+     "start": 3.141,
+     "end": 3.881
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun, har kuni ertalab soat yettida mana mening kalendarimni tekshir degan mana shunaqa zadacha berib qoʻysam, yaʼni vazifa bersam,",
+   "start": 4.241,
+   "end": 11.043,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 4.241,
+     "end": 4.501
+    },
+    {
+     "w": "uchun",
+     "start": 4.561,
+     "end": 4.741
+    },
+    {
+     "w": "har",
+     "start": 4.801,
+     "end": 4.981
+    },
+    {
+     "w": "kuni",
+     "start": 5.041,
+     "end": 5.181
+    },
+    {
+     "w": "ertalab",
+     "start": 5.301,
+     "end": 5.702
+    },
+    {
+     "w": "soat",
+     "start": 5.742,
+     "end": 5.962
+    },
+    {
+     "w": "yettida",
+     "start": 6.022,
+     "end": 6.382
+    },
+    {
+     "w": "mana",
+     "start": 6.482,
+     "end": 6.602
+    },
+    {
+     "w": "mani",
+     "start": 6.622,
+     "end": 6.722
+    },
+    {
+     "w": "kalendarimi",
+     "start": 6.762,
+     "end": 7.362
+    },
+    {
+     "w": "tekshir",
+     "start": 7.442,
+     "end": 7.802
+    },
+    {
+     "w": "degan",
+     "start": 7.902,
+     "end": 8.122
+    },
+    {
+     "w": "mana",
+     "start": 8.162,
+     "end": 8.382
+    },
+    {
+     "w": "shunaqa",
+     "start": 8.682,
+     "end": 8.902
+    },
+    {
+     "w": "zadachi",
+     "start": 8.942,
+     "end": 9.263
+    },
+    {
+     "w": "berib",
+     "start": 9.303,
+     "end": 9.443
+    },
+    {
+     "w": "qoʻysam",
+     "start": 9.483,
+     "end": 9.783
+    },
+    {
+     "w": "yaʼni",
+     "start": 10.103,
+     "end": 10.263
+    },
+    {
+     "w": "vazifa",
+     "start": 10.343,
+     "end": 10.663
+    },
+    {
+     "w": "bersam",
+     "start": 10.723,
+     "end": 11.043
+    }
+   ]
+  },
+  {
+   "text": "bu har kuni, nima, men uygʻonmasimdan Claude oʻzi avtomatik tarzda uygʻonib, kalendarimni tekshiradi.",
+   "start": 11.323,
+   "end": 15.764,
+   "words": [
+    {
+     "w": "bu",
+     "start": 11.323,
+     "end": 11.383
+    },
+    {
+     "w": "har",
+     "start": 11.443,
+     "end": 11.643
+    },
+    {
+     "w": "kuni",
+     "start": 11.703,
+     "end": 11.883
+    },
+    {
+     "w": "nima",
+     "start": 11.883,
+     "end": 12.063
+    },
+    {
+     "w": "men",
+     "start": 12.063,
+     "end": 12.143
+    },
+    {
+     "w": "uygʻonmasimdan",
+     "start": 12.223,
+     "end": 12.844
+    },
+    {
+     "w": "klod",
+     "start": 12.924,
+     "end": 13.164
+    },
+    {
+     "w": "oʻzi",
+     "start": 13.224,
+     "end": 13.364
+    },
+    {
+     "w": "avtomatik",
+     "start": 13.424,
+     "end": 13.784
+    },
+    {
+     "w": "tarzda",
+     "start": 13.844,
+     "end": 14.104
+    },
+    {
+     "w": "uygʻonib",
+     "start": 14.164,
+     "end": 14.584
+    },
+    {
+     "w": "kalendarimi",
+     "start": 14.824,
+     "end": 15.324
+    },
+    {
+     "w": "tekshiradi",
+     "start": 15.364,
+     "end": 15.764
+    }
+   ]
+  },
+  {
+   "text": "Yaʼni nima ish qilishim kerak, bugun qanaqa qatilanlarim bor.",
+   "start": 15.784,
+   "end": 18.145,
+   "words": [
+    {
+     "w": "Yaʼni",
+     "start": 15.784,
+     "end": 15.924
+    },
+    {
+     "w": "nima",
+     "start": 16.124,
+     "end": 16.285
+    },
+    {
+     "w": "ish",
+     "start": 16.325,
+     "end": 16.385
+    },
+    {
+     "w": "qilishim",
+     "start": 16.405,
+     "end": 16.685
+    },
+    {
+     "w": "gire",
+     "start": 16.725,
+     "end": 16.905
+    },
+    {
+     "w": "bugun",
+     "start": 17.045,
+     "end": 17.225
+    },
+    {
+     "w": "qanaqa",
+     "start": 17.265,
+     "end": 17.485
+    },
+    {
+     "w": "qatilanlarim",
+     "start": 17.485,
+     "end": 17.985
+    },
+    {
+     "w": "bor",
+     "start": 18.025,
+     "end": 18.145
+    }
+   ]
+  }
+ ]
+}

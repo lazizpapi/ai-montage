@@ -1,0 +1,216 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Axir, Google'da ham bu narsa bor, Google'da bu funksiyani yoqish orqali, siz nimadirni poisk qilib koʻrsangiz, yaʼni izlab koʻrsangiz, oʻsha yozgan narsalaringiz, kirgan websaytlaringiz hech qanaqa oʻzining xotirasida saqlanib qolmaydi.",
+"words": [
+{
+"w": "Axir",
+"shown": "Axir"
+},
+{
+"w": "gugulda",
+"shown": "Google'da"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "narsa",
+"shown": "narsa"
+},
+{
+"w": "bor",
+"shown": "bor"
+},
+{
+"w": "gugulda",
+"shown": "Google'da"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "funksiyani",
+"shown": "funksiyani"
+},
+{
+"w": "yoqish",
+"shown": "yoqish"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "nimadirni",
+"shown": "nimadirni"
+},
+{
+"w": "poisk",
+"shown": "poisk"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "koʻrsangiz",
+"shown": "koʻrsangiz"
+},
+{
+"w": "yaʼni",
+"shown": "yaʼni"
+},
+{
+"w": "izlab",
+"shown": "izlab"
+},
+{
+"w": "koʻrsangiz",
+"shown": "koʻrsangiz"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "yozgan",
+"shown": "yozgan"
+},
+{
+"w": "narsalaringiz",
+"shown": "narsalaringiz"
+},
+{
+"w": "kirgan",
+"shown": "kirgan"
+},
+{
+"w": "vebsaytlaringiz",
+"shown": "websaytlaringiz"
+},
+{
+"w": "hech",
+"shown": "hech"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "oʻzining",
+"shown": "oʻzining"
+},
+{
+"w": "xotirasida",
+"shown": "xotirasida"
+},
+{
+"w": "saqlanib",
+"shown": "saqlanib"
+},
+{
+"w": "qolmaydi",
+"shown": "qolmaydi"
+}
+]
+},
+{
+"text": "Va inkognito rejimi ham xuddi shunaqa.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "inkognito",
+"shown": "inkognito"
+},
+{
+"w": "rejimi",
+"shown": "rejimi"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "xuddi",
+"shown": "xuddi"
+},
+{
+"w": "shunaqa",
+"shown": "shunaqa"
+}
+]
+},
+{
+"text": "Misal uchun, siz bu yerda har qanaqa narsani soʻrashingiz mumkin, misal uchun, deylik...",
+"words": [
+{
+"w": "Misal",
+"shown": "Misal"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "yerda",
+"shown": "yerda"
+},
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "narsani",
+"shown": "narsani"
+},
+{
+"w": "soʻrashingiz",
+"shown": "soʻrashingiz"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+},
+{
+"w": "misal",
+"shown": "misal"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "deylik",
+"shown": "deylik"
+}
+]
+}
+]
+}

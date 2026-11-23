@@ -1,0 +1,949 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Bilasizmi, Claude sizning kompyuteringizni toʻliq boshqarib, uning ichidagi hamma fayllarni yoki ilovalarni ichiga kirib, tugmalarni bemalol bosa oladi.",
+"words": [
+{
+"w": "Bilasizmi",
+"shown": "Bilasizmi"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "sizning",
+"shown": "sizning"
+},
+{
+"w": "kompyuteringizni",
+"shown": "kompyuteringizni"
+},
+{
+"w": "toʻliq",
+"shown": "toʻliq"
+},
+{
+"w": "boshqarib",
+"shown": "boshqarib"
+},
+{
+"w": "uning",
+"shown": "uning"
+},
+{
+"w": "ichidagi",
+"shown": "ichidagi"
+},
+{
+"w": "hamma",
+"shown": "hamma"
+},
+{
+"w": "fayllarni",
+"shown": "fayllarni"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "ilovalarni",
+"shown": "ilovalarni"
+},
+{
+"w": "ichiga",
+"shown": "ichiga"
+},
+{
+"w": "kirib",
+"shown": "kirib"
+},
+{
+"w": "tugmalarni",
+"shown": "tugmalarni"
+},
+{
+"w": "bemalol",
+"shown": "bemalol"
+},
+{
+"w": "bosa",
+"shown": "bosa"
+},
+{
+"w": "oladi",
+"shown": "oladi"
+}
+]
+},
+{
+"text": "Va bu darsimizda biz Computer Use, yaʼni Claude kompyuteringizni toʻliq boshqaradigan funksiya bilan tanishib oʻtamiz.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "darsimizda",
+"shown": "darsimizda"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "kompyuter",
+"shown": "Computer"
+},
+{
+"w": "yuz",
+"shown": "Use"
+},
+{
+"w": "yaʼni",
+"shown": "yaʼni"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "kompyuteringizni",
+"shown": "kompyuteringizni"
+},
+{
+"w": "toʻliq",
+"shown": "toʻliq"
+},
+{
+"w": "boshqaradigan",
+"shown": "boshqaradigan"
+},
+{
+"w": "funksiya",
+"shown": "funksiya"
+},
+{
+"w": "bilan",
+"shown": "bilan"
+},
+{
+"w": "tanishib",
+"shown": "tanishib"
+},
+{
+"w": "oʻtamiz",
+"shown": "oʻtamiz"
+}
+]
+},
+{
+"text": "Xoʻp, bu funksiyaning oʻzi sizga qachon va qanaqa foydasi boʻladi?",
+"words": [
+{
+"w": "Xoʻp",
+"shown": "Xoʻp"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "funksiyaning",
+"shown": "funksiyaning"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "qachon",
+"shown": "qachon"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "foydasi",
+"shown": "foydasi"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Misol uchun, deylik, siz kompyuterdan koʻp holatlarda foydalanadigan odamsiz, kundalik sharoitda kompyuterga kirib, oʻzingizning ishingizni qaysidir bitta dasturda bajarasiz.",
+"words": [
+{
+"w": "Misol",
+"shown": "Misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "deylik",
+"shown": "deylik"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "kompyuterdan",
+"shown": "kompyuterdan"
+},
+{
+"w": "koʻp",
+"shown": "koʻp"
+},
+{
+"w": "holatlarda",
+"shown": "holatlarda"
+},
+{
+"w": "foydalanadigan",
+"shown": "foydalanadigan"
+},
+{
+"w": "odamsiz",
+"shown": "odamsiz"
+},
+{
+"w": "kundalik",
+"shown": "kundalik"
+},
+{
+"w": "sharoitda",
+"shown": "sharoitda"
+},
+{
+"w": "kompyuterga",
+"shown": "kompyuterga"
+},
+{
+"w": "kirib",
+"shown": "kirib"
+},
+{
+"w": "oʻzingizning",
+"shown": "oʻzingizning"
+},
+{
+"w": "ishingizni",
+"shown": "ishingizni"
+},
+{
+"w": "qaysidir",
+"shown": "qaysidir"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "dasturda",
+"shown": "dasturda"
+},
+{
+"w": "bajarasiz",
+"shown": "bajarasiz"
+}
+]
+},
+{
+"text": "Va shu sababli sizda oʻsha dasturda qanaqadir bitta muammo chiqishi mumkin.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "sababli",
+"shown": "sababli"
+},
+{
+"w": "sizda",
+"shown": "sizda"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "dasturda",
+"shown": "dasturda"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "muammo",
+"shown": "muammo"
+},
+{
+"w": "chiqishi",
+"shown": "chiqishi"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+}
+]
+},
+{
+"text": "Deylik Premiere'da, Premiere Pro montajyorsiz, va Premiere Pro ilovasida sizda qanaqadir bitta muammo chiqdi.",
+"words": [
+{
+"w": "Deylik",
+"shown": "Deylik"
+},
+{
+"w": "premyerda",
+"shown": "Premiere'da"
+},
+{
+"w": "premyer",
+"shown": "Premiere"
+},
+{
+"w": "pro",
+"shown": "Pro"
+},
+{
+"w": "montajyorsiz",
+"shown": "montajyorsiz"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "premyer",
+"shown": "Premiere"
+},
+{
+"w": "pro",
+"shown": "Pro"
+},
+{
+"w": "ilovasida",
+"shown": "ilovasida"
+},
+{
+"w": "sizda",
+"shown": "sizda"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "muammo",
+"shown": "muammo"
+},
+{
+"w": "chiqdi",
+"shown": "chiqdi"
+}
+]
+},
+{
+"text": "Oʻshanaqa muammolarni biz koʻp holatlarda nima qilamiz?",
+"words": [
+{
+"w": "Oʻshanaqa",
+"shown": "Oʻshanaqa"
+},
+{
+"w": "muammolarni",
+"shown": "muammolarni"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "koʻp",
+"shown": "koʻp"
+},
+{
+"w": "holatlarda",
+"shown": "holatlarda"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "qilamiz",
+"shown": "qilamiz"
+}
+]
+},
+{
+"text": "Screenshot qilamiz-da, screenshot qilgandan keyin yoki YouTube'dan soʻraymiz-da, yoki oʻsha AI chatimizga beramiz-da,",
+"words": [
+{
+"w": "skrinshot",
+"shown": "Screenshot"
+},
+{
+"w": "qilamizda",
+"shown": "qilamiz-da"
+},
+{
+"w": "skrinshot",
+"shown": "screenshot"
+},
+{
+"w": "qilgandan",
+"shown": "qilgandan"
+},
+{
+"w": "keyin",
+"shown": "keyin"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "yutubdan",
+"shown": "YouTube'dan"
+},
+{
+"w": "soʻraymizda",
+"shown": "soʻraymiz-da"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "eyay",
+"shown": "AI"
+},
+{
+"w": "chatimizga",
+"shown": "chatimizga"
+},
+{
+"w": "beramizda",
+"shown": "beramiz-da"
+}
+]
+},
+{
+"text": "mana shuni qanaqa toʻgʻrilash mumkin deb, oʻzimiz bittalab toʻgʻrilashga harakat qilamiz-da.",
+"words": [
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shuni",
+"shown": "shuni"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "toʻgʻrilash",
+"shown": "toʻgʻrilash"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+},
+{
+"w": "deb",
+"shown": "deb"
+},
+{
+"w": "oʻzimiz",
+"shown": "oʻzimiz"
+},
+{
+"w": "bittalab",
+"shown": "bittalab"
+},
+{
+"w": "toʻgʻrilashga",
+"shown": "toʻgʻrilashga"
+},
+{
+"w": "harakat",
+"shown": "harakat"
+},
+{
+"w": "qilamizda",
+"shown": "qilamiz-da"
+}
+]
+},
+{
+"text": "Yoki misol uchun siz targetolog boʻlasiz, yoki boshqa qanaqadir soha kasb egasi boʻlasiz, biror ilovadan foydalanasiz,",
+"words": [
+{
+"w": "Yoki",
+"shown": "Yoki"
+},
+{
+"w": "misol",
+"shown": "misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "targetolog",
+"shown": "targetolog"
+},
+{
+"w": "boʻlasiz",
+"shown": "boʻlasiz"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "boshqa",
+"shown": "boshqa"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "soha",
+"shown": "soha"
+},
+{
+"w": "kasb",
+"shown": "kasb"
+},
+{
+"w": "egasi",
+"shown": "egasi"
+},
+{
+"w": "boʻlasiz",
+"shown": "boʻlasiz"
+},
+{
+"w": "biror",
+"shown": "biror"
+},
+{
+"w": "ilovadan",
+"shown": "ilovadan"
+},
+{
+"w": "foydalanasiz",
+"shown": "foydalanasiz"
+}
+]
+},
+{
+"text": "misol uchun targetologlar Meta'dan foydalanib, oʻshatda ishlaydi.",
+"words": [
+{
+"w": "misol",
+"shown": "misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "targetologlar",
+"shown": "targetologlar"
+},
+{
+"w": "metadan",
+"shown": "Meta'dan"
+},
+{
+"w": "foydalanib",
+"shown": "foydalanib"
+},
+{
+"w": "oʻshatda",
+"shown": "oʻshatda"
+},
+{
+"w": "ishlaydi",
+"shown": "ishlaydi"
+}
+]
+},
+{
+"text": "Va oʻshatda qanaqadir xatolik boʻlganda, koʻp holatlarda ular screenshot qilib, sunʼiy intellektdan soʻraydi, yoki YouTube'dan soʻraydi.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "oʻshatda",
+"shown": "oʻshatda"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "xatolik",
+"shown": "xatolik"
+},
+{
+"w": "boʻlganda",
+"shown": "boʻlganda"
+},
+{
+"w": "koʻp",
+"shown": "koʻp"
+},
+{
+"w": "holatlarda",
+"shown": "holatlarda"
+},
+{
+"w": "ular",
+"shown": "ular"
+},
+{
+"w": "skrinshot",
+"shown": "screenshot"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektdan",
+"shown": "intellektdan"
+},
+{
+"w": "soʻraydi",
+"shown": "soʻraydi"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "yutubdan",
+"shown": "YouTube'dan"
+},
+{
+"w": "soʻraydi",
+"shown": "soʻraydi"
+}
+]
+},
+{
+"text": "Va bu muammoni biz bitta Claude sunʼiy intellektini kompyuterimizni toʻliq boshqarishga qoʻyib berganimiz orqali yechsa boʻladi.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "muammoni",
+"shown": "muammoni"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektini",
+"shown": "intellektini"
+},
+{
+"w": "kompyuterimizni",
+"shown": "kompyuterimizni"
+},
+{
+"w": "toʻliq",
+"shown": "toʻliq"
+},
+{
+"w": "boshqarishga",
+"shown": "boshqarishga"
+},
+{
+"w": "qoʻyib",
+"shown": "qoʻyib"
+},
+{
+"w": "berganimiz",
+"shown": "berganimiz"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "yechsa",
+"shown": "yechsa"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Xoʻp, oʻsha funksiyadan foydalanish uchun sizga birinchi navbatda u funksiyani oʻzingizning Claude'ingizdan yoqib olishingiz kerak, chunki u odatiy holatda oʻchiq turadi.",
+"words": [
+{
+"w": "Xoʻp",
+"shown": "Xoʻp"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "funksiyadan",
+"shown": "funksiyadan"
+},
+{
+"w": "foydalanish",
+"shown": "foydalanish"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "birinchi",
+"shown": "birinchi"
+},
+{
+"w": "navbatda",
+"shown": "navbatda"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "funksiyani",
+"shown": "funksiyani"
+},
+{
+"w": "oʻzingizning",
+"shown": "oʻzingizning"
+},
+{
+"w": "klodingizdan",
+"shown": "Claude'ingizdan"
+},
+{
+"w": "yoqib",
+"shown": "yoqib"
+},
+{
+"w": "olishingiz",
+"shown": "olishingiz"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "chunki",
+"shown": "chunki"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "odatiy",
+"shown": "odatiy"
+},
+{
+"w": "holatda",
+"shown": "holatda"
+},
+{
+"w": "oʻchiq",
+"shown": "oʻchiq"
+},
+{
+"w": "turadi",
+"shown": "turadi"
+}
+]
+},
+{
+"text": "Hozir man sizga birinchi ingliz tilidagi Claude'ni qanaqa yoqilishini koʻrsatsam, keyin rus tilidagini koʻrsatsam, chunki ikkalasining joylashuvi ikki xil.",
+"words": [
+{
+"w": "Hozir",
+"shown": "Hozir"
+},
+{
+"w": "man",
+"shown": "man"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "birinchi",
+"shown": "birinchi"
+},
+{
+"w": "ingliz",
+"shown": "ingliz"
+},
+{
+"w": "tilidagi",
+"shown": "tilidagi"
+},
+{
+"w": "klodni",
+"shown": "Claude'ni"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "yoqilishini",
+"shown": "yoqilishini"
+},
+{
+"w": "koʻrsatsam",
+"shown": "koʻrsatsam"
+},
+{
+"w": "keyin",
+"shown": "keyin"
+},
+{
+"w": "rus",
+"shown": "rus"
+},
+{
+"w": "tilidagini",
+"shown": "tilidagini"
+},
+{
+"w": "koʻrsatsam",
+"shown": "koʻrsatsam"
+},
+{
+"w": "chunki",
+"shown": "chunki"
+},
+{
+"w": "ikkalasining",
+"shown": "ikkalasining"
+},
+{
+"w": "joylashuvi",
+"shown": "joylashuvi"
+},
+{
+"w": "ikki",
+"shown": "ikki"
+},
+{
+"w": "xil",
+"shown": "xil"
+}
+]
+},
+{
+"text": "Hozir man sizga",
+"words": [
+{
+"w": "Hozir",
+"shown": "Hozir"
+},
+{
+"w": "man",
+"shown": "man"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+}
+]
+}
+]
+}

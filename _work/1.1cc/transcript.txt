@@ -1,0 +1,249 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.10–0:06.84] Bilasizmi, Claude sizning kompyuteringizni toʻliq boshqarib, uning ichidagi hamma fayllarni yoki ilovalarni ichiga kirib, tugmalarni bemalol bosa oladi.
+[0:00.10–0:00.44] Bilasizmi
+[0:00.50–0:00.70] klod
+[0:00.74–0:00.94] sizning
+[0:00.94–0:01.48] kompyuteringizni
+[0:01.58–0:01.86] toʻliq
+[0:01.90–0:02.36] boshqarib
+[0:02.52–0:02.62] uning
+[0:02.62–0:02.98] ichidagi
+[0:03.00–0:03.22] hamma
+[0:03.30–0:03.80] fayllarni
+[0:03.88–0:04.10] yoki
+[0:04.20–0:04.54] ilovalarni
+[0:04.62–0:04.86] ichiga
+[0:04.92–0:05.10] kirib
+[0:05.18–0:05.72] tugmalarni
+[0:05.86–0:06.30] bemalol
+[0:06.34–0:06.52] bosa
+[0:06.58–0:06.84] oladi
+
+## [0:07.04–0:12.10] Va bu darsimizda biz Computer Use, yaʼni Claude kompyuteringizni toʻliq boshqaradigan funksiya bilan tanishib oʻtamiz.
+[0:07.04–0:07.10] Va
+[0:07.14–0:07.20] bu
+[0:07.24–0:07.80] darsimizda
+[0:07.88–0:08.00] biz
+[0:08.14–0:08.56] kompyuter
+[0:08.62–0:08.78] yuz
+[0:08.84–0:09.00] yaʼni
+[0:09.10–0:09.42] klod
+[0:09.50–0:10.02] kompyuteringizni
+[0:10.06–0:10.32] toʻliq
+[0:10.36–0:10.88] boshqaradigan
+[0:10.92–0:11.18] funksiya
+[0:11.20–0:11.40] bilan
+[0:11.44–0:11.74] tanishib
+[0:11.78–0:12.10] oʻtamiz
+
+## [0:12.30–0:14.92] Xoʻp, bu funksiyaning oʻzi sizga qachon va qanaqa foydasi boʻladi?
+[0:12.30–0:12.44] Xoʻp
+[0:12.46–0:12.54] bu
+[0:12.60–0:13.04] funksiyaning
+[0:13.06–0:13.22] oʻzi
+[0:13.28–0:13.48] sizga
+[0:13.52–0:13.86] qachon
+[0:13.92–0:13.96] va
+[0:14.02–0:14.26] qanaqa
+[0:14.30–0:14.62] foydasi
+[0:14.64–0:14.92] boʻladi
+
+## [0:15.50–0:23.98] Misol uchun, deylik, siz kompyuterdan koʻp holatlarda foydalanadigan odamsiz, kundalik sharoitda kompyuterga kirib, oʻzingizning ishingizni qaysidir bitta dasturda bajarasiz.
+[0:15.50–0:15.74] Misol
+[0:15.76–0:15.92] uchun
+[0:15.94–0:16.16] deylik
+[0:16.20–0:16.36] siz
+[0:16.46–0:17.00] kompyuterdan
+[0:17.10–0:17.28] koʻp
+[0:17.32–0:17.76] holatlarda
+[0:17.80–0:18.48] foydalanadigan
+[0:18.56–0:19.00] odamsiz
+[0:19.08–0:19.44] kundalik
+[0:19.48–0:19.86] sharoitda
+[0:20.44–0:20.86] kompyuterga
+[0:20.92–0:21.14] kirib
+[0:21.26–0:21.64] oʻzingizning
+[0:21.72–0:22.10] ishingizni
+[0:22.26–0:22.56] qaysidir
+[0:22.60–0:22.76] bitta
+[0:22.80–0:23.24] dasturda
+[0:23.30–0:23.98] bajarasiz
+
+## [0:24.14–0:27.80] Va shu sababli sizda oʻsha dasturda qanaqadir bitta muammo chiqishi mumkin.
+[0:24.14–0:24.20] Va
+[0:24.30–0:24.42] shu
+[0:24.58–0:24.96] sababli
+[0:25.04–0:25.30] sizda
+[0:25.36–0:25.52] oʻsha
+[0:25.56–0:25.98] dasturda
+[0:26.04–0:26.42] qanaqadir
+[0:26.46–0:26.64] bitta
+[0:26.70–0:26.98] muammo
+[0:27.12–0:27.52] chiqishi
+[0:27.56–0:27.80] mumkin
+
+## [0:28.10–0:33.15] Deylik Premiere'da, Premiere Pro montajyorsiz, va Premiere Pro ilovasida sizda qanaqadir bitta muammo chiqdi.
+[0:28.10–0:28.32] Deylik
+[0:28.36–0:28.82] premyerda
+[0:29.00–0:29.26] premyer
+[0:29.32–0:29.48] pro
+[0:29.72–0:30.28] montajyorsiz
+[0:30.32–0:30.38] va
+[0:30.44–0:30.72] premyer
+[0:30.76–0:30.90] pro
+[0:31.20–0:31.68] ilovasida
+[0:31.76–0:31.92] sizda
+[0:31.96–0:32.26] qanaqadir
+[0:32.30–0:32.44] bitta
+[0:32.48–0:32.73] muammo
+[0:32.77–0:33.15] chiqdi
+
+## [0:33.56–0:35.98] Oʻshanaqa muammolarni biz koʻp holatlarda nima qilamiz?
+[0:33.56–0:33.88] Oʻshanaqa
+[0:33.92–0:34.45] muammolarni
+[0:34.51–0:34.62] biz
+[0:34.74–0:34.88] koʻp
+[0:34.92–0:35.41] holatlarda
+[0:35.47–0:35.60] nima
+[0:35.65–0:35.98] qilamiz
+
+## [0:36.83–0:43.33] Screenshot qilamiz-da, screenshot qilgandan keyin yoki YouTube'dan soʻraymiz-da, yoki oʻsha AI chatimizga beramiz-da,
+[0:36.83–0:37.20] skrinshot
+[0:37.23–0:37.78] qilamizda
+[0:37.88–0:38.24] skrinshot
+[0:38.28–0:38.77] qilgandan
+[0:38.80–0:39.02] keyin
+[0:39.81–0:40.01] yoki
+[0:40.05–0:40.39] yutubdan
+[0:40.43–0:40.79] soʻraymizda
+[0:40.85–0:41.07] yoki
+[0:41.17–0:41.37] oʻsha
+[0:41.85–0:42.11] eyay
+[0:42.35–0:42.85] chatimizga
+[0:42.91–0:43.33] beramizda
+
+## [0:43.63–0:46.77] mana shuni qanaqa toʻgʻrilash mumkin deb, oʻzimiz bittalab toʻgʻrilashga harakat qilamiz-da.
+[0:43.63–0:43.77] mana
+[0:43.79–0:43.93] shuni
+[0:43.97–0:44.19] qanaqa
+[0:44.21–0:44.51] toʻgʻrilash
+[0:44.53–0:44.73] mumkin
+[0:44.75–0:44.87] deb
+[0:44.95–0:45.21] oʻzimiz
+[0:45.33–0:45.67] bittalab
+[0:45.69–0:46.09] toʻgʻrilashga
+[0:46.13–0:46.39] harakat
+[0:46.41–0:46.77] qilamizda
+
+## [0:47.13–0:52.81] Yoki misol uchun siz targetolog boʻlasiz, yoki boshqa qanaqadir soha kasb egasi boʻlasiz, biror ilovadan foydalanasiz,
+[0:47.13–0:47.29] Yoki
+[0:47.33–0:47.53] misol
+[0:47.57–0:47.71] uchun
+[0:47.73–0:47.85] siz
+[0:47.89–0:48.43] targetolog
+[0:48.47–0:48.75] boʻlasiz
+[0:48.79–0:48.93] yoki
+[0:48.97–0:49.21] boshqa
+[0:49.25–0:49.63] qanaqadir
+[0:50.31–0:50.55] soha
+[0:50.63–0:50.87] kasb
+[0:50.99–0:51.25] egasi
+[0:51.25–0:51.73] boʻlasiz
+[0:51.75–0:51.91] biror
+[0:51.95–0:52.31] ilovadan
+[0:52.33–0:52.81] foydalanasiz
+
+## [0:52.81–0:56.03] misol uchun targetologlar Meta'dan foydalanib, oʻshatda ishlaydi.
+[0:52.81–0:53.05] misol
+[0:53.07–0:53.23] uchun
+[0:53.53–0:54.19] targetologlar
+[0:54.31–0:54.85] metadan
+[0:54.91–0:55.41] foydalanib
+[0:55.45–0:55.69] oʻshatda
+[0:55.71–0:56.03] ishlaydi
+
+## [0:56.35–1:01.93] Va oʻshatda qanaqadir xatolik boʻlganda, koʻp holatlarda ular screenshot qilib, sunʼiy intellektdan soʻraydi, yoki YouTube'dan soʻraydi.
+[0:56.35–0:56.39] Va
+[0:56.43–0:56.67] oʻshatda
+[0:56.71–0:57.05] qanaqadir
+[0:57.09–0:57.45] xatolik
+[0:57.57–0:57.95] boʻlganda
+[0:58.31–0:58.45] koʻp
+[0:58.49–0:58.97] holatlarda
+[0:59.07–0:59.21] ular
+[0:59.25–0:59.71] skrinshot
+[0:59.77–1:00.05] qilib
+[1:00.11–1:00.29] sunʼiy
+[1:00.29–1:00.67] intellektdan
+[1:00.71–1:01.01] soʻraydi
+[1:01.05–1:01.21] yoki
+[1:01.25–1:01.59] yutubdan
+[1:01.61–1:01.93] soʻraydi
+
+## [1:02.87–1:10.45] Va bu muammoni biz bitta Claude sunʼiy intellektini kompyuterimizni toʻliq boshqarishga qoʻyib berganimiz orqali yechsa boʻladi.
+[1:02.87–1:02.93] Va
+[1:03.03–1:03.11] bu
+[1:03.83–1:04.23] muammoni
+[1:04.29–1:04.39] biz
+[1:04.49–1:04.73] bitta
+[1:04.91–1:05.13] klod
+[1:05.17–1:05.37] sunʼiy
+[1:05.37–1:05.87] intellektini
+[1:05.95–1:06.53] kompyuterimizni
+[1:06.85–1:07.11] toʻliq
+[1:07.13–1:07.63] boshqarishga
+[1:08.17–1:08.39] qoʻyib
+[1:08.41–1:08.77] berganimiz
+[1:09.03–1:09.37] orqali
+[1:09.81–1:10.09] yechsa
+[1:10.15–1:10.45] boʻladi
+
+## [1:10.63–1:17.77] Xoʻp, oʻsha funksiyadan foydalanish uchun sizga birinchi navbatda u funksiyani oʻzingizning Claude'ingizdan yoqib olishingiz kerak, chunki u odatiy holatda oʻchiq turadi.
+[1:10.63–1:10.77] Xoʻp
+[1:10.83–1:10.97] oʻsha
+[1:11.05–1:11.41] funksiyadan
+[1:11.43–1:11.89] foydalanish
+[1:11.89–1:12.07] uchun
+[1:12.11–1:12.31] sizga
+[1:12.35–1:12.67] birinchi
+[1:12.71–1:13.11] navbatda
+[1:13.27–1:13.29] u
+[1:13.35–1:13.73] funksiyani
+[1:13.77–1:14.09] oʻzingizning
+[1:14.11–1:14.67] klodingizdan
+[1:14.73–1:14.93] yoqib
+[1:14.95–1:15.21] olishingiz
+[1:15.21–1:15.41] kerak
+[1:15.43–1:15.65] chunki
+[1:15.73–1:15.75] u
+[1:16.43–1:16.71] odatiy
+[1:16.75–1:17.13] holatda
+[1:17.23–1:17.45] oʻchiq
+[1:17.47–1:17.77] turadi
+
+## [1:18.31–1:24.29] Hozir man sizga birinchi ingliz tilidagi Claude'ni qanaqa yoqilishini koʻrsatsam, keyin rus tilidagini koʻrsatsam, chunki ikkalasining joylashuvi ikki xil.
+[1:18.31–1:18.51] Hozir
+[1:18.51–1:18.59] man
+[1:18.61–1:18.73] sizga
+[1:18.75–1:18.99] birinchi
+[1:19.19–1:19.47] ingliz
+[1:19.55–1:19.99] tilidagi
+[1:20.05–1:20.33] klodni
+[1:20.37–1:20.59] qanaqa
+[1:20.59–1:20.93] yoqilishini
+[1:20.95–1:21.29] koʻrsatsam
+[1:21.33–1:21.47] keyin
+[1:21.51–1:21.63] rus
+[1:21.65–1:22.07] tilidagini
+[1:22.11–1:22.43] koʻrsatsam
+[1:22.47–1:22.67] chunki
+[1:23.01–1:23.55] ikkalasining
+[1:23.57–1:23.99] joylashuvi
+[1:24.01–1:24.13] ikki
+[1:24.15–1:24.29] xil
+
+## [1:24.85–1:25.25] Hozir man sizga
+[1:24.85–1:25.07] Hozir
+[1:25.07–1:25.15] man
+[1:25.15–1:25.25] sizga

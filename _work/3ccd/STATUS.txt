@@ -1,0 +1,1 @@
+preview checked; waiting for clip 2's READY (this clip opens on clip 2's last frame), then READY

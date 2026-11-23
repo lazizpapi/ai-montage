@@ -1,0 +1,139 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Xoʻp, bugungi darsimizda biz qanaqa qilib mana shu kompyuterimizni Claude'ga ulashni oʻrganib chiqdik.",
+   "start": 0.06,
+   "end": 3.944,
+   "words": [
+    {
+     "w": "Xoʻp",
+     "start": 0.06,
+     "end": 0.18
+    },
+    {
+     "w": "bugungi",
+     "start": 0.2,
+     "end": 0.44
+    },
+    {
+     "w": "darsimizda",
+     "start": 0.46,
+     "end": 0.961
+    },
+    {
+     "w": "biz",
+     "start": 1.001,
+     "end": 1.081
+    },
+    {
+     "w": "qanaqa",
+     "start": 1.161,
+     "end": 1.421
+    },
+    {
+     "w": "qilib",
+     "start": 1.421,
+     "end": 1.602
+    },
+    {
+     "w": "mana",
+     "start": 1.642,
+     "end": 1.802
+    },
+    {
+     "w": "shu",
+     "start": 1.822,
+     "end": 1.922
+    },
+    {
+     "w": "kompyuterimizni",
+     "start": 2.062,
+     "end": 2.763
+    },
+    {
+     "w": "klodga",
+     "start": 2.803,
+     "end": 3.103
+    },
+    {
+     "w": "ulashni",
+     "start": 3.103,
+     "end": 3.363
+    },
+    {
+     "w": "oʻrganib",
+     "start": 3.403,
+     "end": 3.664
+    },
+    {
+     "w": "chiqdik",
+     "start": 3.684,
+     "end": 3.944
+    }
+   ]
+  },
+  {
+   "text": "Keyingi darsimizda esa biz aynan ilovalarni toʻgʻridan-toʻgʻri Claude'ga ulashni koʻrsatib beraman.",
+   "start": 4.004,
+   "end": 8.549,
+   "words": [
+    {
+     "w": "Keyingi",
+     "start": 4.004,
+     "end": 4.264
+    },
+    {
+     "w": "darsimizda",
+     "start": 4.284,
+     "end": 4.805
+    },
+    {
+     "w": "esa",
+     "start": 4.865,
+     "end": 5.025
+    },
+    {
+     "w": "biz",
+     "start": 5.085,
+     "end": 5.185
+    },
+    {
+     "w": "aynan",
+     "start": 5.666,
+     "end": 5.906
+    },
+    {
+     "w": "ilovalarni",
+     "start": 6.026,
+     "end": 6.506
+    },
+    {
+     "w": "toʻgʻridantoʻgʻri",
+     "start": 6.627,
+     "end": 7.127
+    },
+    {
+     "w": "klodga",
+     "start": 7.187,
+     "end": 7.487
+    },
+    {
+     "w": "ulashni",
+     "start": 7.507,
+     "end": 7.828
+    },
+    {
+     "w": "koʻrsatib",
+     "start": 7.888,
+     "end": 8.248
+    },
+    {
+     "w": "beraman",
+     "start": 8.268,
+     "end": 8.549
+    }
+   ]
+  }
+ ]
+}

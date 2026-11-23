@@ -1,0 +1,370 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Qaraylik, yana bitta narsaga eʼtibor qilaylik, Claude'ning oʻzi ham bu narsalar haqida aytib oʻtgan:",
+   "start": 0.08,
+   "end": 3.943,
+   "words": [
+    {
+     "w": "Qaraylik",
+     "start": 0.08,
+     "end": 0.44
+    },
+    {
+     "w": "yana",
+     "start": 0.52,
+     "end": 0.66
+    },
+    {
+     "w": "bitta",
+     "start": 0.681,
+     "end": 0.841
+    },
+    {
+     "w": "narsaga",
+     "start": 0.861,
+     "end": 1.161
+    },
+    {
+     "w": "eʼtibor",
+     "start": 1.261,
+     "end": 1.541
+    },
+    {
+     "w": "qilaylik",
+     "start": 1.581,
+     "end": 1.941
+    },
+    {
+     "w": "klodning",
+     "start": 1.981,
+     "end": 2.402
+    },
+    {
+     "w": "oʻzi",
+     "start": 2.442,
+     "end": 2.582
+    },
+    {
+     "w": "ham",
+     "start": 2.602,
+     "end": 2.702
+    },
+    {
+     "w": "bu",
+     "start": 2.722,
+     "end": 2.782
+    },
+    {
+     "w": "narsalar",
+     "start": 2.822,
+     "end": 3.062
+    },
+    {
+     "w": "haqida",
+     "start": 3.082,
+     "end": 3.322
+    },
+    {
+     "w": "aytib",
+     "start": 3.423,
+     "end": 3.623
+    },
+    {
+     "w": "oʻtgan",
+     "start": 3.643,
+     "end": 3.943
+    }
+   ]
+  },
+  {
+   "text": "siz hech qanaqa meditsinaga bogʻliq, yoki oʻzingizni parolingiz koʻrinadigan, yoki oʻzingizni bank schyotlaringiz koʻrinadigan fayllarni, papkalarni, rasmlarni bunga umuman berib koʻrmang,",
+   "start": 4.323,
+   "end": 14.491,
+   "words": [
+    {
+     "w": "siz",
+     "start": 4.323,
+     "end": 4.463
+    },
+    {
+     "w": "hech",
+     "start": 4.503,
+     "end": 4.623
+    },
+    {
+     "w": "qanaqa",
+     "start": 4.643,
+     "end": 4.904
+    },
+    {
+     "w": "meditsinaga",
+     "start": 4.944,
+     "end": 5.524
+    },
+    {
+     "w": "bogʻliq",
+     "start": 5.584,
+     "end": 5.964
+    },
+    {
+     "w": "yoki",
+     "start": 6.065,
+     "end": 6.365
+    },
+    {
+     "w": "oʻzingizni",
+     "start": 6.505,
+     "end": 7.005
+    },
+    {
+     "w": "parolingiz",
+     "start": 7.586,
+     "end": 7.966
+    },
+    {
+     "w": "koʻrinadigan",
+     "start": 8.006,
+     "end": 8.626
+    },
+    {
+     "w": "yoki",
+     "start": 8.686,
+     "end": 8.907
+    },
+    {
+     "w": "oʻzingizni",
+     "start": 8.987,
+     "end": 9.327
+    },
+    {
+     "w": "bank",
+     "start": 9.407,
+     "end": 9.627
+    },
+    {
+     "w": "shyotlaringiz",
+     "start": 9.827,
+     "end": 10.328
+    },
+    {
+     "w": "koʻrinadigan",
+     "start": 10.348,
+     "end": 10.928
+    },
+    {
+     "w": "fayllarni",
+     "start": 11.649,
+     "end": 12.129
+    },
+    {
+     "w": "papkalarni",
+     "start": 12.209,
+     "end": 12.73
+    },
+    {
+     "w": "rasmlarni",
+     "start": 12.81,
+     "end": 13.27
+    },
+    {
+     "w": "bunga",
+     "start": 13.31,
+     "end": 13.51
+    },
+    {
+     "w": "umuman",
+     "start": 13.59,
+     "end": 13.89
+    },
+    {
+     "w": "berib",
+     "start": 13.93,
+     "end": 14.131
+    },
+    {
+     "w": "koʻrmang",
+     "start": 14.151,
+     "end": 14.491
+    }
+   ]
+  },
+  {
+   "text": "chunki buni oʻzi tarqatvorishi mumkin, buni hech kim bilib boʻlmaydi.",
+   "start": 14.791,
+   "end": 19.194,
+   "words": [
+    {
+     "w": "chunki",
+     "start": 14.791,
+     "end": 15.011
+    },
+    {
+     "w": "buni",
+     "start": 15.071,
+     "end": 15.251
+    },
+    {
+     "w": "oʻzi",
+     "start": 15.992,
+     "end": 16.292
+    },
+    {
+     "w": "tarqatvorishi",
+     "start": 17.153,
+     "end": 17.713
+    },
+    {
+     "w": "mumkin",
+     "start": 17.733,
+     "end": 18.033
+    },
+    {
+     "w": "buni",
+     "start": 18.114,
+     "end": 18.254
+    },
+    {
+     "w": "hech",
+     "start": 18.414,
+     "end": 18.514
+    },
+    {
+     "w": "kim",
+     "start": 18.534,
+     "end": 18.634
+    },
+    {
+     "w": "bilib",
+     "start": 18.654,
+     "end": 18.854
+    },
+    {
+     "w": "boʻlmaydi",
+     "start": 18.874,
+     "end": 19.194
+    }
+   ]
+  },
+  {
+   "text": "Hattoki Anthropic'ning oʻzi ham aytib oʻtgan, unaqa narsalarni bizga umuman bermanglar, unaqa narsalarni joylamanglar.",
+   "start": 19.535,
+   "end": 24.158,
+   "words": [
+    {
+     "w": "Hattoki",
+     "start": 19.535,
+     "end": 19.835
+    },
+    {
+     "w": "antropikning",
+     "start": 19.875,
+     "end": 20.375
+    },
+    {
+     "w": "oʻzi",
+     "start": 20.375,
+     "end": 20.495
+    },
+    {
+     "w": "ham",
+     "start": 20.515,
+     "end": 20.615
+    },
+    {
+     "w": "aytib",
+     "start": 20.615,
+     "end": 20.816
+    },
+    {
+     "w": "oʻtgan",
+     "start": 20.816,
+     "end": 21.056
+    },
+    {
+     "w": "unaqa",
+     "start": 21.116,
+     "end": 21.336
+    },
+    {
+     "w": "narsalarni",
+     "start": 21.376,
+     "end": 21.776
+    },
+    {
+     "w": "bizga",
+     "start": 21.816,
+     "end": 22.036
+    },
+    {
+     "w": "umuman",
+     "start": 22.077,
+     "end": 22.337
+    },
+    {
+     "w": "bermanglar",
+     "start": 22.377,
+     "end": 22.857
+    },
+    {
+     "w": "unaqa",
+     "start": 23.177,
+     "end": 23.357
+    },
+    {
+     "w": "narsalarni",
+     "start": 23.377,
+     "end": 23.698
+    },
+    {
+     "w": "joylamanglar",
+     "start": 23.698,
+     "end": 24.158
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun ehtiyot boʻlib bu funksiyadan foydalaning.",
+   "start": 24.178,
+   "end": 26.66,
+   "words": [
+    {
+     "w": "Shuning",
+     "start": 24.178,
+     "end": 24.378
+    },
+    {
+     "w": "uchun",
+     "start": 24.378,
+     "end": 24.558
+    },
+    {
+     "w": "ehtiyot",
+     "start": 24.879,
+     "end": 25.199
+    },
+    {
+     "w": "boʻlib",
+     "start": 25.239,
+     "end": 25.439
+    },
+    {
+     "w": "bu",
+     "start": 25.479,
+     "end": 25.539
+    },
+    {
+     "w": "funksiyadan",
+     "start": 25.639,
+     "end": 26.019
+    },
+    {
+     "w": "foydalaning",
+     "start": 26.059,
+     "end": 26.66
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,782 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.52,
+  "text": "Kenisi, bizde max plan bor, va ultra plan bor.",
+  "words": [
+   [
+    0.0,
+    0.26,
+    " Kenisi,"
+   ],
+   [
+    0.34,
+    0.5,
+    " bizde"
+   ],
+   [
+    0.5,
+    0.82,
+    " max"
+   ],
+   [
+    0.82,
+    1.26,
+    " plan"
+   ],
+   [
+    1.26,
+    1.48,
+    " bor,"
+   ],
+   [
+    1.64,
+    1.76,
+    " va"
+   ],
+   [
+    1.76,
+    2.0,
+    " ultra"
+   ],
+   [
+    2.0,
+    2.34,
+    " plan"
+   ],
+   [
+    2.34,
+    2.52,
+    " bor."
+   ]
+  ]
+ },
+ {
+  "start": 2.64,
+  "end": 5.4,
+  "text": "Max plan-i bu 100 dolarlik, ultra-i si bu 200 dolarlik.",
+  "words": [
+   [
+    2.64,
+    2.82,
+    " Max"
+   ],
+   [
+    2.82,
+    3.06,
+    " plan"
+   ],
+   [
+    3.06,
+    3.26,
+    "-i"
+   ],
+   [
+    3.26,
+    3.3,
+    " bu"
+   ],
+   [
+    3.3,
+    3.52,
+    " 100"
+   ],
+   [
+    3.52,
+    4.02,
+    " dolarlik,"
+   ],
+   [
+    4.02,
+    4.32,
+    " ultra"
+   ],
+   [
+    4.32,
+    4.5,
+    "-i"
+   ],
+   [
+    4.5,
+    4.58,
+    " si"
+   ],
+   [
+    4.58,
+    4.7,
+    " bu"
+   ],
+   [
+    4.7,
+    4.98,
+    " 200"
+   ],
+   [
+    4.98,
+    5.4,
+    " dolarlik."
+   ]
+  ]
+ },
+ {
+  "start": 5.48,
+  "end": 9.08,
+  "text": "Max plan-i da sizgi yanabit zornaqs oçiradigi funksor bu Fable modeli.",
+  "words": [
+   [
+    5.48,
+    5.66,
+    " Max"
+   ],
+   [
+    5.66,
+    5.94,
+    " plan"
+   ],
+   [
+    5.94,
+    6.1,
+    "-i"
+   ],
+   [
+    6.1,
+    6.14,
+    " da"
+   ],
+   [
+    6.14,
+    6.38,
+    " sizgi"
+   ],
+   [
+    6.38,
+    6.7,
+    " yanabit"
+   ],
+   [
+    6.7,
+    7.2,
+    " zornaqs"
+   ],
+   [
+    7.2,
+    7.6,
+    " oçiradigi"
+   ],
+   [
+    7.6,
+    7.94,
+    " funksor"
+   ],
+   [
+    7.94,
+    8.08,
+    " bu"
+   ],
+   [
+    8.08,
+    8.44,
+    " Fable"
+   ],
+   [
+    8.44,
+    9.08,
+    " modeli."
+   ]
+  ]
+ },
+ {
+  "start": 9.32,
+  "end": 11.74,
+  "text": "Bizi modeli haqqa daxam, kengi darsimizde korshkishqamizi.",
+  "words": [
+   [
+    9.32,
+    9.8,
+    " Bizi"
+   ],
+   [
+    9.8,
+    10.16,
+    " modeli"
+   ],
+   [
+    10.16,
+    10.38,
+    " haqqa"
+   ],
+   [
+    10.38,
+    10.52,
+    " daxam,"
+   ],
+   [
+    10.6,
+    10.78,
+    " kengi"
+   ],
+   [
+    10.78,
+    11.22,
+    " darsimizde"
+   ],
+   [
+    11.22,
+    11.74,
+    " korshkishqamizi."
+   ]
+  ]
+ },
+ {
+  "start": 11.86,
+  "end": 15.02,
+  "text": "Fable modeli qisqa chqibetkeni de en zor modeli arda muttasir.",
+  "words": [
+   [
+    11.86,
+    12.32,
+    " Fable"
+   ],
+   [
+    12.32,
+    12.74,
+    " modeli"
+   ],
+   [
+    12.74,
+    13.0,
+    " qisqa"
+   ],
+   [
+    13.0,
+    13.48,
+    " chqibetkeni"
+   ],
+   [
+    13.48,
+    13.58,
+    " de"
+   ],
+   [
+    13.58,
+    13.8,
+    " en"
+   ],
+   [
+    13.8,
+    14.02,
+    " zor"
+   ],
+   [
+    14.02,
+    14.42,
+    " modeli"
+   ],
+   [
+    14.42,
+    14.6,
+    " arda"
+   ],
+   [
+    14.6,
+    15.02,
+    " muttasir."
+   ]
+  ]
+ },
+ {
+  "start": 15.2,
+  "end": 18.76,
+  "text": "Ultra plan-i se en zor tamonu biladi 5 saatli limit yok.",
+  "words": [
+   [
+    15.2,
+    15.68,
+    " Ultra"
+   ],
+   [
+    15.68,
+    16.0,
+    " plan"
+   ],
+   [
+    16.0,
+    16.16,
+    "-i"
+   ],
+   [
+    16.16,
+    16.26,
+    " se"
+   ],
+   [
+    16.26,
+    16.52,
+    " en"
+   ],
+   [
+    16.52,
+    16.74,
+    " zor"
+   ],
+   [
+    16.74,
+    17.14,
+    " tamonu"
+   ],
+   [
+    17.14,
+    17.44,
+    " biladi"
+   ],
+   [
+    17.44,
+    17.8,
+    " 5"
+   ],
+   [
+    17.8,
+    18.16,
+    " saatli"
+   ],
+   [
+    18.16,
+    18.48,
+    " limit"
+   ],
+   [
+    18.48,
+    18.76,
+    " yok."
+   ]
+  ]
+ },
+ {
+  "start": 19.38,
+  "end": 21.54,
+  "text": "Limitli haqqa daxam, kengi darsizdi chundir botamam.",
+  "words": [
+   [
+    19.38,
+    19.86,
+    " Limitli"
+   ],
+   [
+    19.86,
+    20.24,
+    " haqqa"
+   ],
+   [
+    20.24,
+    20.48,
+    " daxam,"
+   ],
+   [
+    20.5,
+    20.64,
+    " kengi"
+   ],
+   [
+    20.64,
+    21.02,
+    " darsizdi"
+   ],
+   [
+    21.02,
+    21.26,
+    " chundir"
+   ],
+   [
+    21.26,
+    21.54,
+    " botamam."
+   ]
+  ]
+ },
+ {
+  "start": 21.7,
+  "end": 24.4,
+  "text": "Xo, bizde de korshkyanin de torxil plan bor.",
+  "words": [
+   [
+    21.7,
+    22.08,
+    " Xo,"
+   ],
+   [
+    22.08,
+    22.36,
+    " bizde"
+   ],
+   [
+    22.36,
+    22.48,
+    " de"
+   ],
+   [
+    22.48,
+    23.5,
+    " korshkyanin"
+   ],
+   [
+    23.5,
+    23.58,
+    " de"
+   ],
+   [
+    23.58,
+    23.9,
+    " torxil"
+   ],
+   [
+    23.9,
+    24.1,
+    " plan"
+   ],
+   [
+    24.1,
+    24.4,
+    " bor."
+   ]
+  ]
+ },
+ {
+  "start": 24.62,
+  "end": 27.52,
+  "text": "Sizgi maslaqa da biric bolu free plan-i islatik koriyin.",
+  "words": [
+   [
+    24.62,
+    25.1,
+    " Sizgi"
+   ],
+   [
+    25.1,
+    25.68,
+    " maslaqa"
+   ],
+   [
+    25.68,
+    25.8,
+    " da"
+   ],
+   [
+    25.8,
+    26.04,
+    " biric"
+   ],
+   [
+    26.04,
+    26.32,
+    " bolu"
+   ],
+   [
+    26.32,
+    26.44,
+    " free"
+   ],
+   [
+    26.44,
+    26.72,
+    " plan"
+   ],
+   [
+    26.72,
+    26.84,
+    "-i"
+   ],
+   [
+    26.84,
+    27.18,
+    " islatik"
+   ],
+   [
+    27.18,
+    27.52,
+    " koriyin."
+   ]
+  ]
+ },
+ {
+  "start": 27.52,
+  "end": 30.04,
+  "text": "Agar yoxsa, albatdiki pro plan-i goti.",
+  "words": [
+   [
+    27.52,
+    28.28,
+    " Agar"
+   ],
+   [
+    28.28,
+    28.64,
+    " yoxsa,"
+   ],
+   [
+    28.66,
+    29.12,
+    " albatdiki"
+   ],
+   [
+    29.12,
+    29.34,
+    " pro"
+   ],
+   [
+    29.34,
+    29.62,
+    " plan"
+   ],
+   [
+    29.62,
+    29.76,
+    "-i"
+   ],
+   [
+    29.76,
+    30.04,
+    " goti."
+   ]
+  ]
+ },
+ {
+  "start": 30.56,
+  "end": 34.2,
+  "text": "Torxil etkanda, kopchilik free, yani tikin plan-i islatmokchi boladi.",
+  "words": [
+   [
+    30.56,
+    31.04,
+    " Torxil"
+   ],
+   [
+    31.04,
+    31.42,
+    " etkanda,"
+   ],
+   [
+    31.48,
+    31.86,
+    " kopchilik"
+   ],
+   [
+    31.86,
+    32.22,
+    " free,"
+   ],
+   [
+    32.38,
+    32.54,
+    " yani"
+   ],
+   [
+    32.54,
+    32.86,
+    " tikin"
+   ],
+   [
+    32.86,
+    33.0,
+    " plan"
+   ],
+   [
+    33.0,
+    33.16,
+    "-i"
+   ],
+   [
+    33.16,
+    33.88,
+    " islatmokchi"
+   ],
+   [
+    33.88,
+    34.2,
+    " boladi."
+   ]
+  ]
+ },
+ {
+  "start": 34.28,
+  "end": 37.04,
+  "text": "Va ikita pro plan-i limitli urp koyadi.",
+  "words": [
+   [
+    34.28,
+    34.44,
+    " Va"
+   ],
+   [
+    34.44,
+    35.42,
+    " ikita"
+   ],
+   [
+    35.42,
+    35.54,
+    " pro"
+   ],
+   [
+    35.54,
+    35.78,
+    " plan"
+   ],
+   [
+    35.78,
+    36.08,
+    "-i"
+   ],
+   [
+    36.08,
+    36.44,
+    " limitli"
+   ],
+   [
+    36.44,
+    36.72,
+    " urp"
+   ],
+   [
+    36.72,
+    37.04,
+    " koyadi."
+   ]
+  ]
+ },
+ {
+  "start": 37.12,
+  "end": 38.62,
+  "text": "Chunki klod sunaq isliydi uzi.",
+  "words": [
+   [
+    37.12,
+    37.36,
+    " Chunki"
+   ],
+   [
+    37.36,
+    37.68,
+    " klod"
+   ],
+   [
+    37.68,
+    37.92,
+    " sunaq"
+   ],
+   [
+    37.92,
+    38.34,
+    " isliydi"
+   ],
+   [
+    38.34,
+    38.62,
+    " uzi."
+   ]
+  ]
+ },
+ {
+  "start": 38.7,
+  "end": 40.48,
+  "text": "Tikin sizda faydalanishki uchi koyi vermiydi.",
+  "words": [
+   [
+    38.7,
+    39.1,
+    " Tikin"
+   ],
+   [
+    39.1,
+    39.3,
+    " sizda"
+   ],
+   [
+    39.3,
+    39.82,
+    " faydalanishki"
+   ],
+   [
+    39.82,
+    39.92,
+    " uchi"
+   ],
+   [
+    39.92,
+    40.12,
+    " koyi"
+   ],
+   [
+    40.12,
+    40.48,
+    " vermiydi."
+   ]
+  ]
+ },
+ {
+  "start": 40.7,
+  "end": 43.94,
+  "text": "Legin siz pro plan-i goti, siz klodda an chingini faydalani olas.",
+  "words": [
+   [
+    40.7,
+    41.18,
+    " Legin"
+   ],
+   [
+    41.18,
+    41.28,
+    " siz"
+   ],
+   [
+    41.28,
+    41.46,
+    " pro"
+   ],
+   [
+    41.46,
+    41.7,
+    " plan"
+   ],
+   [
+    41.7,
+    41.8,
+    "-i"
+   ],
+   [
+    41.8,
+    42.0,
+    " goti,"
+   ],
+   [
+    42.1,
+    42.24,
+    " siz"
+   ],
+   [
+    42.24,
+    42.64,
+    " klodda"
+   ],
+   [
+    42.64,
+    42.88,
+    " an"
+   ],
+   [
+    42.88,
+    43.2,
+    " chingini"
+   ],
+   [
+    43.2,
+    43.68,
+    " faydalani"
+   ],
+   [
+    43.68,
+    43.94,
+    " olas."
+   ]
+  ]
+ }
+]

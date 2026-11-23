@@ -1,0 +1,77 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.52–0:03.28] Local degan environment oʻzi, buni oʻzi nima foydasi bor?
+[0:00.52–0:00.80] lokal
+[0:00.84–0:01.08] degan
+[0:01.14–0:01.58] invayroment
+[0:01.70–0:01.98] oʻzi
+[0:02.18–0:02.34] buni
+[0:02.40–0:02.54] oʻzi
+[0:02.56–0:02.70] nima
+[0:02.74–0:03.10] foydasi
+[0:03.14–0:03.28] bor
+
+## [0:03.60–0:05.90] Bu xuddi bir papkaday desayam boʻladi.
+[0:03.60–0:03.66] Bu
+[0:03.72–0:03.92] xuddi
+[0:03.96–0:04.06] bir
+[0:04.14–0:04.72] papkaday
+[0:05.14–0:05.52] desayam
+[0:05.56–0:05.90] boʻladi
+
+## [0:06.24–0:10.35] Misol uchun siz qanaqadir bitta app yasayotsiz, va oʻsha app'ni oʻzining papkasi.
+[0:06.24–0:06.49] Misol
+[0:06.49–0:06.64] uchun
+[0:06.68–0:06.83] siz
+[0:06.87–0:07.25] qanaqadir
+[0:07.29–0:07.57] bitta
+[0:07.73–0:07.85] ep
+[0:07.91–0:08.45] yasayotsiz
+[0:08.51–0:08.57] va
+[0:08.65–0:08.81] oʻsha
+[0:08.93–0:09.17] epni
+[0:09.29–0:09.67] oʻzining
+[0:09.81–0:10.35] papkasi
+
+## [0:10.83–0:12.31] Va bu papka qanaqa boʻladi:
+[0:10.83–0:10.91] Va
+[0:11.01–0:11.09] bu
+[0:11.27–0:11.57] papka
+[0:11.63–0:11.93] qanaqa
+[0:11.97–0:12.31] boʻladi
+
+## [0:12.69–0:14.37] oʻsha app'da nima gaplar ketvotti,
+[0:12.69–0:12.87] oʻsha
+[0:12.99–0:13.23] epda
+[0:13.31–0:13.47] nima
+[0:13.55–0:13.81] gaplar
+[0:13.83–0:14.37] ketvotti
+
+## [0:14.61–0:16.55] qanaqa variable'larni siz ishlatvotsiz,
+[0:14.61–0:14.93] qanaqa
+[0:15.01–0:15.57] veriabllarni
+[0:15.57–0:15.71] siz
+[0:15.75–0:16.55] ishlatvotsiz
+
+## [0:17.09–0:19.39] qanaqa stilda u sizga gapirishi kerak,
+[0:17.09–0:17.41] qanaqa
+[0:18.05–0:18.31] stilda
+[0:18.35–0:18.37] u
+[0:18.43–0:18.63] sizga
+[0:18.67–0:19.11] gapirishi
+[0:19.13–0:19.39] kerak
+
+## [0:19.71–0:21.70] oʻshani environment oʻzida saqlab qoladi.
+[0:19.71–0:20.07] oʻshani
+[0:20.25–0:20.71] invayroment
+[0:20.82–0:21.04] oʻzida
+[0:21.09–0:21.38] saqlab
+[0:21.39–0:21.70] qoladi
+
+## [0:21.96–0:23.64] Va qachonki siz mana bu yoqdan
+[0:21.96–0:22.02] Va
+[0:22.06–0:22.44] qachonki
+[0:22.50–0:22.80] siz
+[0:23.06–0:23.20] mana
+[0:23.22–0:23.28] bu
+[0:23.30–0:23.64] yoqdan

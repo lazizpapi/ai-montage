@@ -1,0 +1,435 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Bu 20 dollar turadi, hozir mana bu yerda 17 dollar koʻrsatib turibdi, lekin oylik turadi, siz 20 dollar sizdan yechib oladi.",
+   "start": 0.12,
+   "end": 5.823,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 0.12,
+     "end": 0.18
+    },
+    {
+     "w": "yigirma",
+     "start": 0.28,
+     "end": 0.56
+    },
+    {
+     "w": "dollar",
+     "start": 0.6,
+     "end": 0.86
+    },
+    {
+     "w": "turadi",
+     "start": 0.9,
+     "end": 1.201
+    },
+    {
+     "w": "hozir",
+     "start": 1.261,
+     "end": 1.501
+    },
+    {
+     "w": "mana",
+     "start": 1.501,
+     "end": 1.641
+    },
+    {
+     "w": "bu",
+     "start": 1.641,
+     "end": 1.701
+    },
+    {
+     "w": "yerda",
+     "start": 1.721,
+     "end": 1.861
+    },
+    {
+     "w": "oʻnyetti",
+     "start": 1.941,
+     "end": 2.241
+    },
+    {
+     "w": "dollar",
+     "start": 2.281,
+     "end": 2.501
+    },
+    {
+     "w": "koʻrsatib",
+     "start": 2.561,
+     "end": 2.821
+    },
+    {
+     "w": "turibdi",
+     "start": 2.821,
+     "end": 3.122
+    },
+    {
+     "w": "lekin",
+     "start": 3.282,
+     "end": 3.502
+    },
+    {
+     "w": "oylik",
+     "start": 3.622,
+     "end": 3.822
+    },
+    {
+     "w": "turadi",
+     "start": 3.842,
+     "end": 4.082
+    },
+    {
+     "w": "siz",
+     "start": 4.082,
+     "end": 4.222
+    },
+    {
+     "w": "yigirma",
+     "start": 4.282,
+     "end": 4.522
+    },
+    {
+     "w": "dollar",
+     "start": 4.582,
+     "end": 4.842
+    },
+    {
+     "w": "sizdan",
+     "start": 4.922,
+     "end": 5.263
+    },
+    {
+     "w": "yechib",
+     "start": 5.323,
+     "end": 5.563
+    },
+    {
+     "w": "oladi",
+     "start": 5.563,
+     "end": 5.823
+    }
+   ]
+  },
+  {
+   "text": "Va bundan siz nima olasiz, shu mumkin.",
+   "start": 6.163,
+   "end": 7.724,
+   "words": [
+    {
+     "w": "Va",
+     "start": 6.163,
+     "end": 6.223
+    },
+    {
+     "w": "bundan",
+     "start": 6.303,
+     "end": 6.603
+    },
+    {
+     "w": "siz",
+     "start": 6.643,
+     "end": 6.803
+    },
+    {
+     "w": "nima",
+     "start": 6.843,
+     "end": 6.984
+    },
+    {
+     "w": "olasiz",
+     "start": 7.084,
+     "end": 7.304
+    },
+    {
+     "w": "shu",
+     "start": 7.304,
+     "end": 7.364
+    },
+    {
+     "w": "mumkin",
+     "start": 7.464,
+     "end": 7.724
+    }
+   ]
+  },
+  {
+   "text": "Bu yerda siz Fable modelini haftalik, yuzichini, bir martalik, uch martalik ishlatib koʻrsangiz boʻladi,",
+   "start": 8.104,
+   "end": 12.766,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 8.104,
+     "end": 8.164
+    },
+    {
+     "w": "yerda",
+     "start": 8.184,
+     "end": 8.364
+    },
+    {
+     "w": "siz",
+     "start": 8.404,
+     "end": 8.564
+    },
+    {
+     "w": "feybl",
+     "start": 8.644,
+     "end": 8.925
+    },
+    {
+     "w": "modelini",
+     "start": 8.985,
+     "end": 9.445
+    },
+    {
+     "w": "haftalik",
+     "start": 9.645,
+     "end": 10.145
+    },
+    {
+     "w": "yuzichini",
+     "start": 10.245,
+     "end": 10.645
+    },
+    {
+     "w": "bir",
+     "start": 10.685,
+     "end": 10.785
+    },
+    {
+     "w": "martalik",
+     "start": 10.825,
+     "end": 11.186
+    },
+    {
+     "w": "uch",
+     "start": 11.286,
+     "end": 11.366
+    },
+    {
+     "w": "martalik",
+     "start": 11.406,
+     "end": 11.746
+    },
+    {
+     "w": "ishlatib",
+     "start": 11.746,
+     "end": 12.046
+    },
+    {
+     "w": "koʻrsangiz",
+     "start": 12.066,
+     "end": 12.386
+    },
+    {
+     "w": "boʻladi",
+     "start": 12.426,
+     "end": 12.766
+    }
+   ]
+  },
+  {
+   "text": "va uning ichida har qanaqa, boya aytib oʻtganimdek, Claude Code, Connector, va Claude'ning 90 foizi, 99 foizi tarzi funksiyalarini, mana shu Pro planni olish orqali ochsangiz boʻladi.",
+   "start": 13.287,
+   "end": 23.112,
+   "words": [
+    {
+     "w": "va",
+     "start": 13.287,
+     "end": 13.367
+    },
+    {
+     "w": "uning",
+     "start": 13.587,
+     "end": 13.747
+    },
+    {
+     "w": "ichida",
+     "start": 13.747,
+     "end": 13.947
+    },
+    {
+     "w": "har",
+     "start": 13.987,
+     "end": 14.147
+    },
+    {
+     "w": "qanaqa",
+     "start": 14.187,
+     "end": 14.487
+    },
+    {
+     "w": "boya",
+     "start": 14.527,
+     "end": 14.687
+    },
+    {
+     "w": "aytib",
+     "start": 14.707,
+     "end": 14.848
+    },
+    {
+     "w": "oʻtganimdek",
+     "start": 14.888,
+     "end": 15.288
+    },
+    {
+     "w": "klod",
+     "start": 15.328,
+     "end": 15.568
+    },
+    {
+     "w": "kod",
+     "start": 15.628,
+     "end": 15.848
+    },
+    {
+     "w": "konnektor",
+     "start": 15.908,
+     "end": 16.408
+    },
+    {
+     "w": "va",
+     "start": 16.488,
+     "end": 16.548
+    },
+    {
+     "w": "klodning",
+     "start": 16.929,
+     "end": 17.389
+    },
+    {
+     "w": "toʻqson",
+     "start": 17.449,
+     "end": 17.829
+    },
+    {
+     "w": "foizi",
+     "start": 17.929,
+     "end": 18.269
+    },
+    {
+     "w": "toʻqsontoʻqqiz",
+     "start": 18.289,
+     "end": 18.89
+    },
+    {
+     "w": "foizi",
+     "start": 18.93,
+     "end": 19.17
+    },
+    {
+     "w": "tarzi",
+     "start": 19.19,
+     "end": 19.43
+    },
+    {
+     "w": "funksiyalarini",
+     "start": 19.77,
+     "end": 20.45
+    },
+    {
+     "w": "mana",
+     "start": 20.59,
+     "end": 20.751
+    },
+    {
+     "w": "shu",
+     "start": 20.791,
+     "end": 20.911
+    },
+    {
+     "w": "pro",
+     "start": 21.191,
+     "end": 21.331
+    },
+    {
+     "w": "planni",
+     "start": 21.411,
+     "end": 21.691
+    },
+    {
+     "w": "olish",
+     "start": 21.791,
+     "end": 21.991
+    },
+    {
+     "w": "orqali",
+     "start": 22.031,
+     "end": 22.331
+    },
+    {
+     "w": "ochsangiz",
+     "start": 22.411,
+     "end": 22.812
+    },
+    {
+     "w": "boʻladi",
+     "start": 22.832,
+     "end": 23.112
+    }
+   ]
+  },
+  {
+   "text": "Pro planni, Pro planni ochganingizdan soʻng, sizga Claude limit beradi.",
+   "start": 23.452,
+   "end": 27.054,
+   "words": [
+    {
+     "w": "pro",
+     "start": 23.452,
+     "end": 23.592
+    },
+    {
+     "w": "planni",
+     "start": 23.652,
+     "end": 23.972
+    },
+    {
+     "w": "pro",
+     "start": 24.412,
+     "end": 24.532
+    },
+    {
+     "w": "planni",
+     "start": 24.592,
+     "end": 24.833
+    },
+    {
+     "w": "ochganingizdan",
+     "start": 24.913,
+     "end": 25.393
+    },
+    {
+     "w": "soʻng",
+     "start": 25.453,
+     "end": 25.633
+    },
+    {
+     "w": "sizga",
+     "start": 25.893,
+     "end": 26.133
+    },
+    {
+     "w": "klod",
+     "start": 26.193,
+     "end": 26.433
+    },
+    {
+     "w": "limit",
+     "start": 26.533,
+     "end": 26.754
+    },
+    {
+     "w": "beradi",
+     "start": 26.794,
+     "end": 27.054
+    }
+   ]
+  }
+ ]
+}

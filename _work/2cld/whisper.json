@@ -1,0 +1,286 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.56,
+  "text": "Əgər Google-deyn bu narsibor, Google-da bu funksiyon yoxsh orq qaliz,",
+  "words": [
+   [
+    0.0,
+    0.36,
+    " Əgər"
+   ],
+   [
+    0.36,
+    0.58,
+    " Google"
+   ],
+   [
+    0.58,
+    0.82,
+    "-deyn"
+   ],
+   [
+    0.82,
+    0.96,
+    " bu"
+   ],
+   [
+    0.96,
+    1.44,
+    " narsibor,"
+   ],
+   [
+    1.52,
+    2.04,
+    " Google"
+   ],
+   [
+    2.04,
+    2.26,
+    "-da"
+   ],
+   [
+    2.26,
+    2.38,
+    " bu"
+   ],
+   [
+    2.38,
+    2.82,
+    " funksiyon"
+   ],
+   [
+    2.82,
+    3.06,
+    " yoxsh"
+   ],
+   [
+    3.06,
+    3.32,
+    " orq"
+   ],
+   [
+    3.32,
+    3.56,
+    " qaliz,"
+   ]
+  ]
+ },
+ {
+  "start": 3.58,
+  "end": 5.84,
+  "text": "siz nima durnu poiz kut qorsiz, yani izlab qorsiz,",
+  "words": [
+   [
+    3.58,
+    3.68,
+    " siz"
+   ],
+   [
+    3.68,
+    3.86,
+    " nima"
+   ],
+   [
+    3.86,
+    4.16,
+    " durnu"
+   ],
+   [
+    4.16,
+    4.4,
+    " poiz"
+   ],
+   [
+    4.4,
+    4.62,
+    " kut"
+   ],
+   [
+    4.62,
+    4.92,
+    " qorsiz,"
+   ],
+   [
+    4.96,
+    5.18,
+    " yani"
+   ],
+   [
+    5.18,
+    5.44,
+    " izlab"
+   ],
+   [
+    5.44,
+    5.84,
+    " qorsiz,"
+   ]
+  ]
+ },
+ {
+  "start": 5.86,
+  "end": 8.32,
+  "text": "ushi yozgin narsilariz, kirgin webisitilariz,",
+  "words": [
+   [
+    5.86,
+    6.36,
+    " ushi"
+   ],
+   [
+    6.36,
+    6.64,
+    " yozgin"
+   ],
+   [
+    6.64,
+    7.26,
+    " narsilariz,"
+   ],
+   [
+    7.3,
+    7.54,
+    " kirgin"
+   ],
+   [
+    7.54,
+    8.32,
+    " webisitilariz,"
+   ]
+  ]
+ },
+ {
+  "start": 8.32,
+  "end": 10.56,
+  "text": "hichqanaqa uzini xotirazgin saklani qomidib.",
+  "words": [
+   [
+    8.32,
+    8.94,
+    " hichqanaqa"
+   ],
+   [
+    8.94,
+    9.26,
+    " uzini"
+   ],
+   [
+    9.26,
+    9.8,
+    " xotirazgin"
+   ],
+   [
+    9.8,
+    10.12,
+    " saklani"
+   ],
+   [
+    10.12,
+    10.56,
+    " qomidib."
+   ]
+  ]
+ },
+ {
+  "start": 10.62,
+  "end": 12.72,
+  "text": "Va inkaq din torizmimi xamxu dusunaqib.",
+  "words": [
+   [
+    10.62,
+    11.0,
+    " Va"
+   ],
+   [
+    11.0,
+    11.42,
+    " inkaq"
+   ],
+   [
+    11.42,
+    11.56,
+    " din"
+   ],
+   [
+    11.56,
+    12.06,
+    " torizmimi"
+   ],
+   [
+    12.06,
+    12.32,
+    " xamxu"
+   ],
+   [
+    12.32,
+    12.72,
+    " dusunaqib."
+   ]
+  ]
+ },
+ {
+  "start": 12.78,
+  "end": 15.44,
+  "text": "Misal uchun, siz biyolda xarkanaqa narsani sorashizmikun,",
+  "words": [
+   [
+    12.78,
+    13.02,
+    " Misal"
+   ],
+   [
+    13.02,
+    13.34,
+    " uchun,"
+   ],
+   [
+    13.34,
+    13.48,
+    " siz"
+   ],
+   [
+    13.48,
+    13.86,
+    " biyolda"
+   ],
+   [
+    13.86,
+    14.28,
+    " xarkanaqa"
+   ],
+   [
+    14.28,
+    14.6,
+    " narsani"
+   ],
+   [
+    14.6,
+    15.44,
+    " sorashizmikun,"
+   ]
+  ]
+ },
+ {
+  "start": 15.46,
+  "end": 16.62,
+  "text": "misal uchun, diliyik,",
+  "words": [
+   [
+    15.46,
+    16.02,
+    " misal"
+   ],
+   [
+    16.02,
+    16.32,
+    " uchun,"
+   ],
+   [
+    16.32,
+    16.62,
+    " diliyik,"
+   ]
+  ]
+ }
+]

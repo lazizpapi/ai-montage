@@ -1,0 +1,391 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.06,
+  "text": "Bu $20 turayda, xozman biyada $17 korsi turtdi,",
+  "words": [
+   [
+    0.0,
+    0.12,
+    " Bu"
+   ],
+   [
+    0.12,
+    0.7,
+    " $20"
+   ],
+   [
+    0.7,
+    1.16,
+    " turayda,"
+   ],
+   [
+    1.18,
+    1.5,
+    " xozman"
+   ],
+   [
+    1.5,
+    1.76,
+    " biyada"
+   ],
+   [
+    1.76,
+    2.42,
+    " $17"
+   ],
+   [
+    2.42,
+    2.74,
+    " korsi"
+   ],
+   [
+    2.74,
+    3.06,
+    " turtdi,"
+   ]
+  ]
+ },
+ {
+  "start": 3.12,
+  "end": 5.76,
+  "text": "legan aylik turayda siz $20 sizdan yech olaydi.",
+  "words": [
+   [
+    3.12,
+    3.42,
+    " legan"
+   ],
+   [
+    3.42,
+    3.78,
+    " aylik"
+   ],
+   [
+    3.78,
+    4.06,
+    " turayda"
+   ],
+   [
+    4.06,
+    4.1,
+    " siz"
+   ],
+   [
+    4.1,
+    4.5,
+    " $20"
+   ],
+   [
+    4.5,
+    5.14,
+    " sizdan"
+   ],
+   [
+    5.14,
+    5.42,
+    " yech"
+   ],
+   [
+    5.42,
+    5.76,
+    " olaydi."
+   ]
+  ]
+ },
+ {
+  "start": 5.82,
+  "end": 7.66,
+  "text": "Ba bundan siz dima olog, shiz nukum.",
+  "words": [
+   [
+    5.82,
+    6.18,
+    " Ba"
+   ],
+   [
+    6.18,
+    6.52,
+    " bundan"
+   ],
+   [
+    6.52,
+    6.74,
+    " siz"
+   ],
+   [
+    6.74,
+    6.9,
+    " dima"
+   ],
+   [
+    6.9,
+    7.18,
+    " olog,"
+   ],
+   [
+    7.22,
+    7.36,
+    " shiz"
+   ],
+   [
+    7.36,
+    7.66,
+    " nukum."
+   ]
+  ]
+ },
+ {
+  "start": 7.72,
+  "end": 12.74,
+  "text": "Biyada siz Fable modelini xaftalik, yuzichini, birmatdik, uchmartdik islatik korsi izbolaydi,",
+  "words": [
+   [
+    7.72,
+    8.24,
+    " Biyada"
+   ],
+   [
+    8.24,
+    8.44,
+    " siz"
+   ],
+   [
+    8.44,
+    8.86,
+    " Fable"
+   ],
+   [
+    8.86,
+    9.36,
+    " modelini"
+   ],
+   [
+    9.36,
+    10.12,
+    " xaftalik,"
+   ],
+   [
+    10.12,
+    10.6,
+    " yuzichini,"
+   ],
+   [
+    10.6,
+    11.08,
+    " birmatdik,"
+   ],
+   [
+    11.1,
+    11.68,
+    " uchmartdik"
+   ],
+   [
+    11.68,
+    12.02,
+    " islatik"
+   ],
+   [
+    12.02,
+    12.24,
+    " korsi"
+   ],
+   [
+    12.24,
+    12.74,
+    " izbolaydi,"
+   ]
+  ]
+ },
+ {
+  "start": 12.76,
+  "end": 20.42,
+  "text": "va unichidi xarkanaqa baya itibotganimdi Cloud-Code, Connector, va Cloud-ni 90%-90-90%-taji funksiyalarini,",
+  "words": [
+   [
+    12.76,
+    13.28,
+    " va"
+   ],
+   [
+    13.28,
+    13.84,
+    " unichidi"
+   ],
+   [
+    13.84,
+    14.42,
+    " xarkanaqa"
+   ],
+   [
+    14.42,
+    14.62,
+    " baya"
+   ],
+   [
+    14.62,
+    15.2,
+    " itibotganimdi"
+   ],
+   [
+    15.2,
+    15.44,
+    " Cloud"
+   ],
+   [
+    15.44,
+    15.76,
+    "-Code,"
+   ],
+   [
+    15.82,
+    16.38,
+    " Connector,"
+   ],
+   [
+    16.38,
+    16.54,
+    " va"
+   ],
+   [
+    16.54,
+    17.08,
+    " Cloud"
+   ],
+   [
+    17.08,
+    17.26,
+    "-ni"
+   ],
+   [
+    17.26,
+    17.62,
+    " 90"
+   ],
+   [
+    17.62,
+    17.98,
+    "%"
+   ],
+   [
+    17.98,
+    18.32,
+    "-90"
+   ],
+   [
+    18.32,
+    18.78,
+    "-90"
+   ],
+   [
+    18.78,
+    18.98,
+    "%"
+   ],
+   [
+    18.98,
+    19.28,
+    "-taji"
+   ],
+   [
+    19.28,
+    20.42,
+    " funksiyalarini,"
+   ]
+  ]
+ },
+ {
+  "start": 20.42,
+  "end": 23.04,
+  "text": "man shiz, PropLine-ni olish orqali ochosayiz bolaydi.",
+  "words": [
+   [
+    20.42,
+    20.64,
+    " man"
+   ],
+   [
+    20.64,
+    20.88,
+    " shiz,"
+   ],
+   [
+    20.88,
+    21.58,
+    " PropLine"
+   ],
+   [
+    21.58,
+    21.72,
+    "-ni"
+   ],
+   [
+    21.72,
+    21.92,
+    " olish"
+   ],
+   [
+    21.92,
+    22.22,
+    " orqali"
+   ],
+   [
+    22.22,
+    22.76,
+    " ochosayiz"
+   ],
+   [
+    22.76,
+    23.04,
+    " bolaydi."
+   ]
+  ]
+ },
+ {
+  "start": 23.26,
+  "end": 27.04,
+  "text": "PropLine-ni ochganizdan song, sizgi Cloud limit veraydi.",
+  "words": [
+   [
+    23.26,
+    23.86,
+    " PropLine"
+   ],
+   [
+    23.86,
+    24.12,
+    "-ni"
+   ],
+   [
+    24.12,
+    25.32,
+    " ochganizdan"
+   ],
+   [
+    25.32,
+    25.52,
+    " song,"
+   ],
+   [
+    25.62,
+    26.04,
+    " sizgi"
+   ],
+   [
+    26.04,
+    26.3,
+    " Cloud"
+   ],
+   [
+    26.3,
+    26.58,
+    " limit"
+   ],
+   [
+    26.58,
+    27.04,
+    " veraydi."
+   ]
+  ]
+ }
+]

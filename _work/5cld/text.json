@@ -1,0 +1,205 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Va shu bilan, siz har doim yangi chat ochmaysiz-da, prosto oʻsha proyektning ichiga kirasiz,",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "bilan",
+"shown": "bilan"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "doim",
+"shown": "doim"
+},
+{
+"w": "yangi",
+"shown": "yangi"
+},
+{
+"w": "chat",
+"shown": "chat"
+},
+{
+"w": "ochmaysizda",
+"shown": "ochmaysiz-da"
+},
+{
+"w": "prosto",
+"shown": "prosto"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "proyektning",
+"shown": "proyektning"
+},
+{
+"w": "ichiga",
+"shown": "ichiga"
+},
+{
+"w": "kirasiz",
+"shown": "kirasiz"
+}
+]
+},
+{
+"text": "va boʻladigan sohangizmi, ishlaydigan qanaqadir proyekt ustida ishlayapsizmi, oʻshani toʻgʻridan-toʻgʻri oʻsha proyektning ichida ishlaysiz.",
+"words": [
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "boʻladigan",
+"shown": "boʻladigan"
+},
+{
+"w": "sohangizmi",
+"shown": "sohangizmi"
+},
+{
+"w": "ishlaydigan",
+"shown": "ishlaydigan"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "proyekt",
+"shown": "proyekt"
+},
+{
+"w": "ustida",
+"shown": "ustida"
+},
+{
+"w": "ishlayapsizmi",
+"shown": "ishlayapsizmi"
+},
+{
+"w": "oʻshani",
+"shown": "oʻshani"
+},
+{
+"w": "toʻgʻridantoʻgʻri",
+"shown": "toʻgʻridan-toʻgʻri"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "proyektning",
+"shown": "proyektning"
+},
+{
+"w": "ichida",
+"shown": "ichida"
+},
+{
+"w": "ishlaysiz",
+"shown": "ishlaysiz"
+}
+]
+},
+{
+"text": "Hamma kontekstini bizning Claude'imiz ushlab qoladigani sababli, proyekt haqida umumiy maʼlumotga ega boʻladi.",
+"words": [
+{
+"w": "Hamma",
+"shown": "Hamma"
+},
+{
+"w": "kontekstini",
+"shown": "kontekstini"
+},
+{
+"w": "bizning",
+"shown": "bizning"
+},
+{
+"w": "klodimiz",
+"shown": "Claude'imiz"
+},
+{
+"w": "ushlab",
+"shown": "ushlab"
+},
+{
+"w": "qoladigani",
+"shown": "qoladigani"
+},
+{
+"w": "sababli",
+"shown": "sababli"
+},
+{
+"w": "proyekt",
+"shown": "proyekt"
+},
+{
+"w": "haqida",
+"shown": "haqida"
+},
+{
+"w": "umumiy",
+"shown": "umumiy"
+},
+{
+"w": "maʼlumotga",
+"shown": "maʼlumotga"
+},
+{
+"w": "ega",
+"shown": "ega"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Shuning uchun, bu proyekt",
+"words": [
+{
+"w": "Shuning",
+"shown": "Shuning"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "proyekt",
+"shown": "proyekt"
+}
+]
+}
+]
+}

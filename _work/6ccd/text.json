@@ -1,0 +1,330 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Shuning uchun environment sizga shunaqa qulayligi bor.",
+"words": [
+{
+"w": "Shuning",
+"shown": "Shuning"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "invayroment",
+"shown": "environment"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "shunaqa",
+"shown": "shunaqa"
+},
+{
+"w": "qulayligi",
+"shown": "qulayligi"
+},
+{
+"w": "bor",
+"shown": "bor"
+}
+]
+},
+{
+"text": "Lekin judayam koʻp holatda sizga environment unchalik kerak emas.",
+"words": [
+{
+"w": "Lekin",
+"shown": "Lekin"
+},
+{
+"w": "judayam",
+"shown": "judayam"
+},
+{
+"w": "kop",
+"shown": "koʻp"
+},
+{
+"w": "holatda",
+"shown": "holatda"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "invayroment",
+"shown": "environment"
+},
+{
+"w": "unchalik",
+"shown": "unchalik"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "emas",
+"shown": "emas"
+}
+]
+},
+{
+"text": "Buni toʻgʻri ishlatmaganda foydasi judayam kamroq.",
+"words": [
+{
+"w": "Buni",
+"shown": "Buni"
+},
+{
+"w": "togri",
+"shown": "toʻgʻri"
+},
+{
+"w": "ishlatmaganda",
+"shown": "ishlatmaganda"
+},
+{
+"w": "foydasi",
+"shown": "foydasi"
+},
+{
+"w": "judayam",
+"shown": "judayam"
+},
+{
+"w": "kamroq",
+"shown": "kamroq"
+}
+]
+},
+{
+"text": "Agar toʻgʻri ishlata bilsangiz, albatta foydasi tegadi.",
+"words": [
+{
+"w": "Agar",
+"shown": "Agar"
+},
+{
+"w": "togri",
+"shown": "toʻgʻri"
+},
+{
+"w": "ishlata",
+"shown": "ishlata"
+},
+{
+"w": "bilsangiz",
+"shown": "bilsangiz"
+},
+{
+"w": "albatta",
+"shown": "albatta"
+},
+{
+"w": "foydasi",
+"shown": "foydasi"
+},
+{
+"w": "tegadi",
+"shown": "tegadi"
+}
+]
+},
+{
+"text": "Va biz hozircha beginner level'da This computer'ni bosib, yaʼni oʻzimizning kompyuterimizda ishlatganimiz qulay.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "hozircha",
+"shown": "hozircha"
+},
+{
+"w": "biginer",
+"shown": "beginner"
+},
+{
+"w": "levelda",
+"shown": "level'da"
+},
+{
+"w": "dis",
+"shown": "This"
+},
+{
+"w": "kompyuterni",
+"shown": "computer'ni"
+},
+{
+"w": "bosib",
+"shown": "bosib"
+},
+{
+"w": "yani",
+"shown": "yaʼni"
+},
+{
+"w": "ozimizning",
+"shown": "oʻzimizning"
+},
+{
+"w": "kompyuterimizda",
+"shown": "kompyuterimizda"
+},
+{
+"w": "ishlatganimiz",
+"shown": "ishlatganimiz"
+},
+{
+"w": "qulay",
+"shown": "qulay"
+}
+]
+},
+{
+"text": "Undan keyingisi, biz bitta papka tanlashimiz kerak.",
+"words": [
+{
+"w": "Undan",
+"shown": "Undan"
+},
+{
+"w": "keyingisi",
+"shown": "keyingisi"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "papka",
+"shown": "papka"
+},
+{
+"w": "tanlashimiz",
+"shown": "tanlashimiz"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+}
+]
+},
+{
+"text": "Yaʼni bizning kompyuterimizda kodlar yozilyapti,",
+"words": [
+{
+"w": "yani",
+"shown": "Yaʼni"
+},
+{
+"w": "bizning",
+"shown": "bizning"
+},
+{
+"w": "kompyuterimizda",
+"shown": "kompyuterimizda"
+},
+{
+"w": "kodlar",
+"shown": "kodlar"
+},
+{
+"w": "yozilyapti",
+"shown": "yozilyapti"
+}
+]
+},
+{
+"text": "oʻsha ilovaning kodimi, agentning kodini yozasizmi, nimaning kodini yozasizmi,",
+"words": [
+{
+"w": "osha",
+"shown": "oʻsha"
+},
+{
+"w": "ilovaning",
+"shown": "ilovaning"
+},
+{
+"w": "kodimi",
+"shown": "kodimi"
+},
+{
+"w": "agentning",
+"shown": "agentning"
+},
+{
+"w": "kodini",
+"shown": "kodini"
+},
+{
+"w": "yozasizmi",
+"shown": "yozasizmi"
+},
+{
+"w": "nimaning",
+"shown": "nimaning"
+},
+{
+"w": "kodini",
+"shown": "kodini"
+},
+{
+"w": "yozasizmi",
+"shown": "yozasizmi"
+}
+]
+},
+{
+"text": "oʻsha kodlar qanaqadir bitta papkada saqlanishi kerak.",
+"words": [
+{
+"w": "osha",
+"shown": "oʻsha"
+},
+{
+"w": "kodlar",
+"shown": "kodlar"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "papkada",
+"shown": "papkada"
+},
+{
+"w": "saqlanishi",
+"shown": "saqlanishi"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+}
+]
+}
+]
+}

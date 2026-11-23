@@ -1,0 +1,537 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Biz yozadigan kodlar, biz yozadigan, yasaydigan agentlar, app'lar, hammasi bizning kompyuterimizning ichida boʻladi.",
+"words": [
+{
+"w": "Biz",
+"shown": "Biz"
+},
+{
+"w": "yozadigan",
+"shown": "yozadigan"
+},
+{
+"w": "kodlar",
+"shown": "kodlar"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "yozadigan",
+"shown": "yozadigan"
+},
+{
+"w": "yasaydigan",
+"shown": "yasaydigan"
+},
+{
+"w": "agentlar",
+"shown": "agentlar"
+},
+{
+"w": "eplar",
+"shown": "app'lar"
+},
+{
+"w": "hammasi",
+"shown": "hammasi"
+},
+{
+"w": "bizning",
+"shown": "bizning"
+},
+{
+"w": "kompyuterimizning",
+"shown": "kompyuterimizning"
+},
+{
+"w": "ichida",
+"shown": "ichida"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Va, misol uchun, men koʻchaga chiqib ketsam, yoki boshqa kompyuterim boʻlsa, xuddi boshqa Claude'im boʻlsa, boshqa kompyuterim boʻlsa,",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "misol",
+"shown": "misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "men",
+"shown": "men"
+},
+{
+"w": "koʻchaga",
+"shown": "koʻchaga"
+},
+{
+"w": "chiqib",
+"shown": "chiqib"
+},
+{
+"w": "ketsam",
+"shown": "ketsam"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "boshqa",
+"shown": "boshqa"
+},
+{
+"w": "kompyuterim",
+"shown": "kompyuterim"
+},
+{
+"w": "boʻlsa",
+"shown": "boʻlsa"
+},
+{
+"w": "xuddi",
+"shown": "xuddi"
+},
+{
+"w": "boshqa",
+"shown": "boshqa"
+},
+{
+"w": "klodim",
+"shown": "Claude'im"
+},
+{
+"w": "boʻlsa",
+"shown": "boʻlsa"
+},
+{
+"w": "boshqa",
+"shown": "boshqa"
+},
+{
+"w": "kompyuterim",
+"shown": "kompyuterim"
+},
+{
+"w": "boʻlsa",
+"shown": "boʻlsa"
+}
+]
+},
+{
+"text": "app'da oʻzgartirmoqchi boʻlsam, boshqa funksiya qoʻshmoqchi boʻlsam, men uni oʻzgartirolmayman.",
+"words": [
+{
+"w": "epda",
+"shown": "app'da"
+},
+{
+"w": "oʻzgartirmoqchi",
+"shown": "oʻzgartirmoqchi"
+},
+{
+"w": "boʻlsam",
+"shown": "boʻlsam"
+},
+{
+"w": "boshqa",
+"shown": "boshqa"
+},
+{
+"w": "funksiya",
+"shown": "funksiya"
+},
+{
+"w": "qoʻshmoqchi",
+"shown": "qoʻshmoqchi"
+},
+{
+"w": "boʻlsam",
+"shown": "boʻlsam"
+},
+{
+"w": "men",
+"shown": "men"
+},
+{
+"w": "uni",
+"shown": "uni"
+},
+{
+"w": "oʻzgartirolmayman",
+"shown": "oʻzgartirolmayman"
+}
+]
+},
+{
+"text": "Chunki hamma kodlar, hamma narsa mening kompyuterimning ichida, yaʼni local'da yashaydi.",
+"words": [
+{
+"w": "Chunki",
+"shown": "Chunki"
+},
+{
+"w": "hamma",
+"shown": "hamma"
+},
+{
+"w": "kodlar",
+"shown": "kodlar"
+},
+{
+"w": "hamma",
+"shown": "hamma"
+},
+{
+"w": "narsa",
+"shown": "narsa"
+},
+{
+"w": "mening",
+"shown": "mening"
+},
+{
+"w": "kompyuterimning",
+"shown": "kompyuterimning"
+},
+{
+"w": "ichida",
+"shown": "ichida"
+},
+{
+"w": "yani",
+"shown": "yaʼni"
+},
+{
+"w": "lokalda",
+"shown": "local'da"
+},
+{
+"w": "yashaydi",
+"shown": "yashaydi"
+}
+]
+},
+{
+"text": "Va ikkinchisi bor, bizda bu Cloud degan.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "ikkinchisi",
+"shown": "ikkinchisi"
+},
+{
+"w": "bor",
+"shown": "bor"
+},
+{
+"w": "bizda",
+"shown": "bizda"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "klaud",
+"shown": "Cloud"
+},
+{
+"w": "degan",
+"shown": "degan"
+}
+]
+},
+{
+"text": "Cloud'da yaʼni nima boʻladi?",
+"words": [
+{
+"w": "klaudda",
+"shown": "Cloud'da"
+},
+{
+"w": "yani",
+"shown": "yaʼni"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Bu Claude'ning oʻzini cloud'ida yozadi.",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "klodning",
+"shown": "Claude'ning"
+},
+{
+"w": "oʻzini",
+"shown": "oʻzini"
+},
+{
+"w": "klaudida",
+"shown": "cloud'ida"
+},
+{
+"w": "yozadi",
+"shown": "yozadi"
+}
+]
+},
+{
+"text": "Cloud'da yozadigan, misol uchun, aytaylik, siz qanaqadir bitta kod yozasiz, va ularning hammasi Anthropic'ning oʻzini serverida joylangan boʻladi.",
+"words": [
+{
+"w": "klaudda",
+"shown": "Cloud'da"
+},
+{
+"w": "yozadigan",
+"shown": "yozadigan"
+},
+{
+"w": "misol",
+"shown": "misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "aytaylik",
+"shown": "aytaylik"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "kod",
+"shown": "kod"
+},
+{
+"w": "yozasiz",
+"shown": "yozasiz"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "ularning",
+"shown": "ularning"
+},
+{
+"w": "hammasi",
+"shown": "hammasi"
+},
+{
+"w": "antropikning",
+"shown": "Anthropic'ning"
+},
+{
+"w": "oʻzini",
+"shown": "oʻzini"
+},
+{
+"w": "serverida",
+"shown": "serverida"
+},
+{
+"w": "joylangan",
+"shown": "joylangan"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Siz qanaqadir app yasaysizmi, qanaqadir agentlar yasaysizmi, ularning hammasi Anthropic'ning oʻzida, oʻsha kodlar Anthropic'ning oʻzini serverining ichida yashayotgan boʻladi.",
+"words": [
+{
+"w": "Siz",
+"shown": "Siz"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "ep",
+"shown": "app"
+},
+{
+"w": "yasaysizmi",
+"shown": "yasaysizmi"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "agentlar",
+"shown": "agentlar"
+},
+{
+"w": "yasaysizmi",
+"shown": "yasaysizmi"
+},
+{
+"w": "ularning",
+"shown": "ularning"
+},
+{
+"w": "hammasi",
+"shown": "hammasi"
+},
+{
+"w": "antropikning",
+"shown": "Anthropic'ning"
+},
+{
+"w": "oʻzida",
+"shown": "oʻzida"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "kodlar",
+"shown": "kodlar"
+},
+{
+"w": "antropikning",
+"shown": "Anthropic'ning"
+},
+{
+"w": "oʻzini",
+"shown": "oʻzini"
+},
+{
+"w": "serverining",
+"shown": "serverining"
+},
+{
+"w": "ichida",
+"shown": "ichida"
+},
+{
+"w": "yashayotgan",
+"shown": "yashayotgan"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Va bu narsa Cloud deyiladi.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "narsa",
+"shown": "narsa"
+},
+{
+"w": "klaud",
+"shown": "Cloud"
+},
+{
+"w": "deyiladi",
+"shown": "deyiladi"
+}
+]
+},
+{
+"text": "Buning sizga foydasi nima, a?",
+"words": [
+{
+"w": "Buning",
+"shown": "Buning"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "foydasi",
+"shown": "foydasi"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "a",
+"shown": "a"
+}
+]
+},
+{
+"text": "Yaʼni Cloud'da ishlat",
+"words": [
+{
+"w": "yani",
+"shown": "Yaʼni"
+},
+{
+"w": "klaudda",
+"shown": "Cloud'da"
+},
+{
+"w": "ishlat",
+"shown": "ishlat"
+}
+]
+}
+]
+}

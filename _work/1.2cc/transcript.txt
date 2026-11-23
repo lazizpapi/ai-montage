@@ -1,0 +1,77 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.08–0:03.94] Qaraylik, yana bitta narsaga eʼtibor qilaylik, Claude'ning oʻzi ham bu narsalar haqida aytib oʻtgan:
+[0:00.08–0:00.44] Qaraylik
+[0:00.52–0:00.66] yana
+[0:00.68–0:00.84] bitta
+[0:00.86–0:01.16] narsaga
+[0:01.26–0:01.54] eʼtibor
+[0:01.58–0:01.94] qilaylik
+[0:01.98–0:02.40] klodning
+[0:02.44–0:02.58] oʻzi
+[0:02.60–0:02.70] ham
+[0:02.72–0:02.78] bu
+[0:02.82–0:03.06] narsalar
+[0:03.08–0:03.32] haqida
+[0:03.42–0:03.62] aytib
+[0:03.64–0:03.94] oʻtgan
+
+## [0:04.32–0:14.49] siz hech qanaqa meditsinaga bogʻliq, yoki oʻzingizni parolingiz koʻrinadigan, yoki oʻzingizni bank schyotlaringiz koʻrinadigan fayllarni, papkalarni, rasmlarni bunga umuman berib koʻrmang,
+[0:04.32–0:04.46] siz
+[0:04.50–0:04.62] hech
+[0:04.64–0:04.90] qanaqa
+[0:04.94–0:05.52] meditsinaga
+[0:05.58–0:05.96] bogʻliq
+[0:06.07–0:06.37] yoki
+[0:06.50–0:07.00] oʻzingizni
+[0:07.59–0:07.97] parolingiz
+[0:08.01–0:08.63] koʻrinadigan
+[0:08.69–0:08.91] yoki
+[0:08.99–0:09.33] oʻzingizni
+[0:09.41–0:09.63] bank
+[0:09.83–0:10.33] shyotlaringiz
+[0:10.35–0:10.93] koʻrinadigan
+[0:11.65–0:12.13] fayllarni
+[0:12.21–0:12.73] papkalarni
+[0:12.81–0:13.27] rasmlarni
+[0:13.31–0:13.51] bunga
+[0:13.59–0:13.89] umuman
+[0:13.93–0:14.13] berib
+[0:14.15–0:14.49] koʻrmang
+
+## [0:14.79–0:19.19] chunki buni oʻzi tarqatvorishi mumkin, buni hech kim bilib boʻlmaydi.
+[0:14.79–0:15.01] chunki
+[0:15.07–0:15.25] buni
+[0:15.99–0:16.29] oʻzi
+[0:17.15–0:17.71] tarqatvorishi
+[0:17.73–0:18.03] mumkin
+[0:18.11–0:18.25] buni
+[0:18.41–0:18.51] hech
+[0:18.53–0:18.63] kim
+[0:18.65–0:18.85] bilib
+[0:18.87–0:19.19] boʻlmaydi
+
+## [0:19.54–0:24.16] Hattoki Anthropic'ning oʻzi ham aytib oʻtgan, unaqa narsalarni bizga umuman bermanglar, unaqa narsalarni joylamanglar.
+[0:19.54–0:19.84] Hattoki
+[0:19.88–0:20.38] antropikning
+[0:20.38–0:20.50] oʻzi
+[0:20.52–0:20.61] ham
+[0:20.61–0:20.82] aytib
+[0:20.82–0:21.06] oʻtgan
+[0:21.12–0:21.34] unaqa
+[0:21.38–0:21.78] narsalarni
+[0:21.82–0:22.04] bizga
+[0:22.08–0:22.34] umuman
+[0:22.38–0:22.86] bermanglar
+[0:23.18–0:23.36] unaqa
+[0:23.38–0:23.70] narsalarni
+[0:23.70–0:24.16] joylamanglar
+
+## [0:24.18–0:26.66] Shuning uchun ehtiyot boʻlib bu funksiyadan foydalaning.
+[0:24.18–0:24.38] Shuning
+[0:24.38–0:24.56] uchun
+[0:24.88–0:25.20] ehtiyot
+[0:25.24–0:25.44] boʻlib
+[0:25.48–0:25.54] bu
+[0:25.64–0:26.02] funksiyadan
+[0:26.06–0:26.66] foydalaning

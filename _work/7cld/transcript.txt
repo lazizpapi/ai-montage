@@ -1,0 +1,60 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.44–0:03.88] Bu sizga nima foydasi tegishi mumkin? Bu shunaqa avtomatizatsiya.
+[0:00.44–0:00.52] Bu
+[0:00.86–0:01.08] sizga
+[0:01.14–0:01.30] nima
+[0:01.54–0:01.90] foydasi
+[0:01.94–0:02.22] tegishi
+[0:02.22–0:02.54] mumkin
+[0:02.64–0:02.70] Bu
+[0:02.80–0:03.06] shunaqa
+[0:03.14–0:03.88] aftamatizatsiya
+
+## [0:04.24–0:11.04] Misol uchun, har kuni ertalab soat yettida mana mening kalendarimni tekshir degan mana shunaqa zadacha berib qoʻysam, yaʼni vazifa bersam,
+[0:04.24–0:04.50] Misol
+[0:04.56–0:04.74] uchun
+[0:04.80–0:04.98] har
+[0:05.04–0:05.18] kuni
+[0:05.30–0:05.70] ertalab
+[0:05.74–0:05.96] soat
+[0:06.02–0:06.38] yettida
+[0:06.48–0:06.60] mana
+[0:06.62–0:06.72] mani
+[0:06.76–0:07.36] kalendarimi
+[0:07.44–0:07.80] tekshir
+[0:07.90–0:08.12] degan
+[0:08.16–0:08.38] mana
+[0:08.68–0:08.90] shunaqa
+[0:08.94–0:09.26] zadachi
+[0:09.30–0:09.44] berib
+[0:09.48–0:09.78] qoʻysam
+[0:10.10–0:10.26] yaʼni
+[0:10.34–0:10.66] vazifa
+[0:10.72–0:11.04] bersam
+
+## [0:11.32–0:15.76] bu har kuni, nima, men uygʻonmasimdan Claude oʻzi avtomatik tarzda uygʻonib, kalendarimni tekshiradi.
+[0:11.32–0:11.38] bu
+[0:11.44–0:11.64] har
+[0:11.70–0:11.88] kuni
+[0:11.88–0:12.06] nima
+[0:12.06–0:12.14] men
+[0:12.22–0:12.84] uygʻonmasimdan
+[0:12.92–0:13.16] klod
+[0:13.22–0:13.36] oʻzi
+[0:13.42–0:13.78] avtomatik
+[0:13.84–0:14.10] tarzda
+[0:14.16–0:14.58] uygʻonib
+[0:14.82–0:15.32] kalendarimi
+[0:15.36–0:15.76] tekshiradi
+
+## [0:15.78–0:18.14] Yaʼni nima ish qilishim kerak, bugun qanaqa qatilanlarim bor.
+[0:15.78–0:15.92] Yaʼni
+[0:16.12–0:16.29] nima
+[0:16.32–0:16.39] ish
+[0:16.41–0:16.68] qilishim
+[0:16.73–0:16.91] gire
+[0:17.05–0:17.23] bugun
+[0:17.27–0:17.48] qanaqa
+[0:17.48–0:17.98] qatilanlarim
+[0:18.02–0:18.14] bor

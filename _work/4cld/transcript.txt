@@ -1,0 +1,59 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.06–0:01.66] Xoʻp, Project'lar oʻzi sizga nima uchun kerak?
+[0:00.06–0:00.18] xop
+[0:00.22–0:00.58] proyektlar
+[0:00.60–0:00.72] oʻzi
+[0:00.72–0:00.94] sizga
+[0:01.00–0:01.14] nima
+[0:01.18–0:01.36] uchun
+[0:01.40–0:01.66] kerak
+
+## [0:01.74–0:04.79] Misol uchun, deylik, sizda qanaqadir bitta fan bor, oʻqiysiz,
+[0:01.74–0:01.98] Misol
+[0:02.00–0:02.18] uchun
+[0:02.22–0:02.54] deylik
+[0:02.66–0:02.98] sizda
+[0:03.08–0:03.46] qanaqadir
+[0:03.50–0:03.67] bitta
+[0:03.75–0:03.94] fan
+[0:04.01–0:04.17] bor
+[0:04.29–0:04.79] oʻqiysiz
+
+## [0:04.83–0:10.39] va sizda, deylik, biologiya fani bor, va oʻshani siz oʻqishingiz kerak, va oʻsha haqida sizga koʻproq darsliklar tushadi.
+[0:04.83–0:04.89] va
+[0:04.97–0:05.23] sizda
+[0:05.57–0:05.81] deylik
+[0:05.85–0:06.23] biologiya
+[0:06.27–0:06.49] fani
+[0:06.51–0:06.65] bor
+[0:06.71–0:06.77] va
+[0:06.85–0:07.11] oʻshani
+[0:07.15–0:07.29] siz
+[0:07.65–0:08.01] oʻqishingiz
+[0:08.01–0:08.25] kerak
+[0:08.31–0:08.35] va
+[0:08.73–0:08.91] oʻsha
+[0:08.95–0:09.21] haqida
+[0:09.23–0:09.39] sizga
+[0:09.45–0:09.73] koʻproq
+[0:09.75–0:10.09] darsliklar
+[0:10.11–0:10.39] tushadi
+
+## [0:11.32–0:17.68] Siz har doim yangi chat ochsangiz, siz berayotgan oldingi kitobni, faylni Claude sunʼiy intellekti, sunʼiy intellekti
+[0:11.32–0:11.56] Siz
+[0:11.66–0:11.86] har
+[0:11.90–0:12.14] doim
+[0:12.22–0:12.46] yangi
+[0:12.50–0:12.68] chat
+[0:12.74–0:13.14] ochsangiz
+[0:13.44–0:13.60] siz
+[0:13.64–0:14.04] berayotgan
+[0:14.12–0:14.44] oldingi
+[0:14.52–0:14.96] kitobni
+[0:15.16–0:15.62] faylni
+[0:15.84–0:16.08] klod
+[0:16.22–0:16.40] sunʼiy
+[0:16.40–0:16.86] intellekti
+[0:17.16–0:17.32] sunʼiy
+[0:17.32–0:17.68] intellekti

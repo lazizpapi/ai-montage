@@ -1,0 +1,23 @@
+[cld_heavy] waiting: 2ccd holds the GPU lock since 21:06:09 (../../.venv-win/Scripts/python whisper_lang.py audio16k.wav)
+[cld_heavy] lock taken by 3ccd
+== head.wav uz  | Böylede bizay gerdi, dis campi todisiye, baya todgenim, ozmizani, campi todimizani, uchi deyashiydi.
+== head.wav uz prompt | Böylede bizler geri disk kampitodisiye, bayadotgenim, ozmirzani kampiturimizden içide yeshidim.
+== head.wav tr  | Böyle da güzel gelir. This computer dizi, Bayadotken'in, Oğuzmuzan'ın, Kempitur'un dizilerinin 3'ü değişti.
+== head.wav tr prompt | Böylede bizler geri. This camp video dizisiydi. Bayadotkenim, oğuzmuzan, kemptürmüzden, üçü değişiydi.
+== head.wav ru  | В этом видео мы поговорим о дискомпьютере, который мы используем в нашем домашнем доме.
+== head.wav ru prompt | Благодарю за внимание, диск амплитуды, боярдотки, амплитуды, амплитуды, амплитуды, амплитуды.
+== head.wav kk  | Бұл әдіңіздер керек, дискомпьютер өтесе, бая төткенім, өзімізден, кемптүрімізден үші де ешіді.
+== head.wav kk prompt | Бұл әдіңіздер керек, дискомпьютер өтесе, баяту өткенім, өзімізден, кемптүрімізден үші де ешіді.
+== head.wav az  | Bu əvvəl də bizə əgər disk kompüter düzəyə bayağı doğduq ki, onun üzərinə, kompüterin üzərinə üçü də yaşaydı.
+== head.wav az prompt | Bu əvvəl də bizə əgər disk kompüterdə sizə baya doğduq ki, əvvəl oğuz müzələrinin kompüterimizdən üçü də yaşaydı.
+== head_slow.wav uz  | Böylede bizay gerdi. Biz kampi dördüz ye. Baya dördgenim. Uzmuzani kampi dörmüz.
+== head_slow.wav uz prompt | Buradabizagir, diskampidodisi, bayadotganim, ozmuzanikampidurimiz
+== head_slow.wav tr  | Herkese merhaba, Diz Camp videosu ile yeniden hoşgeldiniz.
+== head_slow.wav tr prompt | Bölümümüzü izlediğiniz için teşekkür ederim.
+== head_slow.wav ru  | В этом видео мы расскажем о дескампе, дескампе, дескампе, дескампе.
+== head_slow.wav ru prompt | Беларапуза егэр, дискампидо дизе, бая доткэнэм, олзумзэн кэмптурымзэ.
+== head_slow.wav kk  | Бұл әдіңіздер келді. Дискампы түрлі дүзе. Бұл әді өткенім. Ол жүрген кәмп түрліміз.
+== head_slow.wav kk prompt | Бұл әдіңіздер келеді. Дискампы түрлі дүзе, бая тұлып келім. Ол жүріңіздер, кәмп түрліміз.
+== head_slow.wav az  | Və o da bizə gəlir. This camp video diziyyət. Bu ayət oluq gəlin, oluq üçün müzələnir, kəm pütürümüz.
+== head_slow.wav az prompt | Böyledə bizə gəlir. ThisCamp video diziyyət. Bu ayət oluq gəlin. Olsun, müzələnir. Kəm pütürümüz.
+[cld_heavy] lock released by 3ccd

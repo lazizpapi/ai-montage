@@ -1,0 +1,289 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Biz oʻtgan darsimizda oʻrganib oldik, shto bizning Claude'imiz kompyuterimizni toʻliq boshqarib, fayllarni ochishi, hattoki app'larni, oʻzi knopkalarini bosishi ham mumkinligini.",
+"words": [
+{
+"w": "Biz",
+"shown": "Biz"
+},
+{
+"w": "oʻtgan",
+"shown": "oʻtgan"
+},
+{
+"w": "darsimizda",
+"shown": "darsimizda"
+},
+{
+"w": "oʻrganib",
+"shown": "oʻrganib"
+},
+{
+"w": "oldik",
+"shown": "oldik"
+},
+{
+"w": "shto",
+"shown": "shto"
+},
+{
+"w": "bizning",
+"shown": "bizning"
+},
+{
+"w": "klodimiz",
+"shown": "Claude'imiz"
+},
+{
+"w": "kompyuterimizni",
+"shown": "kompyuterimizni"
+},
+{
+"w": "toʻliq",
+"shown": "toʻliq"
+},
+{
+"w": "boshqarib",
+"shown": "boshqarib"
+},
+{
+"w": "fayllarni",
+"shown": "fayllarni"
+},
+{
+"w": "ochishi",
+"shown": "ochishi"
+},
+{
+"w": "hattoki",
+"shown": "hattoki"
+},
+{
+"w": "eplarni",
+"shown": "app'larni"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "knopkalarini",
+"shown": "knopkalarini"
+},
+{
+"w": "bosishi",
+"shown": "bosishi"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "mumkinligini",
+"shown": "mumkinligini"
+}
+]
+},
+{
+"text": "Lekin bugungi darsimizda man sizga har bitta ilovani toʻgʻridan-toʻgʻri man shu Claude'ga ulashni koʻrsatib beraman.",
+"words": [
+{
+"w": "Lekin",
+"shown": "Lekin"
+},
+{
+"w": "bugungi",
+"shown": "bugungi"
+},
+{
+"w": "darsimizda",
+"shown": "darsimizda"
+},
+{
+"w": "man",
+"shown": "man"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "ilovani",
+"shown": "ilovani"
+},
+{
+"w": "toʻgʻridantoʻgʻri",
+"shown": "toʻgʻridan-toʻgʻri"
+},
+{
+"w": "man",
+"shown": "man"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "klodga",
+"shown": "Claude'ga"
+},
+{
+"w": "ulashni",
+"shown": "ulashni"
+},
+{
+"w": "koʻrsatib",
+"shown": "koʻrsatib"
+},
+{
+"w": "beraman",
+"shown": "beraman"
+}
+]
+},
+{
+"text": "Va misol uchun ilovalardan Notion'ni ulashimiz mumkin, Google Drive, Google'ning har qanaqasini, Excel'ini ulashimiz mumkin, Instagram, YouTube,",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "misol",
+"shown": "misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "ilovalardan",
+"shown": "ilovalardan"
+},
+{
+"w": "noushnni",
+"shown": "Notion'ni"
+},
+{
+"w": "ulashimiz",
+"shown": "ulashimiz"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+},
+{
+"w": "gugl",
+"shown": "Google"
+},
+{
+"w": "drayv",
+"shown": "Drive"
+},
+{
+"w": "guglning",
+"shown": "Google'ning"
+},
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "qanaqasini",
+"shown": "qanaqasini"
+},
+{
+"w": "ekselini",
+"shown": "Excel'ini"
+},
+{
+"w": "ulashimiz",
+"shown": "ulashimiz"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+},
+{
+"w": "Instagram",
+"shown": "Instagram"
+},
+{
+"w": "yutub",
+"shown": "YouTube"
+}
+]
+},
+{
+"text": "ularni sizning Claude'ingizga ulab, oʻshatdan analitikalarni topib, uni analiz qilishlarni ham sizga koʻrsatib beraman.",
+"words": [
+{
+"w": "ularni",
+"shown": "ularni"
+},
+{
+"w": "sizning",
+"shown": "sizning"
+},
+{
+"w": "klodingizga",
+"shown": "Claude'ingizga"
+},
+{
+"w": "ulab",
+"shown": "ulab"
+},
+{
+"w": "oʻshatdan",
+"shown": "oʻshatdan"
+},
+{
+"w": "analitikalarni",
+"shown": "analitikalarni"
+},
+{
+"w": "topib",
+"shown": "topib"
+},
+{
+"w": "uni",
+"shown": "uni"
+},
+{
+"w": "analiz",
+"shown": "analiz"
+},
+{
+"w": "qilishlarni",
+"shown": "qilishlarni"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "koʻrsatib",
+"shown": "koʻrsatib"
+},
+{
+"w": "beraman",
+"shown": "beraman"
+}
+]
+}
+]
+}

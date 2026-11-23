@@ -1,0 +1,418 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Shuning uchun environment sizga shunaqa qulayligi bor.",
+   "start": 0.32,
+   "end": 2.822,
+   "words": [
+    {
+     "w": "Shuning",
+     "start": 0.32,
+     "end": 0.5
+    },
+    {
+     "w": "uchun",
+     "start": 0.52,
+     "end": 0.761
+    },
+    {
+     "w": "invayroment",
+     "start": 0.901,
+     "end": 1.441
+    },
+    {
+     "w": "sizga",
+     "start": 1.481,
+     "end": 1.761
+    },
+    {
+     "w": "shunaqa",
+     "start": 1.881,
+     "end": 2.162
+    },
+    {
+     "w": "qulayligi",
+     "start": 2.222,
+     "end": 2.622
+    },
+    {
+     "w": "bor",
+     "start": 2.662,
+     "end": 2.822
+    }
+   ]
+  },
+  {
+   "text": "Lekin judayam koʻp holatda sizga environment unchalik kerak emas.",
+   "start": 3.162,
+   "end": 6.265,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 3.162,
+     "end": 3.563
+    },
+    {
+     "w": "judayam",
+     "start": 3.643,
+     "end": 4.003
+    },
+    {
+     "w": "kop",
+     "start": 4.043,
+     "end": 4.203
+    },
+    {
+     "w": "holatda",
+     "start": 4.243,
+     "end": 4.664
+    },
+    {
+     "w": "sizga",
+     "start": 4.724,
+     "end": 4.944
+    },
+    {
+     "w": "invayroment",
+     "start": 5.004,
+     "end": 5.464
+    },
+    {
+     "w": "unchalik",
+     "start": 5.524,
+     "end": 5.805
+    },
+    {
+     "w": "kerak",
+     "start": 5.825,
+     "end": 6.005
+    },
+    {
+     "w": "emas",
+     "start": 6.005,
+     "end": 6.265
+    }
+   ]
+  },
+  {
+   "text": "Buni toʻgʻri ishlatmaganda foydasi judayam kamroq.",
+   "start": 6.345,
+   "end": 8.867,
+   "words": [
+    {
+     "w": "Buni",
+     "start": 6.345,
+     "end": 6.525
+    },
+    {
+     "w": "togri",
+     "start": 6.905,
+     "end": 7.085
+    },
+    {
+     "w": "ishlatmaganda",
+     "start": 7.106,
+     "end": 7.566
+    },
+    {
+     "w": "foydasi",
+     "start": 7.606,
+     "end": 7.986
+    },
+    {
+     "w": "judayam",
+     "start": 8.046,
+     "end": 8.326
+    },
+    {
+     "w": "kamroq",
+     "start": 8.387,
+     "end": 8.867
+    }
+   ]
+  },
+  {
+   "text": "Agar toʻgʻri ishlata bilsangiz, albatta foydasi tegadi.",
+   "start": 9.027,
+   "end": 11.169,
+   "words": [
+    {
+     "w": "Agar",
+     "start": 9.027,
+     "end": 9.267
+    },
+    {
+     "w": "togri",
+     "start": 9.307,
+     "end": 9.527
+    },
+    {
+     "w": "ishlata",
+     "start": 9.547,
+     "end": 9.808
+    },
+    {
+     "w": "bilsangiz",
+     "start": 9.828,
+     "end": 10.108
+    },
+    {
+     "w": "albatta",
+     "start": 10.148,
+     "end": 10.428
+    },
+    {
+     "w": "foydasi",
+     "start": 10.448,
+     "end": 10.788
+    },
+    {
+     "w": "tegadi",
+     "start": 10.808,
+     "end": 11.169
+    }
+   ]
+  },
+  {
+   "text": "Va biz hozircha beginner level'da This computer'ni bosib, yaʼni oʻzimizning kompyuterimizda ishlatganimiz qulay.",
+   "start": 11.609,
+   "end": 17.694,
+   "words": [
+    {
+     "w": "Va",
+     "start": 11.609,
+     "end": 11.689
+    },
+    {
+     "w": "biz",
+     "start": 11.849,
+     "end": 11.949
+    },
+    {
+     "w": "hozircha",
+     "start": 12.089,
+     "end": 12.61
+    },
+    {
+     "w": "biginer",
+     "start": 13.09,
+     "end": 13.53
+    },
+    {
+     "w": "levelda",
+     "start": 13.631,
+     "end": 14.011
+    },
+    {
+     "w": "dis",
+     "start": 14.211,
+     "end": 14.371
+    },
+    {
+     "w": "kompyuterni",
+     "start": 14.411,
+     "end": 14.912
+    },
+    {
+     "w": "bosib",
+     "start": 14.912,
+     "end": 15.252
+    },
+    {
+     "w": "yani",
+     "start": 15.292,
+     "end": 15.432
+    },
+    {
+     "w": "ozimizning",
+     "start": 15.492,
+     "end": 15.912
+    },
+    {
+     "w": "kompyuterimizda",
+     "start": 15.952,
+     "end": 16.593
+    },
+    {
+     "w": "ishlatganimiz",
+     "start": 16.893,
+     "end": 17.414
+    },
+    {
+     "w": "qulay",
+     "start": 17.494,
+     "end": 17.694
+    }
+   ]
+  },
+  {
+   "text": "Undan keyingisi, biz bitta papka tanlashimiz kerak.",
+   "start": 18.094,
+   "end": 20.456,
+   "words": [
+    {
+     "w": "Undan",
+     "start": 18.094,
+     "end": 18.254
+    },
+    {
+     "w": "keyingisi",
+     "start": 18.294,
+     "end": 18.654
+    },
+    {
+     "w": "biz",
+     "start": 18.735,
+     "end": 18.855
+    },
+    {
+     "w": "bitta",
+     "start": 18.975,
+     "end": 19.295
+    },
+    {
+     "w": "papka",
+     "start": 19.355,
+     "end": 19.635
+    },
+    {
+     "w": "tanlashimiz",
+     "start": 19.675,
+     "end": 20.136
+    },
+    {
+     "w": "kerak",
+     "start": 20.236,
+     "end": 20.456
+    }
+   ]
+  },
+  {
+   "text": "Yaʼni bizning kompyuterimizda kodlar yozilyapti,",
+   "start": 20.756,
+   "end": 22.758,
+   "words": [
+    {
+     "w": "yani",
+     "start": 20.756,
+     "end": 20.936
+    },
+    {
+     "w": "bizning",
+     "start": 20.976,
+     "end": 21.256
+    },
+    {
+     "w": "kompyuterimizda",
+     "start": 21.277,
+     "end": 21.877
+    },
+    {
+     "w": "kodlar",
+     "start": 21.917,
+     "end": 22.157
+    },
+    {
+     "w": "yozilyapti",
+     "start": 22.177,
+     "end": 22.758
+    }
+   ]
+  },
+  {
+   "text": "oʻsha ilovaning kodimi, agentning kodini yozasizmi, nimaning kodini yozasizmi,",
+   "start": 23.138,
+   "end": 27.421,
+   "words": [
+    {
+     "w": "osha",
+     "start": 23.138,
+     "end": 23.318
+    },
+    {
+     "w": "ilovaning",
+     "start": 23.418,
+     "end": 23.838
+    },
+    {
+     "w": "kodimi",
+     "start": 23.838,
+     "end": 24.279
+    },
+    {
+     "w": "agentning",
+     "start": 24.839,
+     "end": 25.2
+    },
+    {
+     "w": "kodini",
+     "start": 25.2,
+     "end": 25.44
+    },
+    {
+     "w": "yozasizmi",
+     "start": 25.48,
+     "end": 25.96
+    },
+    {
+     "w": "nimaning",
+     "start": 26.0,
+     "end": 26.3
+    },
+    {
+     "w": "kodini",
+     "start": 26.3,
+     "end": 26.541
+    },
+    {
+     "w": "yozasizmi",
+     "start": 26.581,
+     "end": 27.421
+    }
+   ]
+  },
+  {
+   "text": "oʻsha kodlar qanaqadir bitta papkada saqlanishi kerak.",
+   "start": 27.601,
+   "end": 29.823,
+   "words": [
+    {
+     "w": "osha",
+     "start": 27.601,
+     "end": 27.782
+    },
+    {
+     "w": "kodlar",
+     "start": 27.822,
+     "end": 28.062
+    },
+    {
+     "w": "qanaqadir",
+     "start": 28.102,
+     "end": 28.482
+    },
+    {
+     "w": "bitta",
+     "start": 28.522,
+     "end": 28.682
+    },
+    {
+     "w": "papkada",
+     "start": 28.742,
+     "end": 29.123
+    },
+    {
+     "w": "saqlanishi",
+     "start": 29.163,
+     "end": 29.583
+    },
+    {
+     "w": "kerak",
+     "start": 29.603,
+     "end": 29.823
+    }
+   ]
+  }
+ ]
+}

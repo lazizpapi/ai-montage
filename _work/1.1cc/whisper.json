@@ -1,0 +1,1360 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.28,
+  "text": "Bilasimi Cloud Sizi kompyturizdi toluq boshqarib,",
+  "words": [
+   [
+    0.0,
+    0.38,
+    " Bilasimi"
+   ],
+   [
+    0.38,
+    0.58,
+    " Cloud"
+   ],
+   [
+    0.58,
+    0.8,
+    " Sizi"
+   ],
+   [
+    0.8,
+    1.42,
+    " kompyturizdi"
+   ],
+   [
+    1.42,
+    1.84,
+    " toluq"
+   ],
+   [
+    1.84,
+    2.28,
+    " boshqarib,"
+   ]
+  ]
+ },
+ {
+  "start": 2.32,
+  "end": 5.06,
+  "text": "13-daki xamma file-lanyi yoyki ilo-lanyi ichigi kirib,",
+  "words": [
+   [
+    2.32,
+    2.62,
+    " 13"
+   ],
+   [
+    2.62,
+    2.9,
+    "-daki"
+   ],
+   [
+    2.9,
+    3.18,
+    " xamma"
+   ],
+   [
+    3.18,
+    3.46,
+    " file"
+   ],
+   [
+    3.46,
+    3.78,
+    "-lanyi"
+   ],
+   [
+    3.78,
+    4.02,
+    " yoyki"
+   ],
+   [
+    4.02,
+    4.3,
+    " ilo"
+   ],
+   [
+    4.3,
+    4.56,
+    "-lanyi"
+   ],
+   [
+    4.56,
+    4.78,
+    " ichigi"
+   ],
+   [
+    4.78,
+    5.06,
+    " kirib,"
+   ]
+  ]
+ },
+ {
+  "start": 5.06,
+  "end": 6.78,
+  "text": "tügmalanyi behem oloyl boshqa olaydi.",
+  "words": [
+   [
+    5.06,
+    5.72,
+    " tügmalanyi"
+   ],
+   [
+    5.72,
+    6.02,
+    " behem"
+   ],
+   [
+    6.02,
+    6.28,
+    " oloyl"
+   ],
+   [
+    6.28,
+    6.54,
+    " boshqa"
+   ],
+   [
+    6.54,
+    6.78,
+    " olaydi."
+   ]
+  ]
+ },
+ {
+  "start": 6.84,
+  "end": 9.26,
+  "text": "Ba bu darsimizda bizi kompytur-yuz, yanyi Cloud,",
+  "words": [
+   [
+    6.84,
+    7.04,
+    " Ba"
+   ],
+   [
+    7.04,
+    7.16,
+    " bu"
+   ],
+   [
+    7.16,
+    7.68,
+    " darsimizda"
+   ],
+   [
+    7.68,
+    7.94,
+    " bizi"
+   ],
+   [
+    7.94,
+    8.54,
+    " kompytur"
+   ],
+   [
+    8.54,
+    8.74,
+    "-yuz,"
+   ],
+   [
+    8.76,
+    9.0,
+    " yanyi"
+   ],
+   [
+    9.0,
+    9.26,
+    " Cloud,"
+   ]
+  ]
+ },
+ {
+  "start": 9.42,
+  "end": 12.04,
+  "text": "kompyturizdi toluq boshqara digan funksiyabilani tanishi botamiz.",
+  "words": [
+   [
+    9.42,
+    9.96,
+    " kompyturizdi"
+   ],
+   [
+    9.96,
+    10.26,
+    " toluq"
+   ],
+   [
+    10.26,
+    10.6,
+    " boshqara"
+   ],
+   [
+    10.6,
+    10.82,
+    " digan"
+   ],
+   [
+    10.82,
+    11.32,
+    " funksiyabilani"
+   ],
+   [
+    11.32,
+    11.62,
+    " tanishi"
+   ],
+   [
+    11.62,
+    12.04,
+    " botamiz."
+   ]
+  ]
+ },
+ {
+  "start": 12.12,
+  "end": 14.86,
+  "text": "Xob, bu funksiyani ozi sizgi qachon va kanaqa foydasi bolaydi.",
+  "words": [
+   [
+    12.12,
+    12.38,
+    " Xob,"
+   ],
+   [
+    12.42,
+    12.5,
+    " bu"
+   ],
+   [
+    12.5,
+    12.96,
+    " funksiyani"
+   ],
+   [
+    12.96,
+    13.14,
+    " ozi"
+   ],
+   [
+    13.14,
+    13.4,
+    " sizgi"
+   ],
+   [
+    13.4,
+    13.78,
+    " qachon"
+   ],
+   [
+    13.78,
+    13.94,
+    " va"
+   ],
+   [
+    13.94,
+    14.22,
+    " kanaqa"
+   ],
+   [
+    14.22,
+    14.52,
+    " foydasi"
+   ],
+   [
+    14.52,
+    14.86,
+    " bolaydi."
+   ]
+  ]
+ },
+ {
+  "start": 15.08,
+  "end": 18.94,
+  "text": "Misal uchun, delik Sizi kompyturdan co-op qolaytladi foydalani digan odamsiz,",
+  "words": [
+   [
+    15.08,
+    15.64,
+    " Misal"
+   ],
+   [
+    15.64,
+    15.9,
+    " uchun,"
+   ],
+   [
+    15.9,
+    16.1,
+    " delik"
+   ],
+   [
+    16.1,
+    16.3,
+    " Sizi"
+   ],
+   [
+    16.3,
+    16.86,
+    " kompyturdan"
+   ],
+   [
+    16.86,
+    17.18,
+    " co"
+   ],
+   [
+    17.18,
+    17.28,
+    "-op"
+   ],
+   [
+    17.28,
+    17.66,
+    " qolaytladi"
+   ],
+   [
+    17.66,
+    18.1,
+    " foydalani"
+   ],
+   [
+    18.1,
+    18.42,
+    " digan"
+   ],
+   [
+    18.42,
+    18.94,
+    " odamsiz,"
+   ]
+  ]
+ },
+ {
+  "start": 18.96,
+  "end": 21.1,
+  "text": "kundalik sharoytda kompyturgi kirib,",
+  "words": [
+   [
+    18.96,
+    19.4,
+    " kundalik"
+   ],
+   [
+    19.4,
+    19.8,
+    " sharoytda"
+   ],
+   [
+    19.8,
+    20.78,
+    " kompyturgi"
+   ],
+   [
+    20.78,
+    21.1,
+    " kirib,"
+   ]
+  ]
+ },
+ {
+  "start": 21.1,
+  "end": 23.6,
+  "text": "uzi-yuzi, ishi-yuzi qayistur bitti dasturladan bazirayz.",
+  "words": [
+   [
+    21.1,
+    21.34,
+    " uzi"
+   ],
+   [
+    21.34,
+    21.6,
+    "-yuzi,"
+   ],
+   [
+    21.6,
+    21.82,
+    " ishi"
+   ],
+   [
+    21.82,
+    22.16,
+    "-yuzi"
+   ],
+   [
+    22.16,
+    22.5,
+    " qayistur"
+   ],
+   [
+    22.5,
+    22.68,
+    " bitti"
+   ],
+   [
+    22.68,
+    23.22,
+    " dasturladan"
+   ],
+   [
+    23.22,
+    23.6,
+    " bazirayz."
+   ]
+  ]
+ },
+ {
+  "start": 23.7,
+  "end": 27.66,
+  "text": "Va shuu sabablii, Sizi da ushi dasturladi kanaqadir bitti muamolun shiqqoyli shumkun.",
+  "words": [
+   [
+    23.7,
+    24.12,
+    " Va"
+   ],
+   [
+    24.12,
+    24.42,
+    " shuu"
+   ],
+   [
+    24.42,
+    24.96,
+    " sabablii,"
+   ],
+   [
+    24.96,
+    25.14,
+    " Sizi"
+   ],
+   [
+    25.14,
+    25.28,
+    " da"
+   ],
+   [
+    25.28,
+    25.46,
+    " ushi"
+   ],
+   [
+    25.46,
+    25.9,
+    " dasturladi"
+   ],
+   [
+    25.9,
+    26.4,
+    " kanaqadir"
+   ],
+   [
+    26.4,
+    26.54,
+    " bitti"
+   ],
+   [
+    26.54,
+    27.04,
+    " muamolun"
+   ],
+   [
+    27.04,
+    27.42,
+    " shiqqoyli"
+   ],
+   [
+    27.42,
+    27.66,
+    " shumkun."
+   ]
+  ]
+ },
+ {
+  "start": 27.78,
+  "end": 30.18,
+  "text": "Delik Premiere-di, Premiere Pro mantijorsiz,",
+  "words": [
+   [
+    27.78,
+    28.26,
+    " Delik"
+   ],
+   [
+    28.26,
+    28.52,
+    " Premiere"
+   ],
+   [
+    28.52,
+    28.74,
+    "-di,"
+   ],
+   [
+    28.82,
+    29.08,
+    " Premiere"
+   ],
+   [
+    29.08,
+    29.42,
+    " Pro"
+   ],
+   [
+    29.42,
+    30.18,
+    " mantijorsiz,"
+   ]
+  ]
+ },
+ {
+  "start": 30.24,
+  "end": 33.04,
+  "text": "wa Premiere Pro ilo-asidi, Sizi da kanaqadir bitti muamol shiqqoyli.",
+  "words": [
+   [
+    30.24,
+    30.38,
+    " wa"
+   ],
+   [
+    30.38,
+    30.5,
+    " Premiere"
+   ],
+   [
+    30.5,
+    30.84,
+    " Pro"
+   ],
+   [
+    30.84,
+    31.28,
+    " ilo"
+   ],
+   [
+    31.28,
+    31.56,
+    "-asidi,"
+   ],
+   [
+    31.66,
+    31.82,
+    " Sizi"
+   ],
+   [
+    31.82,
+    31.92,
+    " da"
+   ],
+   [
+    31.92,
+    32.2,
+    " kanaqadir"
+   ],
+   [
+    32.2,
+    32.36,
+    " bitti"
+   ],
+   [
+    32.36,
+    32.66,
+    " muamol"
+   ],
+   [
+    32.66,
+    33.04,
+    " shiqqoyli."
+   ]
+  ]
+ },
+ {
+  "start": 33.3,
+  "end": 35.94,
+  "text": "Ushinaqi muamolanyi bizi qob qolaytladi, nimaqilaymizi,",
+  "words": [
+   [
+    33.3,
+    33.82,
+    " Ushinaqi"
+   ],
+   [
+    33.82,
+    34.4,
+    " muamolanyi"
+   ],
+   [
+    34.4,
+    34.58,
+    " bizi"
+   ],
+   [
+    34.58,
+    34.84,
+    " qob"
+   ],
+   [
+    34.84,
+    35.28,
+    " qolaytladi,"
+   ],
+   [
+    35.34,
+    35.94,
+    " nimaqilaymizi,"
+   ]
+  ]
+ },
+ {
+  "start": 36.06,
+  "end": 38.82,
+  "text": "screenshot qoylaymizidi, screenshot qoyganaykin,",
+  "words": [
+   [
+    36.06,
+    36.96,
+    " screenshot"
+   ],
+   [
+    36.96,
+    37.64,
+    " qoylaymizidi,"
+   ],
+   [
+    37.78,
+    38.0,
+    " screenshot"
+   ],
+   [
+    38.0,
+    38.82,
+    " qoyganaykin,"
+   ]
+  ]
+ },
+ {
+  "start": 39.44,
+  "end": 43.3,
+  "text": "yoyki YouTube-dan soroymizidi, yoyki yoyki iya-gi chat-mizigi beraymizidi,",
+  "words": [
+   [
+    39.44,
+    39.96,
+    " yoyki"
+   ],
+   [
+    39.96,
+    40.16,
+    " YouTube"
+   ],
+   [
+    40.16,
+    40.32,
+    "-dan"
+   ],
+   [
+    40.32,
+    40.7,
+    " soroymizidi,"
+   ],
+   [
+    40.76,
+    41.0,
+    " yoyki"
+   ],
+   [
+    41.0,
+    41.24,
+    " yoyki"
+   ],
+   [
+    41.24,
+    41.98,
+    " iya"
+   ],
+   [
+    41.98,
+    42.12,
+    "-gi"
+   ],
+   [
+    42.12,
+    42.4,
+    " chat"
+   ],
+   [
+    42.4,
+    42.74,
+    "-mizigi"
+   ],
+   [
+    42.74,
+    43.3,
+    " beraymizidi,"
+   ]
+  ]
+ },
+ {
+  "start": 43.3,
+  "end": 46.72,
+  "text": "maa shunu qanaq togoylash shumkondib, uzimizi bit-tala togoylashki qaragat qolaymizidi.",
+  "words": [
+   [
+    43.3,
+    43.68,
+    " maa"
+   ],
+   [
+    43.68,
+    43.84,
+    " shunu"
+   ],
+   [
+    43.84,
+    44.08,
+    " qanaq"
+   ],
+   [
+    44.08,
+    44.42,
+    " togoylash"
+   ],
+   [
+    44.42,
+    44.78,
+    " shumkondib,"
+   ],
+   [
+    44.82,
+    45.16,
+    " uzimizi"
+   ],
+   [
+    45.16,
+    45.36,
+    " bit"
+   ],
+   [
+    45.36,
+    45.54,
+    "-tala"
+   ],
+   [
+    45.54,
+    46.06,
+    " togoylashki"
+   ],
+   [
+    46.06,
+    46.32,
+    " qaragat"
+   ],
+   [
+    46.32,
+    46.72,
+    " qolaymizidi."
+   ]
+  ]
+ },
+ {
+  "start": 46.82,
+  "end": 49.56,
+  "text": "Yoyki misal uchun, Sizi target-olig bolaysm, yoyki basqa qanaqadir",
+  "words": [
+   [
+    46.82,
+    47.2,
+    " Yoyki"
+   ],
+   [
+    47.2,
+    47.44,
+    " misal"
+   ],
+   [
+    47.44,
+    47.64,
+    " uchun,"
+   ],
+   [
+    47.64,
+    47.82,
+    " Sizi"
+   ],
+   [
+    47.82,
+    48.04,
+    " target"
+   ],
+   [
+    48.04,
+    48.38,
+    "-olig"
+   ],
+   [
+    48.38,
+    48.68,
+    " bolaysm,"
+   ],
+   [
+    48.72,
+    48.84,
+    " yoyki"
+   ],
+   [
+    48.84,
+    49.18,
+    " basqa"
+   ],
+   [
+    49.18,
+    49.56,
+    " qanaqadir"
+   ]
+  ]
+ },
+ {
+  "start": 49.56,
+  "end": 53.2,
+  "text": "soqa kasp, igaz bolaysm, bahbir ilogadan faydalanylaz, misal uchun,",
+  "words": [
+   [
+    49.56,
+    50.48,
+    " soqa"
+   ],
+   [
+    50.48,
+    50.78,
+    " kasp,"
+   ],
+   [
+    50.88,
+    51.12,
+    " igaz"
+   ],
+   [
+    51.12,
+    51.46,
+    " bolaysm,"
+   ],
+   [
+    51.48,
+    51.74,
+    " bahbir"
+   ],
+   [
+    51.74,
+    52.2,
+    " ilogadan"
+   ],
+   [
+    52.2,
+    52.74,
+    " faydalanylaz,"
+   ],
+   [
+    52.74,
+    52.96,
+    " misal"
+   ],
+   [
+    52.96,
+    53.2,
+    " uchun,"
+   ]
+  ]
+ },
+ {
+  "start": 53.2,
+  "end": 55.94,
+  "text": "target-oligli, meta-da faydalanylib, ushit ishliyidi.",
+  "words": [
+   [
+    53.2,
+    53.66,
+    " target"
+   ],
+   [
+    53.66,
+    54.08,
+    "-oligli,"
+   ],
+   [
+    54.16,
+    54.42,
+    " meta"
+   ],
+   [
+    54.42,
+    54.66,
+    "-da"
+   ],
+   [
+    54.66,
+    55.38,
+    " faydalanylib,"
+   ],
+   [
+    55.38,
+    55.56,
+    " ushit"
+   ],
+   [
+    55.56,
+    55.94,
+    " ishliyidi."
+   ]
+  ]
+ },
+ {
+  "start": 56.04,
+  "end": 57.94,
+  "text": "Wa ushitda kanaqadir xatoly ili bogayndi,",
+  "words": [
+   [
+    56.04,
+    56.34,
+    " Wa"
+   ],
+   [
+    56.34,
+    56.62,
+    " ushitda"
+   ],
+   [
+    56.62,
+    56.98,
+    " kanaqadir"
+   ],
+   [
+    56.98,
+    57.32,
+    " xatoly"
+   ],
+   [
+    57.32,
+    57.46,
+    " ili"
+   ],
+   [
+    57.46,
+    57.94,
+    " bogayndi,"
+   ]
+  ]
+ },
+ {
+  "start": 57.96,
+  "end": 61.82,
+  "text": "qob qolaytladi, ula screenshot qolayb, suni itilikdan soroydi, yoyki YouTube-dan soroydi.",
+  "words": [
+   [
+    57.96,
+    58.38,
+    " qob"
+   ],
+   [
+    58.38,
+    58.84,
+    " qolaytladi,"
+   ],
+   [
+    58.92,
+    59.12,
+    " ula"
+   ],
+   [
+    59.12,
+    59.42,
+    " screenshot"
+   ],
+   [
+    59.42,
+    60.02,
+    " qolayb,"
+   ],
+   [
+    60.04,
+    60.24,
+    " suni"
+   ],
+   [
+    60.24,
+    60.6,
+    " itilikdan"
+   ],
+   [
+    60.6,
+    60.92,
+    " soroydi,"
+   ],
+   [
+    60.98,
+    61.12,
+    " yoyki"
+   ],
+   [
+    61.12,
+    61.34,
+    " YouTube"
+   ],
+   [
+    61.34,
+    61.5,
+    "-dan"
+   ],
+   [
+    61.5,
+    61.82,
+    " soroydi."
+   ]
+  ]
+ },
+ {
+  "start": 62.26,
+  "end": 65.76,
+  "text": "Wa bu muamolun bizi bitti cloud suni itilikdini,",
+  "words": [
+   [
+    62.26,
+    62.8,
+    " Wa"
+   ],
+   [
+    62.8,
+    63.08,
+    " bu"
+   ],
+   [
+    63.08,
+    64.2,
+    " muamolun"
+   ],
+   [
+    64.2,
+    64.4,
+    " bizi"
+   ],
+   [
+    64.4,
+    64.64,
+    " bitti"
+   ],
+   [
+    64.64,
+    64.96,
+    " cloud"
+   ],
+   [
+    64.96,
+    65.26,
+    " suni"
+   ],
+   [
+    65.26,
+    65.76,
+    " itilikdini,"
+   ]
+  ]
+ },
+ {
+  "start": 65.76,
+  "end": 70.4,
+  "text": "kompyturimizizgi toluq-bashqarski qoybergaymizi arkali yetisay bolaydi.",
+  "words": [
+   [
+    65.76,
+    66.58,
+    " kompyturimizizgi"
+   ],
+   [
+    66.58,
+    67.1,
+    " toluq"
+   ],
+   [
+    67.1,
+    67.52,
+    "-bashqarski"
+   ],
+   [
+    67.52,
+    68.7,
+    " qoybergaymizi"
+   ],
+   [
+    68.7,
+    69.24,
+    " arkali"
+   ],
+   [
+    69.24,
+    70.02,
+    " yetisay"
+   ],
+   [
+    70.02,
+    70.4,
+    " bolaydi."
+   ]
+  ]
+ },
+ {
+  "start": 70.42,
+  "end": 72.02,
+  "text": "Xob, ushi funksiyadan faydalanylaz uchun,",
+  "words": [
+   [
+    70.42,
+    70.72,
+    " Xob,"
+   ],
+   [
+    70.72,
+    70.92,
+    " ushi"
+   ],
+   [
+    70.92,
+    71.28,
+    " funksiyadan"
+   ],
+   [
+    71.28,
+    71.82,
+    " faydalanylaz"
+   ],
+   [
+    71.82,
+    72.02,
+    " uchun,"
+   ]
+  ]
+ },
+ {
+  "start": 72.02,
+  "end": 75.34,
+  "text": "Sizgi breynchi nabaytda u funksiyani u ziziq cloud izdanyan yoyq boharsiz kirey,",
+  "words": [
+   [
+    72.02,
+    72.24,
+    " Sizgi"
+   ],
+   [
+    72.24,
+    72.62,
+    " breynchi"
+   ],
+   [
+    72.62,
+    73.06,
+    " nabaytda"
+   ],
+   [
+    73.06,
+    73.22,
+    " u"
+   ],
+   [
+    73.22,
+    73.64,
+    " funksiyani"
+   ],
+   [
+    73.64,
+    73.76,
+    " u"
+   ],
+   [
+    73.76,
+    74.02,
+    " ziziq"
+   ],
+   [
+    74.02,
+    74.24,
+    " cloud"
+   ],
+   [
+    74.24,
+    74.62,
+    " izdanyan"
+   ],
+   [
+    74.62,
+    74.8,
+    " yoyq"
+   ],
+   [
+    74.8,
+    75.12,
+    " boharsiz"
+   ],
+   [
+    75.12,
+    75.34,
+    " kirey,"
+   ]
+  ]
+ },
+ {
+  "start": 75.34,
+  "end": 77.72,
+  "text": "chunki u adati xoalyatda uchuk turaydi.",
+  "words": [
+   [
+    75.34,
+    75.52,
+    " chunki"
+   ],
+   [
+    75.52,
+    75.68,
+    " u"
+   ],
+   [
+    75.68,
+    76.58,
+    " adati"
+   ],
+   [
+    76.58,
+    77.08,
+    " xoalyatda"
+   ],
+   [
+    77.08,
+    77.4,
+    " uchuk"
+   ],
+   [
+    77.4,
+    77.72,
+    " turaydi."
+   ]
+  ]
+ },
+ {
+  "start": 78.04,
+  "end": 81.18,
+  "text": "Xazimanski breynchi ingilis tildaki cloud-i qanaq yagalchini korsamay,",
+  "words": [
+   [
+    78.04,
+    78.68,
+    " Xazimanski"
+   ],
+   [
+    78.68,
+    78.9,
+    " breynchi"
+   ],
+   [
+    78.9,
+    79.4,
+    " ingilis"
+   ],
+   [
+    79.4,
+    79.82,
+    " tildaki"
+   ],
+   [
+    79.82,
+    80.16,
+    " cloud"
+   ],
+   [
+    80.16,
+    80.32,
+    "-i"
+   ],
+   [
+    80.32,
+    80.5,
+    " qanaq"
+   ],
+   [
+    80.5,
+    80.86,
+    " yagalchini"
+   ],
+   [
+    80.86,
+    81.18,
+    " korsamay,"
+   ]
+  ]
+ },
+ {
+  "start": 81.26,
+  "end": 84.24,
+  "text": "kaya rus tildaki korsamay, chunki ikilasini jaylasi u ikixib.",
+  "words": [
+   [
+    81.26,
+    81.4,
+    " kaya"
+   ],
+   [
+    81.4,
+    81.52,
+    " rus"
+   ],
+   [
+    81.52,
+    81.92,
+    " tildaki"
+   ],
+   [
+    81.92,
+    82.4,
+    " korsamay,"
+   ],
+   [
+    82.44,
+    82.56,
+    " chunki"
+   ],
+   [
+    82.56,
+    83.42,
+    " ikilasini"
+   ],
+   [
+    83.42,
+    83.9,
+    " jaylasi"
+   ],
+   [
+    83.9,
+    83.9,
+    " u"
+   ],
+   [
+    83.9,
+    84.24,
+    " ikixib."
+   ]
+  ]
+ },
+ {
+  "start": 84.58,
+  "end": 85.22,
+  "text": "Xazimanski",
+  "words": [
+   [
+    84.58,
+    85.22,
+    " Xazimanski"
+   ]
+  ]
+ }
+]

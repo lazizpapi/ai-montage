@@ -1,0 +1,283 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Xoʻp, Project'lar oʻzi sizga nima uchun kerak?",
+   "start": 0.06,
+   "end": 1.662,
+   "words": [
+    {
+     "w": "xop",
+     "start": 0.06,
+     "end": 0.18
+    },
+    {
+     "w": "proyektlar",
+     "start": 0.22,
+     "end": 0.581
+    },
+    {
+     "w": "oʻzi",
+     "start": 0.601,
+     "end": 0.721
+    },
+    {
+     "w": "sizga",
+     "start": 0.721,
+     "end": 0.941
+    },
+    {
+     "w": "nima",
+     "start": 1.001,
+     "end": 1.142
+    },
+    {
+     "w": "uchun",
+     "start": 1.182,
+     "end": 1.362
+    },
+    {
+     "w": "kerak",
+     "start": 1.402,
+     "end": 1.662
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun, deylik, sizda qanaqadir bitta fan bor, oʻqiysiz,",
+   "start": 1.742,
+   "end": 4.787,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 1.742,
+     "end": 1.983
+    },
+    {
+     "w": "uchun",
+     "start": 2.003,
+     "end": 2.183
+    },
+    {
+     "w": "deylik",
+     "start": 2.223,
+     "end": 2.543
+    },
+    {
+     "w": "sizda",
+     "start": 2.664,
+     "end": 2.984
+    },
+    {
+     "w": "qanaqadir",
+     "start": 3.084,
+     "end": 3.465
+    },
+    {
+     "w": "bitta",
+     "start": 3.505,
+     "end": 3.665
+    },
+    {
+     "w": "fan",
+     "start": 3.745,
+     "end": 3.945
+    },
+    {
+     "w": "bor",
+     "start": 4.006,
+     "end": 4.166
+    },
+    {
+     "w": "oʻqiysiz",
+     "start": 4.286,
+     "end": 4.787
+    }
+   ]
+  },
+  {
+   "text": "va sizda, deylik, biologiya fani bor, va oʻshani siz oʻqishingiz kerak, va oʻsha haqida sizga koʻproq darsliklar tushadi.",
+   "start": 4.827,
+   "end": 10.394,
+   "words": [
+    {
+     "w": "va",
+     "start": 4.827,
+     "end": 4.887
+    },
+    {
+     "w": "sizda",
+     "start": 4.967,
+     "end": 5.227
+    },
+    {
+     "w": "deylik",
+     "start": 5.568,
+     "end": 5.808
+    },
+    {
+     "w": "biologiya",
+     "start": 5.848,
+     "end": 6.229
+    },
+    {
+     "w": "fani",
+     "start": 6.269,
+     "end": 6.489
+    },
+    {
+     "w": "bor",
+     "start": 6.509,
+     "end": 6.649
+    },
+    {
+     "w": "va",
+     "start": 6.709,
+     "end": 6.769
+    },
+    {
+     "w": "oʻshani",
+     "start": 6.849,
+     "end": 7.11
+    },
+    {
+     "w": "siz",
+     "start": 7.15,
+     "end": 7.29
+    },
+    {
+     "w": "oʻqishingiz",
+     "start": 7.651,
+     "end": 8.011
+    },
+    {
+     "w": "kerak",
+     "start": 8.011,
+     "end": 8.251
+    },
+    {
+     "w": "va",
+     "start": 8.311,
+     "end": 8.351
+    },
+    {
+     "w": "oʻsha",
+     "start": 8.732,
+     "end": 8.912
+    },
+    {
+     "w": "haqida",
+     "start": 8.952,
+     "end": 9.213
+    },
+    {
+     "w": "sizga",
+     "start": 9.233,
+     "end": 9.393
+    },
+    {
+     "w": "koʻproq",
+     "start": 9.453,
+     "end": 9.733
+    },
+    {
+     "w": "darsliklar",
+     "start": 9.753,
+     "end": 10.094
+    },
+    {
+     "w": "tushadi",
+     "start": 10.114,
+     "end": 10.394
+    }
+   ]
+  },
+  {
+   "text": "Siz har doim yangi chat ochsangiz, siz berayotgan oldingi kitobni, faylni Claude sunʼiy intellekti, sunʼiy intellekti",
+   "start": 11.316,
+   "end": 17.684,
+   "words": [
+    {
+     "w": "Siz",
+     "start": 11.316,
+     "end": 11.556
+    },
+    {
+     "w": "har",
+     "start": 11.656,
+     "end": 11.856
+    },
+    {
+     "w": "doim",
+     "start": 11.896,
+     "end": 12.137
+    },
+    {
+     "w": "yangi",
+     "start": 12.217,
+     "end": 12.457
+    },
+    {
+     "w": "chat",
+     "start": 12.497,
+     "end": 12.677
+    },
+    {
+     "w": "ochsangiz",
+     "start": 12.738,
+     "end": 13.138
+    },
+    {
+     "w": "siz",
+     "start": 13.438,
+     "end": 13.599
+    },
+    {
+     "w": "berayotgan",
+     "start": 13.639,
+     "end": 14.039
+    },
+    {
+     "w": "oldingi",
+     "start": 14.119,
+     "end": 14.44
+    },
+    {
+     "w": "kitobni",
+     "start": 14.52,
+     "end": 14.961
+    },
+    {
+     "w": "faylni",
+     "start": 15.161,
+     "end": 15.621
+    },
+    {
+     "w": "klod",
+     "start": 15.842,
+     "end": 16.082
+    },
+    {
+     "w": "sunʼiy",
+     "start": 16.222,
+     "end": 16.403
+    },
+    {
+     "w": "intellekti",
+     "start": 16.403,
+     "end": 16.863
+    },
+    {
+     "w": "sunʼiy",
+     "start": 17.164,
+     "end": 17.324
+    },
+    {
+     "w": "intellekti",
+     "start": 17.324,
+     "end": 17.684
+    }
+   ]
+  }
+ ]
+}

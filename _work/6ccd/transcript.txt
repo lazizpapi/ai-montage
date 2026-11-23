@@ -1,0 +1,89 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.32–0:02.82] Shuning uchun environment sizga shunaqa qulayligi bor.
+[0:00.32–0:00.50] Shuning
+[0:00.52–0:00.76] uchun
+[0:00.90–0:01.44] invayroment
+[0:01.48–0:01.76] sizga
+[0:01.88–0:02.16] shunaqa
+[0:02.22–0:02.62] qulayligi
+[0:02.66–0:02.82] bor
+
+## [0:03.16–0:06.26] Lekin judayam koʻp holatda sizga environment unchalik kerak emas.
+[0:03.16–0:03.56] Lekin
+[0:03.64–0:04.00] judayam
+[0:04.04–0:04.20] kop
+[0:04.24–0:04.66] holatda
+[0:04.72–0:04.94] sizga
+[0:05.00–0:05.46] invayroment
+[0:05.52–0:05.80] unchalik
+[0:05.83–0:06.00] kerak
+[0:06.00–0:06.26] emas
+
+## [0:06.34–0:08.87] Buni toʻgʻri ishlatmaganda foydasi judayam kamroq.
+[0:06.34–0:06.53] Buni
+[0:06.91–0:07.08] togri
+[0:07.11–0:07.57] ishlatmaganda
+[0:07.61–0:07.99] foydasi
+[0:08.05–0:08.33] judayam
+[0:08.39–0:08.87] kamroq
+
+## [0:09.03–0:11.17] Agar toʻgʻri ishlata bilsangiz, albatta foydasi tegadi.
+[0:09.03–0:09.27] Agar
+[0:09.31–0:09.53] togri
+[0:09.55–0:09.81] ishlata
+[0:09.83–0:10.11] bilsangiz
+[0:10.15–0:10.43] albatta
+[0:10.45–0:10.79] foydasi
+[0:10.81–0:11.17] tegadi
+
+## [0:11.61–0:17.69] Va biz hozircha beginner level'da This computer'ni bosib, yaʼni oʻzimizning kompyuterimizda ishlatganimiz qulay.
+[0:11.61–0:11.69] Va
+[0:11.85–0:11.95] biz
+[0:12.09–0:12.61] hozircha
+[0:13.09–0:13.53] biginer
+[0:13.63–0:14.01] levelda
+[0:14.21–0:14.37] dis
+[0:14.41–0:14.91] kompyuterni
+[0:14.91–0:15.25] bosib
+[0:15.29–0:15.43] yani
+[0:15.49–0:15.91] ozimizning
+[0:15.95–0:16.59] kompyuterimizda
+[0:16.89–0:17.41] ishlatganimiz
+[0:17.49–0:17.69] qulay
+
+## [0:18.09–0:20.46] Undan keyingisi, biz bitta papka tanlashimiz kerak.
+[0:18.09–0:18.25] Undan
+[0:18.29–0:18.65] keyingisi
+[0:18.73–0:18.86] biz
+[0:18.98–0:19.30] bitta
+[0:19.36–0:19.64] papka
+[0:19.68–0:20.14] tanlashimiz
+[0:20.24–0:20.46] kerak
+
+## [0:20.76–0:22.76] Yaʼni bizning kompyuterimizda kodlar yozilyapti,
+[0:20.76–0:20.94] yani
+[0:20.98–0:21.26] bizning
+[0:21.28–0:21.88] kompyuterimizda
+[0:21.92–0:22.16] kodlar
+[0:22.18–0:22.76] yozilyapti
+
+## [0:23.14–0:27.42] oʻsha ilovaning kodimi, agentning kodini yozasizmi, nimaning kodini yozasizmi,
+[0:23.14–0:23.32] osha
+[0:23.42–0:23.84] ilovaning
+[0:23.84–0:24.28] kodimi
+[0:24.84–0:25.20] agentning
+[0:25.20–0:25.44] kodini
+[0:25.48–0:25.96] yozasizmi
+[0:26.00–0:26.30] nimaning
+[0:26.30–0:26.54] kodini
+[0:26.58–0:27.42] yozasizmi
+
+## [0:27.60–0:29.82] oʻsha kodlar qanaqadir bitta papkada saqlanishi kerak.
+[0:27.60–0:27.78] osha
+[0:27.82–0:28.06] kodlar
+[0:28.10–0:28.48] qanaqadir
+[0:28.52–0:28.68] bitta
+[0:28.74–0:29.12] papkada
+[0:29.16–0:29.58] saqlanishi
+[0:29.60–0:29.82] kerak

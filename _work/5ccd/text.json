@@ -1,0 +1,282 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Local degan environment oʻzi, buni oʻzi nima foydasi bor?",
+"words": [
+{
+"w": "lokal",
+"shown": "Local"
+},
+{
+"w": "degan",
+"shown": "degan"
+},
+{
+"w": "invayroment",
+"shown": "environment"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "buni",
+"shown": "buni"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "foydasi",
+"shown": "foydasi"
+},
+{
+"w": "bor",
+"shown": "bor"
+}
+]
+},
+{
+"text": "Bu xuddi bir papkaday desayam boʻladi.",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "xuddi",
+"shown": "xuddi"
+},
+{
+"w": "bir",
+"shown": "bir"
+},
+{
+"w": "papkaday",
+"shown": "papkaday"
+},
+{
+"w": "desayam",
+"shown": "desayam"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Misol uchun siz qanaqadir bitta app yasayotsiz, va oʻsha app'ni oʻzining papkasi.",
+"words": [
+{
+"w": "Misol",
+"shown": "Misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "ep",
+"shown": "app"
+},
+{
+"w": "yasayotsiz",
+"shown": "yasayotsiz"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "epni",
+"shown": "app'ni"
+},
+{
+"w": "oʻzining",
+"shown": "oʻzining"
+},
+{
+"w": "papkasi",
+"shown": "papkasi"
+}
+]
+},
+{
+"text": "Va bu papka qanaqa boʻladi:",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "papka",
+"shown": "papka"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "oʻsha app'da nima gaplar ketvotti,",
+"words": [
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "epda",
+"shown": "app'da"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "gaplar",
+"shown": "gaplar"
+},
+{
+"w": "ketvotti",
+"shown": "ketvotti"
+}
+]
+},
+{
+"text": "qanaqa variable'larni siz ishlatvotsiz,",
+"words": [
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "veriabllarni",
+"shown": "variable'larni"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "ishlatvotsiz",
+"shown": "ishlatvotsiz"
+}
+]
+},
+{
+"text": "qanaqa stilda u sizga gapirishi kerak,",
+"words": [
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "stilda",
+"shown": "stilda"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "gapirishi",
+"shown": "gapirishi"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+}
+]
+},
+{
+"text": "oʻshani environment oʻzida saqlab qoladi.",
+"words": [
+{
+"w": "oʻshani",
+"shown": "oʻshani"
+},
+{
+"w": "invayroment",
+"shown": "environment"
+},
+{
+"w": "oʻzida",
+"shown": "oʻzida"
+},
+{
+"w": "saqlab",
+"shown": "saqlab"
+},
+{
+"w": "qoladi",
+"shown": "qoladi"
+}
+]
+},
+{
+"text": "Va qachonki siz mana bu yoqdan",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "qachonki",
+"shown": "qachonki"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "yoqdan",
+"shown": "yoqdan"
+}
+]
+}
+]
+}

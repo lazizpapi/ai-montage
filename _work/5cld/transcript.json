@@ -1,0 +1,258 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Va shu bilan, siz har doim yangi chat ochmaysiz-da, prosto oʻsha proyektning ichiga kirasiz,",
+   "start": 0.06,
+   "end": 3.662,
+   "words": [
+    {
+     "w": "Va",
+     "start": 0.06,
+     "end": 0.12
+    },
+    {
+     "w": "shu",
+     "start": 0.18,
+     "end": 0.28
+    },
+    {
+     "w": "bilan",
+     "start": 0.36,
+     "end": 0.58
+    },
+    {
+     "w": "siz",
+     "start": 0.74,
+     "end": 0.82
+    },
+    {
+     "w": "har",
+     "start": 0.82,
+     "end": 0.981
+    },
+    {
+     "w": "doim",
+     "start": 1.021,
+     "end": 1.141
+    },
+    {
+     "w": "yangi",
+     "start": 1.181,
+     "end": 1.341
+    },
+    {
+     "w": "chat",
+     "start": 1.381,
+     "end": 1.501
+    },
+    {
+     "w": "ochmaysizda",
+     "start": 1.581,
+     "end": 2.161
+    },
+    {
+     "w": "prosto",
+     "start": 2.261,
+     "end": 2.522
+    },
+    {
+     "w": "oʻsha",
+     "start": 2.542,
+     "end": 2.702
+    },
+    {
+     "w": "proyektning",
+     "start": 2.742,
+     "end": 3.082
+    },
+    {
+     "w": "ichiga",
+     "start": 3.082,
+     "end": 3.262
+    },
+    {
+     "w": "kirasiz",
+     "start": 3.302,
+     "end": 3.662
+    }
+   ]
+  },
+  {
+   "text": "va boʻladigan sohangizmi, ishlaydigan qanaqadir proyekt ustida ishlayapsizmi, oʻshani toʻgʻridan-toʻgʻri oʻsha proyektning ichida ishlaysiz.",
+   "start": 3.742,
+   "end": 10.106,
+   "words": [
+    {
+     "w": "va",
+     "start": 3.742,
+     "end": 3.822
+    },
+    {
+     "w": "boʻladigan",
+     "start": 4.343,
+     "end": 4.723
+    },
+    {
+     "w": "sohangizmi",
+     "start": 4.763,
+     "end": 5.323
+    },
+    {
+     "w": "ishlaydigan",
+     "start": 5.663,
+     "end": 6.164
+    },
+    {
+     "w": "qanaqadir",
+     "start": 6.244,
+     "end": 6.644
+    },
+    {
+     "w": "proyekt",
+     "start": 6.704,
+     "end": 6.964
+    },
+    {
+     "w": "ustida",
+     "start": 7.004,
+     "end": 7.184
+    },
+    {
+     "w": "ishlayapsizmi",
+     "start": 7.204,
+     "end": 7.665
+    },
+    {
+     "w": "oʻshani",
+     "start": 7.745,
+     "end": 8.065
+    },
+    {
+     "w": "toʻgʻridantoʻgʻri",
+     "start": 8.405,
+     "end": 8.905
+    },
+    {
+     "w": "oʻsha",
+     "start": 8.905,
+     "end": 9.025
+    },
+    {
+     "w": "proyektning",
+     "start": 9.065,
+     "end": 9.426
+    },
+    {
+     "w": "ichida",
+     "start": 9.426,
+     "end": 9.626
+    },
+    {
+     "w": "ishlaysiz",
+     "start": 9.666,
+     "end": 10.106
+    }
+   ]
+  },
+  {
+   "text": "Hamma kontekstini bizning Claude'imiz ushlab qoladigani sababli, proyekt haqida umumiy maʼlumotga ega boʻladi.",
+   "start": 10.466,
+   "end": 15.669,
+   "words": [
+    {
+     "w": "Hamma",
+     "start": 10.466,
+     "end": 10.686
+    },
+    {
+     "w": "kontekstini",
+     "start": 10.767,
+     "end": 11.387
+    },
+    {
+     "w": "bizning",
+     "start": 11.567,
+     "end": 11.847
+    },
+    {
+     "w": "klodimiz",
+     "start": 11.867,
+     "end": 12.287
+    },
+    {
+     "w": "ushlab",
+     "start": 12.428,
+     "end": 12.668
+    },
+    {
+     "w": "qoladigani",
+     "start": 12.708,
+     "end": 13.128
+    },
+    {
+     "w": "sababli",
+     "start": 13.128,
+     "end": 13.528
+    },
+    {
+     "w": "proyekt",
+     "start": 13.788,
+     "end": 14.069
+    },
+    {
+     "w": "haqida",
+     "start": 14.069,
+     "end": 14.389
+    },
+    {
+     "w": "umumiy",
+     "start": 14.449,
+     "end": 14.709
+    },
+    {
+     "w": "maʼlumotga",
+     "start": 14.749,
+     "end": 15.169
+    },
+    {
+     "w": "ega",
+     "start": 15.169,
+     "end": 15.329
+    },
+    {
+     "w": "boʻladi",
+     "start": 15.369,
+     "end": 15.669
+    }
+   ]
+  },
+  {
+   "text": "Shuning uchun, bu proyekt",
+   "start": 15.73,
+   "end": 16.83,
+   "words": [
+    {
+     "w": "Shuning",
+     "start": 15.73,
+     "end": 15.95
+    },
+    {
+     "w": "uchun",
+     "start": 15.97,
+     "end": 16.21
+    },
+    {
+     "w": "bu",
+     "start": 16.35,
+     "end": 16.41
+    },
+    {
+     "w": "proyekt",
+     "start": 16.57,
+     "end": 16.83
+    }
+   ]
+  }
+ ]
+}

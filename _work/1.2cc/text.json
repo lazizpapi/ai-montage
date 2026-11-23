@@ -1,0 +1,294 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Qaraylik, yana bitta narsaga eʼtibor qilaylik, Claude'ning oʻzi ham bu narsalar haqida aytib oʻtgan:",
+"words": [
+{
+"w": "Qaraylik",
+"shown": "Qaraylik"
+},
+{
+"w": "yana",
+"shown": "yana"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "narsaga",
+"shown": "narsaga"
+},
+{
+"w": "eʼtibor",
+"shown": "eʼtibor"
+},
+{
+"w": "qilaylik",
+"shown": "qilaylik"
+},
+{
+"w": "klodning",
+"shown": "Claude'ning"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "narsalar",
+"shown": "narsalar"
+},
+{
+"w": "haqida",
+"shown": "haqida"
+},
+{
+"w": "aytib",
+"shown": "aytib"
+},
+{
+"w": "oʻtgan",
+"shown": "oʻtgan"
+}
+]
+},
+{
+"text": "siz hech qanaqa meditsinaga bogʻliq, yoki oʻzingizni parolingiz koʻrinadigan, yoki oʻzingizni bank schyotlaringiz koʻrinadigan fayllarni, papkalarni, rasmlarni bunga umuman berib koʻrmang,",
+"words": [
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "hech",
+"shown": "hech"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "meditsinaga",
+"shown": "meditsinaga"
+},
+{
+"w": "bogʻliq",
+"shown": "bogʻliq"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "oʻzingizni",
+"shown": "oʻzingizni"
+},
+{
+"w": "parolingiz",
+"shown": "parolingiz"
+},
+{
+"w": "koʻrinadigan",
+"shown": "koʻrinadigan"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "oʻzingizni",
+"shown": "oʻzingizni"
+},
+{
+"w": "bank",
+"shown": "bank"
+},
+{
+"w": "shyotlaringiz",
+"shown": "schyotlaringiz"
+},
+{
+"w": "koʻrinadigan",
+"shown": "koʻrinadigan"
+},
+{
+"w": "fayllarni",
+"shown": "fayllarni"
+},
+{
+"w": "papkalarni",
+"shown": "papkalarni"
+},
+{
+"w": "rasmlarni",
+"shown": "rasmlarni"
+},
+{
+"w": "bunga",
+"shown": "bunga"
+},
+{
+"w": "umuman",
+"shown": "umuman"
+},
+{
+"w": "berib",
+"shown": "berib"
+},
+{
+"w": "koʻrmang",
+"shown": "koʻrmang"
+}
+]
+},
+{
+"text": "chunki buni oʻzi tarqatvorishi mumkin, buni hech kim bilib boʻlmaydi.",
+"words": [
+{
+"w": "chunki",
+"shown": "chunki"
+},
+{
+"w": "buni",
+"shown": "buni"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "tarqatvorishi",
+"shown": "tarqatvorishi"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+},
+{
+"w": "buni",
+"shown": "buni"
+},
+{
+"w": "hech",
+"shown": "hech"
+},
+{
+"w": "kim",
+"shown": "kim"
+},
+{
+"w": "bilib",
+"shown": "bilib"
+},
+{
+"w": "boʻlmaydi",
+"shown": "boʻlmaydi"
+}
+]
+},
+{
+"text": "Hattoki Anthropic'ning oʻzi ham aytib oʻtgan, unaqa narsalarni bizga umuman bermanglar, unaqa narsalarni joylamanglar.",
+"words": [
+{
+"w": "Hattoki",
+"shown": "Hattoki"
+},
+{
+"w": "antropikning",
+"shown": "Anthropic'ning"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "aytib",
+"shown": "aytib"
+},
+{
+"w": "oʻtgan",
+"shown": "oʻtgan"
+},
+{
+"w": "unaqa",
+"shown": "unaqa"
+},
+{
+"w": "narsalarni",
+"shown": "narsalarni"
+},
+{
+"w": "bizga",
+"shown": "bizga"
+},
+{
+"w": "umuman",
+"shown": "umuman"
+},
+{
+"w": "bermanglar",
+"shown": "bermanglar"
+},
+{
+"w": "unaqa",
+"shown": "unaqa"
+},
+{
+"w": "narsalarni",
+"shown": "narsalarni"
+},
+{
+"w": "joylamanglar",
+"shown": "joylamanglar"
+}
+]
+},
+{
+"text": "Shuning uchun ehtiyot boʻlib bu funksiyadan foydalaning.",
+"words": [
+{
+"w": "Shuning",
+"shown": "Shuning"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "ehtiyot",
+"shown": "ehtiyot"
+},
+{
+"w": "boʻlib",
+"shown": "boʻlib"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "funksiyadan",
+"shown": "funksiyadan"
+},
+{
+"w": "foydalaning",
+"shown": "foydalaning"
+}
+]
+}
+]
+}

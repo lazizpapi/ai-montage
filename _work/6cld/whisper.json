@@ -1,0 +1,180 @@
+[
+ {
+  "start": 0.0,
+  "end": 2.32,
+  "text": "Yoki, biyoda xattoki mamnaqa doske diga funksiyasi var.",
+  "words": [
+   [
+    0.0,
+    0.26,
+    " Yoki,"
+   ],
+   [
+    0.26,
+    0.44,
+    " biyoda"
+   ],
+   [
+    0.44,
+    0.82,
+    " xattoki"
+   ],
+   [
+    0.82,
+    1.22,
+    " mamnaqa"
+   ],
+   [
+    1.22,
+    1.54,
+    " doske"
+   ],
+   [
+    1.54,
+    1.7,
+    " diga"
+   ],
+   [
+    1.7,
+    2.16,
+    " funksiyasi"
+   ],
+   [
+    2.16,
+    2.32,
+    " var."
+   ]
+  ]
+ },
+ {
+  "start": 2.44,
+  "end": 5.34,
+  "text": "Xuddu misali chun, agar miro, yoki fig manishilati korgiyamo siz,",
+  "words": [
+   [
+    2.44,
+    2.64,
+    " Xuddu"
+   ],
+   [
+    2.64,
+    3.0,
+    " misali"
+   ],
+   [
+    3.0,
+    3.22,
+    " chun,"
+   ],
+   [
+    3.22,
+    3.46,
+    " agar"
+   ],
+   [
+    3.46,
+    3.78,
+    " miro,"
+   ],
+   [
+    3.86,
+    4.12,
+    " yoki"
+   ],
+   [
+    4.12,
+    4.28,
+    " fig"
+   ],
+   [
+    4.28,
+    4.8,
+    " manishilati"
+   ],
+   [
+    4.8,
+    5.14,
+    " korgiyamo"
+   ],
+   [
+    5.14,
+    5.34,
+    " siz,"
+   ]
+  ]
+ },
+ {
+  "start": 5.42,
+  "end": 7.98,
+  "text": "yoda bizi chizit, qanaqadol x-galitroflaq qoramizi,",
+  "words": [
+   [
+    5.42,
+    5.62,
+    " yoda"
+   ],
+   [
+    5.62,
+    5.9,
+    " bizi"
+   ],
+   [
+    5.9,
+    6.28,
+    " chizit,"
+   ],
+   [
+    6.28,
+    6.78,
+    " qanaqadol"
+   ],
+   [
+    6.78,
+    6.92,
+    " x"
+   ],
+   [
+    6.92,
+    7.54,
+    "-galitroflaq"
+   ],
+   [
+    7.54,
+    7.98,
+    " qoramizi,"
+   ]
+  ]
+ },
+ {
+  "start": 8.08,
+  "end": 10.26,
+  "text": "huda ushanaka funksiyasiyan manishiyo daba.",
+  "words": [
+   [
+    8.08,
+    8.54,
+    " huda"
+   ],
+   [
+    8.54,
+    8.86,
+    " ushanaka"
+   ],
+   [
+    8.86,
+    9.44,
+    " funksiyasiyan"
+   ],
+   [
+    9.44,
+    10.08,
+    " manishiyo"
+   ],
+   [
+    10.08,
+    10.26,
+    " daba."
+   ]
+  ]
+ }
+]

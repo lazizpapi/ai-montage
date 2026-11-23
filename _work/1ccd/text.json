@@ -1,0 +1,1481 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Claude deganda judayam koʻpchilikning xayoliga Claude Code keladi.",
+"words": [
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "deganda",
+"shown": "deganda"
+},
+{
+"w": "judayam",
+"shown": "judayam"
+},
+{
+"w": "koʻpchilikning",
+"shown": "koʻpchilikning"
+},
+{
+"w": "xayoliga",
+"shown": "xayoliga"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "kod",
+"shown": "Code"
+},
+{
+"w": "keladi",
+"shown": "keladi"
+}
+]
+},
+{
+"text": "Chunki Claude sunʼiy intellektini tanitgan funksiyam xuddi mana shu Claude Code.",
+"words": [
+{
+"w": "Chunki",
+"shown": "Chunki"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "suniy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektini",
+"shown": "intellektini"
+},
+{
+"w": "tanitgan",
+"shown": "tanitgan"
+},
+{
+"w": "funksiyam",
+"shown": "funksiyam"
+},
+{
+"w": "xuddi",
+"shown": "xuddi"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "kod",
+"shown": "Code"
+}
+]
+},
+{
+"text": "Bu videoni koʻrganingizdan soʻng, siz Claude Code bilan xuddi kalkulyatordan foydalanganday foydalanasiz.",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "videoni",
+"shown": "videoni"
+},
+{
+"w": "koʻrganingizdan",
+"shown": "koʻrganingizdan"
+},
+{
+"w": "soʻng",
+"shown": "soʻng"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "kod",
+"shown": "Code"
+},
+{
+"w": "bilan",
+"shown": "bilan"
+},
+{
+"w": "xuddi",
+"shown": "xuddi"
+},
+{
+"w": "kalkulyatordan",
+"shown": "kalkulyatordan"
+},
+{
+"w": "foydalanganday",
+"shown": "foydalanganday"
+},
+{
+"w": "foydalanasiz",
+"shown": "foydalanasiz"
+}
+]
+},
+{
+"text": "Chunki Claude Code'ni mana shu videoda toʻliq noldan oʻrganib chiqamiz,",
+"words": [
+{
+"w": "Chunki",
+"shown": "Chunki"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "kodni",
+"shown": "Code'ni"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "videoda",
+"shown": "videoda"
+},
+{
+"w": "toʻliq",
+"shown": "toʻliq"
+},
+{
+"w": "noldan",
+"shown": "noldan"
+},
+{
+"w": "oʻrganib",
+"shown": "oʻrganib"
+},
+{
+"w": "chiqamiz",
+"shown": "chiqamiz"
+}
+]
+},
+{
+"text": "uning har bitta funksiyasini, ishlash yoʻllarini va oxirgi kunlarda chiqaradigan har bitta yangiliklarini ham birma-bir koʻrib chiqamiz.",
+"words": [
+{
+"w": "uning",
+"shown": "uning"
+},
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "funksiyasini",
+"shown": "funksiyasini"
+},
+{
+"w": "ishlash",
+"shown": "ishlash"
+},
+{
+"w": "yoʻllarini",
+"shown": "yoʻllarini"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "oxirgi",
+"shown": "oxirgi"
+},
+{
+"w": "kunlarda",
+"shown": "kunlarda"
+},
+{
+"w": "chiqaradigan",
+"shown": "chiqaradigan"
+},
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "yangiliklarini",
+"shown": "yangiliklarini"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "birmabir",
+"shown": "birma-bir"
+},
+{
+"w": "koʻrib",
+"shown": "koʻrib"
+},
+{
+"w": "chiqamiz",
+"shown": "chiqamiz"
+}
+]
+},
+{
+"text": "Bu video qiziq boʻlishiga men sizga garantiya beraman, shuning uchun videoni oxirigacha koʻring.",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "video",
+"shown": "video"
+},
+{
+"w": "qiziq",
+"shown": "qiziq"
+},
+{
+"w": "boʻlishiga",
+"shown": "boʻlishiga"
+},
+{
+"w": "men",
+"shown": "men"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "garantiya",
+"shown": "garantiya"
+},
+{
+"w": "beraman",
+"shown": "beraman"
+},
+{
+"w": "shuning",
+"shown": "shuning"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "videoni",
+"shown": "videoni"
+},
+{
+"w": "oxirigacha",
+"shown": "oxirigacha"
+},
+{
+"w": "koʻring",
+"shown": "koʻring"
+}
+]
+},
+{
+"text": "Biz oʻtgan darslarimizda ham Claude'ni oʻzi toʻliq oʻrganib chiqdik.",
+"words": [
+{
+"w": "Biz",
+"shown": "Biz"
+},
+{
+"w": "oʻtgan",
+"shown": "oʻtgan"
+},
+{
+"w": "darslarimizda",
+"shown": "darslarimizda"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "klodni",
+"shown": "Claude'ni"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "toʻliq",
+"shown": "toʻliq"
+},
+{
+"w": "oʻrganib",
+"shown": "oʻrganib"
+},
+{
+"w": "chiqdik",
+"shown": "chiqdik"
+}
+]
+},
+{
+"text": "Uning ichida nimalar bor, uni qanaqa qilib foydalanish kerak, skill'i nima, plugin'i nima, connector'i nima,",
+"words": [
+{
+"w": "Uning",
+"shown": "Uning"
+},
+{
+"w": "ichida",
+"shown": "ichida"
+},
+{
+"w": "nimalar",
+"shown": "nimalar"
+},
+{
+"w": "bor",
+"shown": "bor"
+},
+{
+"w": "uni",
+"shown": "uni"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "foydalanish",
+"shown": "foydalanish"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "skili",
+"shown": "skill'i"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "plagini",
+"shown": "plugin'i"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "konnektori",
+"shown": "connector'i"
+},
+{
+"w": "nima",
+"shown": "nima"
+}
+]
+},
+{
+"text": "har bitta funksiyasining ichiga birma-bir kirib, ularni oʻrganib chiqdik.",
+"words": [
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "funksiyasining",
+"shown": "funksiyasining"
+},
+{
+"w": "ichiga",
+"shown": "ichiga"
+},
+{
+"w": "birmabir",
+"shown": "birma-bir"
+},
+{
+"w": "kirib",
+"shown": "kirib"
+},
+{
+"w": "ularni",
+"shown": "ularni"
+},
+{
+"w": "oʻrganib",
+"shown": "oʻrganib"
+},
+{
+"w": "chiqdik",
+"shown": "chiqdik"
+}
+]
+},
+{
+"text": "Endi, hozirgi darsimizda esa, oʻsha Claude degan sunʼiy intellektga yana bitta degan termin qoʻshiladi, va u termin Code.",
+"words": [
+{
+"w": "Endi",
+"shown": "Endi"
+},
+{
+"w": "hozirgi",
+"shown": "hozirgi"
+},
+{
+"w": "darsimizda",
+"shown": "darsimizda"
+},
+{
+"w": "esa",
+"shown": "esa"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "degan",
+"shown": "degan"
+},
+{
+"w": "suniy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektga",
+"shown": "intellektga"
+},
+{
+"w": "yana",
+"shown": "yana"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "degan",
+"shown": "degan"
+},
+{
+"w": "termin",
+"shown": "termin"
+},
+{
+"w": "qoʻshiladi",
+"shown": "qoʻshiladi"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "termin",
+"shown": "termin"
+},
+{
+"w": "kod",
+"shown": "Code"
+}
+]
+},
+{
+"text": "Yaʼni, biz oʻzi bugun oʻrganadigan, va keyingi darslarimizda ham koʻproq ichiga kirib oʻrganadigan funksiyamiz bu Claude Code boʻladi.",
+"words": [
+{
+"w": "yani",
+"shown": "Yaʼni"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "bugun",
+"shown": "bugun"
+},
+{
+"w": "oʻrganadigan",
+"shown": "oʻrganadigan"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "keyingi",
+"shown": "keyingi"
+},
+{
+"w": "darslarimizda",
+"shown": "darslarimizda"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "koʻproq",
+"shown": "koʻproq"
+},
+{
+"w": "ichiga",
+"shown": "ichiga"
+},
+{
+"w": "kirib",
+"shown": "kirib"
+},
+{
+"w": "oʻrganadigan",
+"shown": "oʻrganadigan"
+},
+{
+"w": "funksiyamiz",
+"shown": "funksiyamiz"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "kod",
+"shown": "Code"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Xoʻp, Code deganda judayam koʻpchilikning xayoliga dasturlash, IT keladi,",
+"words": [
+{
+"w": "Xoʻp",
+"shown": "Xoʻp"
+},
+{
+"w": "kod",
+"shown": "Code"
+},
+{
+"w": "deganda",
+"shown": "deganda"
+},
+{
+"w": "judayam",
+"shown": "judayam"
+},
+{
+"w": "koʻpchilikning",
+"shown": "koʻpchilikning"
+},
+{
+"w": "xayoliga",
+"shown": "xayoliga"
+},
+{
+"w": "dasturlash",
+"shown": "dasturlash"
+},
+{
+"w": "ayti",
+"shown": "IT"
+},
+{
+"w": "keladi",
+"shown": "keladi"
+}
+]
+},
+{
+"text": "lekin biz kursimizda umuman hech qanaqa kod yozishni oʻrganmaymiz,",
+"words": [
+{
+"w": "lekin",
+"shown": "lekin"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "kursimizda",
+"shown": "kursimizda"
+},
+{
+"w": "umuman",
+"shown": "umuman"
+},
+{
+"w": "hech",
+"shown": "hech"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "kod",
+"shown": "kod"
+},
+{
+"w": "yozishni",
+"shown": "yozishni"
+},
+{
+"w": "oʻrganmaymiz",
+"shown": "oʻrganmaymiz"
+}
+]
+},
+{
+"text": "balki oʻsha kodlarni Claude yozadi, va oʻsha kodlarni qanaqa qilib toʻgʻri yozdirishni biz oʻrganamiz desak ham boʻladi.",
+"words": [
+{
+"w": "balki",
+"shown": "balki"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "kodlarni",
+"shown": "kodlarni"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "yozadi",
+"shown": "yozadi"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "kodlarni",
+"shown": "kodlarni"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "toʻgʻri",
+"shown": "toʻgʻri"
+},
+{
+"w": "yozdirishni",
+"shown": "yozdirishni"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "oʻrganamiz",
+"shown": "oʻrganamiz"
+},
+{
+"w": "desak",
+"shown": "desak"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Chunki biz oʻsha kodlar orqali oʻzimizning agentlarimizni yarata olishimiz mumkin, oʻzimizning shaxsiy assistentlarimizni xuddi shu kodlar orqali yasaymiz,",
+"words": [
+{
+"w": "Chunki",
+"shown": "Chunki"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "kodlar",
+"shown": "kodlar"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "oʻzimizning",
+"shown": "oʻzimizning"
+},
+{
+"w": "agentlarimizni",
+"shown": "agentlarimizni"
+},
+{
+"w": "yarata",
+"shown": "yarata"
+},
+{
+"w": "olishimiz",
+"shown": "olishimiz"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+},
+{
+"w": "oʻzimizning",
+"shown": "oʻzimizning"
+},
+{
+"w": "shaxsiy",
+"shown": "shaxsiy"
+},
+{
+"w": "assistentlarimizni",
+"shown": "assistentlarimizni"
+},
+{
+"w": "xuddi",
+"shown": "xuddi"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "kodlar",
+"shown": "kodlar"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "yasaymiz",
+"shown": "yasaymiz"
+}
+]
+},
+{
+"text": "lekin biz u kodlarni tushunishimiz ham kerakmas,",
+"words": [
+{
+"w": "lekin",
+"shown": "lekin"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "kodlarni",
+"shown": "kodlarni"
+},
+{
+"w": "tushunishimiz",
+"shown": "tushunishimiz"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "kerakmas",
+"shown": "kerakmas"
+}
+]
+},
+{
+"text": "va u narsalar judayam oddiy boʻladi, darslarni kuzatib borsangiz, hammasini tushunasiz.",
+"words": [
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "narsalar",
+"shown": "narsalar"
+},
+{
+"w": "judayam",
+"shown": "judayam"
+},
+{
+"w": "oddiy",
+"shown": "oddiy"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+},
+{
+"w": "darslarni",
+"shown": "darslarni"
+},
+{
+"w": "kuzatib",
+"shown": "kuzatib"
+},
+{
+"w": "borsangiz",
+"shown": "borsangiz"
+},
+{
+"w": "hammasini",
+"shown": "hammasini"
+},
+{
+"w": "tushunasiz",
+"shown": "tushunasiz"
+}
+]
+},
+{
+"text": "Okey, oʻzi Claude Code'ni ishlatishning uch xil yoʻli bor.",
+"words": [
+{
+"w": "okey",
+"shown": "Okey"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "kodni",
+"shown": "Code'ni"
+},
+{
+"w": "ishlatishning",
+"shown": "ishlatishning"
+},
+{
+"w": "uch",
+"shown": "uch"
+},
+{
+"w": "xil",
+"shown": "xil"
+},
+{
+"w": "yoʻli",
+"shown": "yoʻli"
+},
+{
+"w": "bor",
+"shown": "bor"
+}
+]
+},
+{
+"text": "Birinchisi bu Claude'ning oʻzi ilovasi orqali.",
+"words": [
+{
+"w": "Birinchisi",
+"shown": "Birinchisi"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "klodning",
+"shown": "Claude'ning"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "ilovasi",
+"shown": "ilovasi"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+}
+]
+},
+{
+"text": "Biz oʻtgan darslarimizda ham oʻsha Claude ilovasini yuklab olgandik,",
+"words": [
+{
+"w": "Biz",
+"shown": "Biz"
+},
+{
+"w": "oʻtgan",
+"shown": "oʻtgan"
+},
+{
+"w": "darslarimizda",
+"shown": "darslarimizda"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "ilovasini",
+"shown": "ilovasini"
+},
+{
+"w": "yuklab",
+"shown": "yuklab"
+},
+{
+"w": "olgandik",
+"shown": "olgandik"
+}
+]
+},
+{
+"text": "va oʻsha yerda, tepadagi burchak qismidagi Code degan funksiyasini, oʻsha icon'ini bosish orqali biz Claude Code'imizni ochishimiz mumkin.",
+"words": [
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "yerda",
+"shown": "yerda"
+},
+{
+"w": "tepadagi",
+"shown": "tepadagi"
+},
+{
+"w": "burchak",
+"shown": "burchak"
+},
+{
+"w": "qismidagi",
+"shown": "qismidagi"
+},
+{
+"w": "kod",
+"shown": "Code"
+},
+{
+"w": "degan",
+"shown": "degan"
+},
+{
+"w": "funksiyasini",
+"shown": "funksiyasini"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "ikonini",
+"shown": "icon'ini"
+},
+{
+"w": "bosish",
+"shown": "bosish"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "kodimizni",
+"shown": "Code'imizni"
+},
+{
+"w": "ochishimiz",
+"shown": "ochishimiz"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+}
+]
+},
+{
+"text": "Va yana ikki xil yoʻli bor.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "yana",
+"shown": "yana"
+},
+{
+"w": "ikki",
+"shown": "ikki"
+},
+{
+"w": "xil",
+"shown": "xil"
+},
+{
+"w": "yoʻli",
+"shown": "yoʻli"
+},
+{
+"w": "bor",
+"shown": "bor"
+}
+]
+},
+{
+"text": "Birinchisi bu terminal orqali, yaʼni CLI deyiladi.",
+"words": [
+{
+"w": "Birinchisi",
+"shown": "Birinchisi"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "terminal",
+"shown": "terminal"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "yani",
+"shown": "yaʼni"
+},
+{
+"w": "si",
+"shown": "CLI"
+},
+{
+"w": "el",
+"shown": ""
+},
+{
+"w": "ay",
+"shown": ""
+},
+{
+"w": "deyiladi",
+"shown": "deyiladi"
+}
+]
+},
+{
+"text": "Bu sizning kompyuteringizga toʻliq oʻrnatiladi,",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "sizning",
+"shown": "sizning"
+},
+{
+"w": "kompyuteringizga",
+"shown": "kompyuteringizga"
+},
+{
+"w": "toʻliq",
+"shown": "toʻliq"
+},
+{
+"w": "oʻrnatiladi",
+"shown": "oʻrnatiladi"
+}
+]
+},
+{
+"text": "va oʻsha Claude oʻzi sizning kompyuteringizga oʻrnatilib, oʻsha terminal orqali siz Claude Code'ni boshqarsangiz boʻladi.",
+"words": [
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "sizning",
+"shown": "sizning"
+},
+{
+"w": "kompyuteringizga",
+"shown": "kompyuteringizga"
+},
+{
+"w": "oʻrnatilib",
+"shown": "oʻrnatilib"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "terminal",
+"shown": "terminal"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "kodni",
+"shown": "Code'ni"
+},
+{
+"w": "boshqarsangiz",
+"shown": "boshqarsangiz"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Va uchinchi yoʻli bu IDE'da extension orqali, u VS Code yoki Antigravity extension'i boʻlishi mumkin.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "uchinchi",
+"shown": "uchinchi"
+},
+{
+"w": "yoʻli",
+"shown": "yoʻli"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "ay",
+"shown": "IDE'da"
+},
+{
+"w": "di",
+"shown": ""
+},
+{
+"w": "ida",
+"shown": ""
+},
+{
+"w": "ekstenshn",
+"shown": "extension"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "vi",
+"shown": "VS"
+},
+{
+"w": "es",
+"shown": ""
+},
+{
+"w": "kod",
+"shown": "Code"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "antigraviti",
+"shown": "Antigravity"
+},
+{
+"w": "ekstenshni",
+"shown": "extension'i"
+},
+{
+"w": "boʻlishi",
+"shown": "boʻlishi"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+}
+]
+},
+{
+"text": "Unda biz qolgan ikki xil yoʻlini keyingi darsimizda koʻrib, ustanovka qilib, sizga koʻrsatib beraman, toʻliqroq.",
+"words": [
+{
+"w": "Unda",
+"shown": "Unda"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "qolgan",
+"shown": "qolgan"
+},
+{
+"w": "ikki",
+"shown": "ikki"
+},
+{
+"w": "xil",
+"shown": "xil"
+},
+{
+"w": "yoʻlini",
+"shown": "yoʻlini"
+},
+{
+"w": "keyingi",
+"shown": "keyingi"
+},
+{
+"w": "darsimizda",
+"shown": "darsimizda"
+},
+{
+"w": "koʻrib",
+"shown": "koʻrib"
+},
+{
+"w": "ustanovka",
+"shown": "ustanovka"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "koʻrsatib",
+"shown": "koʻrsatib"
+},
+{
+"w": "beraman",
+"shown": "beraman"
+},
+{
+"w": "toʻliqroq",
+"shown": "toʻliqroq"
+}
+]
+},
+{
+"text": "Lekin bugun keling, biz Claude Code'ni oʻzi ilovasidan, yaʼni Claude ilovasidan ishlatib koʻramiz.",
+"words": [
+{
+"w": "Lekin",
+"shown": "Lekin"
+},
+{
+"w": "bugun",
+"shown": "bugun"
+},
+{
+"w": "keling",
+"shown": "keling"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "kodni",
+"shown": "Code'ni"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "ilovasidan",
+"shown": "ilovasidan"
+},
+{
+"w": "yani",
+"shown": "yaʼni"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "ilovasidan",
+"shown": "ilovasidan"
+},
+{
+"w": "ishlatib",
+"shown": "ishlatib"
+},
+{
+"w": "koʻramiz",
+"shown": "koʻramiz"
+}
+]
+}
+]
+}

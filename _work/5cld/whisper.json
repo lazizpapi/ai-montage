@@ -1,0 +1,245 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.6,
+  "text": "Va shubilna, sxaridoy, mingi chad olchmixizdi prosto ushi proyektin chige kirasiz,",
+  "words": [
+   [
+    0.0,
+    0.06,
+    " Va"
+   ],
+   [
+    0.06,
+    0.54,
+    " shubilna,"
+   ],
+   [
+    0.54,
+    1.06,
+    " sxaridoy,"
+   ],
+   [
+    1.14,
+    1.3,
+    " mingi"
+   ],
+   [
+    1.3,
+    1.42,
+    " chad"
+   ],
+   [
+    1.42,
+    2.04,
+    " olchmixizdi"
+   ],
+   [
+    2.04,
+    2.5,
+    " prosto"
+   ],
+   [
+    2.5,
+    2.66,
+    " ushi"
+   ],
+   [
+    2.66,
+    2.96,
+    " proyektin"
+   ],
+   [
+    2.96,
+    3.18,
+    " chige"
+   ],
+   [
+    3.18,
+    3.6,
+    " kirasiz,"
+   ]
+  ]
+ },
+ {
+  "start": 3.62,
+  "end": 10.04,
+  "text": "va boli digin sobalizmi, isli digin qaraqador proyekt usht ishloqsimi ushani duqrudan-tuquri ushi proyektin chida ishlasiz,",
+  "words": [
+   [
+    3.62,
+    3.78,
+    " va"
+   ],
+   [
+    3.78,
+    4.5,
+    " boli"
+   ],
+   [
+    4.5,
+    4.7,
+    " digin"
+   ],
+   [
+    4.7,
+    5.2,
+    " sobalizmi,"
+   ],
+   [
+    5.32,
+    5.76,
+    " isli"
+   ],
+   [
+    5.76,
+    6.14,
+    " digin"
+   ],
+   [
+    6.14,
+    6.58,
+    " qaraqador"
+   ],
+   [
+    6.58,
+    6.88,
+    " proyekt"
+   ],
+   [
+    6.88,
+    7.08,
+    " usht"
+   ],
+   [
+    7.08,
+    7.58,
+    " ishloqsimi"
+   ],
+   [
+    7.58,
+    8.02,
+    " ushani"
+   ],
+   [
+    8.02,
+    8.66,
+    " duqrudan"
+   ],
+   [
+    8.66,
+    8.84,
+    "-tuquri"
+   ],
+   [
+    8.84,
+    8.98,
+    " ushi"
+   ],
+   [
+    8.98,
+    9.32,
+    " proyektin"
+   ],
+   [
+    9.32,
+    9.54,
+    " chida"
+   ],
+   [
+    9.54,
+    10.04,
+    " ishlasiz,"
+   ]
+  ]
+ },
+ {
+  "start": 10.1,
+  "end": 15.54,
+  "text": "xamma kamtekstini bizani klodimizde ushlab qoyaligi sababili proyekt haqidi umumi malumotkiy gebolad.",
+  "words": [
+   [
+    10.1,
+    10.6,
+    " xamma"
+   ],
+   [
+    10.6,
+    11.28,
+    " kamtekstini"
+   ],
+   [
+    11.28,
+    11.72,
+    " bizani"
+   ],
+   [
+    11.72,
+    12.32,
+    " klodimizde"
+   ],
+   [
+    12.32,
+    12.62,
+    " ushlab"
+   ],
+   [
+    12.62,
+    13.0,
+    " qoyaligi"
+   ],
+   [
+    13.0,
+    13.42,
+    " sababili"
+   ],
+   [
+    13.42,
+    13.98,
+    " proyekt"
+   ],
+   [
+    13.98,
+    14.26,
+    " haqidi"
+   ],
+   [
+    14.26,
+    14.6,
+    " umumi"
+   ],
+   [
+    14.6,
+    15.14,
+    " malumotkiy"
+   ],
+   [
+    15.14,
+    15.54,
+    " gebolad."
+   ]
+  ]
+ },
+ {
+  "start": 15.62,
+  "end": 16.82,
+  "text": "Sununchun, bu proyekt...",
+  "words": [
+   [
+    15.62,
+    16.16,
+    " Sununchun,"
+   ],
+   [
+    16.16,
+    16.32,
+    " bu"
+   ],
+   [
+    16.32,
+    16.82,
+    " proyekt..."
+   ]
+  ]
+ }
+]

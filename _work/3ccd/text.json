@@ -1,0 +1,132 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Bunda biz agar desktop kompyuterdagisi, boya aytganim, oʻzimizning kompyuterimizning ichida yashaydi,",
+"words": [
+{
+"w": "Bunda",
+"shown": "Bunda"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "agar",
+"shown": "agar"
+},
+{
+"w": "desk",
+"shown": "desktop"
+},
+{
+"w": "kompyuterdisi",
+"shown": "kompyuterdagisi"
+},
+{
+"w": "boya",
+"shown": "boya"
+},
+{
+"w": "aytganim",
+"shown": "aytganim"
+},
+{
+"w": "ozimizni",
+"shown": "oʻzimizning"
+},
+{
+"w": "kompyuterimizni",
+"shown": "kompyuterimizning"
+},
+{
+"w": "ichida",
+"shown": "ichida"
+},
+{
+"w": "yashaydi",
+"shown": "yashaydi"
+}
+]
+},
+{
+"text": "va biz hech qanaqasiga boshqa kompyuter orqali, telefonimiz orqali, bu narsani boshqara olmaymiz,",
+"words": [
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "hech",
+"shown": "hech"
+},
+{
+"w": "qanaqasiga",
+"shown": "qanaqasiga"
+},
+{
+"w": "boshqa",
+"shown": "boshqa"
+},
+{
+"w": "kompyuter",
+"shown": "kompyuter"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "telefonimiz",
+"shown": "telefonimiz"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "narsani",
+"shown": "narsani"
+},
+{
+"w": "boshqara",
+"shown": "boshqara"
+},
+{
+"w": "olmaymiz",
+"shown": "olmaymiz"
+}
+]
+},
+{
+"text": "agar Remote Control yoqilmasa.",
+"words": [
+{
+"w": "agar",
+"shown": "agar"
+},
+{
+"w": "rimout",
+"shown": "Remote"
+},
+{
+"w": "kontrol",
+"shown": "Control"
+},
+{
+"w": "yoqilmasa",
+"shown": "yoqilmasa"
+}
+]
+}
+]
+}

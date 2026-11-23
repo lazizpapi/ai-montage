@@ -1,0 +1,203 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Yoki, bu yerda hattoki mana bunaqa doska degan funksiyasi bor.",
+   "start": 0.1,
+   "end": 2.482,
+   "words": [
+    {
+     "w": "Yoki",
+     "start": 0.1,
+     "end": 0.28
+    },
+    {
+     "w": "bu",
+     "start": 0.32,
+     "end": 0.36
+    },
+    {
+     "w": "yerda",
+     "start": 0.4,
+     "end": 0.541
+    },
+    {
+     "w": "hattoki",
+     "start": 0.581,
+     "end": 0.921
+    },
+    {
+     "w": "mana",
+     "start": 0.941,
+     "end": 1.081
+    },
+    {
+     "w": "bunaqa",
+     "start": 1.081,
+     "end": 1.241
+    },
+    {
+     "w": "doska",
+     "start": 1.301,
+     "end": 1.582
+    },
+    {
+     "w": "degan",
+     "start": 1.622,
+     "end": 1.822
+    },
+    {
+     "w": "funksiyasi",
+     "start": 1.842,
+     "end": 2.262
+    },
+    {
+     "w": "bor",
+     "start": 2.282,
+     "end": 2.482
+    }
+   ]
+  },
+  {
+   "text": "Xuddi misol uchun, agar Miro yoki Figma'ni ishlatib koʻrganmisiz,",
+   "start": 2.523,
+   "end": 5.445,
+   "words": [
+    {
+     "w": "xuddi",
+     "start": 2.523,
+     "end": 2.743
+    },
+    {
+     "w": "misol",
+     "start": 2.783,
+     "end": 3.063
+    },
+    {
+     "w": "uchun",
+     "start": 3.103,
+     "end": 3.283
+    },
+    {
+     "w": "agar",
+     "start": 3.343,
+     "end": 3.524
+    },
+    {
+     "w": "miro",
+     "start": 3.604,
+     "end": 3.844
+    },
+    {
+     "w": "yoki",
+     "start": 3.944,
+     "end": 4.144
+    },
+    {
+     "w": "figmani",
+     "start": 4.224,
+     "end": 4.585
+    },
+    {
+     "w": "ishlatib",
+     "start": 4.625,
+     "end": 4.885
+    },
+    {
+     "w": "korganmisiz",
+     "start": 4.905,
+     "end": 5.445
+    }
+   ]
+  },
+  {
+   "text": "u yerda biz chizib, qanaqadir Excalidraw'lab qoʻyamiz-ku,",
+   "start": 5.526,
+   "end": 8.088,
+   "words": [
+    {
+     "w": "u",
+     "start": 5.526,
+     "end": 5.546
+    },
+    {
+     "w": "yerda",
+     "start": 5.566,
+     "end": 5.726
+    },
+    {
+     "w": "biz",
+     "start": 5.766,
+     "end": 5.866
+    },
+    {
+     "w": "chizib",
+     "start": 5.986,
+     "end": 6.366
+    },
+    {
+     "w": "qanaqadir",
+     "start": 6.466,
+     "end": 6.807
+    },
+    {
+     "w": "ekskalidroflab",
+     "start": 6.887,
+     "end": 7.688
+    },
+    {
+     "w": "qoyamizku",
+     "start": 7.708,
+     "end": 8.088
+    }
+   ]
+  },
+  {
+   "text": "xuddi oʻshanaqa funksiyasi ham mana shu yerda bor.",
+   "start": 8.448,
+   "end": 10.39,
+   "words": [
+    {
+     "w": "xuddi",
+     "start": 8.448,
+     "end": 8.609
+    },
+    {
+     "w": "oʻshanaqa",
+     "start": 8.609,
+     "end": 8.949
+    },
+    {
+     "w": "funksiyasi",
+     "start": 8.989,
+     "end": 9.349
+    },
+    {
+     "w": "ham",
+     "start": 9.389,
+     "end": 9.509
+    },
+    {
+     "w": "mana",
+     "start": 9.83,
+     "end": 9.99
+    },
+    {
+     "w": "shu",
+     "start": 10.03,
+     "end": 10.09
+    },
+    {
+     "w": "yerda",
+     "start": 10.09,
+     "end": 10.23
+    },
+    {
+     "w": "bor",
+     "start": 10.27,
+     "end": 10.39
+    }
+   ]
+  }
+ ]
+}

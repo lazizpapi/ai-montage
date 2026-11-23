@@ -1,0 +1,35 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.02–0:03.54] Bunda biz agar desktop kompyuterdagisi, boya aytganim, oʻzimizning kompyuterimizning ichida yashaydi,
+[0:00.02–0:00.24] Bunda
+[0:00.26–0:00.36] biz
+[0:00.44–0:00.60] agar
+[0:00.62–0:00.78] desk
+[0:00.80–0:01.30] kompyuterdisi
+[0:01.36–0:01.52] boya
+[0:01.58–0:01.92] aytganim
+[0:02.00–0:02.36] ozimizni
+[0:02.40–0:03.00] kompyuterimizni
+[0:03.02–0:03.24] ichida
+[0:03.28–0:03.54] yashaydi
+
+## [0:03.58–0:08.35] va biz hech qanaqasiga boshqa kompyuter orqali, telefonimiz orqali, bu narsani boshqara olmaymiz,
+[0:03.58–0:03.62] va
+[0:03.68–0:03.78] biz
+[0:03.82–0:03.98] hech
+[0:04.02–0:04.61] qanaqasiga
+[0:04.99–0:05.26] boshqa
+[0:05.30–0:05.65] kompyuter
+[0:05.71–0:06.01] orqali
+[0:06.07–0:06.55] telefonimiz
+[0:06.57–0:06.87] orqali
+[0:06.97–0:07.03] bu
+[0:07.05–0:07.41] narsani
+[0:07.45–0:07.81] boshqara
+[0:07.95–0:08.35] olmaymiz
+
+## [0:08.73–0:09.91] agar Remote Control yoqilmasa.
+[0:08.73–0:08.91] agar
+[0:08.95–0:09.15] rimout
+[0:09.19–0:09.47] kontrol
+[0:09.49–0:09.91] yoqilmasa

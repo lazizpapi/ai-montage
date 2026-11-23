@@ -1,0 +1,391 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.08–0:03.66] Claude deganda judayam koʻpchilikning xayoliga Claude Code keladi.
+[0:00.08–0:00.38] klod
+[0:00.40–0:00.80] deganda
+[0:00.94–0:01.32] judayam
+[0:01.42–0:01.90] koʻpchilikning
+[0:01.90–0:02.36] xayoliga
+[0:02.54–0:02.88] klod
+[0:03.02–0:03.22] kod
+[0:03.30–0:03.66] keladi
+
+## [0:03.94–0:07.52] Chunki Claude sunʼiy intellektini tanitgan funksiyam xuddi mana shu Claude Code.
+[0:03.94–0:04.22] Chunki
+[0:04.36–0:04.60] klod
+[0:04.64–0:04.82] suniy
+[0:04.82–0:05.32] intellektini
+[0:05.40–0:05.80] tanitgan
+[0:05.84–0:06.28] funksiyam
+[0:06.32–0:06.50] xuddi
+[0:06.54–0:06.70] mana
+[0:06.76–0:06.86] shu
+[0:06.98–0:07.26] klod
+[0:07.34–0:07.52] kod
+
+## [0:07.70–0:12.58] Bu videoni koʻrganingizdan soʻng, siz Claude Code bilan xuddi kalkulyatordan foydalanganday foydalanasiz.
+[0:07.70–0:07.78] Bu
+[0:07.84–0:08.12] videoni
+[0:08.14–0:08.66] koʻrganingizdan
+[0:08.70–0:08.92] soʻng
+[0:09.02–0:09.18] siz
+[0:09.24–0:09.46] klod
+[0:09.52–0:09.68] kod
+[0:09.72–0:09.94] bilan
+[0:10.08–0:10.44] xuddi
+[0:10.50–0:11.16] kalkulyatordan
+[0:11.20–0:11.90] foydalanganday
+[0:11.96–0:12.58] foydalanasiz
+
+## [0:12.96–0:16.38] Chunki Claude Code'ni mana shu videoda toʻliq noldan oʻrganib chiqamiz,
+[0:12.96–0:13.28] Chunki
+[0:13.44–0:13.68] klod
+[0:13.72–0:14.02] kodni
+[0:14.14–0:14.30] mana
+[0:14.32–0:14.40] shu
+[0:14.44–0:14.82] videoda
+[0:14.98–0:15.32] toʻliq
+[0:15.40–0:15.70] noldan
+[0:15.76–0:16.02] oʻrganib
+[0:16.04–0:16.38] chiqamiz
+
+## [0:16.76–0:22.84] uning har bitta funksiyasini, ishlash yoʻllarini va oxirgi kunlarda chiqaradigan har bitta yangiliklarini ham birma-bir koʻrib chiqamiz.
+[0:16.76–0:16.92] uning
+[0:16.94–0:17.10] har
+[0:17.14–0:17.36] bitta
+[0:17.42–0:17.94] funksiyasini
+[0:18.02–0:18.36] ishlash
+[0:18.42–0:18.80] yoʻllarini
+[0:18.86–0:18.92] va
+[0:19.08–0:19.36] oxirgi
+[0:19.42–0:19.70] kunlarda
+[0:19.76–0:20.24] chiqaradigan
+[0:20.28–0:20.44] har
+[0:20.48–0:20.68] bitta
+[0:20.74–0:21.34] yangiliklarini
+[0:21.38–0:21.52] ham
+[0:21.82–0:22.20] birmabir
+[0:22.26–0:22.48] koʻrib
+[0:22.50–0:22.84] chiqamiz
+
+## [0:23.28–0:27.16] Bu video qiziq boʻlishiga men sizga garantiya beraman, shuning uchun videoni oxirigacha koʻring.
+[0:23.28–0:23.34] Bu
+[0:23.40–0:23.58] video
+[0:23.64–0:23.84] qiziq
+[0:23.90–0:24.22] boʻlishiga
+[0:24.26–0:24.38] men
+[0:24.42–0:24.60] sizga
+[0:24.68–0:25.00] garantiya
+[0:25.02–0:25.34] beraman
+[0:25.46–0:25.68] shuning
+[0:25.70–0:25.92] uchun
+[0:26.00–0:26.32] videoni
+[0:26.46–0:26.86] oxirigacha
+[0:26.88–0:27.16] koʻring
+
+## [0:27.46–0:30.66] Biz oʻtgan darslarimizda ham Claude'ni oʻzi toʻliq oʻrganib chiqdik.
+[0:27.46–0:27.54] Biz
+[0:27.68–0:27.95] oʻtgan
+[0:27.98–0:28.55] darslarimizda
+[0:28.61–0:28.70] ham
+[0:28.96–0:29.43] klodni
+[0:29.59–0:29.75] oʻzi
+[0:29.79–0:30.00] toʻliq
+[0:30.05–0:30.30] oʻrganib
+[0:30.32–0:30.66] chiqdik
+
+## [0:30.77–0:35.43] Uning ichida nimalar bor, uni qanaqa qilib foydalanish kerak, skill'i nima, plugin'i nima, connector'i nima,
+[0:30.77–0:30.91] Uning
+[0:30.91–0:31.12] ichida
+[0:31.18–0:31.50] nimalar
+[0:31.52–0:31.70] bor
+[0:31.77–0:31.89] uni
+[0:31.93–0:32.15] qanaqa
+[0:32.15–0:32.27] qilib
+[0:32.27–0:32.66] foydalanish
+[0:32.70–0:32.91] kerak
+[0:33.24–0:33.59] skili
+[0:33.65–0:33.83] nima
+[0:33.95–0:34.39] plagini
+[0:34.45–0:34.63] nima
+[0:34.73–0:35.23] konnektori
+[0:35.25–0:35.43] nima
+
+## [0:35.77–0:38.81] har bitta funksiyasining ichiga birma-bir kirib, ularni oʻrganib chiqdik.
+[0:35.77–0:35.95] har
+[0:35.99–0:36.17] bitta
+[0:36.21–0:36.73] funksiyasining
+[0:36.77–0:37.01] ichiga
+[0:37.05–0:37.39] birmabir
+[0:37.45–0:37.67] kirib
+[0:37.81–0:38.09] ularni
+[0:38.21–0:38.53] oʻrganib
+[0:38.55–0:38.81] chiqdik
+
+## [0:39.21–0:45.95] Endi, hozirgi darsimizda esa, oʻsha Claude degan sunʼiy intellektga yana bitta degan termin qoʻshiladi, va u termin Code.
+[0:39.21–0:39.45] Endi
+[0:39.83–0:40.21] hozirgi
+[0:40.25–0:40.67] darsimizda
+[0:40.71–0:40.81] esa
+[0:40.91–0:41.07] oʻsha
+[0:41.15–0:41.47] klod
+[0:41.63–0:41.89] degan
+[0:42.15–0:42.35] suniy
+[0:42.35–0:42.77] intellektga
+[0:42.85–0:43.01] yana
+[0:43.05–0:43.17] bitta
+[0:43.23–0:43.47] degan
+[0:43.49–0:43.79] termin
+[0:44.21–0:44.65] qoʻshiladi
+[0:44.69–0:44.77] va
+[0:44.91–0:44.93] u
+[0:45.09–0:45.41] termin
+[0:45.71–0:45.95] kod
+
+## [0:46.35–0:52.77] Yaʼni, biz oʻzi bugun oʻrganadigan, va keyingi darslarimizda ham koʻproq ichiga kirib oʻrganadigan funksiyamiz bu Claude Code boʻladi.
+[0:46.35–0:46.53] yani
+[0:46.59–0:46.67] biz
+[0:46.95–0:47.13] oʻzi
+[0:47.25–0:47.45] bugun
+[0:47.51–0:48.09] oʻrganadigan
+[0:48.15–0:48.19] va
+[0:48.27–0:48.51] keyingi
+[0:48.53–0:49.11] darslarimizda
+[0:49.15–0:49.23] ham
+[0:49.27–0:49.59] koʻproq
+[0:49.67–0:49.87] ichiga
+[0:49.93–0:50.09] kirib
+[0:50.13–0:50.63] oʻrganadigan
+[0:50.67–0:51.07] funksiyamiz
+[0:51.53–0:51.59] bu
+[0:51.77–0:52.07] klod
+[0:52.17–0:52.37] kod
+[0:52.45–0:52.77] boʻladi
+
+## [0:52.99–0:56.97] Xoʻp, Code deganda judayam koʻpchilikning xayoliga dasturlash, IT keladi,
+[0:52.99–0:53.15] Xoʻp
+[0:53.25–0:53.43] kod
+[0:53.47–0:53.75] deganda
+[0:53.81–0:54.09] judayam
+[0:54.15–0:54.65] koʻpchilikning
+[0:54.65–0:55.13] xayoliga
+[0:55.35–0:56.09] dasturlash
+[0:56.23–0:56.49] ayti
+[0:56.61–0:56.97] keladi
+
+## [0:57.25–1:00.13] lekin biz kursimizda umuman hech qanaqa kod yozishni oʻrganmaymiz,
+[0:57.25–0:57.55] lekin
+[0:57.67–0:57.77] biz
+[0:57.89–0:58.31] kursimizda
+[0:58.37–0:58.63] umuman
+[0:58.63–0:58.75] hech
+[0:58.77–0:58.99] qanaqa
+[0:59.05–0:59.21] kod
+[0:59.25–0:59.51] yozishni
+[0:59.59–1:00.13] oʻrganmaymiz
+
+## [1:00.53–1:06.23] balki oʻsha kodlarni Claude yozadi, va oʻsha kodlarni qanaqa qilib toʻgʻri yozdirishni biz oʻrganamiz desak ham boʻladi.
+[1:00.53–1:00.83] balki
+[1:00.97–1:01.13] oʻsha
+[1:01.19–1:01.55] kodlarni
+[1:01.65–1:01.91] klod
+[1:01.95–1:02.25] yozadi
+[1:02.31–1:02.37] va
+[1:02.75–1:02.91] oʻsha
+[1:02.97–1:03.31] kodlarni
+[1:03.37–1:03.57] qanaqa
+[1:03.57–1:03.69] qilib
+[1:03.71–1:03.93] toʻgʻri
+[1:03.97–1:04.51] yozdirishni
+[1:04.79–1:04.91] biz
+[1:05.17–1:05.61] oʻrganamiz
+[1:05.69–1:05.79] desak
+[1:05.79–1:05.91] ham
+[1:05.95–1:06.23] boʻladi
+
+## [1:06.51–1:14.41] Chunki biz oʻsha kodlar orqali oʻzimizning agentlarimizni yarata olishimiz mumkin, oʻzimizning shaxsiy assistentlarimizni xuddi shu kodlar orqali yasaymiz,
+[1:06.51–1:06.75] Chunki
+[1:06.81–1:06.91] biz
+[1:07.01–1:07.15] oʻsha
+[1:07.21–1:07.51] kodlar
+[1:07.59–1:07.97] orqali
+[1:08.09–1:08.55] oʻzimizning
+[1:09.09–1:09.59] agentlarimizni
+[1:09.59–1:09.71] yarata
+[1:09.75–1:10.07] olishimiz
+[1:10.13–1:10.39] mumkin
+[1:10.49–1:11.01] oʻzimizning
+[1:11.19–1:11.51] shaxsiy
+[1:11.61–1:12.45] assistentlarimizni
+[1:12.83–1:13.01] xuddi
+[1:13.05–1:13.13] shu
+[1:13.17–1:13.43] kodlar
+[1:13.45–1:13.81] orqali
+[1:13.99–1:14.41] yasaymiz
+
+## [1:15.15–1:17.15] lekin biz u kodlarni tushunishimiz ham kerakmas,
+[1:15.15–1:15.35] lekin
+[1:15.39–1:15.45] biz
+[1:15.53–1:15.55] u
+[1:15.61–1:15.93] kodlarni
+[1:15.93–1:16.37] tushunishimiz
+[1:16.41–1:16.63] ham
+[1:16.71–1:17.15] kerakmas
+
+## [1:17.27–1:21.79] va u narsalar judayam oddiy boʻladi, darslarni kuzatib borsangiz, hammasini tushunasiz.
+[1:17.27–1:17.33] va
+[1:17.53–1:17.55] u
+[1:17.59–1:17.93] narsalar
+[1:17.95–1:18.23] judayam
+[1:18.61–1:18.81] oddiy
+[1:18.85–1:19.19] boʻladi
+[1:19.47–1:19.91] darslarni
+[1:20.03–1:20.37] kuzatib
+[1:20.41–1:20.73] borsangiz
+[1:20.97–1:21.35] hammasini
+[1:21.35–1:21.79] tushunasiz
+
+## [1:21.89–1:24.17] Okey, oʻzi Claude Code'ni ishlatishning uch xil yoʻli bor.
+[1:21.89–1:22.09] okey
+[1:22.15–1:22.33] oʻzi
+[1:22.45–1:22.69] klod
+[1:22.73–1:22.99] kodni
+[1:23.05–1:23.47] ishlatishning
+[1:23.51–1:23.61] uch
+[1:23.65–1:23.75] xil
+[1:23.79–1:23.99] yoʻli
+[1:24.01–1:24.17] bor
+
+## [1:24.27–1:26.43] Birinchisi bu Claude'ning oʻzi ilovasi orqali.
+[1:24.27–1:24.63] Birinchisi
+[1:24.67–1:24.75] bu
+[1:24.89–1:25.33] klodning
+[1:25.43–1:25.59] oʻzi
+[1:25.77–1:26.11] ilovasi
+[1:26.15–1:26.43] orqali
+
+## [1:26.49–1:29.19] Biz oʻtgan darslarimizda ham oʻsha Claude ilovasini yuklab olgandik,
+[1:26.49–1:26.61] Biz
+[1:26.81–1:27.01] oʻtgan
+[1:27.05–1:27.57] darslarimizda
+[1:27.61–1:27.67] ham
+[1:27.71–1:27.85] oʻsha
+[1:27.89–1:28.09] klod
+[1:28.13–1:28.47] ilovasini
+[1:28.49–1:28.77] yuklab
+[1:28.79–1:29.19] olgandik
+
+## [1:29.51–1:36.48] va oʻsha yerda, tepadagi burchak qismidagi Code degan funksiyasini, oʻsha icon'ini bosish orqali biz Claude Code'imizni ochishimiz mumkin.
+[1:29.51–1:29.57] va
+[1:29.86–1:30.06] oʻsha
+[1:30.06–1:30.23] yerda
+[1:30.39–1:30.80] tepadagi
+[1:30.83–1:31.11] burchak
+[1:31.16–1:31.66] qismidagi
+[1:31.81–1:32.00] kod
+[1:32.06–1:32.30] degan
+[1:32.38–1:32.88] funksiyasini
+[1:32.94–1:33.45] oʻsha
+[1:33.50–1:33.78] ikonini
+[1:33.83–1:34.08] bosish
+[1:34.14–1:34.42] orqali
+[1:34.50–1:34.59] biz
+[1:34.95–1:35.23] klod
+[1:35.30–1:35.78] kodimizni
+[1:35.83–1:36.12] ochishimiz
+[1:36.22–1:36.48] mumkin
+
+## [1:36.86–1:38.18] Va yana ikki xil yoʻli bor.
+[1:36.86–1:36.94] Va
+[1:37.12–1:37.30] yana
+[1:37.38–1:37.52] ikki
+[1:37.54–1:37.68] xil
+[1:37.74–1:37.94] yoʻli
+[1:37.98–1:38.18] bor
+
+## [1:38.28–1:40.86] Birinchisi bu terminal orqali, yaʼni CLI deyiladi.
+[1:38.28–1:38.64] Birinchisi
+[1:38.66–1:38.72] bu
+[1:38.82–1:39.28] terminal
+[1:39.36–1:39.70] orqali
+[1:39.80–1:39.98] yani
+[1:40.08–1:40.16] si
+[1:40.24–1:40.32] el
+[1:40.38–1:40.46] ay
+[1:40.48–1:40.86] deyiladi
+
+## [1:41.22–1:43.50] Bu sizning kompyuteringizga toʻliq oʻrnatiladi,
+[1:41.22–1:41.28] Bu
+[1:41.42–1:41.74] sizning
+[1:41.76–1:42.40] kompyuteringizga
+[1:42.56–1:42.84] toʻliq
+[1:42.92–1:43.50] oʻrnatiladi
+
+## [1:44.36–1:49.50] va oʻsha Claude oʻzi sizning kompyuteringizga oʻrnatilib, oʻsha terminal orqali siz Claude Code'ni boshqarsangiz boʻladi.
+[1:44.36–1:44.44] va
+[1:44.64–1:44.78] oʻsha
+[1:44.84–1:45.10] klod
+[1:45.18–1:45.36] oʻzi
+[1:45.42–1:45.62] sizning
+[1:45.62–1:46.08] kompyuteringizga
+[1:46.14–1:46.60] oʻrnatilib
+[1:46.66–1:46.80] oʻsha
+[1:46.84–1:47.22] terminal
+[1:47.28–1:47.56] orqali
+[1:47.86–1:48.00] siz
+[1:48.10–1:48.36] klod
+[1:48.40–1:48.68] kodni
+[1:48.72–1:49.18] boshqarsangiz
+[1:49.22–1:49.50] boʻladi
+
+## [1:49.84–1:55.50] Va uchinchi yoʻli bu IDE'da extension orqali, u VS Code yoki Antigravity extension'i boʻlishi mumkin.
+[1:49.84–1:49.88] Va
+[1:50.00–1:50.30] uchinchi
+[1:50.34–1:50.54] yoʻli
+[1:50.60–1:50.68] bu
+[1:50.86–1:50.98] ay
+[1:51.02–1:51.14] di
+[1:51.24–1:51.42] ida
+[1:51.62–1:52.06] ekstenshn
+[1:52.36–1:52.68] orqali
+[1:52.88–1:52.90] u
+[1:53.06–1:53.14] vi
+[1:53.22–1:53.32] es
+[1:53.38–1:53.56] kod
+[1:53.60–1:53.80] yoki
+[1:53.90–1:54.42] antigraviti
+[1:54.48–1:54.94] ekstenshni
+[1:54.98–1:55.20] boʻlishi
+[1:55.24–1:55.50] mumkin
+
+## [1:55.94–2:01.70] Unda biz qolgan ikki xil yoʻlini keyingi darsimizda koʻrib, ustanovka qilib, sizga koʻrsatib beraman, toʻliqroq.
+[1:55.94–1:56.08] Unda
+[1:56.22–1:56.34] biz
+[1:56.70–1:56.98] qolgan
+[1:57.10–1:57.24] ikki
+[1:57.26–1:57.38] xil
+[1:57.44–1:57.80] yoʻlini
+[1:58.00–1:58.26] keyingi
+[1:58.30–1:58.86] darsimizda
+[1:58.94–1:59.20] koʻrib
+[1:59.24–1:59.62] ustanovka
+[1:59.66–1:59.86] qilib
+[1:59.96–2:00.16] sizga
+[2:00.22–2:00.48] koʻrsatib
+[2:00.52–2:00.88] beraman
+[2:01.20–2:01.70] toʻliqroq
+
+## [2:01.98–2:07.08] Lekin bugun keling, biz Claude Code'ni oʻzi ilovasidan, yaʼni Claude ilovasidan ishlatib koʻramiz.
+[2:01.98–2:02.18] Lekin
+[2:02.22–2:02.44] bugun
+[2:02.48–2:02.76] keling
+[2:02.78–2:02.90] biz
+[2:03.12–2:03.38] klod
+[2:03.44–2:03.76] kodni
+[2:03.96–2:04.10] oʻzi
+[2:04.38–2:04.90] ilovasidan
+[2:04.94–2:05.08] yani
+[2:05.16–2:05.38] klod
+[2:05.48–2:06.06] ilovasidan
+[2:06.38–2:06.72] ishlatib
+[2:06.74–2:07.08] koʻramiz

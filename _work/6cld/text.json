@@ -1,0 +1,161 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Yoki, bu yerda hattoki mana bunaqa doska degan funksiyasi bor.",
+"words": [
+{
+"w": "Yoki",
+"shown": "Yoki"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "yerda",
+"shown": "yerda"
+},
+{
+"w": "hattoki",
+"shown": "hattoki"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "bunaqa",
+"shown": "bunaqa"
+},
+{
+"w": "doska",
+"shown": "doska"
+},
+{
+"w": "degan",
+"shown": "degan"
+},
+{
+"w": "funksiyasi",
+"shown": "funksiyasi"
+},
+{
+"w": "bor",
+"shown": "bor"
+}
+]
+},
+{
+"text": "Xuddi misol uchun, agar Miro yoki Figma'ni ishlatib koʻrganmisiz,",
+"words": [
+{
+"w": "xuddi",
+"shown": "Xuddi"
+},
+{
+"w": "misol",
+"shown": "misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "agar",
+"shown": "agar"
+},
+{
+"w": "miro",
+"shown": "Miro"
+},
+{
+"w": "yoki",
+"shown": "yoki"
+},
+{
+"w": "figmani",
+"shown": "Figma'ni"
+},
+{
+"w": "ishlatib",
+"shown": "ishlatib"
+},
+{
+"w": "korganmisiz",
+"shown": "koʻrganmisiz"
+}
+]
+},
+{
+"text": "u yerda biz chizib, qanaqadir Excalidraw'lab qoʻyamiz-ku,",
+"words": [
+{
+"w": "u",
+"shown": "u"
+},
+{
+"w": "yerda",
+"shown": "yerda"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "chizib",
+"shown": "chizib"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "ekskalidroflab",
+"shown": "Excalidraw'lab"
+},
+{
+"w": "qoyamizku",
+"shown": "qoʻyamiz-ku"
+}
+]
+},
+{
+"text": "xuddi oʻshanaqa funksiyasi ham mana shu yerda bor.",
+"words": [
+{
+"w": "xuddi",
+"shown": "xuddi"
+},
+{
+"w": "oʻshanaqa",
+"shown": "oʻshanaqa"
+},
+{
+"w": "funksiyasi",
+"shown": "funksiyasi"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "yerda",
+"shown": "yerda"
+},
+{
+"w": "bor",
+"shown": "bor"
+}
+]
+}
+]
+}

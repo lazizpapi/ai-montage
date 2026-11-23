@@ -1,0 +1,21 @@
+[cld_heavy] lock taken by 6ccd
+== uz True
+Shunukyun,@0.00 environment,@0.70 sizgiye@1.39 shunaqa@1.71 kulayligi@2.10 bor.@2.56 Lekin,@2.88 judeyem@3.46 kokpolitidi,@3.92 sizgiye@4.62 environment@4.91 unuma@5.20 kereymaz.@5.66
+Buna@6.26 toğur@6.42 siletkende@7.01 faydasiz@7.44 judeyem@7.94 kem@8.24 roq.@8.48 Agaya@8.88 toğur@9.15 islatbilisiz,@9.44 albati@10.03 faydasiz@10.30 teyegendi.@10.74
+Ba,@11.20 bizi@11.70 xozirci,@11.97 bot,@12.56 beginner@12.94 leveldi,@13.34 dis@14.00 kompytur@14.26 bosib,@14.75 yeni@15.15 uzimizdani@15.34 kompyturimizdi,@15.81 islatkandimiza@16.56 kulayib.@17.42
+Unan@17.73 ki,@18.14 nisi,@18.32 bizi@18.59 biyogi@18.86 popgat@19.15 allajimiza@19.62 kerey.@20.11
+Yaani@20.37 bizani@20.83 kompyturimizdi@21.12 kodli@21.74 yozol@22.06 voddi,@22.32 ushi@22.72 ilovani@23.28 kodini@23.66 mi,@24.02 agenti@24.26 kodini@25.09 yozolsizmi,@25.36 nimanini@25.92 kodini@26.21 yozolsizim,@26.46 ushi@27.28 kodina@27.70 kanagadur@27.97 bitdi@28.40 papkadi@28.62 saklan@28.99 shkiri.@29.39
+== uz False
+Shunu@0.00 uchun,@0.38 environment,@0.72 sizgiye@1.39 shunaqa@1.71 kulayli@2.10 gibar.@2.46 Lekin,@2.82 judeyem@3.46 kogu@3.92 qorladidi,@4.14 sizgiye@4.59 environment@4.91 unuma@5.20 kereymez.@5.66
+Buna,@6.26 tohru@6.51 siletkende@7.01 faydasiz@7.44 judeyem@7.94 kem@8.26 roq.@8.48 Aga,@8.88 tohru@9.17 islatbilisiz@9.44 albati@9.98 faydasiz@10.30 tey@10.74 yendi.@10.91
+Ba,@11.18 bizi@11.68 xozirci,@11.95 od@12.56 beginner@12.90 level@13.30 -di,@13.76 this@14.00 computer@14.27 bosib,@14.64 yeni@15.15 uzimizda,@15.34 kompyturimizda,@15.81 islatkandimiza@16.54 kulayib.@17.42
+Unan@17.68 ki,@18.16 nisi,@18.34 bizi@18.59 biyogi@18.85 papka@19.17 talajinmize@19.52 kiri.@20.08
+Yani,@20.40 bizani@20.86 kompyuturimizde@21.14 kodlu@21.74 yozul@22.06 voddi,@22.34 ushi@22.74 ilovani@23.28 kodunu,@23.68 agenti@24.10 kodunu@25.02 yozolsi,@25.36 nimanli@25.81 kodunu@26.19 yozolsi,@26.46 ushi@26.70 kodla@27.70 kanagadur@27.94 buti@28.40 papkadi@28.54 saklanish@28.99 kiri.@29.47
+== ru False
+В@0.00 общем,@0.42 Environment@0.66 для@0.99 вас@1.49 очень@1.65 удобен,@1.90 но@2.77 вы@3.15 не@3.63 должны@3.63 понимать,@3.63 что@3.63 в@3.63 GDM@3.63 -компьютере@3.97 нет@4.32 GDM@4.72 -камеры,@8.29 если@8.77 вы@8.98 точно@9.30 понимаете,@9.34 что@9.92 GDM@10.35 -камера@10.70 нужна.@10.85
+И@11.14 сейчас@11.50 мы@11.95 можем@12.56 использовать@12.62 GDM@12.85 -компьютер@14.35 в@14.75 начальном@14.99 уровне,@14.99 то@14.99 есть@14.99 в@15.26 нашем@15.46 компьютере.@15.62
+В@17.34 этом@17.79 случае@18.10 нам@18.32 нужно@18.69 добавить@18.88 папку@19.25 в@19.60 био.@19.71
+То@20.29 есть,@20.74 если@20.85 у@21.06 вас@21.06 есть@21.06 код@21.22 на@21.98 вашем@22.10 компьютере,@22.32
+то@22.43 вы@23.06 можете@23.12 добавить@23.26 код@24.13 или@25.25 не@25.38 добавить@25.38 код,@26.16
+чтобы@28.10 папка@28.54 была@28.99 сохранена.@29.04
+[cld_heavy] lock released by 6ccd

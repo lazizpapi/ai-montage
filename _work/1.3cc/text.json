@@ -1,0 +1,111 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Xoʻp, bugungi darsimizda biz qanaqa qilib mana shu kompyuterimizni Claude'ga ulashni oʻrganib chiqdik.",
+"words": [
+{
+"w": "Xoʻp",
+"shown": "Xoʻp"
+},
+{
+"w": "bugungi",
+"shown": "bugungi"
+},
+{
+"w": "darsimizda",
+"shown": "darsimizda"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "kompyuterimizni",
+"shown": "kompyuterimizni"
+},
+{
+"w": "klodga",
+"shown": "Claude'ga"
+},
+{
+"w": "ulashni",
+"shown": "ulashni"
+},
+{
+"w": "oʻrganib",
+"shown": "oʻrganib"
+},
+{
+"w": "chiqdik",
+"shown": "chiqdik"
+}
+]
+},
+{
+"text": "Keyingi darsimizda esa biz aynan ilovalarni toʻgʻridan-toʻgʻri Claude'ga ulashni koʻrsatib beraman.",
+"words": [
+{
+"w": "Keyingi",
+"shown": "Keyingi"
+},
+{
+"w": "darsimizda",
+"shown": "darsimizda"
+},
+{
+"w": "esa",
+"shown": "esa"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "aynan",
+"shown": "aynan"
+},
+{
+"w": "ilovalarni",
+"shown": "ilovalarni"
+},
+{
+"w": "toʻgʻridantoʻgʻri",
+"shown": "toʻgʻridan-toʻgʻri"
+},
+{
+"w": "klodga",
+"shown": "Claude'ga"
+},
+{
+"w": "ulashni",
+"shown": "ulashni"
+},
+{
+"w": "koʻrsatib",
+"shown": "koʻrsatib"
+},
+{
+"w": "beraman",
+"shown": "beraman"
+}
+]
+}
+]
+}

@@ -1,0 +1,545 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Bu esa, misol uchun, Cloud'da boʻlsa,",
+   "start": 0.02,
+   "end": 1.541,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 0.02,
+     "end": 0.06
+    },
+    {
+     "w": "esa",
+     "start": 0.06,
+     "end": 0.36
+    },
+    {
+     "w": "misol",
+     "start": 0.5,
+     "end": 0.7
+    },
+    {
+     "w": "uchun",
+     "start": 0.7,
+     "end": 0.84
+    },
+    {
+     "w": "klaudda",
+     "start": 0.88,
+     "end": 1.361
+    },
+    {
+     "w": "boʻlsa",
+     "start": 1.381,
+     "end": 1.541
+    }
+   ]
+  },
+  {
+   "text": "qachonki mana shu proyektni ulab qoʻysangiz, u mana shu Cloud'da bemalol ishlashi mumkin.",
+   "start": 1.561,
+   "end": 5.682,
+   "words": [
+    {
+     "w": "qachonki",
+     "start": 1.561,
+     "end": 2.081
+    },
+    {
+     "w": "mana",
+     "start": 2.281,
+     "end": 2.421
+    },
+    {
+     "w": "shu",
+     "start": 2.421,
+     "end": 2.481
+    },
+    {
+     "w": "proektni",
+     "start": 2.501,
+     "end": 2.841
+    },
+    {
+     "w": "ulab",
+     "start": 2.921,
+     "end": 3.101
+    },
+    {
+     "w": "qoʻysangiz",
+     "start": 3.141,
+     "end": 3.521
+    },
+    {
+     "w": "u",
+     "start": 3.821,
+     "end": 3.841
+    },
+    {
+     "w": "mana",
+     "start": 3.942,
+     "end": 4.102
+    },
+    {
+     "w": "shu",
+     "start": 4.122,
+     "end": 4.202
+    },
+    {
+     "w": "klaudda",
+     "start": 4.242,
+     "end": 4.702
+    },
+    {
+     "w": "bemalol",
+     "start": 4.762,
+     "end": 5.022
+    },
+    {
+     "w": "ishlashi",
+     "start": 5.062,
+     "end": 5.402
+    },
+    {
+     "w": "mumkin",
+     "start": 5.442,
+     "end": 5.682
+    }
+   ]
+  },
+  {
+   "text": "Va bu shunisi bilan qulay.",
+   "start": 6.042,
+   "end": 7.683,
+   "words": [
+    {
+     "w": "Va",
+     "start": 6.042,
+     "end": 6.102
+    },
+    {
+     "w": "bu",
+     "start": 6.182,
+     "end": 6.262
+    },
+    {
+     "w": "shunisi",
+     "start": 6.663,
+     "end": 6.983
+    },
+    {
+     "w": "bilan",
+     "start": 7.143,
+     "end": 7.383
+    },
+    {
+     "w": "qulay",
+     "start": 7.483,
+     "end": 7.683
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun, siz, misol uchun, menda ham Windows bor, va koʻchada Mac'im bilan yuraman.",
+   "start": 7.743,
+   "end": 12.105,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 7.743,
+     "end": 7.983
+    },
+    {
+     "w": "uchun",
+     "start": 7.983,
+     "end": 8.143
+    },
+    {
+     "w": "siz",
+     "start": 8.183,
+     "end": 8.323
+    },
+    {
+     "w": "misol",
+     "start": 8.943,
+     "end": 9.164
+    },
+    {
+     "w": "uchun",
+     "start": 9.164,
+     "end": 9.284
+    },
+    {
+     "w": "menda",
+     "start": 9.284,
+     "end": 9.484
+    },
+    {
+     "w": "ham",
+     "start": 9.524,
+     "end": 9.664
+    },
+    {
+     "w": "vindovs",
+     "start": 9.724,
+     "end": 10.104
+    },
+    {
+     "w": "bor",
+     "start": 10.144,
+     "end": 10.344
+    },
+    {
+     "w": "va",
+     "start": 10.564,
+     "end": 10.624
+    },
+    {
+     "w": "koʻchada",
+     "start": 10.784,
+     "end": 11.164
+    },
+    {
+     "w": "makim",
+     "start": 11.244,
+     "end": 11.524
+    },
+    {
+     "w": "bilan",
+     "start": 11.544,
+     "end": 11.765
+    },
+    {
+     "w": "yuraman",
+     "start": 11.765,
+     "end": 12.105
+    }
+   ]
+  },
+  {
+   "text": "Va asosan agar oʻsha Windows'da, Mac'imda qanaqadir bitta ish qilishim kerak boʻladigan boʻlsa, uni Cloud'da ishlataman,",
+   "start": 12.425,
+   "end": 18.007,
+   "words": [
+    {
+     "w": "Va",
+     "start": 12.425,
+     "end": 12.505
+    },
+    {
+     "w": "asosan",
+     "start": 12.825,
+     "end": 13.185
+    },
+    {
+     "w": "agar",
+     "start": 13.205,
+     "end": 13.385
+    },
+    {
+     "w": "oʻsha",
+     "start": 13.425,
+     "end": 13.565
+    },
+    {
+     "w": "vindovsda",
+     "start": 13.625,
+     "end": 14.065
+    },
+    {
+     "w": "makimda",
+     "start": 14.145,
+     "end": 14.526
+    },
+    {
+     "w": "qanaqadir",
+     "start": 14.786,
+     "end": 15.146
+    },
+    {
+     "w": "bitta",
+     "start": 15.146,
+     "end": 15.326
+    },
+    {
+     "w": "ish",
+     "start": 15.406,
+     "end": 15.506
+    },
+    {
+     "w": "qilishim",
+     "start": 15.546,
+     "end": 15.766
+    },
+    {
+     "w": "kerak",
+     "start": 15.766,
+     "end": 15.946
+    },
+    {
+     "w": "boʻladigan",
+     "start": 15.986,
+     "end": 16.366
+    },
+    {
+     "w": "boʻlsa",
+     "start": 16.406,
+     "end": 16.606
+    },
+    {
+     "w": "uni",
+     "start": 16.927,
+     "end": 17.067
+    },
+    {
+     "w": "klaudda",
+     "start": 17.127,
+     "end": 17.547
+    },
+    {
+     "w": "ishlataman",
+     "start": 17.587,
+     "end": 18.007
+    }
+   ]
+  },
+  {
+   "text": "yaʼni Anthropic'ning oʻzini serverida ishlaydi, hamma kodlar oʻshatta yashaydi.",
+   "start": 18.207,
+   "end": 21.508,
+   "words": [
+    {
+     "w": "yani",
+     "start": 18.207,
+     "end": 18.347
+    },
+    {
+     "w": "antropikning",
+     "start": 18.427,
+     "end": 18.887
+    },
+    {
+     "w": "oʻzini",
+     "start": 18.927,
+     "end": 19.147
+    },
+    {
+     "w": "serverida",
+     "start": 19.207,
+     "end": 19.608
+    },
+    {
+     "w": "ishlaydi",
+     "start": 19.668,
+     "end": 20.008
+    },
+    {
+     "w": "hamma",
+     "start": 20.348,
+     "end": 20.548
+    },
+    {
+     "w": "kodlar",
+     "start": 20.588,
+     "end": 20.808
+    },
+    {
+     "w": "oʻshatta",
+     "start": 20.828,
+     "end": 21.108
+    },
+    {
+     "w": "yashaydi",
+     "start": 21.148,
+     "end": 21.508
+    }
+   ]
+  },
+  {
+   "text": "Men oʻzim koʻchaga chiqib, oʻshatdagi kodni yozdirib ketaveraman.",
+   "start": 21.848,
+   "end": 24.85,
+   "words": [
+    {
+     "w": "Men",
+     "start": 21.848,
+     "end": 21.969
+    },
+    {
+     "w": "oʻzim",
+     "start": 22.069,
+     "end": 22.349
+    },
+    {
+     "w": "koʻchaga",
+     "start": 22.409,
+     "end": 22.749
+    },
+    {
+     "w": "chiqib",
+     "start": 22.789,
+     "end": 23.029
+    },
+    {
+     "w": "oʻshatdagi",
+     "start": 23.089,
+     "end": 23.409
+    },
+    {
+     "w": "kodni",
+     "start": 23.489,
+     "end": 23.889
+    },
+    {
+     "w": "yozdirib",
+     "start": 23.949,
+     "end": 24.329
+    },
+    {
+     "w": "ketaveraman",
+     "start": 24.369,
+     "end": 24.85
+    }
+   ]
+  },
+  {
+   "text": "Bu xuddi shunaqa narsa.",
+   "start": 25.49,
+   "end": 26.43,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 25.49,
+     "end": 25.55
+    },
+    {
+     "w": "xuddi",
+     "start": 25.65,
+     "end": 25.83
+    },
+    {
+     "w": "shunaqa",
+     "start": 25.87,
+     "end": 26.11
+    },
+    {
+     "w": "narsa",
+     "start": 26.15,
+     "end": 26.43
+    }
+   ]
+  },
+  {
+   "text": "Bu koʻproq GitHub bilan bogʻliq, u haqida keyingi darslarimizda tanishib chiqamiz.",
+   "start": 26.55,
+   "end": 30.112,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 26.55,
+     "end": 26.63
+    },
+    {
+     "w": "koʻproq",
+     "start": 26.91,
+     "end": 27.231
+    },
+    {
+     "w": "githab",
+     "start": 27.291,
+     "end": 27.471
+    },
+    {
+     "w": "bilan",
+     "start": 27.491,
+     "end": 27.691
+    },
+    {
+     "w": "bogʻliq",
+     "start": 27.811,
+     "end": 28.071
+    },
+    {
+     "w": "u",
+     "start": 28.151,
+     "end": 28.171
+    },
+    {
+     "w": "haqida",
+     "start": 28.211,
+     "end": 28.531
+    },
+    {
+     "w": "keyingi",
+     "start": 28.611,
+     "end": 28.791
+    },
+    {
+     "w": "darslarimizda",
+     "start": 28.831,
+     "end": 29.431
+    },
+    {
+     "w": "tanishib",
+     "start": 29.491,
+     "end": 29.792
+    },
+    {
+     "w": "chiqamiz",
+     "start": 29.792,
+     "end": 30.112
+    }
+   ]
+  },
+  {
+   "text": "GitHub boʻyicha esa hozircha mana shu narsa yetadi.",
+   "start": 30.492,
+   "end": 32.693,
+   "words": [
+    {
+     "w": "githab",
+     "start": 30.492,
+     "end": 30.752
+    },
+    {
+     "w": "boʻyicha",
+     "start": 30.772,
+     "end": 31.052
+    },
+    {
+     "w": "esa",
+     "start": 31.072,
+     "end": 31.172
+    },
+    {
+     "w": "hozircha",
+     "start": 31.492,
+     "end": 31.912
+    },
+    {
+     "w": "mana",
+     "start": 31.972,
+     "end": 32.112
+    },
+    {
+     "w": "shu",
+     "start": 32.112,
+     "end": 32.192
+    },
+    {
+     "w": "narsa",
+     "start": 32.212,
+     "end": 32.393
+    },
+    {
+     "w": "yetadi",
+     "start": 32.433,
+     "end": 32.693
+    }
+   ]
+  }
+ ]
+}

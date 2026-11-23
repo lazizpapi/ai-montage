@@ -1,0 +1,225 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Xoʻp, Project'lar oʻzi sizga nima uchun kerak?",
+"words": [
+{
+"w": "xop",
+"shown": "Xoʻp"
+},
+{
+"w": "proyektlar",
+"shown": "Project'lar"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+}
+]
+},
+{
+"text": "Misol uchun, deylik, sizda qanaqadir bitta fan bor, oʻqiysiz,",
+"words": [
+{
+"w": "Misol",
+"shown": "Misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "deylik",
+"shown": "deylik"
+},
+{
+"w": "sizda",
+"shown": "sizda"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "fan",
+"shown": "fan"
+},
+{
+"w": "bor",
+"shown": "bor"
+},
+{
+"w": "oʻqiysiz",
+"shown": "oʻqiysiz"
+}
+]
+},
+{
+"text": "va sizda, deylik, biologiya fani bor, va oʻshani siz oʻqishingiz kerak, va oʻsha haqida sizga koʻproq darsliklar tushadi.",
+"words": [
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "sizda",
+"shown": "sizda"
+},
+{
+"w": "deylik",
+"shown": "deylik"
+},
+{
+"w": "biologiya",
+"shown": "biologiya"
+},
+{
+"w": "fani",
+"shown": "fani"
+},
+{
+"w": "bor",
+"shown": "bor"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "oʻshani",
+"shown": "oʻshani"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "oʻqishingiz",
+"shown": "oʻqishingiz"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "haqida",
+"shown": "haqida"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "koʻproq",
+"shown": "koʻproq"
+},
+{
+"w": "darsliklar",
+"shown": "darsliklar"
+},
+{
+"w": "tushadi",
+"shown": "tushadi"
+}
+]
+},
+{
+"text": "Siz har doim yangi chat ochsangiz, siz berayotgan oldingi kitobni, faylni Claude sunʼiy intellekti, sunʼiy intellekti",
+"words": [
+{
+"w": "Siz",
+"shown": "Siz"
+},
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "doim",
+"shown": "doim"
+},
+{
+"w": "yangi",
+"shown": "yangi"
+},
+{
+"w": "chat",
+"shown": "chat"
+},
+{
+"w": "ochsangiz",
+"shown": "ochsangiz"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "berayotgan",
+"shown": "berayotgan"
+},
+{
+"w": "oldingi",
+"shown": "oldingi"
+},
+{
+"w": "kitobni",
+"shown": "kitobni"
+},
+{
+"w": "faylni",
+"shown": "faylni"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekti",
+"shown": "intellekti"
+},
+{
+"w": "sunʼiy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellekti",
+"shown": "intellekti"
+}
+]
+}
+]
+}

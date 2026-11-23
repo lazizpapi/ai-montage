@@ -1,0 +1,250 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Lekin bularning sizga koʻpi koʻrinmasligi mumkin, aynan sizda, Claude sunʼiy intellektingizda.",
+"words": [
+{
+"w": "Lekin",
+"shown": "Lekin"
+},
+{
+"w": "bularning",
+"shown": "bularning"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "koʻpi",
+"shown": "koʻpi"
+},
+{
+"w": "koʻrinmasligi",
+"shown": "koʻrinmasligi"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+},
+{
+"w": "aynan",
+"shown": "aynan"
+},
+{
+"w": "sizda",
+"shown": "sizda"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "suniy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektingizda",
+"shown": "intellektingizda"
+}
+]
+},
+{
+"text": "Sababi, bu yoʻldagi koʻp narsalar platniy, yaʼni pullik, va siz qaysi pullik rejada boʻlayotganingizga qarab, oʻsha narsalar ochiladi.",
+"words": [
+{
+"w": "Sababi",
+"shown": "Sababi"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "yoʻldagi",
+"shown": "yoʻldagi"
+},
+{
+"w": "koʻp",
+"shown": "koʻp"
+},
+{
+"w": "narsalar",
+"shown": "narsalar"
+},
+{
+"w": "platniy",
+"shown": "platniy"
+},
+{
+"w": "yani",
+"shown": "yaʼni"
+},
+{
+"w": "pullik",
+"shown": "pullik"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "qaysi",
+"shown": "qaysi"
+},
+{
+"w": "pullik",
+"shown": "pullik"
+},
+{
+"w": "rejada",
+"shown": "rejada"
+},
+{
+"w": "boʻlayotganingizga",
+"shown": "boʻlayotganingizga"
+},
+{
+"w": "qarab",
+"shown": "qarab"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "narsalar",
+"shown": "narsalar"
+},
+{
+"w": "ochiladi",
+"shown": "ochiladi"
+}
+]
+},
+{
+"text": "Hozir men bittama-bitta rejalarni ham tushuntirib beraman,",
+"words": [
+{
+"w": "Hozir",
+"shown": "Hozir"
+},
+{
+"w": "men",
+"shown": "men"
+},
+{
+"w": "bittamabitta",
+"shown": "bittama-bitta"
+},
+{
+"w": "rejalarni",
+"shown": "rejalarni"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "tushuntirib",
+"shown": "tushuntirib"
+},
+{
+"w": "beraman",
+"shown": "beraman"
+}
+]
+},
+{
+"text": "Claude sunʼiy intellektiga qancha pul toʻlashingiz kerak, qaysi biri sizga toʻgʻri kelishini.",
+"words": [
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "suniy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektiga",
+"shown": "intellektiga"
+},
+{
+"w": "qancha",
+"shown": "qancha"
+},
+{
+"w": "pul",
+"shown": "pul"
+},
+{
+"w": "toʻlashingiz",
+"shown": "toʻlashingiz"
+},
+{
+"w": "kerak",
+"shown": "kerak"
+},
+{
+"w": "qaysi",
+"shown": "qaysi"
+},
+{
+"w": "biri",
+"shown": "biri"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "toʻgʻri",
+"shown": "toʻgʻri"
+},
+{
+"w": "kelishini",
+"shown": "kelishini"
+}
+]
+},
+{
+"text": "Lekin ungacha keling, bularni bittama-bitta koʻrib chiqamiz.",
+"words": [
+{
+"w": "Lekin",
+"shown": "Lekin"
+},
+{
+"w": "ungacha",
+"shown": "ungacha"
+},
+{
+"w": "keling",
+"shown": "keling"
+},
+{
+"w": "bularni",
+"shown": "bularni"
+},
+{
+"w": "bittamabitta",
+"shown": "bittama-bitta"
+},
+{
+"w": "koʻrib",
+"shown": "koʻrib"
+},
+{
+"w": "chiqamiz",
+"shown": "chiqamiz"
+}
+]
+}
+]
+}

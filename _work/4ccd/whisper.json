@@ -1,0 +1,477 @@
+[
+ {
+  "start": 0.0,
+  "end": 5.58,
+  "text": "Qloud qodi bozi, unki xa manshq proyekdi ulab qoysisiz, u manshq qlouddi benmul ishqatishi mungum.",
+  "words": [
+   [
+    0.0,
+    1.0,
+    " Qloud"
+   ],
+   [
+    1.0,
+    1.26,
+    " qodi"
+   ],
+   [
+    1.26,
+    1.48,
+    " bozi,"
+   ],
+   [
+    1.58,
+    2.0,
+    " unki"
+   ],
+   [
+    2.0,
+    2.18,
+    " xa"
+   ],
+   [
+    2.18,
+    2.44,
+    " manshq"
+   ],
+   [
+    2.44,
+    2.76,
+    " proyekdi"
+   ],
+   [
+    2.76,
+    3.04,
+    " ulab"
+   ],
+   [
+    3.04,
+    3.5,
+    " qoysisiz,"
+   ],
+   [
+    3.54,
+    3.78,
+    " u"
+   ],
+   [
+    3.78,
+    4.14,
+    " manshq"
+   ],
+   [
+    4.14,
+    4.64,
+    " qlouddi"
+   ],
+   [
+    4.64,
+    4.94,
+    " benmul"
+   ],
+   [
+    4.94,
+    5.34,
+    " ishqatishi"
+   ],
+   [
+    5.34,
+    5.58,
+    " mungum."
+   ]
+  ]
+ },
+ {
+  "start": 5.7,
+  "end": 12.02,
+  "text": "Wa bu shunisi bilan quli, misalichi manda xam Windows bor, wa qochi demi maqim moli uramad.",
+  "words": [
+   [
+    5.7,
+    6.04,
+    " Wa"
+   ],
+   [
+    6.04,
+    6.22,
+    " bu"
+   ],
+   [
+    6.22,
+    6.84,
+    " shunisi"
+   ],
+   [
+    6.84,
+    7.3,
+    " bilan"
+   ],
+   [
+    7.3,
+    7.58,
+    " quli,"
+   ],
+   [
+    7.66,
+    8.02,
+    " misalichi"
+   ],
+   [
+    8.02,
+    9.46,
+    " manda"
+   ],
+   [
+    9.46,
+    9.58,
+    " xam"
+   ],
+   [
+    9.58,
+    9.9,
+    " Windows"
+   ],
+   [
+    9.9,
+    10.22,
+    " bor,"
+   ],
+   [
+    10.34,
+    10.6,
+    " wa"
+   ],
+   [
+    10.6,
+    10.92,
+    " qochi"
+   ],
+   [
+    10.92,
+    11.06,
+    " demi"
+   ],
+   [
+    11.06,
+    11.46,
+    " maqim"
+   ],
+   [
+    11.46,
+    11.66,
+    " moli"
+   ],
+   [
+    11.66,
+    12.02,
+    " uramad."
+   ]
+  ]
+ },
+ {
+  "start": 12.08,
+  "end": 17.92,
+  "text": "Wa asosan agar ushi Windows la maqimdi xana qadar biti isqilishi kerey boli digan bozi, unni qlouddi islatamad,",
+  "words": [
+   [
+    12.08,
+    12.44,
+    " Wa"
+   ],
+   [
+    12.44,
+    13.1,
+    " asosan"
+   ],
+   [
+    13.1,
+    13.34,
+    " agar"
+   ],
+   [
+    13.34,
+    13.48,
+    " ushi"
+   ],
+   [
+    13.48,
+    13.76,
+    " Windows"
+   ],
+   [
+    13.76,
+    14.02,
+    " la"
+   ],
+   [
+    14.02,
+    14.42,
+    " maqimdi"
+   ],
+   [
+    14.42,
+    14.86,
+    " xana"
+   ],
+   [
+    14.86,
+    15.04,
+    " qadar"
+   ],
+   [
+    15.04,
+    15.26,
+    " biti"
+   ],
+   [
+    15.26,
+    15.68,
+    " isqilishi"
+   ],
+   [
+    15.68,
+    15.86,
+    " kerey"
+   ],
+   [
+    15.86,
+    16.04,
+    " boli"
+   ],
+   [
+    16.04,
+    16.24,
+    " digan"
+   ],
+   [
+    16.24,
+    16.54,
+    " bozi,"
+   ],
+   [
+    16.6,
+    17.02,
+    " unni"
+   ],
+   [
+    17.02,
+    17.48,
+    " qlouddi"
+   ],
+   [
+    17.48,
+    17.92,
+    " islatamad,"
+   ]
+  ]
+ },
+ {
+  "start": 18.0,
+  "end": 24.78,
+  "text": "yani Anthropic-in ozini serveri da ishqidi, xamma qodli ushitdi yashqidi, ma qolizim qochi gi chqib, ushitki qoddi yozdirib kit uramad.",
+  "words": [
+   [
+    18.0,
+    18.26,
+    " yani"
+   ],
+   [
+    18.26,
+    18.72,
+    " Anthropic"
+   ],
+   [
+    18.72,
+    18.8,
+    "-in"
+   ],
+   [
+    18.8,
+    19.04,
+    " ozini"
+   ],
+   [
+    19.04,
+    19.5,
+    " serveri"
+   ],
+   [
+    19.5,
+    19.54,
+    " da"
+   ],
+   [
+    19.54,
+    19.82,
+    " ishqidi,"
+   ],
+   [
+    20.02,
+    20.46,
+    " xamma"
+   ],
+   [
+    20.46,
+    20.72,
+    " qodli"
+   ],
+   [
+    20.72,
+    21.06,
+    " ushitdi"
+   ],
+   [
+    21.06,
+    21.42,
+    " yashqidi,"
+   ],
+   [
+    21.52,
+    21.84,
+    " ma"
+   ],
+   [
+    21.84,
+    22.28,
+    " qolizim"
+   ],
+   [
+    22.28,
+    22.54,
+    " qochi"
+   ],
+   [
+    22.54,
+    22.68,
+    " gi"
+   ],
+   [
+    22.68,
+    22.94,
+    " chqib,"
+   ],
+   [
+    22.96,
+    23.32,
+    " ushitki"
+   ],
+   [
+    23.32,
+    23.66,
+    " qoddi"
+   ],
+   [
+    23.66,
+    24.26,
+    " yozdirib"
+   ],
+   [
+    24.26,
+    24.38,
+    " kit"
+   ],
+   [
+    24.38,
+    24.78,
+    " uramad."
+   ]
+  ]
+ },
+ {
+  "start": 24.78,
+  "end": 32.6,
+  "text": "Bu xudushina qanarsi, bu qubrog gitbilanan bali uxaqidi kengi darsanimizi tarishi qatamizi, gitqa bozini me xozerce maqshirarsi itadi.",
+  "words": [
+   [
+    24.78,
+    25.46,
+    " Bu"
+   ],
+   [
+    25.46,
+    25.94,
+    " xudushina"
+   ],
+   [
+    25.94,
+    26.28,
+    " qanarsi,"
+   ],
+   [
+    26.4,
+    26.54,
+    " bu"
+   ],
+   [
+    26.54,
+    27.14,
+    " qubrog"
+   ],
+   [
+    27.14,
+    27.72,
+    " gitbilanan"
+   ],
+   [
+    27.72,
+    27.94,
+    " bali"
+   ],
+   [
+    27.94,
+    28.48,
+    " uxaqidi"
+   ],
+   [
+    28.48,
+    28.76,
+    " kengi"
+   ],
+   [
+    28.76,
+    29.24,
+    " darsanimizi"
+   ],
+   [
+    29.24,
+    29.68,
+    " tarishi"
+   ],
+   [
+    29.68,
+    30.06,
+    " qatamizi,"
+   ],
+   [
+    30.16,
+    30.7,
+    " gitqa"
+   ],
+   [
+    30.7,
+    30.94,
+    " bozini"
+   ],
+   [
+    30.94,
+    31.1,
+    " me"
+   ],
+   [
+    31.1,
+    31.8,
+    " xozerce"
+   ],
+   [
+    31.8,
+    32.3,
+    " maqshirarsi"
+   ],
+   [
+    32.3,
+    32.6,
+    " itadi."
+   ]
+  ]
+ }
+]

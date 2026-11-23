@@ -1,0 +1,358 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Local degan environment oʻzi, buni oʻzi nima foydasi bor?",
+   "start": 0.52,
+   "end": 3.282,
+   "words": [
+    {
+     "w": "lokal",
+     "start": 0.52,
+     "end": 0.801
+    },
+    {
+     "w": "degan",
+     "start": 0.841,
+     "end": 1.081
+    },
+    {
+     "w": "invayroment",
+     "start": 1.141,
+     "end": 1.581
+    },
+    {
+     "w": "oʻzi",
+     "start": 1.701,
+     "end": 1.981
+    },
+    {
+     "w": "buni",
+     "start": 2.182,
+     "end": 2.342
+    },
+    {
+     "w": "oʻzi",
+     "start": 2.402,
+     "end": 2.542
+    },
+    {
+     "w": "nima",
+     "start": 2.562,
+     "end": 2.702
+    },
+    {
+     "w": "foydasi",
+     "start": 2.742,
+     "end": 3.102
+    },
+    {
+     "w": "bor",
+     "start": 3.142,
+     "end": 3.282
+    }
+   ]
+  },
+  {
+   "text": "Bu xuddi bir papkaday desayam boʻladi.",
+   "start": 3.603,
+   "end": 5.904,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 3.603,
+     "end": 3.663
+    },
+    {
+     "w": "xuddi",
+     "start": 3.723,
+     "end": 3.923
+    },
+    {
+     "w": "bir",
+     "start": 3.963,
+     "end": 4.063
+    },
+    {
+     "w": "papkaday",
+     "start": 4.143,
+     "end": 4.723
+    },
+    {
+     "w": "desayam",
+     "start": 5.144,
+     "end": 5.524
+    },
+    {
+     "w": "boʻladi",
+     "start": 5.564,
+     "end": 5.904
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun siz qanaqadir bitta app yasayotsiz, va oʻsha app'ni oʻzining papkasi.",
+   "start": 6.244,
+   "end": 10.347,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 6.244,
+     "end": 6.485
+    },
+    {
+     "w": "uchun",
+     "start": 6.485,
+     "end": 6.645
+    },
+    {
+     "w": "siz",
+     "start": 6.685,
+     "end": 6.825
+    },
+    {
+     "w": "qanaqadir",
+     "start": 6.865,
+     "end": 7.245
+    },
+    {
+     "w": "bitta",
+     "start": 7.285,
+     "end": 7.565
+    },
+    {
+     "w": "ep",
+     "start": 7.726,
+     "end": 7.846
+    },
+    {
+     "w": "yasayotsiz",
+     "start": 7.906,
+     "end": 8.446
+    },
+    {
+     "w": "va",
+     "start": 8.506,
+     "end": 8.566
+    },
+    {
+     "w": "oʻsha",
+     "start": 8.646,
+     "end": 8.806
+    },
+    {
+     "w": "epni",
+     "start": 8.926,
+     "end": 9.167
+    },
+    {
+     "w": "oʻzining",
+     "start": 9.287,
+     "end": 9.667
+    },
+    {
+     "w": "papkasi",
+     "start": 9.807,
+     "end": 10.347
+    }
+   ]
+  },
+  {
+   "text": "Va bu papka qanaqa boʻladi:",
+   "start": 10.828,
+   "end": 12.309,
+   "words": [
+    {
+     "w": "Va",
+     "start": 10.828,
+     "end": 10.908
+    },
+    {
+     "w": "bu",
+     "start": 11.008,
+     "end": 11.088
+    },
+    {
+     "w": "papka",
+     "start": 11.268,
+     "end": 11.568
+    },
+    {
+     "w": "qanaqa",
+     "start": 11.628,
+     "end": 11.929
+    },
+    {
+     "w": "boʻladi",
+     "start": 11.969,
+     "end": 12.309
+    }
+   ]
+  },
+  {
+   "text": "oʻsha app'da nima gaplar ketvotti,",
+   "start": 12.689,
+   "end": 14.37,
+   "words": [
+    {
+     "w": "oʻsha",
+     "start": 12.689,
+     "end": 12.869
+    },
+    {
+     "w": "epda",
+     "start": 12.989,
+     "end": 13.23
+    },
+    {
+     "w": "nima",
+     "start": 13.31,
+     "end": 13.47
+    },
+    {
+     "w": "gaplar",
+     "start": 13.55,
+     "end": 13.81
+    },
+    {
+     "w": "ketvotti",
+     "start": 13.83,
+     "end": 14.37
+    }
+   ]
+  },
+  {
+   "text": "qanaqa variable'larni siz ishlatvotsiz,",
+   "start": 14.61,
+   "end": 16.552,
+   "words": [
+    {
+     "w": "qanaqa",
+     "start": 14.61,
+     "end": 14.931
+    },
+    {
+     "w": "veriabllarni",
+     "start": 15.011,
+     "end": 15.571
+    },
+    {
+     "w": "siz",
+     "start": 15.571,
+     "end": 15.711
+    },
+    {
+     "w": "ishlatvotsiz",
+     "start": 15.751,
+     "end": 16.552
+    }
+   ]
+  },
+  {
+   "text": "qanaqa stilda u sizga gapirishi kerak,",
+   "start": 17.092,
+   "end": 19.394,
+   "words": [
+    {
+     "w": "qanaqa",
+     "start": 17.092,
+     "end": 17.413
+    },
+    {
+     "w": "stilda",
+     "start": 18.053,
+     "end": 18.313
+    },
+    {
+     "w": "u",
+     "start": 18.353,
+     "end": 18.373
+    },
+    {
+     "w": "sizga",
+     "start": 18.433,
+     "end": 18.633
+    },
+    {
+     "w": "gapirishi",
+     "start": 18.673,
+     "end": 19.114
+    },
+    {
+     "w": "kerak",
+     "start": 19.134,
+     "end": 19.394
+    }
+   ]
+  },
+  {
+   "text": "oʻshani environment oʻzida saqlab qoladi.",
+   "start": 19.714,
+   "end": 21.696,
+   "words": [
+    {
+     "w": "oʻshani",
+     "start": 19.714,
+     "end": 20.074
+    },
+    {
+     "w": "invayroment",
+     "start": 20.255,
+     "end": 20.715
+    },
+    {
+     "w": "oʻzida",
+     "start": 20.815,
+     "end": 21.035
+    },
+    {
+     "w": "saqlab",
+     "start": 21.095,
+     "end": 21.375
+    },
+    {
+     "w": "qoladi",
+     "start": 21.395,
+     "end": 21.696
+    }
+   ]
+  },
+  {
+   "text": "Va qachonki siz mana bu yoqdan",
+   "start": 21.956,
+   "end": 23.637,
+   "words": [
+    {
+     "w": "Va",
+     "start": 21.956,
+     "end": 22.016
+    },
+    {
+     "w": "qachonki",
+     "start": 22.056,
+     "end": 22.436
+    },
+    {
+     "w": "siz",
+     "start": 22.496,
+     "end": 22.796
+    },
+    {
+     "w": "mana",
+     "start": 23.057,
+     "end": 23.197
+    },
+    {
+     "w": "bu",
+     "start": 23.217,
+     "end": 23.277
+    },
+    {
+     "w": "yoqdan",
+     "start": 23.297,
+     "end": 23.637
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "current": "6ccd",
+ "pct": 46,
+ "frames": "420/898",
+ "eta_min": 4.2,
+ "clips": {
+  "2ccd": "not ready",
+  "3ccd": "not ready",
+  "4ccd": "not ready",
+  "6ccd": "rendering 46 % (420/898 frames), ~4 min left"
+ },
+ "log": [
+  "[21:01:56] queue: started for 2ccd 3ccd 4ccd 6ccd",
+  "[21:01:56] queue: waiting for READY",
+  "[21:38:17] 6ccd: start, 898 frames in 3 chunks (15.9 GB free) [(0, 300), (300, 600), (600, 898)]",
+  "[21:38:37] 6ccd: 0 % (0/898 frames)",
+  "[21:39:17] 6ccd: 13 % (120/898 frames)",
+  "[21:39:37] 6ccd: 23 % (210/898 frames)",
+  "[21:40:17] 6ccd: 33 % (300/898 frames)",
+  "[21:41:37] 6ccd: 43 % (390/898 frames)"
+ ],
+ "heartbeat": 1795452117.3879716,
+ "heartbeat_s": "2026-11-23 21:41:57"
+}

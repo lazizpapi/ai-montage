@@ -1,0 +1,115 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.02–0:01.54] Bu esa, misol uchun, Cloud'da boʻlsa,
+[0:00.02–0:00.06] Bu
+[0:00.06–0:00.36] esa
+[0:00.50–0:00.70] misol
+[0:00.70–0:00.84] uchun
+[0:00.88–0:01.36] klaudda
+[0:01.38–0:01.54] boʻlsa
+
+## [0:01.56–0:05.68] qachonki mana shu proyektni ulab qoʻysangiz, u mana shu Cloud'da bemalol ishlashi mumkin.
+[0:01.56–0:02.08] qachonki
+[0:02.28–0:02.42] mana
+[0:02.42–0:02.48] shu
+[0:02.50–0:02.84] proektni
+[0:02.92–0:03.10] ulab
+[0:03.14–0:03.52] qoʻysangiz
+[0:03.82–0:03.84] u
+[0:03.94–0:04.10] mana
+[0:04.12–0:04.20] shu
+[0:04.24–0:04.70] klaudda
+[0:04.76–0:05.02] bemalol
+[0:05.06–0:05.40] ishlashi
+[0:05.44–0:05.68] mumkin
+
+## [0:06.04–0:07.68] Va bu shunisi bilan qulay.
+[0:06.04–0:06.10] Va
+[0:06.18–0:06.26] bu
+[0:06.66–0:06.98] shunisi
+[0:07.14–0:07.38] bilan
+[0:07.48–0:07.68] qulay
+
+## [0:07.74–0:12.11] Misol uchun, siz, misol uchun, menda ham Windows bor, va koʻchada Mac'im bilan yuraman.
+[0:07.74–0:07.98] Misol
+[0:07.98–0:08.14] uchun
+[0:08.18–0:08.32] siz
+[0:08.94–0:09.16] misol
+[0:09.16–0:09.28] uchun
+[0:09.28–0:09.48] menda
+[0:09.52–0:09.66] ham
+[0:09.72–0:10.10] vindovs
+[0:10.14–0:10.34] bor
+[0:10.56–0:10.62] va
+[0:10.78–0:11.16] koʻchada
+[0:11.24–0:11.52] makim
+[0:11.54–0:11.77] bilan
+[0:11.77–0:12.11] yuraman
+
+## [0:12.43–0:18.01] Va asosan agar oʻsha Windows'da, Mac'imda qanaqadir bitta ish qilishim kerak boʻladigan boʻlsa, uni Cloud'da ishlataman,
+[0:12.43–0:12.51] Va
+[0:12.82–0:13.19] asosan
+[0:13.21–0:13.38] agar
+[0:13.43–0:13.56] oʻsha
+[0:13.62–0:14.06] vindovsda
+[0:14.14–0:14.53] makimda
+[0:14.79–0:15.15] qanaqadir
+[0:15.15–0:15.33] bitta
+[0:15.41–0:15.51] ish
+[0:15.55–0:15.77] qilishim
+[0:15.77–0:15.95] kerak
+[0:15.99–0:16.37] boʻladigan
+[0:16.41–0:16.61] boʻlsa
+[0:16.93–0:17.07] uni
+[0:17.13–0:17.55] klaudda
+[0:17.59–0:18.01] ishlataman
+
+## [0:18.21–0:21.51] yaʼni Anthropic'ning oʻzini serverida ishlaydi, hamma kodlar oʻshatta yashaydi.
+[0:18.21–0:18.35] yani
+[0:18.43–0:18.89] antropikning
+[0:18.93–0:19.15] oʻzini
+[0:19.21–0:19.61] serverida
+[0:19.67–0:20.01] ishlaydi
+[0:20.35–0:20.55] hamma
+[0:20.59–0:20.81] kodlar
+[0:20.83–0:21.11] oʻshatta
+[0:21.15–0:21.51] yashaydi
+
+## [0:21.85–0:24.85] Men oʻzim koʻchaga chiqib, oʻshatdagi kodni yozdirib ketaveraman.
+[0:21.85–0:21.97] Men
+[0:22.07–0:22.35] oʻzim
+[0:22.41–0:22.75] koʻchaga
+[0:22.79–0:23.03] chiqib
+[0:23.09–0:23.41] oʻshatdagi
+[0:23.49–0:23.89] kodni
+[0:23.95–0:24.33] yozdirib
+[0:24.37–0:24.85] ketaveraman
+
+## [0:25.49–0:26.43] Bu xuddi shunaqa narsa.
+[0:25.49–0:25.55] Bu
+[0:25.65–0:25.83] xuddi
+[0:25.87–0:26.11] shunaqa
+[0:26.15–0:26.43] narsa
+
+## [0:26.55–0:30.11] Bu koʻproq GitHub bilan bogʻliq, u haqida keyingi darslarimizda tanishib chiqamiz.
+[0:26.55–0:26.63] Bu
+[0:26.91–0:27.23] koʻproq
+[0:27.29–0:27.47] githab
+[0:27.49–0:27.69] bilan
+[0:27.81–0:28.07] bogʻliq
+[0:28.15–0:28.17] u
+[0:28.21–0:28.53] haqida
+[0:28.61–0:28.79] keyingi
+[0:28.83–0:29.43] darslarimizda
+[0:29.49–0:29.79] tanishib
+[0:29.79–0:30.11] chiqamiz
+
+## [0:30.49–0:32.69] GitHub boʻyicha esa hozircha mana shu narsa yetadi.
+[0:30.49–0:30.75] githab
+[0:30.77–0:31.05] boʻyicha
+[0:31.07–0:31.17] esa
+[0:31.49–0:31.91] hozircha
+[0:31.97–0:32.11] mana
+[0:32.11–0:32.19] shu
+[0:32.21–0:32.39] narsa
+[0:32.43–0:32.69] yetadi

@@ -1,0 +1,346 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Bu 20 dollar turadi, hozir mana bu yerda 17 dollar koʻrsatib turibdi, lekin oylik turadi, siz 20 dollar sizdan yechib oladi.",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "yigirma",
+"shown": "20"
+},
+{
+"w": "dollar",
+"shown": "dollar"
+},
+{
+"w": "turadi",
+"shown": "turadi"
+},
+{
+"w": "hozir",
+"shown": "hozir"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "yerda",
+"shown": "yerda"
+},
+{
+"w": "oʻnyetti",
+"shown": "17"
+},
+{
+"w": "dollar",
+"shown": "dollar"
+},
+{
+"w": "koʻrsatib",
+"shown": "koʻrsatib"
+},
+{
+"w": "turibdi",
+"shown": "turibdi"
+},
+{
+"w": "lekin",
+"shown": "lekin"
+},
+{
+"w": "oylik",
+"shown": "oylik"
+},
+{
+"w": "turadi",
+"shown": "turadi"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "yigirma",
+"shown": "20"
+},
+{
+"w": "dollar",
+"shown": "dollar"
+},
+{
+"w": "sizdan",
+"shown": "sizdan"
+},
+{
+"w": "yechib",
+"shown": "yechib"
+},
+{
+"w": "oladi",
+"shown": "oladi"
+}
+]
+},
+{
+"text": "Va bundan siz nima olasiz, shu mumkin.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "bundan",
+"shown": "bundan"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "olasiz",
+"shown": "olasiz"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+}
+]
+},
+{
+"text": "Bu yerda siz Fable modelini haftalik, yuzichini, bir martalik, uch martalik ishlatib koʻrsangiz boʻladi,",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "yerda",
+"shown": "yerda"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "feybl",
+"shown": "Fable"
+},
+{
+"w": "modelini",
+"shown": "modelini"
+},
+{
+"w": "haftalik",
+"shown": "haftalik"
+},
+{
+"w": "yuzichini",
+"shown": "yuzichini"
+},
+{
+"w": "bir",
+"shown": "bir"
+},
+{
+"w": "martalik",
+"shown": "martalik"
+},
+{
+"w": "uch",
+"shown": "uch"
+},
+{
+"w": "martalik",
+"shown": "martalik"
+},
+{
+"w": "ishlatib",
+"shown": "ishlatib"
+},
+{
+"w": "koʻrsangiz",
+"shown": "koʻrsangiz"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "va uning ichida har qanaqa, boya aytib oʻtganimdek, Claude Code, Connector, va Claude'ning 90 foizi, 99 foizi tarzi funksiyalarini, mana shu Pro planni olish orqali ochsangiz boʻladi.",
+"words": [
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "uning",
+"shown": "uning"
+},
+{
+"w": "ichida",
+"shown": "ichida"
+},
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "boya",
+"shown": "boya"
+},
+{
+"w": "aytib",
+"shown": "aytib"
+},
+{
+"w": "oʻtganimdek",
+"shown": "oʻtganimdek"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "kod",
+"shown": "Code"
+},
+{
+"w": "konnektor",
+"shown": "Connector"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "klodning",
+"shown": "Claude'ning"
+},
+{
+"w": "toʻqson",
+"shown": "90"
+},
+{
+"w": "foizi",
+"shown": "foizi"
+},
+{
+"w": "toʻqsontoʻqqiz",
+"shown": "99"
+},
+{
+"w": "foizi",
+"shown": "foizi"
+},
+{
+"w": "tarzi",
+"shown": "tarzi"
+},
+{
+"w": "funksiyalarini",
+"shown": "funksiyalarini"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shu",
+"shown": "shu"
+},
+{
+"w": "pro",
+"shown": "Pro"
+},
+{
+"w": "planni",
+"shown": "planni"
+},
+{
+"w": "olish",
+"shown": "olish"
+},
+{
+"w": "orqali",
+"shown": "orqali"
+},
+{
+"w": "ochsangiz",
+"shown": "ochsangiz"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Pro planni, Pro planni ochganingizdan soʻng, sizga Claude limit beradi.",
+"words": [
+{
+"w": "pro",
+"shown": "Pro"
+},
+{
+"w": "planni",
+"shown": "planni"
+},
+{
+"w": "pro",
+"shown": "Pro"
+},
+{
+"w": "planni",
+"shown": "planni"
+},
+{
+"w": "ochganingizdan",
+"shown": "ochganingizdan"
+},
+{
+"w": "soʻng",
+"shown": "soʻng"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "limit",
+"shown": "limit"
+},
+{
+"w": "beradi",
+"shown": "beradi"
+}
+]
+}
+]
+}

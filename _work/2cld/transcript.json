@@ -1,0 +1,271 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Axir, Google'da ham bu narsa bor, Google'da bu funksiyani yoqish orqali, siz nimadirni poisk qilib koʻrsangiz, yaʼni izlab koʻrsangiz, oʻsha yozgan narsalaringiz, kirgan websaytlaringiz hech qanaqa oʻzining xotirasida saqlanib qolmaydi.",
+   "start": 0.14,
+   "end": 10.586,
+   "words": [
+    {
+     "w": "Axir",
+     "start": 0.14,
+     "end": 0.38
+    },
+    {
+     "w": "gugulda",
+     "start": 0.46,
+     "end": 0.8
+    },
+    {
+     "w": "ham",
+     "start": 0.82,
+     "end": 0.881
+    },
+    {
+     "w": "bu",
+     "start": 0.941,
+     "end": 1.001
+    },
+    {
+     "w": "narsa",
+     "start": 1.041,
+     "end": 1.281
+    },
+    {
+     "w": "bor",
+     "start": 1.321,
+     "end": 1.521
+    },
+    {
+     "w": "gugulda",
+     "start": 1.981,
+     "end": 2.301
+    },
+    {
+     "w": "bu",
+     "start": 2.341,
+     "end": 2.421
+    },
+    {
+     "w": "funksiyani",
+     "start": 2.502,
+     "end": 2.882
+    },
+    {
+     "w": "yoqish",
+     "start": 2.922,
+     "end": 3.142
+    },
+    {
+     "w": "orqali",
+     "start": 3.182,
+     "end": 3.562
+    },
+    {
+     "w": "siz",
+     "start": 3.642,
+     "end": 3.762
+    },
+    {
+     "w": "nimadirni",
+     "start": 3.802,
+     "end": 4.203
+    },
+    {
+     "w": "poisk",
+     "start": 4.243,
+     "end": 4.503
+    },
+    {
+     "w": "qilib",
+     "start": 4.503,
+     "end": 4.623
+    },
+    {
+     "w": "koʻrsangiz",
+     "start": 4.663,
+     "end": 5.023
+    },
+    {
+     "w": "yaʼni",
+     "start": 5.063,
+     "end": 5.203
+    },
+    {
+     "w": "izlab",
+     "start": 5.263,
+     "end": 5.503
+    },
+    {
+     "w": "koʻrsangiz",
+     "start": 5.543,
+     "end": 5.884
+    },
+    {
+     "w": "oʻsha",
+     "start": 6.224,
+     "end": 6.404
+    },
+    {
+     "w": "yozgan",
+     "start": 6.464,
+     "end": 6.764
+    },
+    {
+     "w": "narsalaringiz",
+     "start": 6.784,
+     "end": 7.384
+    },
+    {
+     "w": "kirgan",
+     "start": 7.384,
+     "end": 7.645
+    },
+    {
+     "w": "vebsaytlaringiz",
+     "start": 7.685,
+     "end": 8.325
+    },
+    {
+     "w": "hech",
+     "start": 8.585,
+     "end": 8.705
+    },
+    {
+     "w": "qanaqa",
+     "start": 8.725,
+     "end": 8.985
+    },
+    {
+     "w": "oʻzining",
+     "start": 9.106,
+     "end": 9.386
+    },
+    {
+     "w": "xotirasida",
+     "start": 9.386,
+     "end": 9.846
+    },
+    {
+     "w": "saqlanib",
+     "start": 9.886,
+     "end": 10.246
+    },
+    {
+     "w": "qolmaydi",
+     "start": 10.266,
+     "end": 10.586
+    }
+   ]
+  },
+  {
+   "text": "Va inkognito rejimi ham xuddi shunaqa.",
+   "start": 10.987,
+   "end": 12.768,
+   "words": [
+    {
+     "w": "Va",
+     "start": 10.987,
+     "end": 11.067
+    },
+    {
+     "w": "inkognito",
+     "start": 11.227,
+     "end": 11.747
+    },
+    {
+     "w": "rejimi",
+     "start": 11.787,
+     "end": 12.067
+    },
+    {
+     "w": "ham",
+     "start": 12.127,
+     "end": 12.267
+    },
+    {
+     "w": "xuddi",
+     "start": 12.287,
+     "end": 12.488
+    },
+    {
+     "w": "shunaqa",
+     "start": 12.488,
+     "end": 12.768
+    }
+   ]
+  },
+  {
+   "text": "Misal uchun, siz bu yerda har qanaqa narsani soʻrashingiz mumkin, misal uchun, deylik...",
+   "start": 12.848,
+   "end": 16.67,
+   "words": [
+    {
+     "w": "Misal",
+     "start": 12.848,
+     "end": 13.108
+    },
+    {
+     "w": "uchun",
+     "start": 13.168,
+     "end": 13.388
+    },
+    {
+     "w": "siz",
+     "start": 13.468,
+     "end": 13.588
+    },
+    {
+     "w": "bu",
+     "start": 13.628,
+     "end": 13.688
+    },
+    {
+     "w": "yerda",
+     "start": 13.708,
+     "end": 13.868
+    },
+    {
+     "w": "har",
+     "start": 13.908,
+     "end": 14.069
+    },
+    {
+     "w": "qanaqa",
+     "start": 14.089,
+     "end": 14.329
+    },
+    {
+     "w": "narsani",
+     "start": 14.369,
+     "end": 14.729
+    },
+    {
+     "w": "soʻrashingiz",
+     "start": 14.769,
+     "end": 15.209
+    },
+    {
+     "w": "mumkin",
+     "start": 15.209,
+     "end": 15.469
+    },
+    {
+     "w": "misal",
+     "start": 15.83,
+     "end": 16.11
+    },
+    {
+     "w": "uchun",
+     "start": 16.15,
+     "end": 16.33
+    },
+    {
+     "w": "deylik",
+     "start": 16.37,
+     "end": 16.67
+    }
+   ]
+  }
+ ]
+}

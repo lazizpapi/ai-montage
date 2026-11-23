@@ -1,0 +1,784 @@
+frame:0    pts:0       pts_time:0
+lavfi.scd.mafd=0.000
+lavfi.scd.score=0.000
+frame:1    pts:1001    pts_time:0.0333667
+lavfi.scd.mafd=1.055
+lavfi.scd.score=1.055
+lavfi.scd.time=0.0333667
+frame:2    pts:2002    pts_time:0.0667333
+lavfi.scd.mafd=1.158
+lavfi.scd.score=0.103
+frame:3    pts:3003    pts_time:0.1001
+lavfi.scd.mafd=1.163
+lavfi.scd.score=0.005
+frame:4    pts:4004    pts_time:0.133467
+lavfi.scd.mafd=1.325
+lavfi.scd.score=0.163
+frame:5    pts:5005    pts_time:0.166833
+lavfi.scd.mafd=1.265
+lavfi.scd.score=0.061
+frame:6    pts:6006    pts_time:0.2002
+lavfi.scd.mafd=1.333
+lavfi.scd.score=0.068
+frame:7    pts:7007    pts_time:0.233567
+lavfi.scd.mafd=1.326
+lavfi.scd.score=0.007
+frame:8    pts:8008    pts_time:0.266933
+lavfi.scd.mafd=1.226
+lavfi.scd.score=0.100
+frame:9    pts:9009    pts_time:0.3003
+lavfi.scd.mafd=1.025
+lavfi.scd.score=0.201
+frame:10   pts:10010   pts_time:0.333667
+lavfi.scd.mafd=0.898
+lavfi.scd.score=0.128
+frame:11   pts:11011   pts_time:0.367033
+lavfi.scd.mafd=0.750
+lavfi.scd.score=0.148
+frame:12   pts:12012   pts_time:0.4004
+lavfi.scd.mafd=0.708
+lavfi.scd.score=0.041
+frame:13   pts:13013   pts_time:0.433767
+lavfi.scd.mafd=0.643
+lavfi.scd.score=0.066
+frame:14   pts:14014   pts_time:0.467133
+lavfi.scd.mafd=0.597
+lavfi.scd.score=0.045
+frame:15   pts:15015   pts_time:0.5005
+lavfi.scd.mafd=0.569
+lavfi.scd.score=0.029
+frame:16   pts:16016   pts_time:0.533867
+lavfi.scd.mafd=0.586
+lavfi.scd.score=0.018
+frame:17   pts:17017   pts_time:0.567233
+lavfi.scd.mafd=0.530
+lavfi.scd.score=0.056
+frame:18   pts:18018   pts_time:0.6006
+lavfi.scd.mafd=0.480
+lavfi.scd.score=0.050
+frame:19   pts:19019   pts_time:0.633967
+lavfi.scd.mafd=0.448
+lavfi.scd.score=0.032
+frame:20   pts:20020   pts_time:0.667333
+lavfi.scd.mafd=0.380
+lavfi.scd.score=0.068
+frame:21   pts:21021   pts_time:0.7007
+lavfi.scd.mafd=0.337
+lavfi.scd.score=0.043
+frame:22   pts:22022   pts_time:0.734067
+lavfi.scd.mafd=0.282
+lavfi.scd.score=0.055
+frame:23   pts:23023   pts_time:0.767433
+lavfi.scd.mafd=0.308
+lavfi.scd.score=0.026
+frame:24   pts:24024   pts_time:0.8008
+lavfi.scd.mafd=0.426
+lavfi.scd.score=0.118
+frame:25   pts:25025   pts_time:0.834167
+lavfi.scd.mafd=0.579
+lavfi.scd.score=0.152
+frame:26   pts:26026   pts_time:0.867533
+lavfi.scd.mafd=0.649
+lavfi.scd.score=0.070
+frame:27   pts:27027   pts_time:0.9009
+lavfi.scd.mafd=0.727
+lavfi.scd.score=0.078
+frame:28   pts:28028   pts_time:0.934267
+lavfi.scd.mafd=0.791
+lavfi.scd.score=0.065
+frame:29   pts:29029   pts_time:0.967633
+lavfi.scd.mafd=0.808
+lavfi.scd.score=0.017
+frame:30   pts:30030   pts_time:1.001
+lavfi.scd.mafd=0.884
+lavfi.scd.score=0.076
+frame:31   pts:31031   pts_time:1.034367
+lavfi.scd.mafd=0.934
+lavfi.scd.score=0.051
+frame:32   pts:32032   pts_time:1.067733
+lavfi.scd.mafd=0.929
+lavfi.scd.score=0.005
+frame:33   pts:33033   pts_time:1.1011
+lavfi.scd.mafd=0.920
+lavfi.scd.score=0.009
+frame:34   pts:34034   pts_time:1.134467
+lavfi.scd.mafd=0.924
+lavfi.scd.score=0.004
+frame:35   pts:35035   pts_time:1.167833
+lavfi.scd.mafd=0.904
+lavfi.scd.score=0.020
+frame:36   pts:36036   pts_time:1.2012
+lavfi.scd.mafd=0.891
+lavfi.scd.score=0.013
+frame:37   pts:37037   pts_time:1.234567
+lavfi.scd.mafd=0.898
+lavfi.scd.score=0.007
+frame:38   pts:38038   pts_time:1.267933
+lavfi.scd.mafd=0.874
+lavfi.scd.score=0.024
+frame:39   pts:39039   pts_time:1.3013
+lavfi.scd.mafd=0.841
+lavfi.scd.score=0.033
+frame:40   pts:40040   pts_time:1.334667
+lavfi.scd.mafd=0.825
+lavfi.scd.score=0.016
+frame:41   pts:41041   pts_time:1.368033
+lavfi.scd.mafd=0.758
+lavfi.scd.score=0.067
+frame:42   pts:42042   pts_time:1.4014
+lavfi.scd.mafd=0.723
+lavfi.scd.score=0.036
+frame:43   pts:43043   pts_time:1.434767
+lavfi.scd.mafd=0.665
+lavfi.scd.score=0.057
+frame:44   pts:44044   pts_time:1.468133
+lavfi.scd.mafd=0.596
+lavfi.scd.score=0.069
+frame:45   pts:45045   pts_time:1.5015
+lavfi.scd.mafd=0.485
+lavfi.scd.score=0.112
+frame:46   pts:46046   pts_time:1.534867
+lavfi.scd.mafd=0.408
+lavfi.scd.score=0.076
+frame:47   pts:47047   pts_time:1.568233
+lavfi.scd.mafd=0.540
+lavfi.scd.score=0.132
+frame:48   pts:48048   pts_time:1.6016
+lavfi.scd.mafd=0.610
+lavfi.scd.score=0.070
+frame:49   pts:49049   pts_time:1.634967
+lavfi.scd.mafd=0.537
+lavfi.scd.score=0.073
+frame:50   pts:50050   pts_time:1.668333
+lavfi.scd.mafd=0.600
+lavfi.scd.score=0.063
+frame:51   pts:51051   pts_time:1.7017
+lavfi.scd.mafd=0.714
+lavfi.scd.score=0.114
+frame:52   pts:52052   pts_time:1.735067
+lavfi.scd.mafd=0.444
+lavfi.scd.score=0.270
+frame:53   pts:53053   pts_time:1.768433
+lavfi.scd.mafd=0.590
+lavfi.scd.score=0.146
+frame:54   pts:54054   pts_time:1.8018
+lavfi.scd.mafd=0.632
+lavfi.scd.score=0.042
+frame:55   pts:55055   pts_time:1.835167
+lavfi.scd.mafd=0.685
+lavfi.scd.score=0.053
+frame:56   pts:56056   pts_time:1.868533
+lavfi.scd.mafd=0.696
+lavfi.scd.score=0.011
+frame:57   pts:57057   pts_time:1.9019
+lavfi.scd.mafd=0.715
+lavfi.scd.score=0.018
+frame:58   pts:58058   pts_time:1.935267
+lavfi.scd.mafd=0.718
+lavfi.scd.score=0.003
+frame:59   pts:59059   pts_time:1.968633
+lavfi.scd.mafd=0.597
+lavfi.scd.score=0.121
+frame:60   pts:60060   pts_time:2.002
+lavfi.scd.mafd=0.761
+lavfi.scd.score=0.164
+frame:61   pts:61061   pts_time:2.035367
+lavfi.scd.mafd=0.919
+lavfi.scd.score=0.158
+frame:62   pts:62062   pts_time:2.068733
+lavfi.scd.mafd=0.877
+lavfi.scd.score=0.042
+frame:63   pts:63063   pts_time:2.1021
+lavfi.scd.mafd=0.938
+lavfi.scd.score=0.061
+frame:64   pts:64064   pts_time:2.135467
+lavfi.scd.mafd=0.653
+lavfi.scd.score=0.285
+frame:65   pts:65065   pts_time:2.168833
+lavfi.scd.mafd=0.659
+lavfi.scd.score=0.006
+frame:66   pts:66066   pts_time:2.2022
+lavfi.scd.mafd=0.664
+lavfi.scd.score=0.005
+frame:67   pts:67067   pts_time:2.235567
+lavfi.scd.mafd=0.521
+lavfi.scd.score=0.143
+frame:68   pts:68068   pts_time:2.268933
+lavfi.scd.mafd=0.647
+lavfi.scd.score=0.126
+frame:69   pts:69069   pts_time:2.3023
+lavfi.scd.mafd=0.736
+lavfi.scd.score=0.089
+frame:70   pts:70070   pts_time:2.335667
+lavfi.scd.mafd=0.722
+lavfi.scd.score=0.014
+frame:71   pts:71071   pts_time:2.369033
+lavfi.scd.mafd=0.511
+lavfi.scd.score=0.211
+frame:72   pts:72072   pts_time:2.4024
+lavfi.scd.mafd=0.406
+lavfi.scd.score=0.105
+frame:73   pts:73073   pts_time:2.435767
+lavfi.scd.mafd=0.549
+lavfi.scd.score=0.143
+frame:74   pts:74074   pts_time:2.469133
+lavfi.scd.mafd=0.609
+lavfi.scd.score=0.060
+frame:75   pts:75075   pts_time:2.5025
+lavfi.scd.mafd=0.627
+lavfi.scd.score=0.018
+frame:76   pts:76076   pts_time:2.535867
+lavfi.scd.mafd=0.632
+lavfi.scd.score=0.004
+frame:77   pts:77077   pts_time:2.569233
+lavfi.scd.mafd=0.595
+lavfi.scd.score=0.037
+frame:78   pts:78078   pts_time:2.6026
+lavfi.scd.mafd=0.567
+lavfi.scd.score=0.029
+frame:79   pts:79079   pts_time:2.635967
+lavfi.scd.mafd=0.639
+lavfi.scd.score=0.073
+frame:80   pts:80080   pts_time:2.669333
+lavfi.scd.mafd=0.655
+lavfi.scd.score=0.015
+frame:81   pts:81081   pts_time:2.7027
+lavfi.scd.mafd=0.648
+lavfi.scd.score=0.007
+frame:82   pts:82082   pts_time:2.736067
+lavfi.scd.mafd=0.692
+lavfi.scd.score=0.044
+frame:83   pts:83083   pts_time:2.769433
+lavfi.scd.mafd=0.763
+lavfi.scd.score=0.071
+frame:84   pts:84084   pts_time:2.8028
+lavfi.scd.mafd=0.736
+lavfi.scd.score=0.027
+frame:85   pts:85085   pts_time:2.836167
+lavfi.scd.mafd=0.721
+lavfi.scd.score=0.016
+frame:86   pts:86086   pts_time:2.869533
+lavfi.scd.mafd=0.666
+lavfi.scd.score=0.054
+frame:87   pts:87087   pts_time:2.9029
+lavfi.scd.mafd=0.550
+lavfi.scd.score=0.116
+frame:88   pts:88088   pts_time:2.936267
+lavfi.scd.mafd=0.564
+lavfi.scd.score=0.014
+frame:89   pts:89089   pts_time:2.969633
+lavfi.scd.mafd=0.518
+lavfi.scd.score=0.047
+frame:90   pts:90090   pts_time:3.003
+lavfi.scd.mafd=0.515
+lavfi.scd.score=0.002
+frame:91   pts:91091   pts_time:3.036367
+lavfi.scd.mafd=0.590
+lavfi.scd.score=0.075
+frame:92   pts:92092   pts_time:3.069733
+lavfi.scd.mafd=0.622
+lavfi.scd.score=0.032
+frame:93   pts:93093   pts_time:3.1031
+lavfi.scd.mafd=0.634
+lavfi.scd.score=0.012
+frame:94   pts:94094   pts_time:3.136467
+lavfi.scd.mafd=0.589
+lavfi.scd.score=0.045
+frame:95   pts:95095   pts_time:3.169833
+lavfi.scd.mafd=0.500
+lavfi.scd.score=0.089
+frame:96   pts:96096   pts_time:3.2032
+lavfi.scd.mafd=0.478
+lavfi.scd.score=0.022
+frame:97   pts:97097   pts_time:3.236567
+lavfi.scd.mafd=0.483
+lavfi.scd.score=0.005
+frame:98   pts:98098   pts_time:3.269933
+lavfi.scd.mafd=0.561
+lavfi.scd.score=0.078
+frame:99   pts:99099   pts_time:3.3033
+lavfi.scd.mafd=0.706
+lavfi.scd.score=0.145
+frame:100  pts:100100  pts_time:3.336667
+lavfi.scd.mafd=0.837
+lavfi.scd.score=0.131
+frame:101  pts:101101  pts_time:3.370033
+lavfi.scd.mafd=0.878
+lavfi.scd.score=0.041
+frame:102  pts:102102  pts_time:3.4034
+lavfi.scd.mafd=0.817
+lavfi.scd.score=0.061
+frame:103  pts:103103  pts_time:3.436767
+lavfi.scd.mafd=0.686
+lavfi.scd.score=0.131
+frame:104  pts:104104  pts_time:3.470133
+lavfi.scd.mafd=0.456
+lavfi.scd.score=0.230
+frame:105  pts:105105  pts_time:3.5035
+lavfi.scd.mafd=0.302
+lavfi.scd.score=0.153
+frame:106  pts:106106  pts_time:3.536867
+lavfi.scd.mafd=0.460
+lavfi.scd.score=0.157
+frame:107  pts:107107  pts_time:3.570233
+lavfi.scd.mafd=0.455
+lavfi.scd.score=0.005
+frame:108  pts:108108  pts_time:3.6036
+lavfi.scd.mafd=0.384
+lavfi.scd.score=0.071
+frame:109  pts:109109  pts_time:3.636967
+lavfi.scd.mafd=0.357
+lavfi.scd.score=0.026
+frame:110  pts:110110  pts_time:3.670333
+lavfi.scd.mafd=0.380
+lavfi.scd.score=0.022
+frame:111  pts:111111  pts_time:3.7037
+lavfi.scd.mafd=0.509
+lavfi.scd.score=0.129
+frame:112  pts:112112  pts_time:3.737067
+lavfi.scd.mafd=0.721
+lavfi.scd.score=0.212
+frame:113  pts:113113  pts_time:3.770433
+lavfi.scd.mafd=0.923
+lavfi.scd.score=0.202
+frame:114  pts:114114  pts_time:3.8038
+lavfi.scd.mafd=0.954
+lavfi.scd.score=0.031
+frame:115  pts:115115  pts_time:3.837167
+lavfi.scd.mafd=0.972
+lavfi.scd.score=0.018
+frame:116  pts:116116  pts_time:3.870533
+lavfi.scd.mafd=0.891
+lavfi.scd.score=0.081
+frame:117  pts:117117  pts_time:3.9039
+lavfi.scd.mafd=0.775
+lavfi.scd.score=0.116
+frame:118  pts:118118  pts_time:3.937267
+lavfi.scd.mafd=0.710
+lavfi.scd.score=0.065
+frame:119  pts:119119  pts_time:3.970633
+lavfi.scd.mafd=0.585
+lavfi.scd.score=0.125
+frame:120  pts:120120  pts_time:4.004
+lavfi.scd.mafd=0.530
+lavfi.scd.score=0.055
+frame:121  pts:121121  pts_time:4.037367
+lavfi.scd.mafd=0.546
+lavfi.scd.score=0.016
+frame:122  pts:122122  pts_time:4.070733
+lavfi.scd.mafd=0.584
+lavfi.scd.score=0.039
+frame:123  pts:123123  pts_time:4.1041
+lavfi.scd.mafd=0.648
+lavfi.scd.score=0.064
+frame:124  pts:124124  pts_time:4.137467
+lavfi.scd.mafd=0.718
+lavfi.scd.score=0.070
+frame:125  pts:125125  pts_time:4.170833
+lavfi.scd.mafd=0.744
+lavfi.scd.score=0.026
+frame:126  pts:126126  pts_time:4.2042
+lavfi.scd.mafd=0.687
+lavfi.scd.score=0.057
+frame:127  pts:127127  pts_time:4.237567
+lavfi.scd.mafd=0.582
+lavfi.scd.score=0.105
+frame:128  pts:128128  pts_time:4.270933
+lavfi.scd.mafd=0.519
+lavfi.scd.score=0.064
+frame:129  pts:129129  pts_time:4.3043
+lavfi.scd.mafd=0.476
+lavfi.scd.score=0.043
+frame:130  pts:130130  pts_time:4.337667
+lavfi.scd.mafd=0.466
+lavfi.scd.score=0.009
+frame:131  pts:131131  pts_time:4.371033
+lavfi.scd.mafd=0.407
+lavfi.scd.score=0.060
+frame:132  pts:132132  pts_time:4.4044
+lavfi.scd.mafd=0.391
+lavfi.scd.score=0.016
+frame:133  pts:133133  pts_time:4.437767
+lavfi.scd.mafd=0.362
+lavfi.scd.score=0.028
+frame:134  pts:134134  pts_time:4.471133
+lavfi.scd.mafd=0.305
+lavfi.scd.score=0.058
+frame:135  pts:135135  pts_time:4.5045
+lavfi.scd.mafd=0.261
+lavfi.scd.score=0.044
+frame:136  pts:136136  pts_time:4.537867
+lavfi.scd.mafd=0.260
+lavfi.scd.score=0.001
+frame:137  pts:137137  pts_time:4.571233
+lavfi.scd.mafd=0.222
+lavfi.scd.score=0.038
+frame:138  pts:138138  pts_time:4.6046
+lavfi.scd.mafd=0.240
+lavfi.scd.score=0.017
+frame:139  pts:139139  pts_time:4.637967
+lavfi.scd.mafd=0.229
+lavfi.scd.score=0.010
+frame:140  pts:140140  pts_time:4.671333
+lavfi.scd.mafd=0.215
+lavfi.scd.score=0.014
+frame:141  pts:141141  pts_time:4.7047
+lavfi.scd.mafd=0.229
+lavfi.scd.score=0.014
+frame:142  pts:142142  pts_time:4.738067
+lavfi.scd.mafd=0.245
+lavfi.scd.score=0.015
+frame:143  pts:143143  pts_time:4.771433
+lavfi.scd.mafd=0.233
+lavfi.scd.score=0.012
+frame:144  pts:144144  pts_time:4.8048
+lavfi.scd.mafd=0.263
+lavfi.scd.score=0.031
+frame:145  pts:145145  pts_time:4.838167
+lavfi.scd.mafd=0.301
+lavfi.scd.score=0.038
+frame:146  pts:146146  pts_time:4.871533
+lavfi.scd.mafd=0.299
+lavfi.scd.score=0.001
+frame:147  pts:147147  pts_time:4.9049
+lavfi.scd.mafd=0.339
+lavfi.scd.score=0.040
+frame:148  pts:148148  pts_time:4.938267
+lavfi.scd.mafd=0.367
+lavfi.scd.score=0.028
+frame:149  pts:149149  pts_time:4.971633
+lavfi.scd.mafd=0.371
+lavfi.scd.score=0.004
+frame:150  pts:150150  pts_time:5.005
+lavfi.scd.mafd=0.428
+lavfi.scd.score=0.056
+frame:151  pts:151151  pts_time:5.038367
+lavfi.scd.mafd=0.450
+lavfi.scd.score=0.023
+frame:152  pts:152152  pts_time:5.071733
+lavfi.scd.mafd=0.461
+lavfi.scd.score=0.010
+frame:153  pts:153153  pts_time:5.1051
+lavfi.scd.mafd=0.459
+lavfi.scd.score=0.001
+frame:154  pts:154154  pts_time:5.138467
+lavfi.scd.mafd=0.472
+lavfi.scd.score=0.013
+frame:155  pts:155155  pts_time:5.171833
+lavfi.scd.mafd=0.468
+lavfi.scd.score=0.005
+frame:156  pts:156156  pts_time:5.2052
+lavfi.scd.mafd=0.561
+lavfi.scd.score=0.094
+frame:157  pts:157157  pts_time:5.238567
+lavfi.scd.mafd=0.829
+lavfi.scd.score=0.267
+frame:158  pts:158158  pts_time:5.271933
+lavfi.scd.mafd=1.040
+lavfi.scd.score=0.211
+frame:159  pts:159159  pts_time:5.3053
+lavfi.scd.mafd=1.084
+lavfi.scd.score=0.044
+frame:160  pts:160160  pts_time:5.338667
+lavfi.scd.mafd=1.083
+lavfi.scd.score=0.001
+frame:161  pts:161161  pts_time:5.372033
+lavfi.scd.mafd=0.976
+lavfi.scd.score=0.107
+frame:162  pts:162162  pts_time:5.4054
+lavfi.scd.mafd=0.885
+lavfi.scd.score=0.091
+frame:163  pts:163163  pts_time:5.438767
+lavfi.scd.mafd=0.797
+lavfi.scd.score=0.088
+frame:164  pts:164164  pts_time:5.472133
+lavfi.scd.mafd=0.653
+lavfi.scd.score=0.144
+frame:165  pts:165165  pts_time:5.5055
+lavfi.scd.mafd=0.521
+lavfi.scd.score=0.131
+frame:166  pts:166166  pts_time:5.538867
+lavfi.scd.mafd=0.457
+lavfi.scd.score=0.064
+frame:167  pts:167167  pts_time:5.572233
+lavfi.scd.mafd=0.447
+lavfi.scd.score=0.010
+frame:168  pts:168168  pts_time:5.6056
+lavfi.scd.mafd=0.533
+lavfi.scd.score=0.086
+frame:169  pts:169169  pts_time:5.638967
+lavfi.scd.mafd=0.671
+lavfi.scd.score=0.138
+frame:170  pts:170170  pts_time:5.672333
+lavfi.scd.mafd=0.700
+lavfi.scd.score=0.028
+frame:171  pts:171171  pts_time:5.7057
+lavfi.scd.mafd=0.674
+lavfi.scd.score=0.026
+frame:172  pts:172172  pts_time:5.739067
+lavfi.scd.mafd=0.609
+lavfi.scd.score=0.065
+frame:173  pts:173173  pts_time:5.772433
+lavfi.scd.mafd=0.784
+lavfi.scd.score=0.175
+frame:174  pts:174174  pts_time:5.8058
+lavfi.scd.mafd=0.867
+lavfi.scd.score=0.083
+frame:175  pts:175175  pts_time:5.839167
+lavfi.scd.mafd=0.928
+lavfi.scd.score=0.061
+frame:176  pts:176176  pts_time:5.872533
+lavfi.scd.mafd=1.009
+lavfi.scd.score=0.082
+frame:177  pts:177177  pts_time:5.9059
+lavfi.scd.mafd=1.065
+lavfi.scd.score=0.055
+frame:178  pts:178178  pts_time:5.939267
+lavfi.scd.mafd=1.094
+lavfi.scd.score=0.029
+frame:179  pts:179179  pts_time:5.972633
+lavfi.scd.mafd=0.936
+lavfi.scd.score=0.158
+frame:180  pts:180180  pts_time:6.006
+lavfi.scd.mafd=0.735
+lavfi.scd.score=0.201
+frame:181  pts:181181  pts_time:6.039367
+lavfi.scd.mafd=0.815
+lavfi.scd.score=0.081
+frame:182  pts:182182  pts_time:6.072733
+lavfi.scd.mafd=0.848
+lavfi.scd.score=0.033
+frame:183  pts:183183  pts_time:6.1061
+lavfi.scd.mafd=0.827
+lavfi.scd.score=0.021
+frame:184  pts:184184  pts_time:6.139467
+lavfi.scd.mafd=0.756
+lavfi.scd.score=0.071
+frame:185  pts:185185  pts_time:6.172833
+lavfi.scd.mafd=0.659
+lavfi.scd.score=0.097
+frame:186  pts:186186  pts_time:6.2062
+lavfi.scd.mafd=0.641
+lavfi.scd.score=0.018
+frame:187  pts:187187  pts_time:6.239567
+lavfi.scd.mafd=0.606
+lavfi.scd.score=0.035
+frame:188  pts:188188  pts_time:6.272933
+lavfi.scd.mafd=0.564
+lavfi.scd.score=0.042
+frame:189  pts:189189  pts_time:6.3063
+lavfi.scd.mafd=0.592
+lavfi.scd.score=0.028
+frame:190  pts:190190  pts_time:6.339667
+lavfi.scd.mafd=0.635
+lavfi.scd.score=0.043
+frame:191  pts:191191  pts_time:6.373033
+lavfi.scd.mafd=0.672
+lavfi.scd.score=0.037
+frame:192  pts:192192  pts_time:6.4064
+lavfi.scd.mafd=0.788
+lavfi.scd.score=0.116
+frame:193  pts:193193  pts_time:6.439767
+lavfi.scd.mafd=0.856
+lavfi.scd.score=0.068
+frame:194  pts:194194  pts_time:6.473133
+lavfi.scd.mafd=0.824
+lavfi.scd.score=0.033
+frame:195  pts:195195  pts_time:6.5065
+lavfi.scd.mafd=0.803
+lavfi.scd.score=0.020
+frame:196  pts:196196  pts_time:6.539867
+lavfi.scd.mafd=0.762
+lavfi.scd.score=0.042
+frame:197  pts:197197  pts_time:6.573233
+lavfi.scd.mafd=0.611
+lavfi.scd.score=0.151
+frame:198  pts:198198  pts_time:6.6066
+lavfi.scd.mafd=0.526
+lavfi.scd.score=0.084
+frame:199  pts:199199  pts_time:6.639967
+lavfi.scd.mafd=0.492
+lavfi.scd.score=0.035
+frame:200  pts:200200  pts_time:6.673333
+lavfi.scd.mafd=0.451
+lavfi.scd.score=0.040
+frame:201  pts:201201  pts_time:6.7067
+lavfi.scd.mafd=0.428
+lavfi.scd.score=0.023
+frame:202  pts:202202  pts_time:6.740067
+lavfi.scd.mafd=0.467
+lavfi.scd.score=0.039
+frame:203  pts:203203  pts_time:6.773433
+lavfi.scd.mafd=0.487
+lavfi.scd.score=0.020
+frame:204  pts:204204  pts_time:6.8068
+lavfi.scd.mafd=0.469
+lavfi.scd.score=0.018
+frame:205  pts:205205  pts_time:6.840167
+lavfi.scd.mafd=0.442
+lavfi.scd.score=0.027
+frame:206  pts:206206  pts_time:6.873533
+lavfi.scd.mafd=0.404
+lavfi.scd.score=0.038
+frame:207  pts:207207  pts_time:6.9069
+lavfi.scd.mafd=0.473
+lavfi.scd.score=0.069
+frame:208  pts:208208  pts_time:6.940267
+lavfi.scd.mafd=0.553
+lavfi.scd.score=0.080
+frame:209  pts:209209  pts_time:6.973633
+lavfi.scd.mafd=0.603
+lavfi.scd.score=0.050
+frame:210  pts:210210  pts_time:7.007
+lavfi.scd.mafd=0.721
+lavfi.scd.score=0.118
+frame:211  pts:211211  pts_time:7.040367
+lavfi.scd.mafd=0.743
+lavfi.scd.score=0.023
+frame:212  pts:212212  pts_time:7.073733
+lavfi.scd.mafd=0.704
+lavfi.scd.score=0.040
+frame:213  pts:213213  pts_time:7.1071
+lavfi.scd.mafd=0.651
+lavfi.scd.score=0.053
+frame:214  pts:214214  pts_time:7.140467
+lavfi.scd.mafd=0.873
+lavfi.scd.score=0.222
+frame:215  pts:215215  pts_time:7.173833
+lavfi.scd.mafd=1.007
+lavfi.scd.score=0.134
+frame:216  pts:216216  pts_time:7.2072
+lavfi.scd.mafd=0.978
+lavfi.scd.score=0.029
+frame:217  pts:217217  pts_time:7.240567
+lavfi.scd.mafd=0.897
+lavfi.scd.score=0.081
+frame:218  pts:218218  pts_time:7.273933
+lavfi.scd.mafd=0.659
+lavfi.scd.score=0.238
+frame:219  pts:219219  pts_time:7.3073
+lavfi.scd.mafd=0.664
+lavfi.scd.score=0.005
+frame:220  pts:220220  pts_time:7.340667
+lavfi.scd.mafd=0.691
+lavfi.scd.score=0.027
+frame:221  pts:221221  pts_time:7.374033
+lavfi.scd.mafd=0.622
+lavfi.scd.score=0.069
+frame:222  pts:222222  pts_time:7.4074
+lavfi.scd.mafd=0.607
+lavfi.scd.score=0.015
+frame:223  pts:223223  pts_time:7.440767
+lavfi.scd.mafd=0.498
+lavfi.scd.score=0.109
+frame:224  pts:224224  pts_time:7.474133
+lavfi.scd.mafd=0.550
+lavfi.scd.score=0.052
+frame:225  pts:225225  pts_time:7.5075
+lavfi.scd.mafd=0.498
+lavfi.scd.score=0.052
+frame:226  pts:226226  pts_time:7.540867
+lavfi.scd.mafd=0.408
+lavfi.scd.score=0.091
+frame:227  pts:227227  pts_time:7.574233
+lavfi.scd.mafd=0.335
+lavfi.scd.score=0.073
+frame:228  pts:228228  pts_time:7.6076
+lavfi.scd.mafd=0.336
+lavfi.scd.score=0.001
+frame:229  pts:229229  pts_time:7.640967
+lavfi.scd.mafd=0.341
+lavfi.scd.score=0.005
+frame:230  pts:230230  pts_time:7.674333
+lavfi.scd.mafd=0.335
+lavfi.scd.score=0.006
+frame:231  pts:231231  pts_time:7.7077
+lavfi.scd.mafd=0.438
+lavfi.scd.score=0.104
+frame:232  pts:232232  pts_time:7.741067
+lavfi.scd.mafd=0.541
+lavfi.scd.score=0.103
+frame:233  pts:233233  pts_time:7.774433
+lavfi.scd.mafd=0.492
+lavfi.scd.score=0.050
+frame:234  pts:234234  pts_time:7.8078
+lavfi.scd.mafd=0.464
+lavfi.scd.score=0.028
+frame:235  pts:235235  pts_time:7.841167
+lavfi.scd.mafd=0.442
+lavfi.scd.score=0.022
+frame:236  pts:236236  pts_time:7.874533
+lavfi.scd.mafd=0.324
+lavfi.scd.score=0.118
+frame:237  pts:237237  pts_time:7.9079
+lavfi.scd.mafd=0.408
+lavfi.scd.score=0.085
+frame:238  pts:238238  pts_time:7.941267
+lavfi.scd.mafd=0.443
+lavfi.scd.score=0.034
+frame:239  pts:239239  pts_time:7.974633
+lavfi.scd.mafd=0.396
+lavfi.scd.score=0.046
+frame:240  pts:240240  pts_time:8.008
+lavfi.scd.mafd=0.410
+lavfi.scd.score=0.013
+frame:241  pts:241241  pts_time:8.041367
+lavfi.scd.mafd=0.365
+lavfi.scd.score=0.045
+frame:242  pts:242242  pts_time:8.074733
+lavfi.scd.mafd=0.311
+lavfi.scd.score=0.053
+frame:243  pts:243243  pts_time:8.1081
+lavfi.scd.mafd=0.424
+lavfi.scd.score=0.113
+frame:244  pts:244244  pts_time:8.141467
+lavfi.scd.mafd=0.583
+lavfi.scd.score=0.159
+frame:245  pts:245245  pts_time:8.174833
+lavfi.scd.mafd=0.628
+lavfi.scd.score=0.045
+frame:246  pts:246246  pts_time:8.2082
+lavfi.scd.mafd=0.606
+lavfi.scd.score=0.022
+frame:247  pts:247247  pts_time:8.241567
+lavfi.scd.mafd=0.548
+lavfi.scd.score=0.058
+frame:248  pts:248248  pts_time:8.274933
+lavfi.scd.mafd=0.504
+lavfi.scd.score=0.044
+frame:249  pts:249249  pts_time:8.3083
+lavfi.scd.mafd=0.519
+lavfi.scd.score=0.015
+frame:250  pts:250250  pts_time:8.341667
+lavfi.scd.mafd=0.531
+lavfi.scd.score=0.012
+frame:251  pts:251251  pts_time:8.375033
+lavfi.scd.mafd=0.426
+lavfi.scd.score=0.105
+frame:252  pts:252252  pts_time:8.4084
+lavfi.scd.mafd=0.351
+lavfi.scd.score=0.075
+frame:253  pts:253253  pts_time:8.441767
+lavfi.scd.mafd=0.255
+lavfi.scd.score=0.096
+frame:254  pts:254254  pts_time:8.475133
+lavfi.scd.mafd=0.188
+lavfi.scd.score=0.067
+frame:255  pts:255255  pts_time:8.5085
+lavfi.scd.mafd=0.204
+lavfi.scd.score=0.016
+frame:256  pts:256256  pts_time:8.541867
+lavfi.scd.mafd=0.288
+lavfi.scd.score=0.085
+frame:257  pts:257257  pts_time:8.575233
+lavfi.scd.mafd=0.275
+lavfi.scd.score=0.013
+frame:258  pts:258258  pts_time:8.6086
+lavfi.scd.mafd=0.244
+lavfi.scd.score=0.031
+frame:259  pts:259259  pts_time:8.641967
+lavfi.scd.mafd=0.218
+lavfi.scd.score=0.026
+frame:260  pts:260260  pts_time:8.675333
+lavfi.scd.mafd=0.152
+lavfi.scd.score=0.066

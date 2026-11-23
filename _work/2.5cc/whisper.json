@@ -1,0 +1,600 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.48,
+  "text": "Qob, bunar sana nomu uzunima, bunar sana nomu connectordaib ataladib.",
+  "words": [
+   [
+    0.0,
+    0.2,
+    " Qob,"
+   ],
+   [
+    0.24,
+    0.46,
+    " bunar"
+   ],
+   [
+    0.46,
+    0.64,
+    " sana"
+   ],
+   [
+    0.64,
+    0.96,
+    " nomu"
+   ],
+   [
+    0.96,
+    1.26,
+    " uzunima,"
+   ],
+   [
+    1.38,
+    1.66,
+    " bunar"
+   ],
+   [
+    1.66,
+    1.84,
+    " sana"
+   ],
+   [
+    1.84,
+    2.24,
+    " nomu"
+   ],
+   [
+    2.24,
+    2.98,
+    " connectordaib"
+   ],
+   [
+    2.98,
+    3.48,
+    " ataladib."
+   ]
+  ]
+ },
+ {
+  "start": 3.5,
+  "end": 9.16,
+  "text": "Misal uchi qalilik, bizidi qanaqadur bittin Notionimiza bar, va ushi Notionimiza da bizi scenario ozganmizdi.",
+  "words": [
+   [
+    3.5,
+    3.98,
+    " Misal"
+   ],
+   [
+    3.98,
+    4.16,
+    " uchi"
+   ],
+   [
+    4.16,
+    4.46,
+    " qalilik,"
+   ],
+   [
+    4.62,
+    4.84,
+    " bizidi"
+   ],
+   [
+    4.84,
+    5.32,
+    " qanaqadur"
+   ],
+   [
+    5.32,
+    5.58,
+    " bittin"
+   ],
+   [
+    5.58,
+    6.26,
+    " Notionimiza"
+   ],
+   [
+    6.26,
+    6.38,
+    " bar,"
+   ],
+   [
+    6.52,
+    6.64,
+    " va"
+   ],
+   [
+    6.64,
+    6.78,
+    " ushi"
+   ],
+   [
+    6.78,
+    7.38,
+    " Notionimiza"
+   ],
+   [
+    7.38,
+    7.44,
+    " da"
+   ],
+   [
+    7.44,
+    8.3,
+    " bizi"
+   ],
+   [
+    8.3,
+    8.64,
+    " scenario"
+   ],
+   [
+    8.64,
+    9.16,
+    " ozganmizdi."
+   ]
+  ]
+ },
+ {
+  "start": 9.26,
+  "end": 12.28,
+  "text": "Ushi scenario qaytittin cloudki beriz uchun qob qaladlidi.",
+  "words": [
+   [
+    9.26,
+    9.64,
+    " Ushi"
+   ],
+   [
+    9.64,
+    9.98,
+    " scenario"
+   ],
+   [
+    9.98,
+    10.68,
+    " qaytittin"
+   ],
+   [
+    10.68,
+    11.08,
+    " cloudki"
+   ],
+   [
+    11.08,
+    11.36,
+    " beriz"
+   ],
+   [
+    11.36,
+    11.66,
+    " uchun"
+   ],
+   [
+    11.66,
+    11.86,
+    " qob"
+   ],
+   [
+    11.86,
+    12.28,
+    " qaladlidi."
+   ]
+  ]
+ },
+ {
+  "start": 12.44,
+  "end": 17.3,
+  "text": "99% odan ushi Notiondaki xamma scenario uzgi qopi qiladlidi,",
+  "words": [
+   [
+    12.44,
+    12.66,
+    " 99"
+   ],
+   [
+    12.66,
+    13.16,
+    "%"
+   ],
+   [
+    13.16,
+    13.52,
+    " odan"
+   ],
+   [
+    13.52,
+    14.12,
+    " ushi"
+   ],
+   [
+    14.12,
+    14.68,
+    " Notiondaki"
+   ],
+   [
+    14.68,
+    15.1,
+    " xamma"
+   ],
+   [
+    15.1,
+    16.08,
+    " scenario"
+   ],
+   [
+    16.08,
+    16.56,
+    " uzgi"
+   ],
+   [
+    16.56,
+    16.86,
+    " qopi"
+   ],
+   [
+    16.86,
+    17.3,
+    " qiladlidi,"
+   ]
+  ]
+ },
+ {
+  "start": 17.42,
+  "end": 22.78,
+  "text": "yani nux qalab olib, qaytib gelib clouddi chatigi ochib, chat ochib, ungi ushingi paste qalad, yani qaytib ucaylidi.",
+  "words": [
+   [
+    17.42,
+    17.66,
+    " yani"
+   ],
+   [
+    17.66,
+    17.9,
+    " nux"
+   ],
+   [
+    17.9,
+    18.14,
+    " qalab"
+   ],
+   [
+    18.14,
+    18.38,
+    " olib,"
+   ],
+   [
+    18.42,
+    18.92,
+    " qaytib"
+   ],
+   [
+    18.92,
+    19.22,
+    " gelib"
+   ],
+   [
+    19.22,
+    19.6,
+    " clouddi"
+   ],
+   [
+    19.6,
+    19.94,
+    " chatigi"
+   ],
+   [
+    19.94,
+    20.32,
+    " ochib,"
+   ],
+   [
+    20.32,
+    20.48,
+    " chat"
+   ],
+   [
+    20.48,
+    20.84,
+    " ochib,"
+   ],
+   [
+    20.86,
+    21.12,
+    " ungi"
+   ],
+   [
+    21.12,
+    21.46,
+    " ushingi"
+   ],
+   [
+    21.46,
+    21.7,
+    " paste"
+   ],
+   [
+    21.7,
+    21.98,
+    " qalad,"
+   ],
+   [
+    21.98,
+    22.14,
+    " yani"
+   ],
+   [
+    22.14,
+    22.4,
+    " qaytib"
+   ],
+   [
+    22.4,
+    22.78,
+    " ucaylidi."
+   ]
+  ]
+ },
+ {
+  "start": 22.92,
+  "end": 25.46,
+  "text": "Va shunak qalib uzini xuddu bir dastavishki qoxxab qalad,",
+  "words": [
+   [
+    22.92,
+    23.06,
+    " Va"
+   ],
+   [
+    23.06,
+    23.34,
+    " shunak"
+   ],
+   [
+    23.34,
+    23.62,
+    " qalib"
+   ],
+   [
+    23.62,
+    23.9,
+    " uzini"
+   ],
+   [
+    23.9,
+    24.32,
+    " xuddu"
+   ],
+   [
+    24.32,
+    24.46,
+    " bir"
+   ],
+   [
+    24.46,
+    24.96,
+    " dastavishki"
+   ],
+   [
+    24.96,
+    25.22,
+    " qoxxab"
+   ],
+   [
+    25.22,
+    25.46,
+    " qalad,"
+   ]
+  ]
+ },
+ {
+  "start": 25.46,
+  "end": 32.5,
+  "text": "yani courier qoxxab bu appdan bu appgi, yani bu dasturdan cloud suni incilikligi qaytib qalib gelib beradib.",
+  "words": [
+   [
+    25.46,
+    25.76,
+    " yani"
+   ],
+   [
+    25.76,
+    26.1,
+    " courier"
+   ],
+   [
+    26.1,
+    26.48,
+    " qoxxab"
+   ],
+   [
+    26.48,
+    27.14,
+    " bu"
+   ],
+   [
+    27.14,
+    27.64,
+    " appdan"
+   ],
+   [
+    27.64,
+    27.92,
+    " bu"
+   ],
+   [
+    27.92,
+    28.3,
+    " appgi,"
+   ],
+   [
+    28.42,
+    28.62,
+    " yani"
+   ],
+   [
+    28.62,
+    28.74,
+    " bu"
+   ],
+   [
+    28.74,
+    29.28,
+    " dasturdan"
+   ],
+   [
+    29.28,
+    30.14,
+    " cloud"
+   ],
+   [
+    30.14,
+    30.54,
+    " suni"
+   ],
+   [
+    30.54,
+    30.86,
+    " incilikligi"
+   ],
+   [
+    30.86,
+    31.48,
+    " qaytib"
+   ],
+   [
+    31.48,
+    31.78,
+    " qalib"
+   ],
+   [
+    31.78,
+    32.06,
+    " gelib"
+   ],
+   [
+    32.06,
+    32.5,
+    " beradib."
+   ]
+  ]
+ },
+ {
+  "start": 32.5,
+  "end": 39.4,
+  "text": "Va bizi xud ushinaqi narsilani, bittin Notionimiz, balikin boski xamma platformalarini tuqurdan toru bir-birgi uraq qoysayib oladib.",
+  "words": [
+   [
+    32.5,
+    32.84,
+    " Va"
+   ],
+   [
+    32.84,
+    33.32,
+    " bizi"
+   ],
+   [
+    33.32,
+    33.6,
+    " xud"
+   ],
+   [
+    33.6,
+    33.92,
+    " ushinaqi"
+   ],
+   [
+    33.92,
+    34.44,
+    " narsilani,"
+   ],
+   [
+    34.5,
+    34.88,
+    " bittin"
+   ],
+   [
+    34.88,
+    35.32,
+    " Notionimiz,"
+   ],
+   [
+    35.48,
+    36.1,
+    " balikin"
+   ],
+   [
+    36.1,
+    36.32,
+    " boski"
+   ],
+   [
+    36.32,
+    36.58,
+    " xamma"
+   ],
+   [
+    36.58,
+    37.38,
+    " platformalarini"
+   ],
+   [
+    37.38,
+    37.98,
+    " tuqurdan"
+   ],
+   [
+    37.98,
+    38.2,
+    " toru"
+   ],
+   [
+    38.2,
+    38.34,
+    " bir"
+   ],
+   [
+    38.34,
+    38.6,
+    "-birgi"
+   ],
+   [
+    38.6,
+    38.8,
+    " uraq"
+   ],
+   [
+    38.8,
+    39.08,
+    " qoysayib"
+   ],
+   [
+    39.08,
+    39.4,
+    " oladib."
+   ]
+  ]
+ },
+ {
+  "start": 39.64,
+  "end": 40.64,
+  "text": "Connectorlay ordamidi.",
+  "words": [
+   [
+    39.64,
+    40.28,
+    " Connectorlay"
+   ],
+   [
+    40.28,
+    40.64,
+    " ordamidi."
+   ]
+  ]
+ }
+]

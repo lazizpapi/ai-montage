@@ -1,0 +1,155 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.04–0:02.66] Keyingisi, bizda Max plan bor va Ultra plan bor.
+[0:00.04–0:00.36] keyingisi
+[0:00.42–0:00.74] bizda
+[0:00.88–0:01.12] maks
+[0:01.16–0:01.38] plan
+[0:01.46–0:01.66] bor
+[0:01.72–0:01.78] va
+[0:01.90–0:02.18] Ultra
+[0:02.22–0:02.44] plan
+[0:02.52–0:02.66] bor
+
+## [0:02.74–0:05.46] Max plani bu 100 dollarlik, Ultrasi esa bu 200 dollarlik.
+[0:02.74–0:02.96] maks
+[0:03.00–0:03.26] plani
+[0:03.30–0:03.36] bu
+[0:03.46–0:03.62] yuz
+[0:03.64–0:04.08] dollarlik
+[0:04.22–0:04.52] Ultrasi
+[0:04.52–0:04.64] esa
+[0:04.68–0:04.74] bu
+[0:04.82–0:05.08] ikkiyuz
+[0:05.10–0:05.46] dollarlik
+
+## [0:05.58–0:09.08] Max planida sizga yana bitta zoʻr narsani ochadigan funksiya bu Fable modeli.
+[0:05.58–0:05.80] maks
+[0:05.86–0:06.20] planida
+[0:06.26–0:06.44] sizga
+[0:06.50–0:06.64] yana
+[0:06.66–0:06.86] bitta
+[0:06.92–0:07.04] zoʻr
+[0:07.08–0:07.30] narsani
+[0:07.30–0:07.72] ochadigan
+[0:07.74–0:08.04] funksiya
+[0:08.08–0:08.14] bu
+[0:08.24–0:08.54] feybl
+[0:08.74–0:09.08] modeli
+
+## [0:09.74–0:11.79] Bu model haqida ham keyingi darsimizda koʻrib chiqamiz.
+[0:09.74–0:09.78] Bu
+[0:09.92–0:10.14] model
+[0:10.20–0:10.46] haqida
+[0:10.52–0:10.62] ham
+[0:10.68–0:10.86] keyingi
+[0:10.86–0:11.26] darsimizda
+[0:11.30–0:11.51] koʻrib
+[0:11.51–0:11.79] chiqamiz
+
+## [0:12.22–0:15.53] Fable modeli qisqa qilib aytganda eng zoʻr modellardan mutlaqo.
+[0:12.22–0:12.45] feybl
+[0:12.48–0:12.79] modeli
+[0:12.82–0:13.01] qisqa
+[0:13.04–0:13.22] qilib
+[0:13.27–0:13.62] aytganda
+[0:13.82–0:13.95] eng
+[0:13.99–0:14.15] zoʻr
+[0:14.19–0:14.69] modellardan
+[0:14.71–0:15.53] mutlaqo
+
+## [0:15.63–0:18.89] Ultra planining esa eng zoʻr tomoni, bunda 5 soatlik limit yoʻq.
+[0:15.63–0:15.89] Ultra
+[0:15.93–0:16.19] planining
+[0:16.19–0:16.37] esa
+[0:16.55–0:16.65] eng
+[0:16.69–0:16.83] zoʻr
+[0:16.85–0:17.17] tomoni
+[0:17.27–0:17.57] bunda
+[0:17.75–0:17.91] besh
+[0:17.93–0:18.29] soatlik
+[0:18.39–0:18.69] limit
+[0:18.75–0:18.89] yoʻq
+
+## [0:19.63–0:21.69] Limitlar haqida ham keyingi darsimizda tushuntirib beraman.
+[0:19.63–0:19.99] Limitlar
+[0:20.03–0:20.33] haqida
+[0:20.37–0:20.51] ham
+[0:20.55–0:20.75] keyingi
+[0:20.77–0:21.05] darsimizda
+[0:21.07–0:21.37] tushuntirib
+[0:21.39–0:21.69] beraman
+
+## [0:22.03–0:24.57] Xoʻp, bizda koʻrib turganingizdek toʻrt xil plan bor.
+[0:22.03–0:22.17] Xoʻp
+[0:22.21–0:22.51] bizda
+[0:23.11–0:23.31] koʻrib
+[0:23.31–0:23.71] turganingizdek
+[0:23.71–0:23.87] toʻrt
+[0:23.89–0:23.99] xil
+[0:24.09–0:24.33] plan
+[0:24.39–0:24.57] bor
+
+## [0:24.95–0:27.59] Sizga maslahatim, birinchi boʻlib Free planni ishlatib koʻring.
+[0:24.95–0:25.21] Sizga
+[0:25.41–0:25.87] maslahatim
+[0:25.89–0:26.15] birinchi
+[0:26.17–0:26.37] boʻlib
+[0:26.41–0:26.53] fri
+[0:26.61–0:26.87] planni
+[0:26.93–0:27.23] ishlatib
+[0:27.25–0:27.59] koʻring
+
+## [0:28.13–0:30.13] Agar yoqsa, albatta Pro planiga oʻting.
+[0:28.13–0:28.35] Agar
+[0:28.41–0:28.69] yoqsa
+[0:28.77–0:29.09] albatta
+[0:29.29–0:29.43] Pro
+[0:29.51–0:29.85] planiga
+[0:29.87–0:30.13] oʻting
+
+## [0:30.79–0:34.31] Toʻgʻrisini aytganda, koʻpchilik Free, yaʼni tekin planni ishlatmoqchi boʻladi,
+[0:30.79–0:31.15] Toʻgʻrisini
+[0:31.15–0:31.53] aytganda
+[0:31.59–0:31.99] koʻpchilik
+[0:32.17–0:32.33] fri
+[0:32.43–0:32.59] yaʼni
+[0:32.65–0:32.89] tekin
+[0:32.91–0:33.17] planni
+[0:33.49–0:33.97] ishlatmoqchi
+[0:33.99–0:34.31] boʻladi
+
+## [0:34.43–0:37.16] va ikkita promptda limitga urib qoʻyadi.
+[0:34.43–0:34.51] va
+[0:35.27–0:35.47] ikkita
+[0:35.51–0:35.95] promtda
+[0:36.17–0:36.53] limitga
+[0:36.63–0:36.80] urib
+[0:36.84–0:37.16] qoʻyadi
+
+## [0:37.23–0:38.72] Chunki Claude shunaqa ishlaydi oʻzi.
+[0:37.23–0:37.45] Chunki
+[0:37.53–0:37.76] klod
+[0:37.80–0:38.03] shunaqa
+[0:38.12–0:38.45] ishlaydi
+[0:38.52–0:38.72] oʻzi
+
+## [0:38.94–0:40.62] Tekinda sizga foydalanishga uncha qoʻyib bermaydi.
+[0:38.94–0:39.20] Tekinda
+[0:39.20–0:39.36] sizga
+[0:39.42–0:39.86] foydalanishga
+[0:39.86–0:40.02] uncha
+[0:40.06–0:40.26] qoʻyib
+[0:40.28–0:40.62] bermaydi
+
+## [0:41.04–0:44.08] Lekin siz Pro planiga oʻtsangiz, siz Claude'dan anchagina foydalana olasiz.
+[0:41.04–0:41.24] Lekin
+[0:41.28–0:41.40] siz
+[0:41.44–0:41.56] Pro
+[0:41.60–0:41.92] planiga
+[0:41.94–0:42.24] oʻtsangiz
+[0:42.24–0:42.38] siz
+[0:42.42–0:42.76] kloddan
+[0:42.90–0:43.30] anchagina
+[0:43.32–0:43.74] foydalana
+[0:43.82–0:44.08] olasiz

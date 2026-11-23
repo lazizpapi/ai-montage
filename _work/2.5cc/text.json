@@ -1,0 +1,478 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Xoʻp, bu narsaning nomi oʻzi nima?",
+"words": [
+{
+"w": "Xoʻp",
+"shown": "Xoʻp"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "narsaning",
+"shown": "narsaning"
+},
+{
+"w": "nomi",
+"shown": "nomi"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "nima",
+"shown": "nima"
+}
+]
+},
+{
+"text": "Bu narsaning nomi Connector deb ataladi.",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "narsaning",
+"shown": "narsaning"
+},
+{
+"w": "nomi",
+"shown": "nomi"
+},
+{
+"w": "konnektor",
+"shown": "Connector"
+},
+{
+"w": "deb",
+"shown": "deb"
+},
+{
+"w": "ataladi",
+"shown": "ataladi"
+}
+]
+},
+{
+"text": "Misol uchun olaylik, bizda qanaqadir bitta Notion'imiz bor, va oʻsha Notion'imizda biz ssenariy yozganmiz-da.",
+"words": [
+{
+"w": "Misol",
+"shown": "Misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "olaylik",
+"shown": "olaylik"
+},
+{
+"w": "bizda",
+"shown": "bizda"
+},
+{
+"w": "qanaqadir",
+"shown": "qanaqadir"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "noushnimiz",
+"shown": "Notion'imiz"
+},
+{
+"w": "bor",
+"shown": "bor"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "noushnimizda",
+"shown": "Notion'imizda"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "ssenariy",
+"shown": "ssenariy"
+},
+{
+"w": "yozganmizda",
+"shown": "yozganmiz-da"
+}
+]
+},
+{
+"text": "Oʻsha ssenariyni qaytatdan Claude'ga berish uchun copy qiladi-da.",
+"words": [
+{
+"w": "Oʻsha",
+"shown": "Oʻsha"
+},
+{
+"w": "ssenariyni",
+"shown": "ssenariyni"
+},
+{
+"w": "qaytatdan",
+"shown": "qaytatdan"
+},
+{
+"w": "klodga",
+"shown": "Claude'ga"
+},
+{
+"w": "berish",
+"shown": "berish"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "kopi",
+"shown": "copy"
+},
+{
+"w": "qiladida",
+"shown": "qiladi-da"
+}
+]
+},
+{
+"text": "99 % odam oʻsha Notion'dagi hamma ssenariyni oʻzi copy qiladi-da, yaʼni nusxa qilib olib, qaytib kelib Claude'ning chatini ochib, chat ochib, unga oʻshani paste qiladi, yaʼni qaytib yuklaydi-da.",
+"words": [
+{
+"w": "toʻqson",
+"shown": "99"
+},
+{
+"w": "toʻqqiz",
+"shown": ""
+},
+{
+"w": "foiz",
+"shown": "%"
+},
+{
+"w": "odam",
+"shown": "odam"
+},
+{
+"w": "oʻsha",
+"shown": "oʻsha"
+},
+{
+"w": "noushndagi",
+"shown": "Notion'dagi"
+},
+{
+"w": "hamma",
+"shown": "hamma"
+},
+{
+"w": "ssenariyni",
+"shown": "ssenariyni"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "kopi",
+"shown": "copy"
+},
+{
+"w": "qiladida",
+"shown": "qiladi-da"
+},
+{
+"w": "yani",
+"shown": "yaʼni"
+},
+{
+"w": "nusxa",
+"shown": "nusxa"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "olib",
+"shown": "olib"
+},
+{
+"w": "qaytib",
+"shown": "qaytib"
+},
+{
+"w": "kelib",
+"shown": "kelib"
+},
+{
+"w": "klodning",
+"shown": "Claude'ning"
+},
+{
+"w": "chatini",
+"shown": "chatini"
+},
+{
+"w": "ochib",
+"shown": "ochib"
+},
+{
+"w": "chat",
+"shown": "chat"
+},
+{
+"w": "ochib",
+"shown": "ochib"
+},
+{
+"w": "unga",
+"shown": "unga"
+},
+{
+"w": "oʻshani",
+"shown": "oʻshani"
+},
+{
+"w": "peyst",
+"shown": "paste"
+},
+{
+"w": "qiladi",
+"shown": "qiladi"
+},
+{
+"w": "yani",
+"shown": "yaʼni"
+},
+{
+"w": "qaytib",
+"shown": "qaytib"
+},
+{
+"w": "yuklaydida",
+"shown": "yuklaydi-da"
+}
+]
+},
+{
+"text": "Va shunaqa qilib oʻzi xuddi bir dostavshikka oʻxshab qoladi,",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "shunaqa",
+"shown": "shunaqa"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "xuddi",
+"shown": "xuddi"
+},
+{
+"w": "bir",
+"shown": "bir"
+},
+{
+"w": "dostavshikka",
+"shown": "dostavshikka"
+},
+{
+"w": "oʻxshab",
+"shown": "oʻxshab"
+},
+{
+"w": "qoladi",
+"shown": "qoladi"
+}
+]
+},
+{
+"text": "yaʼni kuryerga oʻxshab bu app'dan bu app'ga, yaʼni bu dasturdan Claude'ga, sunʼiy intellektga qaytib olib kelib beradi.",
+"words": [
+{
+"w": "yani",
+"shown": "yaʼni"
+},
+{
+"w": "kuryerga",
+"shown": "kuryerga"
+},
+{
+"w": "oʻxshab",
+"shown": "oʻxshab"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "epdan",
+"shown": "app'dan"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "epga",
+"shown": "app'ga"
+},
+{
+"w": "yani",
+"shown": "yaʼni"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "dasturdan",
+"shown": "dasturdan"
+},
+{
+"w": "klodga",
+"shown": "Claude'ga"
+},
+{
+"w": "suniy",
+"shown": "sunʼiy"
+},
+{
+"w": "intellektga",
+"shown": "intellektga"
+},
+{
+"w": "qaytib",
+"shown": "qaytib"
+},
+{
+"w": "olib",
+"shown": "olib"
+},
+{
+"w": "kelib",
+"shown": "kelib"
+},
+{
+"w": "beradi",
+"shown": "beradi"
+}
+]
+},
+{
+"text": "Va biz xuddi oʻshanaqa narsalarni, bitta Notion'imiz, balki boshqa hamma platformalarni toʻgʻridan-toʻgʻri bir-biriga ulab qoʻysa boʻladi.",
+"words": [
+{
+"w": "Va",
+"shown": "Va"
+},
+{
+"w": "biz",
+"shown": "biz"
+},
+{
+"w": "xuddi",
+"shown": "xuddi"
+},
+{
+"w": "oʻshanaqa",
+"shown": "oʻshanaqa"
+},
+{
+"w": "narsalarni",
+"shown": "narsalarni"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "noushnimiz",
+"shown": "Notion'imiz"
+},
+{
+"w": "balki",
+"shown": "balki"
+},
+{
+"w": "boshqa",
+"shown": "boshqa"
+},
+{
+"w": "hamma",
+"shown": "hamma"
+},
+{
+"w": "platformalarni",
+"shown": "platformalarni"
+},
+{
+"w": "toʻgʻridantoʻgʻri",
+"shown": "toʻgʻridan-toʻgʻri"
+},
+{
+"w": "birbiriga",
+"shown": "bir-biriga"
+},
+{
+"w": "ulab",
+"shown": "ulab"
+},
+{
+"w": "qoʻysa",
+"shown": "qoʻysa"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "Connector'lar yordamida.",
+"words": [
+{
+"w": "konnektorlar",
+"shown": "Connector'lar"
+},
+{
+"w": "yordamida",
+"shown": "yordamida"
+}
+]
+}
+]
+}

@@ -1,0 +1,315 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Lekin bularning sizga koʻpi koʻrinmasligi mumkin, aynan sizda, Claude sunʼiy intellektingizda.",
+   "start": 0.14,
+   "end": 4.623,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 0.14,
+     "end": 0.34
+    },
+    {
+     "w": "bularning",
+     "start": 0.48,
+     "end": 0.821
+    },
+    {
+     "w": "sizga",
+     "start": 0.841,
+     "end": 1.141
+    },
+    {
+     "w": "koʻpi",
+     "start": 1.361,
+     "end": 1.801
+    },
+    {
+     "w": "koʻrinmasligi",
+     "start": 1.941,
+     "end": 2.542
+    },
+    {
+     "w": "mumkin",
+     "start": 2.782,
+     "end": 3.062
+    },
+    {
+     "w": "aynan",
+     "start": 3.142,
+     "end": 3.342
+    },
+    {
+     "w": "sizda",
+     "start": 3.382,
+     "end": 3.602
+    },
+    {
+     "w": "klod",
+     "start": 3.662,
+     "end": 3.883
+    },
+    {
+     "w": "suniy",
+     "start": 3.903,
+     "end": 4.103
+    },
+    {
+     "w": "intellektingizda",
+     "start": 4.103,
+     "end": 4.623
+    }
+   ]
+  },
+  {
+   "text": "Sababi, bu yoʻldagi koʻp narsalar platniy, yaʼni pullik, va siz qaysi pullik rejada boʻlayotganingizga qarab, oʻsha narsalar ochiladi.",
+   "start": 5.063,
+   "end": 12.368,
+   "words": [
+    {
+     "w": "Sababi",
+     "start": 5.063,
+     "end": 5.464
+    },
+    {
+     "w": "bu",
+     "start": 6.004,
+     "end": 6.064
+    },
+    {
+     "w": "yoʻldagi",
+     "start": 6.104,
+     "end": 6.464
+    },
+    {
+     "w": "koʻp",
+     "start": 6.524,
+     "end": 6.685
+    },
+    {
+     "w": "narsalar",
+     "start": 6.725,
+     "end": 7.125
+    },
+    {
+     "w": "platniy",
+     "start": 7.305,
+     "end": 7.765
+    },
+    {
+     "w": "yani",
+     "start": 7.905,
+     "end": 8.086
+    },
+    {
+     "w": "pullik",
+     "start": 8.146,
+     "end": 8.526
+    },
+    {
+     "w": "va",
+     "start": 8.846,
+     "end": 8.906
+    },
+    {
+     "w": "siz",
+     "start": 8.966,
+     "end": 9.126
+    },
+    {
+     "w": "qaysi",
+     "start": 9.206,
+     "end": 9.506
+    },
+    {
+     "w": "pullik",
+     "start": 9.587,
+     "end": 9.827
+    },
+    {
+     "w": "rejada",
+     "start": 9.907,
+     "end": 10.127
+    },
+    {
+     "w": "boʻlayotganingizga",
+     "start": 10.167,
+     "end": 10.927
+    },
+    {
+     "w": "qarab",
+     "start": 10.947,
+     "end": 11.168
+    },
+    {
+     "w": "oʻsha",
+     "start": 11.488,
+     "end": 11.648
+    },
+    {
+     "w": "narsalar",
+     "start": 11.688,
+     "end": 11.988
+    },
+    {
+     "w": "ochiladi",
+     "start": 12.008,
+     "end": 12.368
+    }
+   ]
+  },
+  {
+   "text": "Hozir men bittama-bitta rejalarni ham tushuntirib beraman,",
+   "start": 12.689,
+   "end": 15.611,
+   "words": [
+    {
+     "w": "Hozir",
+     "start": 12.689,
+     "end": 12.889
+    },
+    {
+     "w": "men",
+     "start": 12.889,
+     "end": 12.969
+    },
+    {
+     "w": "bittamabitta",
+     "start": 12.989,
+     "end": 13.529
+    },
+    {
+     "w": "rejalarni",
+     "start": 14.43,
+     "end": 14.85
+    },
+    {
+     "w": "ham",
+     "start": 14.85,
+     "end": 14.97
+    },
+    {
+     "w": "tushuntirib",
+     "start": 14.97,
+     "end": 15.27
+    },
+    {
+     "w": "beraman",
+     "start": 15.29,
+     "end": 15.611
+    }
+   ]
+  },
+  {
+   "text": "Claude sunʼiy intellektiga qancha pul toʻlashingiz kerak, qaysi biri sizga toʻgʻri kelishini.",
+   "start": 15.771,
+   "end": 18.853,
+   "words": [
+    {
+     "w": "klod",
+     "start": 15.771,
+     "end": 15.991
+    },
+    {
+     "w": "suniy",
+     "start": 16.011,
+     "end": 16.211
+    },
+    {
+     "w": "intellektiga",
+     "start": 16.231,
+     "end": 16.591
+    },
+    {
+     "w": "qancha",
+     "start": 16.631,
+     "end": 16.872
+    },
+    {
+     "w": "pul",
+     "start": 16.912,
+     "end": 17.032
+    },
+    {
+     "w": "toʻlashingiz",
+     "start": 17.052,
+     "end": 17.452
+    },
+    {
+     "w": "kerak",
+     "start": 17.512,
+     "end": 17.732
+    },
+    {
+     "w": "qaysi",
+     "start": 17.792,
+     "end": 17.972
+    },
+    {
+     "w": "biri",
+     "start": 17.972,
+     "end": 18.052
+    },
+    {
+     "w": "sizga",
+     "start": 18.052,
+     "end": 18.212
+    },
+    {
+     "w": "toʻgʻri",
+     "start": 18.252,
+     "end": 18.433
+    },
+    {
+     "w": "kelishini",
+     "start": 18.493,
+     "end": 18.853
+    }
+   ]
+  },
+  {
+   "text": "Lekin ungacha keling, bularni bittama-bitta koʻrib chiqamiz.",
+   "start": 19.193,
+   "end": 21.074,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 19.193,
+     "end": 19.353
+    },
+    {
+     "w": "ungacha",
+     "start": 19.373,
+     "end": 19.613
+    },
+    {
+     "w": "keling",
+     "start": 19.653,
+     "end": 19.954
+    },
+    {
+     "w": "bularni",
+     "start": 20.014,
+     "end": 20.214
+    },
+    {
+     "w": "bittamabitta",
+     "start": 20.214,
+     "end": 20.574
+    },
+    {
+     "w": "koʻrib",
+     "start": 20.614,
+     "end": 20.774
+    },
+    {
+     "w": "chiqamiz",
+     "start": 20.774,
+     "end": 21.074
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.12–0:01.38] Xoʻp, bu narsaning nomi oʻzi nima?
+[0:00.12–0:00.26] Xoʻp
+[0:00.28–0:00.34] bu
+[0:00.40–0:00.78] narsaning
+[0:00.80–0:00.98] nomi
+[0:01.02–0:01.16] oʻzi
+[0:01.20–0:01.38] nima
+
+## [0:01.52–0:03.46] Bu narsaning nomi Connector deb ataladi.
+[0:01.52–0:01.58] Bu
+[0:01.62–0:02.02] narsaning
+[0:02.04–0:02.24] nomi
+[0:02.34–0:02.82] konnektor
+[0:02.86–0:03.00] deb
+[0:03.06–0:03.46] ataladi
+
+## [0:03.84–0:09.22] Misol uchun olaylik, bizda qanaqadir bitta Notion'imiz bor, va oʻsha Notion'imizda biz ssenariy yozganmiz-da.
+[0:03.84–0:04.08] Misol
+[0:04.12–0:04.26] uchun
+[0:04.32–0:04.64] olaylik
+[0:04.70–0:04.94] bizda
+[0:04.98–0:05.34] qanaqadir
+[0:05.38–0:05.60] bitta
+[0:05.66–0:06.22] noushnimiz
+[0:06.34–0:06.54] bor
+[0:06.60–0:06.64] va
+[0:06.72–0:06.86] oʻsha
+[0:06.90–0:07.56] noushnimizda
+[0:08.22–0:08.32] biz
+[0:08.44–0:08.78] ssenariy
+[0:08.80–0:09.22] yozganmizda
+
+## [0:09.58–0:12.44] Oʻsha ssenariyni qaytatdan Claude'ga berish uchun copy qiladi-da.
+[0:09.58–0:09.72] Oʻsha
+[0:09.76–0:10.28] ssenariyni
+[0:10.36–0:10.76] qaytatdan
+[0:10.82–0:11.16] klodga
+[0:11.20–0:11.44] berish
+[0:11.46–0:11.68] uchun
+[0:11.76–0:11.96] kopi
+[0:11.96–0:12.44] qiladida
+
+## [0:12.52–0:22.89] 99 % odam oʻsha Notion'dagi hamma ssenariyni oʻzi copy qiladi-da, yaʼni nusxa qilib olib, qaytib kelib Claude'ning chatini ochib, chat ochib, unga oʻshani paste qiladi, yaʼni qaytib yuklaydi-da.
+[0:12.52–0:12.80] toʻqson
+[0:12.86–0:13.14] toʻqqiz
+[0:13.19–0:13.37] foiz
+[0:13.43–0:13.62] odam
+[0:14.01–0:14.19] oʻsha
+[0:14.24–0:14.80] noushndagi
+[0:14.85–0:15.14] hamma
+[0:15.91–0:16.39] ssenariyni
+[0:16.45–0:16.57] oʻzi
+[0:16.73–0:16.93] kopi
+[0:16.99–0:17.43] qiladida
+[0:17.59–0:17.75] yani
+[0:17.83–0:18.03] nusxa
+[0:18.03–0:18.21] qilib
+[0:18.25–0:18.43] olib
+[0:18.75–0:19.03] qaytib
+[0:19.05–0:19.27] kelib
+[0:19.29–0:19.69] klodning
+[0:19.69–0:20.07] chatini
+[0:20.15–0:20.37] ochib
+[0:20.41–0:20.63] chat
+[0:20.67–0:20.89] ochib
+[0:21.03–0:21.19] unga
+[0:21.25–0:21.53] oʻshani
+[0:21.61–0:21.85] peyst
+[0:21.87–0:22.05] qiladi
+[0:22.07–0:22.21] yani
+[0:22.25–0:22.45] qaytib
+[0:22.45–0:22.89] yuklaydida
+
+## [0:23.09–0:25.63] Va shunaqa qilib oʻzi xuddi bir dostavshikka oʻxshab qoladi,
+[0:23.09–0:23.13] Va
+[0:23.19–0:23.43] shunaqa
+[0:23.45–0:23.65] qilib
+[0:23.75–0:24.03] oʻzi
+[0:24.23–0:24.41] xuddi
+[0:24.45–0:24.53] bir
+[0:24.59–0:25.07] dostavshikka
+[0:25.09–0:25.31] oʻxshab
+[0:25.35–0:25.63] qoladi
+
+## [0:25.69–0:32.49] yaʼni kuryerga oʻxshab bu app'dan bu app'ga, yaʼni bu dasturdan Claude'ga, sunʼiy intellektga qaytib olib kelib beradi.
+[0:25.69–0:25.83] yani
+[0:25.91–0:26.27] kuryerga
+[0:26.33–0:26.59] oʻxshab
+[0:27.13–0:27.21] bu
+[0:27.39–0:27.81] epdan
+[0:27.91–0:27.99] bu
+[0:28.13–0:28.41] epga
+[0:28.51–0:28.67] yani
+[0:28.71–0:28.79] bu
+[0:28.85–0:29.43] dasturdan
+[0:30.05–0:30.35] klodga
+[0:30.35–0:30.57] suniy
+[0:30.57–0:30.99] intellektga
+[0:31.29–0:31.61] qaytib
+[0:31.69–0:31.85] olib
+[0:31.89–0:32.13] kelib
+[0:32.17–0:32.49] beradi
+
+## [0:32.83–0:39.39] Va biz xuddi oʻshanaqa narsalarni, bitta Notion'imiz, balki boshqa hamma platformalarni toʻgʻridan-toʻgʻri bir-biriga ulab qoʻysa boʻladi.
+[0:32.83–0:32.91] Va
+[0:33.17–0:33.29] biz
+[0:33.53–0:33.67] xuddi
+[0:33.67–0:33.97] oʻshanaqa
+[0:34.01–0:34.53] narsalarni
+[0:34.73–0:34.91] bitta
+[0:34.95–0:35.49] noushnimiz
+[0:35.85–0:36.09] balki
+[0:36.15–0:36.39] boshqa
+[0:36.43–0:36.63] hamma
+[0:36.69–0:37.43] platformalarni
+[0:37.73–0:38.25] toʻgʻridantoʻgʻri
+[0:38.29–0:38.63] birbiriga
+[0:38.65–0:38.79] ulab
+[0:38.81–0:39.05] qoʻysa
+[0:39.11–0:39.39] boʻladi
+
+## [0:39.87–0:40.77] Connector'lar yordamida.
+[0:39.87–0:40.35] konnektorlar
+[0:40.35–0:40.77] yordamida

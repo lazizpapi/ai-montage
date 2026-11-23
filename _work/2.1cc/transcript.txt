@@ -1,0 +1,75 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.06–0:08.22] Biz oʻtgan darsimizda oʻrganib oldik, shto bizning Claude'imiz kompyuterimizni toʻliq boshqarib, fayllarni ochishi, hattoki app'larni, oʻzi knopkalarini bosishi ham mumkinligini.
+[0:00.06–0:00.14] Biz
+[0:00.22–0:00.44] oʻtgan
+[0:00.46–0:00.90] darsimizda
+[0:00.96–0:01.26] oʻrganib
+[0:01.30–0:01.58] oldik
+[0:01.64–0:01.78] shto
+[0:01.84–0:02.18] bizning
+[0:02.36–0:02.80] klodimiz
+[0:02.92–0:03.62] kompyuterimizni
+[0:03.68–0:03.94] toʻliq
+[0:03.98–0:04.38] boshqarib
+[0:04.46–0:04.90] fayllarni
+[0:04.96–0:05.24] ochishi
+[0:05.36–0:05.78] hattoki
+[0:06.08–0:06.46] eplarni
+[0:06.64–0:06.80] oʻzi
+[0:06.86–0:07.36] knopkalarini
+[0:07.40–0:07.64] bosishi
+[0:07.64–0:07.70] ham
+[0:07.74–0:08.22] mumkinligini
+
+## [0:08.68–0:15.02] Lekin bugungi darsimizda man sizga har bitta ilovani toʻgʻridan-toʻgʻri man shu Claude'ga ulashni koʻrsatib beraman.
+[0:08.68–0:08.86] Lekin
+[0:08.88–0:09.20] bugungi
+[0:09.22–0:09.78] darsimizda
+[0:09.84–0:10.00] man
+[0:10.04–0:10.34] sizga
+[0:10.68–0:10.82] har
+[0:10.86–0:11.04] bitta
+[0:11.12–0:11.54] ilovani
+[0:11.70–0:12.36] toʻgʻridantoʻgʻri
+[0:13.16–0:13.28] man
+[0:13.32–0:13.42] shu
+[0:13.56–0:13.94] klodga
+[0:14.08–0:14.36] ulashni
+[0:14.40–0:14.68] koʻrsatib
+[0:14.70–0:15.02] beraman
+
+## [0:15.08–0:22.19] Va misol uchun ilovalardan Notion'ni ulashimiz mumkin, Google Drive, Google'ning har qanaqasini, Excel'ini ulashimiz mumkin, Instagram, YouTube,
+[0:15.08–0:15.16] Va
+[0:15.50–0:15.74] misol
+[0:15.80–0:15.96] uchun
+[0:16.05–0:16.57] ilovalardan
+[0:16.61–0:16.95] noushnni
+[0:16.98–0:17.29] ulashimiz
+[0:17.39–0:17.66] mumkin
+[0:17.77–0:18.00] gugl
+[0:18.07–0:18.43] drayv
+[0:18.96–0:19.36] guglning
+[0:19.36–0:19.48] har
+[0:19.52–0:19.87] qanaqasini
+[0:20.23–0:20.67] ekselini
+[0:20.71–0:21.01] ulashimiz
+[0:21.09–0:21.35] mumkin
+[0:21.45–0:21.91] Instagram
+[0:21.95–0:22.19] yutub
+
+## [0:22.49–0:27.77] ularni sizning Claude'ingizga ulab, oʻshatdan analitikalarni topib, uni analiz qilishlarni ham sizga koʻrsatib beraman.
+[0:22.49–0:22.77] ularni
+[0:22.87–0:23.09] sizning
+[0:23.09–0:23.49] klodingizga
+[0:23.53–0:23.77] ulab
+[0:24.03–0:24.43] oʻshatdan
+[0:24.53–0:25.29] analitikalarni
+[0:25.35–0:25.69] topib
+[0:25.73–0:25.85] uni
+[0:25.93–0:26.27] analiz
+[0:26.31–0:26.71] qilishlarni
+[0:26.75–0:26.91] ham
+[0:26.93–0:27.13] sizga
+[0:27.19–0:27.47] koʻrsatib
+[0:27.49–0:27.77] beraman

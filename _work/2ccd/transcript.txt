@@ -1,0 +1,143 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.32–0:07.14] Biz yozadigan kodlar, biz yozadigan, yasaydigan agentlar, app'lar, hammasi bizning kompyuterimizning ichida boʻladi.
+[0:00.32–0:00.42] Biz
+[0:00.54–0:01.00] yozadigan
+[0:01.08–0:01.48] kodlar
+[0:01.54–0:01.64] biz
+[0:01.70–0:02.22] yozadigan
+[0:02.84–0:03.28] yasaydigan
+[0:03.36–0:03.90] agentlar
+[0:04.26–0:04.60] eplar
+[0:04.64–0:05.08] hammasi
+[0:05.44–0:05.68] bizning
+[0:05.70–0:06.42] kompyuterimizning
+[0:06.50–0:06.76] ichida
+[0:06.80–0:07.14] boʻladi
+
+## [0:07.24–0:13.30] Va, misol uchun, men koʻchaga chiqib ketsam, yoki boshqa kompyuterim boʻlsa, xuddi boshqa Claude'im boʻlsa, boshqa kompyuterim boʻlsa,
+[0:07.24–0:07.34] Va
+[0:07.72–0:07.96] misol
+[0:07.98–0:08.14] uchun
+[0:08.18–0:08.30] men
+[0:09.10–0:09.42] koʻchaga
+[0:09.48–0:09.64] chiqib
+[0:09.66–0:09.96] ketsam
+[0:10.00–0:10.16] yoki
+[0:10.22–0:10.44] boshqa
+[0:10.48–0:10.90] kompyuterim
+[0:10.92–0:11.16] boʻlsa
+[0:11.50–0:11.66] xuddi
+[0:11.66–0:11.88] boshqa
+[0:11.88–0:12.18] klodim
+[0:12.20–0:12.40] boʻlsa
+[0:12.52–0:12.74] boshqa
+[0:12.76–0:13.10] kompyuterim
+[0:13.12–0:13.30] boʻlsa
+
+## [0:13.56–0:17.30] app'da oʻzgartirmoqchi boʻlsam, boshqa funksiya qoʻshmoqchi boʻlsam, men uni oʻzgartirolmayman.
+[0:13.56–0:13.80] epda
+[0:13.86–0:14.43] oʻzgartirmoqchi
+[0:14.45–0:14.72] boʻlsam
+[0:14.79–0:15.01] boshqa
+[0:15.04–0:15.27] funksiya
+[0:15.30–0:15.64] qoʻshmoqchi
+[0:15.66–0:15.95] boʻlsam
+[0:16.36–0:16.50] men
+[0:16.55–0:16.64] uni
+[0:16.68–0:17.30] oʻzgartirolmayman
+
+## [0:17.32–0:21.59] Chunki hamma kodlar, hamma narsa mening kompyuterimning ichida, yaʼni local'da yashaydi.
+[0:17.32–0:17.55] Chunki
+[0:17.59–0:17.79] hamma
+[0:17.83–0:18.05] kodlar
+[0:18.07–0:18.25] hamma
+[0:18.29–0:18.51] narsa
+[0:18.85–0:19.11] mening
+[0:19.13–0:19.79] kompyuterimning
+[0:20.19–0:20.43] ichida
+[0:20.47–0:20.69] yani
+[0:20.73–0:21.09] lokalda
+[0:21.13–0:21.59] yashaydi
+
+## [0:21.89–0:24.31] Va ikkinchisi bor, bizda bu Cloud degan.
+[0:21.89–0:21.95] Va
+[0:22.01–0:22.35] ikkinchisi
+[0:22.37–0:22.51] bor
+[0:22.59–0:22.89] bizda
+[0:23.03–0:23.13] bu
+[0:23.75–0:24.03] klaud
+[0:24.07–0:24.31] degan
+
+## [0:24.61–0:25.71] Cloud'da yaʼni nima boʻladi?
+[0:24.61–0:24.95] klaudda
+[0:24.97–0:25.17] yani
+[0:25.25–0:25.37] nima
+[0:25.43–0:25.71] boʻladi
+
+## [0:25.77–0:28.95] Bu Claude'ning oʻzini cloud'ida yozadi.
+[0:25.77–0:25.85] Bu
+[0:26.37–0:26.81] klodning
+[0:26.97–0:27.33] oʻzini
+[0:28.15–0:28.63] klaudida
+[0:28.67–0:28.95] yozadi
+
+## [0:29.23–0:36.09] Cloud'da yozadigan, misol uchun, aytaylik, siz qanaqadir bitta kod yozasiz, va ularning hammasi Anthropic'ning oʻzini serverida joylangan boʻladi.
+[0:29.23–0:29.59] klaudda
+[0:29.65–0:30.15] yozadigan
+[0:30.21–0:30.45] misol
+[0:30.47–0:30.63] uchun
+[0:30.63–0:31.03] aytaylik
+[0:31.09–0:31.21] siz
+[0:31.23–0:31.57] qanaqadir
+[0:31.61–0:31.77] bitta
+[0:31.83–0:31.99] kod
+[0:32.01–0:32.41] yozasiz
+[0:32.47–0:32.51] va
+[0:32.57–0:32.85] ularning
+[0:32.87–0:33.27] hammasi
+[0:33.81–0:34.37] antropikning
+[0:34.45–0:34.69] oʻzini
+[0:34.77–0:35.27] serverida
+[0:35.33–0:35.75] joylangan
+[0:35.79–0:36.09] boʻladi
+
+## [0:36.31–0:44.49] Siz qanaqadir app yasaysizmi, qanaqadir agentlar yasaysizmi, ularning hammasi Anthropic'ning oʻzida, oʻsha kodlar Anthropic'ning oʻzini serverining ichida yashayotgan boʻladi.
+[0:36.31–0:36.43] Siz
+[0:36.47–0:36.83] qanaqadir
+[0:36.91–0:37.01] ep
+[0:37.05–0:37.71] yasaysizmi
+[0:37.81–0:38.19] qanaqadir
+[0:38.27–0:38.61] agentlar
+[0:38.63–0:39.19] yasaysizmi
+[0:39.49–0:39.77] ularning
+[0:39.79–0:40.19] hammasi
+[0:40.23–0:40.77] antropikning
+[0:40.83–0:41.13] oʻzida
+[0:41.23–0:41.37] oʻsha
+[0:41.41–0:41.61] kodlar
+[0:41.67–0:42.15] antropikning
+[0:42.17–0:42.39] oʻzini
+[0:42.45–0:42.95] serverining
+[0:43.01–0:43.29] ichida
+[0:43.71–0:44.23] yashayotgan
+[0:44.25–0:44.49] boʻladi
+
+## [0:44.55–0:45.95] Va bu narsa Cloud deyiladi.
+[0:44.55–0:44.59] Va
+[0:44.69–0:44.75] bu
+[0:44.81–0:45.07] narsa
+[0:45.37–0:45.61] klaud
+[0:45.63–0:45.95] deyiladi
+
+## [0:46.22–0:47.35] Buning sizga foydasi nima, a?
+[0:46.22–0:46.41] Buning
+[0:46.41–0:46.59] sizga
+[0:46.66–0:47.03] foydasi
+[0:47.08–0:47.27] nima
+[0:47.34–0:47.35] a
+
+## [0:47.41–0:48.66] Yaʼni Cloud'da ishlat
+[0:47.41–0:47.58] yani
+[0:48.02–0:48.44] klaudda
+[0:48.45–0:48.66] ishlat

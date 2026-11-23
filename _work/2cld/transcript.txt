@@ -1,0 +1,56 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.14–0:10.59] Axir, Google'da ham bu narsa bor, Google'da bu funksiyani yoqish orqali, siz nimadirni poisk qilib koʻrsangiz, yaʼni izlab koʻrsangiz, oʻsha yozgan narsalaringiz, kirgan websaytlaringiz hech qanaqa oʻzining xotirasida saqlanib qolmaydi.
+[0:00.14–0:00.38] Axir
+[0:00.46–0:00.80] gugulda
+[0:00.82–0:00.88] ham
+[0:00.94–0:01.00] bu
+[0:01.04–0:01.28] narsa
+[0:01.32–0:01.52] bor
+[0:01.98–0:02.30] gugulda
+[0:02.34–0:02.42] bu
+[0:02.50–0:02.88] funksiyani
+[0:02.92–0:03.14] yoqish
+[0:03.18–0:03.56] orqali
+[0:03.64–0:03.76] siz
+[0:03.80–0:04.20] nimadirni
+[0:04.24–0:04.50] poisk
+[0:04.50–0:04.62] qilib
+[0:04.66–0:05.02] koʻrsangiz
+[0:05.06–0:05.20] yaʼni
+[0:05.26–0:05.50] izlab
+[0:05.54–0:05.88] koʻrsangiz
+[0:06.22–0:06.40] oʻsha
+[0:06.46–0:06.76] yozgan
+[0:06.78–0:07.38] narsalaringiz
+[0:07.38–0:07.64] kirgan
+[0:07.68–0:08.32] vebsaytlaringiz
+[0:08.59–0:08.71] hech
+[0:08.72–0:08.98] qanaqa
+[0:09.11–0:09.39] oʻzining
+[0:09.39–0:09.85] xotirasida
+[0:09.89–0:10.25] saqlanib
+[0:10.27–0:10.59] qolmaydi
+
+## [0:10.99–0:12.77] Va inkognito rejimi ham xuddi shunaqa.
+[0:10.99–0:11.07] Va
+[0:11.23–0:11.75] inkognito
+[0:11.79–0:12.07] rejimi
+[0:12.13–0:12.27] ham
+[0:12.29–0:12.49] xuddi
+[0:12.49–0:12.77] shunaqa
+
+## [0:12.85–0:16.67] Misal uchun, siz bu yerda har qanaqa narsani soʻrashingiz mumkin, misal uchun, deylik...
+[0:12.85–0:13.11] Misal
+[0:13.17–0:13.39] uchun
+[0:13.47–0:13.59] siz
+[0:13.63–0:13.69] bu
+[0:13.71–0:13.87] yerda
+[0:13.91–0:14.07] har
+[0:14.09–0:14.33] qanaqa
+[0:14.37–0:14.73] narsani
+[0:14.77–0:15.21] soʻrashingiz
+[0:15.21–0:15.47] mumkin
+[0:15.83–0:16.11] misal
+[0:16.15–0:16.33] uchun
+[0:16.37–0:16.67] deylik

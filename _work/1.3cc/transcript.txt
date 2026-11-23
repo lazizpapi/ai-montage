@@ -1,0 +1,29 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.06–0:03.94] Xoʻp, bugungi darsimizda biz qanaqa qilib mana shu kompyuterimizni Claude'ga ulashni oʻrganib chiqdik.
+[0:00.06–0:00.18] Xoʻp
+[0:00.20–0:00.44] bugungi
+[0:00.46–0:00.96] darsimizda
+[0:01.00–0:01.08] biz
+[0:01.16–0:01.42] qanaqa
+[0:01.42–0:01.60] qilib
+[0:01.64–0:01.80] mana
+[0:01.82–0:01.92] shu
+[0:02.06–0:02.76] kompyuterimizni
+[0:02.80–0:03.10] klodga
+[0:03.10–0:03.36] ulashni
+[0:03.40–0:03.66] oʻrganib
+[0:03.68–0:03.94] chiqdik
+
+## [0:04.00–0:08.55] Keyingi darsimizda esa biz aynan ilovalarni toʻgʻridan-toʻgʻri Claude'ga ulashni koʻrsatib beraman.
+[0:04.00–0:04.26] Keyingi
+[0:04.28–0:04.80] darsimizda
+[0:04.87–0:05.03] esa
+[0:05.08–0:05.18] biz
+[0:05.67–0:05.91] aynan
+[0:06.03–0:06.51] ilovalarni
+[0:06.63–0:07.13] toʻgʻridantoʻgʻri
+[0:07.19–0:07.49] klodga
+[0:07.51–0:07.83] ulashni
+[0:07.89–0:08.25] koʻrsatib
+[0:08.27–0:08.55] beraman

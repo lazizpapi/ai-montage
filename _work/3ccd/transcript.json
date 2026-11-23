@@ -1,0 +1,166 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Bunda biz agar desktop kompyuterdagisi, boya aytganim, oʻzimizning kompyuterimizning ichida yashaydi,",
+   "start": 0.02,
+   "end": 3.544,
+   "words": [
+    {
+     "w": "Bunda",
+     "start": 0.02,
+     "end": 0.24
+    },
+    {
+     "w": "biz",
+     "start": 0.26,
+     "end": 0.36
+    },
+    {
+     "w": "agar",
+     "start": 0.44,
+     "end": 0.601
+    },
+    {
+     "w": "desk",
+     "start": 0.621,
+     "end": 0.781
+    },
+    {
+     "w": "kompyuterdisi",
+     "start": 0.801,
+     "end": 1.301
+    },
+    {
+     "w": "boya",
+     "start": 1.361,
+     "end": 1.522
+    },
+    {
+     "w": "aytganim",
+     "start": 1.582,
+     "end": 1.922
+    },
+    {
+     "w": "ozimizni",
+     "start": 2.002,
+     "end": 2.362
+    },
+    {
+     "w": "kompyuterimizni",
+     "start": 2.402,
+     "end": 3.003
+    },
+    {
+     "w": "ichida",
+     "start": 3.023,
+     "end": 3.243
+    },
+    {
+     "w": "yashaydi",
+     "start": 3.283,
+     "end": 3.544
+    }
+   ]
+  },
+  {
+   "text": "va biz hech qanaqasiga boshqa kompyuter orqali, telefonimiz orqali, bu narsani boshqara olmaymiz,",
+   "start": 3.584,
+   "end": 8.348,
+   "words": [
+    {
+     "w": "va",
+     "start": 3.584,
+     "end": 3.624
+    },
+    {
+     "w": "biz",
+     "start": 3.684,
+     "end": 3.784
+    },
+    {
+     "w": "hech",
+     "start": 3.824,
+     "end": 3.984
+    },
+    {
+     "w": "qanaqasiga",
+     "start": 4.024,
+     "end": 4.605
+    },
+    {
+     "w": "boshqa",
+     "start": 4.985,
+     "end": 5.265
+    },
+    {
+     "w": "kompyuter",
+     "start": 5.305,
+     "end": 5.646
+    },
+    {
+     "w": "orqali",
+     "start": 5.706,
+     "end": 6.006
+    },
+    {
+     "w": "telefonimiz",
+     "start": 6.066,
+     "end": 6.547
+    },
+    {
+     "w": "orqali",
+     "start": 6.567,
+     "end": 6.867
+    },
+    {
+     "w": "bu",
+     "start": 6.967,
+     "end": 7.027
+    },
+    {
+     "w": "narsani",
+     "start": 7.047,
+     "end": 7.407
+    },
+    {
+     "w": "boshqara",
+     "start": 7.447,
+     "end": 7.808
+    },
+    {
+     "w": "olmaymiz",
+     "start": 7.948,
+     "end": 8.348
+    }
+   ]
+  },
+  {
+   "text": "agar Remote Control yoqilmasa.",
+   "start": 8.729,
+   "end": 9.91,
+   "words": [
+    {
+     "w": "agar",
+     "start": 8.729,
+     "end": 8.909
+    },
+    {
+     "w": "rimout",
+     "start": 8.949,
+     "end": 9.149
+    },
+    {
+     "w": "kontrol",
+     "start": 9.189,
+     "end": 9.469
+    },
+    {
+     "w": "yoqilmasa",
+     "start": 9.489,
+     "end": 9.91
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+# forced alignment: torchaudio MMS_FA, text from text.json
+
+## [0:00.06–0:03.66] Va shu bilan, siz har doim yangi chat ochmaysiz-da, prosto oʻsha proyektning ichiga kirasiz,
+[0:00.06–0:00.12] Va
+[0:00.18–0:00.28] shu
+[0:00.36–0:00.58] bilan
+[0:00.74–0:00.82] siz
+[0:00.82–0:00.98] har
+[0:01.02–0:01.14] doim
+[0:01.18–0:01.34] yangi
+[0:01.38–0:01.50] chat
+[0:01.58–0:02.16] ochmaysizda
+[0:02.26–0:02.52] prosto
+[0:02.54–0:02.70] oʻsha
+[0:02.74–0:03.08] proyektning
+[0:03.08–0:03.26] ichiga
+[0:03.30–0:03.66] kirasiz
+
+## [0:03.74–0:10.11] va boʻladigan sohangizmi, ishlaydigan qanaqadir proyekt ustida ishlayapsizmi, oʻshani toʻgʻridan-toʻgʻri oʻsha proyektning ichida ishlaysiz.
+[0:03.74–0:03.82] va
+[0:04.34–0:04.72] boʻladigan
+[0:04.76–0:05.32] sohangizmi
+[0:05.66–0:06.16] ishlaydigan
+[0:06.24–0:06.64] qanaqadir
+[0:06.70–0:06.96] proyekt
+[0:07.00–0:07.18] ustida
+[0:07.20–0:07.67] ishlayapsizmi
+[0:07.75–0:08.06] oʻshani
+[0:08.40–0:08.90] toʻgʻridantoʻgʻri
+[0:08.90–0:09.03] oʻsha
+[0:09.06–0:09.43] proyektning
+[0:09.43–0:09.63] ichida
+[0:09.67–0:10.11] ishlaysiz
+
+## [0:10.47–0:15.67] Hamma kontekstini bizning Claude'imiz ushlab qoladigani sababli, proyekt haqida umumiy maʼlumotga ega boʻladi.
+[0:10.47–0:10.69] Hamma
+[0:10.77–0:11.39] kontekstini
+[0:11.57–0:11.85] bizning
+[0:11.87–0:12.29] klodimiz
+[0:12.43–0:12.67] ushlab
+[0:12.71–0:13.13] qoladigani
+[0:13.13–0:13.53] sababli
+[0:13.79–0:14.07] proyekt
+[0:14.07–0:14.39] haqida
+[0:14.45–0:14.71] umumiy
+[0:14.75–0:15.17] maʼlumotga
+[0:15.17–0:15.33] ega
+[0:15.37–0:15.67] boʻladi
+
+## [0:15.73–0:16.83] Shuning uchun, bu proyekt
+[0:15.73–0:15.95] Shuning
+[0:15.97–0:16.21] uchun
+[0:16.35–0:16.41] bu
+[0:16.57–0:16.83] proyekt

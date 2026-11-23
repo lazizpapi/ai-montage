@@ -1,0 +1,363 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Biz oʻtgan darsimizda oʻrganib oldik, shto bizning Claude'imiz kompyuterimizni toʻliq boshqarib, fayllarni ochishi, hattoki app'larni, oʻzi knopkalarini bosishi ham mumkinligini.",
+   "start": 0.06,
+   "end": 8.222,
+   "words": [
+    {
+     "w": "Biz",
+     "start": 0.06,
+     "end": 0.14
+    },
+    {
+     "w": "oʻtgan",
+     "start": 0.22,
+     "end": 0.44
+    },
+    {
+     "w": "darsimizda",
+     "start": 0.46,
+     "end": 0.9
+    },
+    {
+     "w": "oʻrganib",
+     "start": 0.96,
+     "end": 1.26
+    },
+    {
+     "w": "oldik",
+     "start": 1.3,
+     "end": 1.58
+    },
+    {
+     "w": "shto",
+     "start": 1.64,
+     "end": 1.78
+    },
+    {
+     "w": "bizning",
+     "start": 1.841,
+     "end": 2.181
+    },
+    {
+     "w": "klodimiz",
+     "start": 2.361,
+     "end": 2.801
+    },
+    {
+     "w": "kompyuterimizni",
+     "start": 2.921,
+     "end": 3.621
+    },
+    {
+     "w": "toʻliq",
+     "start": 3.681,
+     "end": 3.941
+    },
+    {
+     "w": "boshqarib",
+     "start": 3.981,
+     "end": 4.381
+    },
+    {
+     "w": "fayllarni",
+     "start": 4.461,
+     "end": 4.901
+    },
+    {
+     "w": "ochishi",
+     "start": 4.961,
+     "end": 5.241
+    },
+    {
+     "w": "hattoki",
+     "start": 5.362,
+     "end": 5.782
+    },
+    {
+     "w": "eplarni",
+     "start": 6.082,
+     "end": 6.462
+    },
+    {
+     "w": "oʻzi",
+     "start": 6.642,
+     "end": 6.802
+    },
+    {
+     "w": "knopkalarini",
+     "start": 6.862,
+     "end": 7.362
+    },
+    {
+     "w": "bosishi",
+     "start": 7.402,
+     "end": 7.642
+    },
+    {
+     "w": "ham",
+     "start": 7.642,
+     "end": 7.702
+    },
+    {
+     "w": "mumkinligini",
+     "start": 7.742,
+     "end": 8.222
+    }
+   ]
+  },
+  {
+   "text": "Lekin bugungi darsimizda man sizga har bitta ilovani toʻgʻridan-toʻgʻri man shu Claude'ga ulashni koʻrsatib beraman.",
+   "start": 8.682,
+   "end": 15.024,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 8.682,
+     "end": 8.862
+    },
+    {
+     "w": "bugungi",
+     "start": 8.882,
+     "end": 9.203
+    },
+    {
+     "w": "darsimizda",
+     "start": 9.223,
+     "end": 9.783
+    },
+    {
+     "w": "man",
+     "start": 9.843,
+     "end": 10.003
+    },
+    {
+     "w": "sizga",
+     "start": 10.043,
+     "end": 10.343
+    },
+    {
+     "w": "har",
+     "start": 10.683,
+     "end": 10.823
+    },
+    {
+     "w": "bitta",
+     "start": 10.863,
+     "end": 11.043
+    },
+    {
+     "w": "ilovani",
+     "start": 11.123,
+     "end": 11.543
+    },
+    {
+     "w": "toʻgʻridantoʻgʻri",
+     "start": 11.703,
+     "end": 12.363
+    },
+    {
+     "w": "man",
+     "start": 13.164,
+     "end": 13.284
+    },
+    {
+     "w": "shu",
+     "start": 13.324,
+     "end": 13.424
+    },
+    {
+     "w": "klodga",
+     "start": 13.564,
+     "end": 13.944
+    },
+    {
+     "w": "ulashni",
+     "start": 14.084,
+     "end": 14.364
+    },
+    {
+     "w": "koʻrsatib",
+     "start": 14.404,
+     "end": 14.684
+    },
+    {
+     "w": "beraman",
+     "start": 14.704,
+     "end": 15.024
+    }
+   ]
+  },
+  {
+   "text": "Va misol uchun ilovalardan Notion'ni ulashimiz mumkin, Google Drive, Google'ning har qanaqasini, Excel'ini ulashimiz mumkin, Instagram, YouTube,",
+   "start": 15.084,
+   "end": 22.186,
+   "words": [
+    {
+     "w": "Va",
+     "start": 15.084,
+     "end": 15.164
+    },
+    {
+     "w": "misol",
+     "start": 15.504,
+     "end": 15.744
+    },
+    {
+     "w": "uchun",
+     "start": 15.804,
+     "end": 15.964
+    },
+    {
+     "w": "ilovalardan",
+     "start": 16.045,
+     "end": 16.565
+    },
+    {
+     "w": "noushnni",
+     "start": 16.605,
+     "end": 16.945
+    },
+    {
+     "w": "ulashimiz",
+     "start": 16.985,
+     "end": 17.285
+    },
+    {
+     "w": "mumkin",
+     "start": 17.385,
+     "end": 17.665
+    },
+    {
+     "w": "gugl",
+     "start": 17.765,
+     "end": 18.005
+    },
+    {
+     "w": "drayv",
+     "start": 18.065,
+     "end": 18.425
+    },
+    {
+     "w": "guglning",
+     "start": 18.965,
+     "end": 19.365
+    },
+    {
+     "w": "har",
+     "start": 19.365,
+     "end": 19.485
+    },
+    {
+     "w": "qanaqasini",
+     "start": 19.525,
+     "end": 19.866
+    },
+    {
+     "w": "ekselini",
+     "start": 20.226,
+     "end": 20.666
+    },
+    {
+     "w": "ulashimiz",
+     "start": 20.706,
+     "end": 21.006
+    },
+    {
+     "w": "mumkin",
+     "start": 21.086,
+     "end": 21.346
+    },
+    {
+     "w": "Instagram",
+     "start": 21.446,
+     "end": 21.906
+    },
+    {
+     "w": "yutub",
+     "start": 21.946,
+     "end": 22.186
+    }
+   ]
+  },
+  {
+   "text": "ularni sizning Claude'ingizga ulab, oʻshatdan analitikalarni topib, uni analiz qilishlarni ham sizga koʻrsatib beraman.",
+   "start": 22.486,
+   "end": 27.768,
+   "words": [
+    {
+     "w": "ularni",
+     "start": 22.486,
+     "end": 22.766
+    },
+    {
+     "w": "sizning",
+     "start": 22.866,
+     "end": 23.086
+    },
+    {
+     "w": "klodingizga",
+     "start": 23.086,
+     "end": 23.487
+    },
+    {
+     "w": "ulab",
+     "start": 23.527,
+     "end": 23.767
+    },
+    {
+     "w": "oʻshatdan",
+     "start": 24.027,
+     "end": 24.427
+    },
+    {
+     "w": "analitikalarni",
+     "start": 24.527,
+     "end": 25.287
+    },
+    {
+     "w": "topib",
+     "start": 25.347,
+     "end": 25.687
+    },
+    {
+     "w": "uni",
+     "start": 25.727,
+     "end": 25.847
+    },
+    {
+     "w": "analiz",
+     "start": 25.927,
+     "end": 26.267
+    },
+    {
+     "w": "qilishlarni",
+     "start": 26.307,
+     "end": 26.707
+    },
+    {
+     "w": "ham",
+     "start": 26.748,
+     "end": 26.908
+    },
+    {
+     "w": "sizga",
+     "start": 26.928,
+     "end": 27.128
+    },
+    {
+     "w": "koʻrsatib",
+     "start": 27.188,
+     "end": 27.468
+    },
+    {
+     "w": "beraman",
+     "start": 27.488,
+     "end": 27.768
+    }
+   ]
+  }
+ ]
+}

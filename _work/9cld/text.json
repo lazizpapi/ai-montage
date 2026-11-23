@@ -1,0 +1,576 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Keyingisi, bizda Max plan bor va Ultra plan bor.",
+"words": [
+{
+"w": "keyingisi",
+"shown": "Keyingisi"
+},
+{
+"w": "bizda",
+"shown": "bizda"
+},
+{
+"w": "maks",
+"shown": "Max"
+},
+{
+"w": "plan",
+"shown": "plan"
+},
+{
+"w": "bor",
+"shown": "bor"
+},
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "Ultra",
+"shown": "Ultra"
+},
+{
+"w": "plan",
+"shown": "plan"
+},
+{
+"w": "bor",
+"shown": "bor"
+}
+]
+},
+{
+"text": "Max plani bu 100 dollarlik, Ultrasi esa bu 200 dollarlik.",
+"words": [
+{
+"w": "maks",
+"shown": "Max"
+},
+{
+"w": "plani",
+"shown": "plani"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "yuz",
+"shown": "100"
+},
+{
+"w": "dollarlik",
+"shown": "dollarlik"
+},
+{
+"w": "Ultrasi",
+"shown": "Ultrasi"
+},
+{
+"w": "esa",
+"shown": "esa"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "ikkiyuz",
+"shown": "200"
+},
+{
+"w": "dollarlik",
+"shown": "dollarlik"
+}
+]
+},
+{
+"text": "Max planida sizga yana bitta zoʻr narsani ochadigan funksiya bu Fable modeli.",
+"words": [
+{
+"w": "maks",
+"shown": "Max"
+},
+{
+"w": "planida",
+"shown": "planida"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "yana",
+"shown": "yana"
+},
+{
+"w": "bitta",
+"shown": "bitta"
+},
+{
+"w": "zoʻr",
+"shown": "zoʻr"
+},
+{
+"w": "narsani",
+"shown": "narsani"
+},
+{
+"w": "ochadigan",
+"shown": "ochadigan"
+},
+{
+"w": "funksiya",
+"shown": "funksiya"
+},
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "feybl",
+"shown": "Fable"
+},
+{
+"w": "modeli",
+"shown": "modeli"
+}
+]
+},
+{
+"text": "Bu model haqida ham keyingi darsimizda koʻrib chiqamiz.",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "model",
+"shown": "model"
+},
+{
+"w": "haqida",
+"shown": "haqida"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "keyingi",
+"shown": "keyingi"
+},
+{
+"w": "darsimizda",
+"shown": "darsimizda"
+},
+{
+"w": "koʻrib",
+"shown": "koʻrib"
+},
+{
+"w": "chiqamiz",
+"shown": "chiqamiz"
+}
+]
+},
+{
+"text": "Fable modeli qisqa qilib aytganda eng zoʻr modellardan mutlaqo.",
+"words": [
+{
+"w": "feybl",
+"shown": "Fable"
+},
+{
+"w": "modeli",
+"shown": "modeli"
+},
+{
+"w": "qisqa",
+"shown": "qisqa"
+},
+{
+"w": "qilib",
+"shown": "qilib"
+},
+{
+"w": "aytganda",
+"shown": "aytganda"
+},
+{
+"w": "eng",
+"shown": "eng"
+},
+{
+"w": "zoʻr",
+"shown": "zoʻr"
+},
+{
+"w": "modellardan",
+"shown": "modellardan"
+},
+{
+"w": "mutlaqo",
+"shown": "mutlaqo"
+}
+]
+},
+{
+"text": "Ultra planining esa eng zoʻr tomoni, bunda 5 soatlik limit yoʻq.",
+"words": [
+{
+"w": "Ultra",
+"shown": "Ultra"
+},
+{
+"w": "planining",
+"shown": "planining"
+},
+{
+"w": "esa",
+"shown": "esa"
+},
+{
+"w": "eng",
+"shown": "eng"
+},
+{
+"w": "zoʻr",
+"shown": "zoʻr"
+},
+{
+"w": "tomoni",
+"shown": "tomoni"
+},
+{
+"w": "bunda",
+"shown": "bunda"
+},
+{
+"w": "besh",
+"shown": "5"
+},
+{
+"w": "soatlik",
+"shown": "soatlik"
+},
+{
+"w": "limit",
+"shown": "limit"
+},
+{
+"w": "yoʻq",
+"shown": "yoʻq"
+}
+]
+},
+{
+"text": "Limitlar haqida ham keyingi darsimizda tushuntirib beraman.",
+"words": [
+{
+"w": "Limitlar",
+"shown": "Limitlar"
+},
+{
+"w": "haqida",
+"shown": "haqida"
+},
+{
+"w": "ham",
+"shown": "ham"
+},
+{
+"w": "keyingi",
+"shown": "keyingi"
+},
+{
+"w": "darsimizda",
+"shown": "darsimizda"
+},
+{
+"w": "tushuntirib",
+"shown": "tushuntirib"
+},
+{
+"w": "beraman",
+"shown": "beraman"
+}
+]
+},
+{
+"text": "Xoʻp, bizda koʻrib turganingizdek toʻrt xil plan bor.",
+"words": [
+{
+"w": "Xoʻp",
+"shown": "Xoʻp"
+},
+{
+"w": "bizda",
+"shown": "bizda"
+},
+{
+"w": "koʻrib",
+"shown": "koʻrib"
+},
+{
+"w": "turganingizdek",
+"shown": "turganingizdek"
+},
+{
+"w": "toʻrt",
+"shown": "toʻrt"
+},
+{
+"w": "xil",
+"shown": "xil"
+},
+{
+"w": "plan",
+"shown": "plan"
+},
+{
+"w": "bor",
+"shown": "bor"
+}
+]
+},
+{
+"text": "Sizga maslahatim, birinchi boʻlib Free planni ishlatib koʻring.",
+"words": [
+{
+"w": "Sizga",
+"shown": "Sizga"
+},
+{
+"w": "maslahatim",
+"shown": "maslahatim"
+},
+{
+"w": "birinchi",
+"shown": "birinchi"
+},
+{
+"w": "boʻlib",
+"shown": "boʻlib"
+},
+{
+"w": "fri",
+"shown": "Free"
+},
+{
+"w": "planni",
+"shown": "planni"
+},
+{
+"w": "ishlatib",
+"shown": "ishlatib"
+},
+{
+"w": "koʻring",
+"shown": "koʻring"
+}
+]
+},
+{
+"text": "Agar yoqsa, albatta Pro planiga oʻting.",
+"words": [
+{
+"w": "Agar",
+"shown": "Agar"
+},
+{
+"w": "yoqsa",
+"shown": "yoqsa"
+},
+{
+"w": "albatta",
+"shown": "albatta"
+},
+{
+"w": "Pro",
+"shown": "Pro"
+},
+{
+"w": "planiga",
+"shown": "planiga"
+},
+{
+"w": "oʻting",
+"shown": "oʻting"
+}
+]
+},
+{
+"text": "Toʻgʻrisini aytganda, koʻpchilik Free, yaʼni tekin planni ishlatmoqchi boʻladi,",
+"words": [
+{
+"w": "Toʻgʻrisini",
+"shown": "Toʻgʻrisini"
+},
+{
+"w": "aytganda",
+"shown": "aytganda"
+},
+{
+"w": "koʻpchilik",
+"shown": "koʻpchilik"
+},
+{
+"w": "fri",
+"shown": "Free"
+},
+{
+"w": "yaʼni",
+"shown": "yaʼni"
+},
+{
+"w": "tekin",
+"shown": "tekin"
+},
+{
+"w": "planni",
+"shown": "planni"
+},
+{
+"w": "ishlatmoqchi",
+"shown": "ishlatmoqchi"
+},
+{
+"w": "boʻladi",
+"shown": "boʻladi"
+}
+]
+},
+{
+"text": "va ikkita promptda limitga urib qoʻyadi.",
+"words": [
+{
+"w": "va",
+"shown": "va"
+},
+{
+"w": "ikkita",
+"shown": "ikkita"
+},
+{
+"w": "promtda",
+"shown": "promptda"
+},
+{
+"w": "limitga",
+"shown": "limitga"
+},
+{
+"w": "urib",
+"shown": "urib"
+},
+{
+"w": "qoʻyadi",
+"shown": "qoʻyadi"
+}
+]
+},
+{
+"text": "Chunki Claude shunaqa ishlaydi oʻzi.",
+"words": [
+{
+"w": "Chunki",
+"shown": "Chunki"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "shunaqa",
+"shown": "shunaqa"
+},
+{
+"w": "ishlaydi",
+"shown": "ishlaydi"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+}
+]
+},
+{
+"text": "Tekinda sizga foydalanishga uncha qoʻyib bermaydi.",
+"words": [
+{
+"w": "Tekinda",
+"shown": "Tekinda"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "foydalanishga",
+"shown": "foydalanishga"
+},
+{
+"w": "uncha",
+"shown": "uncha"
+},
+{
+"w": "qoʻyib",
+"shown": "qoʻyib"
+},
+{
+"w": "bermaydi",
+"shown": "bermaydi"
+}
+]
+},
+{
+"text": "Lekin siz Pro planiga oʻtsangiz, siz Claude'dan anchagina foydalana olasiz.",
+"words": [
+{
+"w": "Lekin",
+"shown": "Lekin"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "Pro",
+"shown": "Pro"
+},
+{
+"w": "planiga",
+"shown": "planiga"
+},
+{
+"w": "oʻtsangiz",
+"shown": "oʻtsangiz"
+},
+{
+"w": "siz",
+"shown": "siz"
+},
+{
+"w": "kloddan",
+"shown": "Claude'dan"
+},
+{
+"w": "anchagina",
+"shown": "anchagina"
+},
+{
+"w": "foydalana",
+"shown": "foydalana"
+},
+{
+"w": "olasiz",
+"shown": "olasiz"
+}
+]
+}
+]
+}

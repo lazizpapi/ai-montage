@@ -1,0 +1,173 @@
+[
+ {
+  "start": 0.0,
+  "end": 3.48,
+  "text": "Bozda biz agar disk kompüterdisi bayat otganib, ozmizan kompütermizan uchi deyashidi,",
+  "words": [
+   [
+    0.0,
+    0.16,
+    " Bozda"
+   ],
+   [
+    0.16,
+    0.28,
+    " biz"
+   ],
+   [
+    0.28,
+    0.56,
+    " agar"
+   ],
+   [
+    0.56,
+    0.66,
+    " disk"
+   ],
+   [
+    0.66,
+    1.2,
+    " kompüterdisi"
+   ],
+   [
+    1.2,
+    1.52,
+    " bayat"
+   ],
+   [
+    1.52,
+    1.88,
+    " otganib,"
+   ],
+   [
+    1.88,
+    2.24,
+    " ozmizan"
+   ],
+   [
+    2.24,
+    2.9,
+    " kompütermizan"
+   ],
+   [
+    2.9,
+    3.1,
+    " uchi"
+   ],
+   [
+    3.1,
+    3.48,
+    " deyashidi,"
+   ]
+  ]
+ },
+ {
+  "start": 3.52,
+  "end": 6.88,
+  "text": "va biz ix chikana qasigi basqa kompüter orqaliy, telefonimiz orqaliy,",
+  "words": [
+   [
+    3.52,
+    3.58,
+    " va"
+   ],
+   [
+    3.58,
+    3.72,
+    " biz"
+   ],
+   [
+    3.72,
+    3.92,
+    " ix"
+   ],
+   [
+    3.92,
+    4.12,
+    " chikana"
+   ],
+   [
+    4.12,
+    4.48,
+    " qasigi"
+   ],
+   [
+    4.48,
+    5.24,
+    " basqa"
+   ],
+   [
+    5.24,
+    5.58,
+    " kompüter"
+   ],
+   [
+    5.58,
+    5.96,
+    " orqaliy,"
+   ],
+   [
+    5.98,
+    6.46,
+    " telefonimiz"
+   ],
+   [
+    6.46,
+    6.88,
+    " orqaliy,"
+   ]
+  ]
+ },
+ {
+  "start": 6.88,
+  "end": 9.84,
+  "text": "bunari sana basqara almimizi, agar remote control yok olmasi.",
+  "words": [
+   [
+    6.88,
+    7.12,
+    " bunari"
+   ],
+   [
+    7.12,
+    7.26,
+    " sana"
+   ],
+   [
+    7.26,
+    7.72,
+    " basqara"
+   ],
+   [
+    7.72,
+    8.28,
+    " almimizi,"
+   ],
+   [
+    8.4,
+    8.84,
+    " agar"
+   ],
+   [
+    8.84,
+    9.0,
+    " remote"
+   ],
+   [
+    9.0,
+    9.3,
+    " control"
+   ],
+   [
+    9.3,
+    9.52,
+    " yok"
+   ],
+   [
+    9.52,
+    9.84,
+    " olmasi."
+   ]
+  ]
+ }
+]

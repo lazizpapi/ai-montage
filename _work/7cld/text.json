@@ -1,0 +1,229 @@
+{
+"model": "whisper large-v3, corrected by hand",
+"sentences": [
+{
+"text": "Bu sizga nima foydasi tegishi mumkin? Bu shunaqa avtomatizatsiya.",
+"words": [
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "sizga",
+"shown": "sizga"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "foydasi",
+"shown": "foydasi"
+},
+{
+"w": "tegishi",
+"shown": "tegishi"
+},
+{
+"w": "mumkin",
+"shown": "mumkin"
+},
+{
+"w": "Bu",
+"shown": "Bu"
+},
+{
+"w": "shunaqa",
+"shown": "shunaqa"
+},
+{
+"w": "aftamatizatsiya",
+"shown": "avtomatizatsiya"
+}
+]
+},
+{
+"text": "Misol uchun, har kuni ertalab soat yettida mana mening kalendarimni tekshir degan mana shunaqa zadacha berib qoʻysam, yaʼni vazifa bersam,",
+"words": [
+{
+"w": "Misol",
+"shown": "Misol"
+},
+{
+"w": "uchun",
+"shown": "uchun"
+},
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "kuni",
+"shown": "kuni"
+},
+{
+"w": "ertalab",
+"shown": "ertalab"
+},
+{
+"w": "soat",
+"shown": "soat"
+},
+{
+"w": "yettida",
+"shown": "yettida"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "mani",
+"shown": "mening"
+},
+{
+"w": "kalendarimi",
+"shown": "kalendarimni"
+},
+{
+"w": "tekshir",
+"shown": "tekshir"
+},
+{
+"w": "degan",
+"shown": "degan"
+},
+{
+"w": "mana",
+"shown": "mana"
+},
+{
+"w": "shunaqa",
+"shown": "shunaqa"
+},
+{
+"w": "zadachi",
+"shown": "zadacha"
+},
+{
+"w": "berib",
+"shown": "berib"
+},
+{
+"w": "qoʻysam",
+"shown": "qoʻysam"
+},
+{
+"w": "yaʼni",
+"shown": "yaʼni"
+},
+{
+"w": "vazifa",
+"shown": "vazifa"
+},
+{
+"w": "bersam",
+"shown": "bersam"
+}
+]
+},
+{
+"text": "bu har kuni, nima, men uygʻonmasimdan Claude oʻzi avtomatik tarzda uygʻonib, kalendarimni tekshiradi.",
+"words": [
+{
+"w": "bu",
+"shown": "bu"
+},
+{
+"w": "har",
+"shown": "har"
+},
+{
+"w": "kuni",
+"shown": "kuni"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "men",
+"shown": "men"
+},
+{
+"w": "uygʻonmasimdan",
+"shown": "uygʻonmasimdan"
+},
+{
+"w": "klod",
+"shown": "Claude"
+},
+{
+"w": "oʻzi",
+"shown": "oʻzi"
+},
+{
+"w": "avtomatik",
+"shown": "avtomatik"
+},
+{
+"w": "tarzda",
+"shown": "tarzda"
+},
+{
+"w": "uygʻonib",
+"shown": "uygʻonib"
+},
+{
+"w": "kalendarimi",
+"shown": "kalendarimni"
+},
+{
+"w": "tekshiradi",
+"shown": "tekshiradi"
+}
+]
+},
+{
+"text": "Yaʼni nima ish qilishim kerak, bugun qanaqa qatilanlarim bor.",
+"words": [
+{
+"w": "Yaʼni",
+"shown": "Yaʼni"
+},
+{
+"w": "nima",
+"shown": "nima"
+},
+{
+"w": "ish",
+"shown": "ish"
+},
+{
+"w": "qilishim",
+"shown": "qilishim"
+},
+{
+"w": "gire",
+"shown": "kerak"
+},
+{
+"w": "bugun",
+"shown": "bugun"
+},
+{
+"w": "qanaqa",
+"shown": "qanaqa"
+},
+{
+"w": "qatilanlarim",
+"shown": "qatilanlarim"
+},
+{
+"w": "bor",
+"shown": "bor"
+}
+]
+}
+]
+}

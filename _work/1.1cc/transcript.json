@@ -1,0 +1,1197 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Bilasizmi, Claude sizning kompyuteringizni toʻliq boshqarib, uning ichidagi hamma fayllarni yoki ilovalarni ichiga kirib, tugmalarni bemalol bosa oladi.",
+   "start": 0.1,
+   "end": 6.841,
+   "words": [
+    {
+     "w": "Bilasizmi",
+     "start": 0.1,
+     "end": 0.44
+    },
+    {
+     "w": "klod",
+     "start": 0.5,
+     "end": 0.7
+    },
+    {
+     "w": "sizning",
+     "start": 0.74,
+     "end": 0.94
+    },
+    {
+     "w": "kompyuteringizni",
+     "start": 0.94,
+     "end": 1.48
+    },
+    {
+     "w": "toʻliq",
+     "start": 1.58,
+     "end": 1.86
+    },
+    {
+     "w": "boshqarib",
+     "start": 1.9,
+     "end": 2.36
+    },
+    {
+     "w": "uning",
+     "start": 2.52,
+     "end": 2.62
+    },
+    {
+     "w": "ichidagi",
+     "start": 2.62,
+     "end": 2.98
+    },
+    {
+     "w": "hamma",
+     "start": 3.0,
+     "end": 3.22
+    },
+    {
+     "w": "fayllarni",
+     "start": 3.3,
+     "end": 3.801
+    },
+    {
+     "w": "yoki",
+     "start": 3.881,
+     "end": 4.101
+    },
+    {
+     "w": "ilovalarni",
+     "start": 4.201,
+     "end": 4.541
+    },
+    {
+     "w": "ichiga",
+     "start": 4.621,
+     "end": 4.861
+    },
+    {
+     "w": "kirib",
+     "start": 4.921,
+     "end": 5.101
+    },
+    {
+     "w": "tugmalarni",
+     "start": 5.181,
+     "end": 5.721
+    },
+    {
+     "w": "bemalol",
+     "start": 5.861,
+     "end": 6.301
+    },
+    {
+     "w": "bosa",
+     "start": 6.341,
+     "end": 6.521
+    },
+    {
+     "w": "oladi",
+     "start": 6.581,
+     "end": 6.841
+    }
+   ]
+  },
+  {
+   "text": "Va bu darsimizda biz Computer Use, yaʼni Claude kompyuteringizni toʻliq boshqaradigan funksiya bilan tanishib oʻtamiz.",
+   "start": 7.041,
+   "end": 12.102,
+   "words": [
+    {
+     "w": "Va",
+     "start": 7.041,
+     "end": 7.101
+    },
+    {
+     "w": "bu",
+     "start": 7.141,
+     "end": 7.201
+    },
+    {
+     "w": "darsimizda",
+     "start": 7.241,
+     "end": 7.801
+    },
+    {
+     "w": "biz",
+     "start": 7.881,
+     "end": 8.001
+    },
+    {
+     "w": "kompyuter",
+     "start": 8.141,
+     "end": 8.561
+    },
+    {
+     "w": "yuz",
+     "start": 8.621,
+     "end": 8.781
+    },
+    {
+     "w": "yaʼni",
+     "start": 8.841,
+     "end": 9.001
+    },
+    {
+     "w": "klod",
+     "start": 9.101,
+     "end": 9.421
+    },
+    {
+     "w": "kompyuteringizni",
+     "start": 9.501,
+     "end": 10.021
+    },
+    {
+     "w": "toʻliq",
+     "start": 10.061,
+     "end": 10.321
+    },
+    {
+     "w": "boshqaradigan",
+     "start": 10.361,
+     "end": 10.882
+    },
+    {
+     "w": "funksiya",
+     "start": 10.922,
+     "end": 11.182
+    },
+    {
+     "w": "bilan",
+     "start": 11.202,
+     "end": 11.402
+    },
+    {
+     "w": "tanishib",
+     "start": 11.442,
+     "end": 11.742
+    },
+    {
+     "w": "oʻtamiz",
+     "start": 11.782,
+     "end": 12.102
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, bu funksiyaning oʻzi sizga qachon va qanaqa foydasi boʻladi?",
+   "start": 12.302,
+   "end": 14.922,
+   "words": [
+    {
+     "w": "Xoʻp",
+     "start": 12.302,
+     "end": 12.442
+    },
+    {
+     "w": "bu",
+     "start": 12.462,
+     "end": 12.542
+    },
+    {
+     "w": "funksiyaning",
+     "start": 12.602,
+     "end": 13.042
+    },
+    {
+     "w": "oʻzi",
+     "start": 13.062,
+     "end": 13.222
+    },
+    {
+     "w": "sizga",
+     "start": 13.282,
+     "end": 13.482
+    },
+    {
+     "w": "qachon",
+     "start": 13.522,
+     "end": 13.862
+    },
+    {
+     "w": "va",
+     "start": 13.922,
+     "end": 13.962
+    },
+    {
+     "w": "qanaqa",
+     "start": 14.022,
+     "end": 14.262
+    },
+    {
+     "w": "foydasi",
+     "start": 14.302,
+     "end": 14.622
+    },
+    {
+     "w": "boʻladi",
+     "start": 14.642,
+     "end": 14.922
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun, deylik, siz kompyuterdan koʻp holatlarda foydalanadigan odamsiz, kundalik sharoitda kompyuterga kirib, oʻzingizning ishingizni qaysidir bitta dasturda bajarasiz.",
+   "start": 15.502,
+   "end": 23.983,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 15.502,
+     "end": 15.742
+    },
+    {
+     "w": "uchun",
+     "start": 15.762,
+     "end": 15.922
+    },
+    {
+     "w": "deylik",
+     "start": 15.942,
+     "end": 16.162
+    },
+    {
+     "w": "siz",
+     "start": 16.202,
+     "end": 16.362
+    },
+    {
+     "w": "kompyuterdan",
+     "start": 16.462,
+     "end": 17.002
+    },
+    {
+     "w": "koʻp",
+     "start": 17.102,
+     "end": 17.282
+    },
+    {
+     "w": "holatlarda",
+     "start": 17.322,
+     "end": 17.762
+    },
+    {
+     "w": "foydalanadigan",
+     "start": 17.802,
+     "end": 18.483
+    },
+    {
+     "w": "odamsiz",
+     "start": 18.563,
+     "end": 19.003
+    },
+    {
+     "w": "kundalik",
+     "start": 19.083,
+     "end": 19.443
+    },
+    {
+     "w": "sharoitda",
+     "start": 19.483,
+     "end": 19.863
+    },
+    {
+     "w": "kompyuterga",
+     "start": 20.443,
+     "end": 20.863
+    },
+    {
+     "w": "kirib",
+     "start": 20.923,
+     "end": 21.143
+    },
+    {
+     "w": "oʻzingizning",
+     "start": 21.263,
+     "end": 21.643
+    },
+    {
+     "w": "ishingizni",
+     "start": 21.723,
+     "end": 22.103
+    },
+    {
+     "w": "qaysidir",
+     "start": 22.263,
+     "end": 22.563
+    },
+    {
+     "w": "bitta",
+     "start": 22.603,
+     "end": 22.763
+    },
+    {
+     "w": "dasturda",
+     "start": 22.803,
+     "end": 23.243
+    },
+    {
+     "w": "bajarasiz",
+     "start": 23.303,
+     "end": 23.983
+    }
+   ]
+  },
+  {
+   "text": "Va shu sababli sizda oʻsha dasturda qanaqadir bitta muammo chiqishi mumkin.",
+   "start": 24.143,
+   "end": 27.804,
+   "words": [
+    {
+     "w": "Va",
+     "start": 24.143,
+     "end": 24.203
+    },
+    {
+     "w": "shu",
+     "start": 24.303,
+     "end": 24.423
+    },
+    {
+     "w": "sababli",
+     "start": 24.583,
+     "end": 24.963
+    },
+    {
+     "w": "sizda",
+     "start": 25.043,
+     "end": 25.304
+    },
+    {
+     "w": "oʻsha",
+     "start": 25.364,
+     "end": 25.524
+    },
+    {
+     "w": "dasturda",
+     "start": 25.564,
+     "end": 25.984
+    },
+    {
+     "w": "qanaqadir",
+     "start": 26.044,
+     "end": 26.424
+    },
+    {
+     "w": "bitta",
+     "start": 26.464,
+     "end": 26.644
+    },
+    {
+     "w": "muammo",
+     "start": 26.704,
+     "end": 26.984
+    },
+    {
+     "w": "chiqishi",
+     "start": 27.124,
+     "end": 27.524
+    },
+    {
+     "w": "mumkin",
+     "start": 27.564,
+     "end": 27.804
+    }
+   ]
+  },
+  {
+   "text": "Deylik Premiere'da, Premiere Pro montajyorsiz, va Premiere Pro ilovasida sizda qanaqadir bitta muammo chiqdi.",
+   "start": 28.104,
+   "end": 33.145,
+   "words": [
+    {
+     "w": "Deylik",
+     "start": 28.104,
+     "end": 28.324
+    },
+    {
+     "w": "premyerda",
+     "start": 28.364,
+     "end": 28.824
+    },
+    {
+     "w": "premyer",
+     "start": 29.004,
+     "end": 29.264
+    },
+    {
+     "w": "pro",
+     "start": 29.324,
+     "end": 29.484
+    },
+    {
+     "w": "montajyorsiz",
+     "start": 29.724,
+     "end": 30.284
+    },
+    {
+     "w": "va",
+     "start": 30.324,
+     "end": 30.384
+    },
+    {
+     "w": "premyer",
+     "start": 30.444,
+     "end": 30.724
+    },
+    {
+     "w": "pro",
+     "start": 30.764,
+     "end": 30.904
+    },
+    {
+     "w": "ilovasida",
+     "start": 31.204,
+     "end": 31.684
+    },
+    {
+     "w": "sizda",
+     "start": 31.764,
+     "end": 31.924
+    },
+    {
+     "w": "qanaqadir",
+     "start": 31.964,
+     "end": 32.264
+    },
+    {
+     "w": "bitta",
+     "start": 32.304,
+     "end": 32.444
+    },
+    {
+     "w": "muammo",
+     "start": 32.485,
+     "end": 32.725
+    },
+    {
+     "w": "chiqdi",
+     "start": 32.765,
+     "end": 33.145
+    }
+   ]
+  },
+  {
+   "text": "Oʻshanaqa muammolarni biz koʻp holatlarda nima qilamiz?",
+   "start": 33.565,
+   "end": 35.985,
+   "words": [
+    {
+     "w": "Oʻshanaqa",
+     "start": 33.565,
+     "end": 33.885
+    },
+    {
+     "w": "muammolarni",
+     "start": 33.925,
+     "end": 34.445
+    },
+    {
+     "w": "biz",
+     "start": 34.505,
+     "end": 34.625
+    },
+    {
+     "w": "koʻp",
+     "start": 34.745,
+     "end": 34.885
+    },
+    {
+     "w": "holatlarda",
+     "start": 34.925,
+     "end": 35.405
+    },
+    {
+     "w": "nima",
+     "start": 35.465,
+     "end": 35.605
+    },
+    {
+     "w": "qilamiz",
+     "start": 35.645,
+     "end": 35.985
+    }
+   ]
+  },
+  {
+   "text": "Screenshot qilamiz-da, screenshot qilgandan keyin yoki YouTube'dan soʻraymiz-da, yoki oʻsha AI chatimizga beramiz-da,",
+   "start": 36.825,
+   "end": 43.326,
+   "words": [
+    {
+     "w": "skrinshot",
+     "start": 36.825,
+     "end": 37.205
+    },
+    {
+     "w": "qilamizda",
+     "start": 37.225,
+     "end": 37.785
+    },
+    {
+     "w": "skrinshot",
+     "start": 37.885,
+     "end": 38.245
+    },
+    {
+     "w": "qilgandan",
+     "start": 38.285,
+     "end": 38.765
+    },
+    {
+     "w": "keyin",
+     "start": 38.805,
+     "end": 39.025
+    },
+    {
+     "w": "yoki",
+     "start": 39.806,
+     "end": 40.006
+    },
+    {
+     "w": "yutubdan",
+     "start": 40.046,
+     "end": 40.386
+    },
+    {
+     "w": "soʻraymizda",
+     "start": 40.426,
+     "end": 40.786
+    },
+    {
+     "w": "yoki",
+     "start": 40.846,
+     "end": 41.066
+    },
+    {
+     "w": "oʻsha",
+     "start": 41.166,
+     "end": 41.366
+    },
+    {
+     "w": "eyay",
+     "start": 41.846,
+     "end": 42.106
+    },
+    {
+     "w": "chatimizga",
+     "start": 42.346,
+     "end": 42.846
+    },
+    {
+     "w": "beramizda",
+     "start": 42.906,
+     "end": 43.326
+    }
+   ]
+  },
+  {
+   "text": "mana shuni qanaqa toʻgʻrilash mumkin deb, oʻzimiz bittalab toʻgʻrilashga harakat qilamiz-da.",
+   "start": 43.626,
+   "end": 46.766,
+   "words": [
+    {
+     "w": "mana",
+     "start": 43.626,
+     "end": 43.766
+    },
+    {
+     "w": "shuni",
+     "start": 43.786,
+     "end": 43.926
+    },
+    {
+     "w": "qanaqa",
+     "start": 43.966,
+     "end": 44.186
+    },
+    {
+     "w": "toʻgʻrilash",
+     "start": 44.206,
+     "end": 44.506
+    },
+    {
+     "w": "mumkin",
+     "start": 44.526,
+     "end": 44.726
+    },
+    {
+     "w": "deb",
+     "start": 44.746,
+     "end": 44.866
+    },
+    {
+     "w": "oʻzimiz",
+     "start": 44.946,
+     "end": 45.206
+    },
+    {
+     "w": "bittalab",
+     "start": 45.326,
+     "end": 45.666
+    },
+    {
+     "w": "toʻgʻrilashga",
+     "start": 45.686,
+     "end": 46.086
+    },
+    {
+     "w": "harakat",
+     "start": 46.126,
+     "end": 46.386
+    },
+    {
+     "w": "qilamizda",
+     "start": 46.406,
+     "end": 46.766
+    }
+   ]
+  },
+  {
+   "text": "Yoki misol uchun siz targetolog boʻlasiz, yoki boshqa qanaqadir soha kasb egasi boʻlasiz, biror ilovadan foydalanasiz,",
+   "start": 47.127,
+   "end": 52.807,
+   "words": [
+    {
+     "w": "Yoki",
+     "start": 47.127,
+     "end": 47.287
+    },
+    {
+     "w": "misol",
+     "start": 47.327,
+     "end": 47.527
+    },
+    {
+     "w": "uchun",
+     "start": 47.567,
+     "end": 47.707
+    },
+    {
+     "w": "siz",
+     "start": 47.727,
+     "end": 47.847
+    },
+    {
+     "w": "targetolog",
+     "start": 47.887,
+     "end": 48.427
+    },
+    {
+     "w": "boʻlasiz",
+     "start": 48.467,
+     "end": 48.747
+    },
+    {
+     "w": "yoki",
+     "start": 48.787,
+     "end": 48.927
+    },
+    {
+     "w": "boshqa",
+     "start": 48.967,
+     "end": 49.207
+    },
+    {
+     "w": "qanaqadir",
+     "start": 49.247,
+     "end": 49.627
+    },
+    {
+     "w": "soha",
+     "start": 50.307,
+     "end": 50.547
+    },
+    {
+     "w": "kasb",
+     "start": 50.627,
+     "end": 50.867
+    },
+    {
+     "w": "egasi",
+     "start": 50.987,
+     "end": 51.247
+    },
+    {
+     "w": "boʻlasiz",
+     "start": 51.247,
+     "end": 51.727
+    },
+    {
+     "w": "biror",
+     "start": 51.747,
+     "end": 51.907
+    },
+    {
+     "w": "ilovadan",
+     "start": 51.947,
+     "end": 52.307
+    },
+    {
+     "w": "foydalanasiz",
+     "start": 52.327,
+     "end": 52.807
+    }
+   ]
+  },
+  {
+   "text": "misol uchun targetologlar Meta'dan foydalanib, oʻshatda ishlaydi.",
+   "start": 52.807,
+   "end": 56.028,
+   "words": [
+    {
+     "w": "misol",
+     "start": 52.807,
+     "end": 53.047
+    },
+    {
+     "w": "uchun",
+     "start": 53.067,
+     "end": 53.227
+    },
+    {
+     "w": "targetologlar",
+     "start": 53.527,
+     "end": 54.188
+    },
+    {
+     "w": "metadan",
+     "start": 54.308,
+     "end": 54.848
+    },
+    {
+     "w": "foydalanib",
+     "start": 54.908,
+     "end": 55.408
+    },
+    {
+     "w": "oʻshatda",
+     "start": 55.448,
+     "end": 55.688
+    },
+    {
+     "w": "ishlaydi",
+     "start": 55.708,
+     "end": 56.028
+    }
+   ]
+  },
+  {
+   "text": "Va oʻshatda qanaqadir xatolik boʻlganda, koʻp holatlarda ular screenshot qilib, sunʼiy intellektdan soʻraydi, yoki YouTube'dan soʻraydi.",
+   "start": 56.348,
+   "end": 61.929,
+   "words": [
+    {
+     "w": "Va",
+     "start": 56.348,
+     "end": 56.388
+    },
+    {
+     "w": "oʻshatda",
+     "start": 56.428,
+     "end": 56.668
+    },
+    {
+     "w": "qanaqadir",
+     "start": 56.708,
+     "end": 57.048
+    },
+    {
+     "w": "xatolik",
+     "start": 57.088,
+     "end": 57.448
+    },
+    {
+     "w": "boʻlganda",
+     "start": 57.568,
+     "end": 57.948
+    },
+    {
+     "w": "koʻp",
+     "start": 58.308,
+     "end": 58.448
+    },
+    {
+     "w": "holatlarda",
+     "start": 58.488,
+     "end": 58.968
+    },
+    {
+     "w": "ular",
+     "start": 59.068,
+     "end": 59.208
+    },
+    {
+     "w": "skrinshot",
+     "start": 59.248,
+     "end": 59.708
+    },
+    {
+     "w": "qilib",
+     "start": 59.768,
+     "end": 60.048
+    },
+    {
+     "w": "sunʼiy",
+     "start": 60.108,
+     "end": 60.288
+    },
+    {
+     "w": "intellektdan",
+     "start": 60.288,
+     "end": 60.668
+    },
+    {
+     "w": "soʻraydi",
+     "start": 60.708,
+     "end": 61.008
+    },
+    {
+     "w": "yoki",
+     "start": 61.048,
+     "end": 61.208
+    },
+    {
+     "w": "yutubdan",
+     "start": 61.248,
+     "end": 61.589
+    },
+    {
+     "w": "soʻraydi",
+     "start": 61.609,
+     "end": 61.929
+    }
+   ]
+  },
+  {
+   "text": "Va bu muammoni biz bitta Claude sunʼiy intellektini kompyuterimizni toʻliq boshqarishga qoʻyib berganimiz orqali yechsa boʻladi.",
+   "start": 62.869,
+   "end": 70.45,
+   "words": [
+    {
+     "w": "Va",
+     "start": 62.869,
+     "end": 62.929
+    },
+    {
+     "w": "bu",
+     "start": 63.029,
+     "end": 63.109
+    },
+    {
+     "w": "muammoni",
+     "start": 63.829,
+     "end": 64.229
+    },
+    {
+     "w": "biz",
+     "start": 64.289,
+     "end": 64.389
+    },
+    {
+     "w": "bitta",
+     "start": 64.489,
+     "end": 64.729
+    },
+    {
+     "w": "klod",
+     "start": 64.909,
+     "end": 65.129
+    },
+    {
+     "w": "sunʼiy",
+     "start": 65.169,
+     "end": 65.369
+    },
+    {
+     "w": "intellektini",
+     "start": 65.369,
+     "end": 65.869
+    },
+    {
+     "w": "kompyuterimizni",
+     "start": 65.949,
+     "end": 66.529
+    },
+    {
+     "w": "toʻliq",
+     "start": 66.849,
+     "end": 67.109
+    },
+    {
+     "w": "boshqarishga",
+     "start": 67.129,
+     "end": 67.629
+    },
+    {
+     "w": "qoʻyib",
+     "start": 68.169,
+     "end": 68.389
+    },
+    {
+     "w": "berganimiz",
+     "start": 68.409,
+     "end": 68.77
+    },
+    {
+     "w": "orqali",
+     "start": 69.03,
+     "end": 69.37
+    },
+    {
+     "w": "yechsa",
+     "start": 69.81,
+     "end": 70.09
+    },
+    {
+     "w": "boʻladi",
+     "start": 70.15,
+     "end": 70.45
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, oʻsha funksiyadan foydalanish uchun sizga birinchi navbatda u funksiyani oʻzingizning Claude'ingizdan yoqib olishingiz kerak, chunki u odatiy holatda oʻchiq turadi.",
+   "start": 70.63,
+   "end": 77.771,
+   "words": [
+    {
+     "w": "Xoʻp",
+     "start": 70.63,
+     "end": 70.77
+    },
+    {
+     "w": "oʻsha",
+     "start": 70.83,
+     "end": 70.97
+    },
+    {
+     "w": "funksiyadan",
+     "start": 71.05,
+     "end": 71.41
+    },
+    {
+     "w": "foydalanish",
+     "start": 71.43,
+     "end": 71.89
+    },
+    {
+     "w": "uchun",
+     "start": 71.89,
+     "end": 72.07
+    },
+    {
+     "w": "sizga",
+     "start": 72.11,
+     "end": 72.31
+    },
+    {
+     "w": "birinchi",
+     "start": 72.35,
+     "end": 72.67
+    },
+    {
+     "w": "navbatda",
+     "start": 72.71,
+     "end": 73.11
+    },
+    {
+     "w": "u",
+     "start": 73.27,
+     "end": 73.29
+    },
+    {
+     "w": "funksiyani",
+     "start": 73.35,
+     "end": 73.73
+    },
+    {
+     "w": "oʻzingizning",
+     "start": 73.77,
+     "end": 74.09
+    },
+    {
+     "w": "klodingizdan",
+     "start": 74.11,
+     "end": 74.67
+    },
+    {
+     "w": "yoqib",
+     "start": 74.73,
+     "end": 74.93
+    },
+    {
+     "w": "olishingiz",
+     "start": 74.95,
+     "end": 75.21
+    },
+    {
+     "w": "kerak",
+     "start": 75.21,
+     "end": 75.41
+    },
+    {
+     "w": "chunki",
+     "start": 75.43,
+     "end": 75.65
+    },
+    {
+     "w": "u",
+     "start": 75.73,
+     "end": 75.75
+    },
+    {
+     "w": "odatiy",
+     "start": 76.431,
+     "end": 76.711
+    },
+    {
+     "w": "holatda",
+     "start": 76.751,
+     "end": 77.131
+    },
+    {
+     "w": "oʻchiq",
+     "start": 77.231,
+     "end": 77.451
+    },
+    {
+     "w": "turadi",
+     "start": 77.471,
+     "end": 77.771
+    }
+   ]
+  },
+  {
+   "text": "Hozir man sizga birinchi ingliz tilidagi Claude'ni qanaqa yoqilishini koʻrsatsam, keyin rus tilidagini koʻrsatsam, chunki ikkalasining joylashuvi ikki xil.",
+   "start": 78.311,
+   "end": 84.292,
+   "words": [
+    {
+     "w": "Hozir",
+     "start": 78.311,
+     "end": 78.511
+    },
+    {
+     "w": "man",
+     "start": 78.511,
+     "end": 78.591
+    },
+    {
+     "w": "sizga",
+     "start": 78.611,
+     "end": 78.731
+    },
+    {
+     "w": "birinchi",
+     "start": 78.751,
+     "end": 78.991
+    },
+    {
+     "w": "ingliz",
+     "start": 79.191,
+     "end": 79.471
+    },
+    {
+     "w": "tilidagi",
+     "start": 79.551,
+     "end": 79.991
+    },
+    {
+     "w": "klodni",
+     "start": 80.051,
+     "end": 80.331
+    },
+    {
+     "w": "qanaqa",
+     "start": 80.371,
+     "end": 80.591
+    },
+    {
+     "w": "yoqilishini",
+     "start": 80.591,
+     "end": 80.931
+    },
+    {
+     "w": "koʻrsatsam",
+     "start": 80.951,
+     "end": 81.291
+    },
+    {
+     "w": "keyin",
+     "start": 81.331,
+     "end": 81.471
+    },
+    {
+     "w": "rus",
+     "start": 81.511,
+     "end": 81.631
+    },
+    {
+     "w": "tilidagini",
+     "start": 81.651,
+     "end": 82.071
+    },
+    {
+     "w": "koʻrsatsam",
+     "start": 82.111,
+     "end": 82.431
+    },
+    {
+     "w": "chunki",
+     "start": 82.471,
+     "end": 82.671
+    },
+    {
+     "w": "ikkalasining",
+     "start": 83.012,
+     "end": 83.552
+    },
+    {
+     "w": "joylashuvi",
+     "start": 83.572,
+     "end": 83.992
+    },
+    {
+     "w": "ikki",
+     "start": 84.012,
+     "end": 84.132
+    },
+    {
+     "w": "xil",
+     "start": 84.152,
+     "end": 84.292
+    }
+   ]
+  },
+  {
+   "text": "Hozir man sizga",
+   "start": 84.852,
+   "end": 85.252,
+   "words": [
+    {
+     "w": "Hozir",
+     "start": 84.852,
+     "end": 85.072
+    },
+    {
+     "w": "man",
+     "start": 85.072,
+     "end": 85.152
+    },
+    {
+     "w": "sizga",
+     "start": 85.152,
+     "end": 85.252
+    }
+   ]
+  }
+ ]
+}

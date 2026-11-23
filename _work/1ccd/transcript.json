@@ -1,0 +1,1871 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Claude deganda judayam koʻpchilikning xayoliga Claude Code keladi.",
+   "start": 0.08,
+   "end": 3.661,
+   "words": [
+    {
+     "w": "klod",
+     "start": 0.08,
+     "end": 0.38
+    },
+    {
+     "w": "deganda",
+     "start": 0.4,
+     "end": 0.8
+    },
+    {
+     "w": "judayam",
+     "start": 0.94,
+     "end": 1.32
+    },
+    {
+     "w": "koʻpchilikning",
+     "start": 1.42,
+     "end": 1.9
+    },
+    {
+     "w": "xayoliga",
+     "start": 1.9,
+     "end": 2.36
+    },
+    {
+     "w": "klod",
+     "start": 2.54,
+     "end": 2.88
+    },
+    {
+     "w": "kod",
+     "start": 3.02,
+     "end": 3.221
+    },
+    {
+     "w": "keladi",
+     "start": 3.301,
+     "end": 3.661
+    }
+   ]
+  },
+  {
+   "text": "Chunki Claude sunʼiy intellektini tanitgan funksiyam xuddi mana shu Claude Code.",
+   "start": 3.941,
+   "end": 7.521,
+   "words": [
+    {
+     "w": "Chunki",
+     "start": 3.941,
+     "end": 4.221
+    },
+    {
+     "w": "klod",
+     "start": 4.361,
+     "end": 4.601
+    },
+    {
+     "w": "suniy",
+     "start": 4.641,
+     "end": 4.821
+    },
+    {
+     "w": "intellektini",
+     "start": 4.821,
+     "end": 5.321
+    },
+    {
+     "w": "tanitgan",
+     "start": 5.401,
+     "end": 5.801
+    },
+    {
+     "w": "funksiyam",
+     "start": 5.841,
+     "end": 6.281
+    },
+    {
+     "w": "xuddi",
+     "start": 6.321,
+     "end": 6.501
+    },
+    {
+     "w": "mana",
+     "start": 6.541,
+     "end": 6.701
+    },
+    {
+     "w": "shu",
+     "start": 6.761,
+     "end": 6.861
+    },
+    {
+     "w": "klod",
+     "start": 6.981,
+     "end": 7.261
+    },
+    {
+     "w": "kod",
+     "start": 7.341,
+     "end": 7.521
+    }
+   ]
+  },
+  {
+   "text": "Bu videoni koʻrganingizdan soʻng, siz Claude Code bilan xuddi kalkulyatordan foydalanganday foydalanasiz.",
+   "start": 7.701,
+   "end": 12.582,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 7.701,
+     "end": 7.781
+    },
+    {
+     "w": "videoni",
+     "start": 7.841,
+     "end": 8.121
+    },
+    {
+     "w": "koʻrganingizdan",
+     "start": 8.141,
+     "end": 8.661
+    },
+    {
+     "w": "soʻng",
+     "start": 8.701,
+     "end": 8.921
+    },
+    {
+     "w": "siz",
+     "start": 9.021,
+     "end": 9.181
+    },
+    {
+     "w": "klod",
+     "start": 9.241,
+     "end": 9.462
+    },
+    {
+     "w": "kod",
+     "start": 9.522,
+     "end": 9.682
+    },
+    {
+     "w": "bilan",
+     "start": 9.722,
+     "end": 9.942
+    },
+    {
+     "w": "xuddi",
+     "start": 10.082,
+     "end": 10.442
+    },
+    {
+     "w": "kalkulyatordan",
+     "start": 10.502,
+     "end": 11.162
+    },
+    {
+     "w": "foydalanganday",
+     "start": 11.202,
+     "end": 11.902
+    },
+    {
+     "w": "foydalanasiz",
+     "start": 11.962,
+     "end": 12.582
+    }
+   ]
+  },
+  {
+   "text": "Chunki Claude Code'ni mana shu videoda toʻliq noldan oʻrganib chiqamiz,",
+   "start": 12.962,
+   "end": 16.383,
+   "words": [
+    {
+     "w": "Chunki",
+     "start": 12.962,
+     "end": 13.282
+    },
+    {
+     "w": "klod",
+     "start": 13.442,
+     "end": 13.682
+    },
+    {
+     "w": "kodni",
+     "start": 13.722,
+     "end": 14.022
+    },
+    {
+     "w": "mana",
+     "start": 14.142,
+     "end": 14.302
+    },
+    {
+     "w": "shu",
+     "start": 14.322,
+     "end": 14.402
+    },
+    {
+     "w": "videoda",
+     "start": 14.442,
+     "end": 14.822
+    },
+    {
+     "w": "toʻliq",
+     "start": 14.982,
+     "end": 15.322
+    },
+    {
+     "w": "noldan",
+     "start": 15.402,
+     "end": 15.703
+    },
+    {
+     "w": "oʻrganib",
+     "start": 15.763,
+     "end": 16.023
+    },
+    {
+     "w": "chiqamiz",
+     "start": 16.043,
+     "end": 16.383
+    }
+   ]
+  },
+  {
+   "text": "uning har bitta funksiyasini, ishlash yoʻllarini va oxirgi kunlarda chiqaradigan har bitta yangiliklarini ham birma-bir koʻrib chiqamiz.",
+   "start": 16.763,
+   "end": 22.844,
+   "words": [
+    {
+     "w": "uning",
+     "start": 16.763,
+     "end": 16.923
+    },
+    {
+     "w": "har",
+     "start": 16.943,
+     "end": 17.103
+    },
+    {
+     "w": "bitta",
+     "start": 17.143,
+     "end": 17.363
+    },
+    {
+     "w": "funksiyasini",
+     "start": 17.423,
+     "end": 17.943
+    },
+    {
+     "w": "ishlash",
+     "start": 18.023,
+     "end": 18.363
+    },
+    {
+     "w": "yoʻllarini",
+     "start": 18.423,
+     "end": 18.803
+    },
+    {
+     "w": "va",
+     "start": 18.863,
+     "end": 18.923
+    },
+    {
+     "w": "oxirgi",
+     "start": 19.083,
+     "end": 19.363
+    },
+    {
+     "w": "kunlarda",
+     "start": 19.423,
+     "end": 19.703
+    },
+    {
+     "w": "chiqaradigan",
+     "start": 19.763,
+     "end": 20.243
+    },
+    {
+     "w": "har",
+     "start": 20.283,
+     "end": 20.443
+    },
+    {
+     "w": "bitta",
+     "start": 20.483,
+     "end": 20.683
+    },
+    {
+     "w": "yangiliklarini",
+     "start": 20.743,
+     "end": 21.343
+    },
+    {
+     "w": "ham",
+     "start": 21.383,
+     "end": 21.523
+    },
+    {
+     "w": "birmabir",
+     "start": 21.824,
+     "end": 22.204
+    },
+    {
+     "w": "koʻrib",
+     "start": 22.264,
+     "end": 22.484
+    },
+    {
+     "w": "chiqamiz",
+     "start": 22.504,
+     "end": 22.844
+    }
+   ]
+  },
+  {
+   "text": "Bu video qiziq boʻlishiga men sizga garantiya beraman, shuning uchun videoni oxirigacha koʻring.",
+   "start": 23.284,
+   "end": 27.164,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 23.284,
+     "end": 23.344
+    },
+    {
+     "w": "video",
+     "start": 23.404,
+     "end": 23.584
+    },
+    {
+     "w": "qiziq",
+     "start": 23.644,
+     "end": 23.844
+    },
+    {
+     "w": "boʻlishiga",
+     "start": 23.904,
+     "end": 24.224
+    },
+    {
+     "w": "men",
+     "start": 24.264,
+     "end": 24.384
+    },
+    {
+     "w": "sizga",
+     "start": 24.424,
+     "end": 24.604
+    },
+    {
+     "w": "garantiya",
+     "start": 24.684,
+     "end": 25.004
+    },
+    {
+     "w": "beraman",
+     "start": 25.024,
+     "end": 25.344
+    },
+    {
+     "w": "shuning",
+     "start": 25.464,
+     "end": 25.684
+    },
+    {
+     "w": "uchun",
+     "start": 25.704,
+     "end": 25.924
+    },
+    {
+     "w": "videoni",
+     "start": 26.004,
+     "end": 26.324
+    },
+    {
+     "w": "oxirigacha",
+     "start": 26.464,
+     "end": 26.864
+    },
+    {
+     "w": "koʻring",
+     "start": 26.884,
+     "end": 27.164
+    }
+   ]
+  },
+  {
+   "text": "Biz oʻtgan darslarimizda ham Claude'ni oʻzi toʻliq oʻrganib chiqdik.",
+   "start": 27.464,
+   "end": 30.665,
+   "words": [
+    {
+     "w": "Biz",
+     "start": 27.464,
+     "end": 27.544
+    },
+    {
+     "w": "oʻtgan",
+     "start": 27.684,
+     "end": 27.945
+    },
+    {
+     "w": "darslarimizda",
+     "start": 27.985,
+     "end": 28.545
+    },
+    {
+     "w": "ham",
+     "start": 28.605,
+     "end": 28.705
+    },
+    {
+     "w": "klodni",
+     "start": 28.965,
+     "end": 29.425
+    },
+    {
+     "w": "oʻzi",
+     "start": 29.585,
+     "end": 29.745
+    },
+    {
+     "w": "toʻliq",
+     "start": 29.785,
+     "end": 30.005
+    },
+    {
+     "w": "oʻrganib",
+     "start": 30.045,
+     "end": 30.305
+    },
+    {
+     "w": "chiqdik",
+     "start": 30.325,
+     "end": 30.665
+    }
+   ]
+  },
+  {
+   "text": "Uning ichida nimalar bor, uni qanaqa qilib foydalanish kerak, skill'i nima, plugin'i nima, connector'i nima,",
+   "start": 30.765,
+   "end": 35.426,
+   "words": [
+    {
+     "w": "Uning",
+     "start": 30.765,
+     "end": 30.905
+    },
+    {
+     "w": "ichida",
+     "start": 30.905,
+     "end": 31.125
+    },
+    {
+     "w": "nimalar",
+     "start": 31.185,
+     "end": 31.505
+    },
+    {
+     "w": "bor",
+     "start": 31.525,
+     "end": 31.705
+    },
+    {
+     "w": "uni",
+     "start": 31.765,
+     "end": 31.885
+    },
+    {
+     "w": "qanaqa",
+     "start": 31.925,
+     "end": 32.145
+    },
+    {
+     "w": "qilib",
+     "start": 32.145,
+     "end": 32.265
+    },
+    {
+     "w": "foydalanish",
+     "start": 32.265,
+     "end": 32.665
+    },
+    {
+     "w": "kerak",
+     "start": 32.705,
+     "end": 32.905
+    },
+    {
+     "w": "skili",
+     "start": 33.245,
+     "end": 33.585
+    },
+    {
+     "w": "nima",
+     "start": 33.645,
+     "end": 33.825
+    },
+    {
+     "w": "plagini",
+     "start": 33.945,
+     "end": 34.386
+    },
+    {
+     "w": "nima",
+     "start": 34.446,
+     "end": 34.626
+    },
+    {
+     "w": "konnektori",
+     "start": 34.726,
+     "end": 35.226
+    },
+    {
+     "w": "nima",
+     "start": 35.246,
+     "end": 35.426
+    }
+   ]
+  },
+  {
+   "text": "har bitta funksiyasining ichiga birma-bir kirib, ularni oʻrganib chiqdik.",
+   "start": 35.766,
+   "end": 38.806,
+   "words": [
+    {
+     "w": "har",
+     "start": 35.766,
+     "end": 35.946
+    },
+    {
+     "w": "bitta",
+     "start": 35.986,
+     "end": 36.166
+    },
+    {
+     "w": "funksiyasining",
+     "start": 36.206,
+     "end": 36.726
+    },
+    {
+     "w": "ichiga",
+     "start": 36.766,
+     "end": 37.006
+    },
+    {
+     "w": "birmabir",
+     "start": 37.046,
+     "end": 37.386
+    },
+    {
+     "w": "kirib",
+     "start": 37.446,
+     "end": 37.666
+    },
+    {
+     "w": "ularni",
+     "start": 37.806,
+     "end": 38.086
+    },
+    {
+     "w": "oʻrganib",
+     "start": 38.206,
+     "end": 38.526
+    },
+    {
+     "w": "chiqdik",
+     "start": 38.546,
+     "end": 38.806
+    }
+   ]
+  },
+  {
+   "text": "Endi, hozirgi darsimizda esa, oʻsha Claude degan sunʼiy intellektga yana bitta degan termin qoʻshiladi, va u termin Code.",
+   "start": 39.206,
+   "end": 45.947,
+   "words": [
+    {
+     "w": "Endi",
+     "start": 39.206,
+     "end": 39.446
+    },
+    {
+     "w": "hozirgi",
+     "start": 39.826,
+     "end": 40.206
+    },
+    {
+     "w": "darsimizda",
+     "start": 40.246,
+     "end": 40.667
+    },
+    {
+     "w": "esa",
+     "start": 40.707,
+     "end": 40.807
+    },
+    {
+     "w": "oʻsha",
+     "start": 40.907,
+     "end": 41.067
+    },
+    {
+     "w": "klod",
+     "start": 41.147,
+     "end": 41.467
+    },
+    {
+     "w": "degan",
+     "start": 41.627,
+     "end": 41.887
+    },
+    {
+     "w": "suniy",
+     "start": 42.147,
+     "end": 42.347
+    },
+    {
+     "w": "intellektga",
+     "start": 42.347,
+     "end": 42.767
+    },
+    {
+     "w": "yana",
+     "start": 42.847,
+     "end": 43.007
+    },
+    {
+     "w": "bitta",
+     "start": 43.047,
+     "end": 43.167
+    },
+    {
+     "w": "degan",
+     "start": 43.227,
+     "end": 43.467
+    },
+    {
+     "w": "termin",
+     "start": 43.487,
+     "end": 43.787
+    },
+    {
+     "w": "qoʻshiladi",
+     "start": 44.207,
+     "end": 44.647
+    },
+    {
+     "w": "va",
+     "start": 44.687,
+     "end": 44.767
+    },
+    {
+     "w": "u",
+     "start": 44.907,
+     "end": 44.927
+    },
+    {
+     "w": "termin",
+     "start": 45.087,
+     "end": 45.407
+    },
+    {
+     "w": "kod",
+     "start": 45.707,
+     "end": 45.947
+    }
+   ]
+  },
+  {
+   "text": "Yaʼni, biz oʻzi bugun oʻrganadigan, va keyingi darslarimizda ham koʻproq ichiga kirib oʻrganadigan funksiyamiz bu Claude Code boʻladi.",
+   "start": 46.347,
+   "end": 52.769,
+   "words": [
+    {
+     "w": "yani",
+     "start": 46.347,
+     "end": 46.528
+    },
+    {
+     "w": "biz",
+     "start": 46.588,
+     "end": 46.668
+    },
+    {
+     "w": "oʻzi",
+     "start": 46.948,
+     "end": 47.128
+    },
+    {
+     "w": "bugun",
+     "start": 47.248,
+     "end": 47.448
+    },
+    {
+     "w": "oʻrganadigan",
+     "start": 47.508,
+     "end": 48.088
+    },
+    {
+     "w": "va",
+     "start": 48.148,
+     "end": 48.188
+    },
+    {
+     "w": "keyingi",
+     "start": 48.268,
+     "end": 48.508
+    },
+    {
+     "w": "darslarimizda",
+     "start": 48.528,
+     "end": 49.108
+    },
+    {
+     "w": "ham",
+     "start": 49.148,
+     "end": 49.228
+    },
+    {
+     "w": "koʻproq",
+     "start": 49.268,
+     "end": 49.588
+    },
+    {
+     "w": "ichiga",
+     "start": 49.668,
+     "end": 49.868
+    },
+    {
+     "w": "kirib",
+     "start": 49.928,
+     "end": 50.088
+    },
+    {
+     "w": "oʻrganadigan",
+     "start": 50.128,
+     "end": 50.628
+    },
+    {
+     "w": "funksiyamiz",
+     "start": 50.668,
+     "end": 51.068
+    },
+    {
+     "w": "bu",
+     "start": 51.528,
+     "end": 51.588
+    },
+    {
+     "w": "klod",
+     "start": 51.768,
+     "end": 52.068
+    },
+    {
+     "w": "kod",
+     "start": 52.168,
+     "end": 52.368
+    },
+    {
+     "w": "boʻladi",
+     "start": 52.448,
+     "end": 52.769
+    }
+   ]
+  },
+  {
+   "text": "Xoʻp, Code deganda judayam koʻpchilikning xayoliga dasturlash, IT keladi,",
+   "start": 52.989,
+   "end": 56.969,
+   "words": [
+    {
+     "w": "Xoʻp",
+     "start": 52.989,
+     "end": 53.149
+    },
+    {
+     "w": "kod",
+     "start": 53.249,
+     "end": 53.429
+    },
+    {
+     "w": "deganda",
+     "start": 53.469,
+     "end": 53.749
+    },
+    {
+     "w": "judayam",
+     "start": 53.809,
+     "end": 54.089
+    },
+    {
+     "w": "koʻpchilikning",
+     "start": 54.149,
+     "end": 54.649
+    },
+    {
+     "w": "xayoliga",
+     "start": 54.649,
+     "end": 55.129
+    },
+    {
+     "w": "dasturlash",
+     "start": 55.349,
+     "end": 56.089
+    },
+    {
+     "w": "ayti",
+     "start": 56.229,
+     "end": 56.489
+    },
+    {
+     "w": "keladi",
+     "start": 56.609,
+     "end": 56.969
+    }
+   ]
+  },
+  {
+   "text": "lekin biz kursimizda umuman hech qanaqa kod yozishni oʻrganmaymiz,",
+   "start": 57.249,
+   "end": 60.13,
+   "words": [
+    {
+     "w": "lekin",
+     "start": 57.249,
+     "end": 57.549
+    },
+    {
+     "w": "biz",
+     "start": 57.669,
+     "end": 57.769
+    },
+    {
+     "w": "kursimizda",
+     "start": 57.889,
+     "end": 58.309
+    },
+    {
+     "w": "umuman",
+     "start": 58.369,
+     "end": 58.629
+    },
+    {
+     "w": "hech",
+     "start": 58.629,
+     "end": 58.749
+    },
+    {
+     "w": "qanaqa",
+     "start": 58.769,
+     "end": 58.99
+    },
+    {
+     "w": "kod",
+     "start": 59.05,
+     "end": 59.21
+    },
+    {
+     "w": "yozishni",
+     "start": 59.25,
+     "end": 59.51
+    },
+    {
+     "w": "oʻrganmaymiz",
+     "start": 59.59,
+     "end": 60.13
+    }
+   ]
+  },
+  {
+   "text": "balki oʻsha kodlarni Claude yozadi, va oʻsha kodlarni qanaqa qilib toʻgʻri yozdirishni biz oʻrganamiz desak ham boʻladi.",
+   "start": 60.53,
+   "end": 66.231,
+   "words": [
+    {
+     "w": "balki",
+     "start": 60.53,
+     "end": 60.83
+    },
+    {
+     "w": "oʻsha",
+     "start": 60.97,
+     "end": 61.13
+    },
+    {
+     "w": "kodlarni",
+     "start": 61.19,
+     "end": 61.55
+    },
+    {
+     "w": "klod",
+     "start": 61.65,
+     "end": 61.91
+    },
+    {
+     "w": "yozadi",
+     "start": 61.95,
+     "end": 62.25
+    },
+    {
+     "w": "va",
+     "start": 62.31,
+     "end": 62.37
+    },
+    {
+     "w": "oʻsha",
+     "start": 62.75,
+     "end": 62.91
+    },
+    {
+     "w": "kodlarni",
+     "start": 62.97,
+     "end": 63.31
+    },
+    {
+     "w": "qanaqa",
+     "start": 63.37,
+     "end": 63.57
+    },
+    {
+     "w": "qilib",
+     "start": 63.57,
+     "end": 63.69
+    },
+    {
+     "w": "toʻgʻri",
+     "start": 63.71,
+     "end": 63.93
+    },
+    {
+     "w": "yozdirishni",
+     "start": 63.97,
+     "end": 64.51
+    },
+    {
+     "w": "biz",
+     "start": 64.79,
+     "end": 64.91
+    },
+    {
+     "w": "oʻrganamiz",
+     "start": 65.171,
+     "end": 65.611
+    },
+    {
+     "w": "desak",
+     "start": 65.691,
+     "end": 65.791
+    },
+    {
+     "w": "ham",
+     "start": 65.791,
+     "end": 65.911
+    },
+    {
+     "w": "boʻladi",
+     "start": 65.951,
+     "end": 66.231
+    }
+   ]
+  },
+  {
+   "text": "Chunki biz oʻsha kodlar orqali oʻzimizning agentlarimizni yarata olishimiz mumkin, oʻzimizning shaxsiy assistentlarimizni xuddi shu kodlar orqali yasaymiz,",
+   "start": 66.511,
+   "end": 74.412,
+   "words": [
+    {
+     "w": "Chunki",
+     "start": 66.511,
+     "end": 66.751
+    },
+    {
+     "w": "biz",
+     "start": 66.811,
+     "end": 66.911
+    },
+    {
+     "w": "oʻsha",
+     "start": 67.011,
+     "end": 67.151
+    },
+    {
+     "w": "kodlar",
+     "start": 67.211,
+     "end": 67.511
+    },
+    {
+     "w": "orqali",
+     "start": 67.591,
+     "end": 67.971
+    },
+    {
+     "w": "oʻzimizning",
+     "start": 68.091,
+     "end": 68.551
+    },
+    {
+     "w": "agentlarimizni",
+     "start": 69.091,
+     "end": 69.591
+    },
+    {
+     "w": "yarata",
+     "start": 69.591,
+     "end": 69.711
+    },
+    {
+     "w": "olishimiz",
+     "start": 69.751,
+     "end": 70.071
+    },
+    {
+     "w": "mumkin",
+     "start": 70.131,
+     "end": 70.391
+    },
+    {
+     "w": "oʻzimizning",
+     "start": 70.491,
+     "end": 71.011
+    },
+    {
+     "w": "shaxsiy",
+     "start": 71.191,
+     "end": 71.512
+    },
+    {
+     "w": "assistentlarimizni",
+     "start": 71.612,
+     "end": 72.452
+    },
+    {
+     "w": "xuddi",
+     "start": 72.832,
+     "end": 73.012
+    },
+    {
+     "w": "shu",
+     "start": 73.052,
+     "end": 73.132
+    },
+    {
+     "w": "kodlar",
+     "start": 73.172,
+     "end": 73.432
+    },
+    {
+     "w": "orqali",
+     "start": 73.452,
+     "end": 73.812
+    },
+    {
+     "w": "yasaymiz",
+     "start": 73.992,
+     "end": 74.412
+    }
+   ]
+  },
+  {
+   "text": "lekin biz u kodlarni tushunishimiz ham kerakmas,",
+   "start": 75.152,
+   "end": 77.152,
+   "words": [
+    {
+     "w": "lekin",
+     "start": 75.152,
+     "end": 75.352
+    },
+    {
+     "w": "biz",
+     "start": 75.392,
+     "end": 75.452
+    },
+    {
+     "w": "u",
+     "start": 75.532,
+     "end": 75.552
+    },
+    {
+     "w": "kodlarni",
+     "start": 75.612,
+     "end": 75.932
+    },
+    {
+     "w": "tushunishimiz",
+     "start": 75.932,
+     "end": 76.372
+    },
+    {
+     "w": "ham",
+     "start": 76.412,
+     "end": 76.632
+    },
+    {
+     "w": "kerakmas",
+     "start": 76.712,
+     "end": 77.152
+    }
+   ]
+  },
+  {
+   "text": "va u narsalar judayam oddiy boʻladi, darslarni kuzatib borsangiz, hammasini tushunasiz.",
+   "start": 77.272,
+   "end": 81.793,
+   "words": [
+    {
+     "w": "va",
+     "start": 77.272,
+     "end": 77.332
+    },
+    {
+     "w": "u",
+     "start": 77.533,
+     "end": 77.553
+    },
+    {
+     "w": "narsalar",
+     "start": 77.593,
+     "end": 77.933
+    },
+    {
+     "w": "judayam",
+     "start": 77.953,
+     "end": 78.233
+    },
+    {
+     "w": "oddiy",
+     "start": 78.613,
+     "end": 78.813
+    },
+    {
+     "w": "boʻladi",
+     "start": 78.853,
+     "end": 79.193
+    },
+    {
+     "w": "darslarni",
+     "start": 79.473,
+     "end": 79.913
+    },
+    {
+     "w": "kuzatib",
+     "start": 80.033,
+     "end": 80.373
+    },
+    {
+     "w": "borsangiz",
+     "start": 80.413,
+     "end": 80.733
+    },
+    {
+     "w": "hammasini",
+     "start": 80.973,
+     "end": 81.353
+    },
+    {
+     "w": "tushunasiz",
+     "start": 81.353,
+     "end": 81.793
+    }
+   ]
+  },
+  {
+   "text": "Okey, oʻzi Claude Code'ni ishlatishning uch xil yoʻli bor.",
+   "start": 81.893,
+   "end": 84.174,
+   "words": [
+    {
+     "w": "okey",
+     "start": 81.893,
+     "end": 82.093
+    },
+    {
+     "w": "oʻzi",
+     "start": 82.153,
+     "end": 82.333
+    },
+    {
+     "w": "klod",
+     "start": 82.453,
+     "end": 82.693
+    },
+    {
+     "w": "kodni",
+     "start": 82.733,
+     "end": 82.993
+    },
+    {
+     "w": "ishlatishning",
+     "start": 83.053,
+     "end": 83.473
+    },
+    {
+     "w": "uch",
+     "start": 83.513,
+     "end": 83.613
+    },
+    {
+     "w": "xil",
+     "start": 83.654,
+     "end": 83.754
+    },
+    {
+     "w": "yoʻli",
+     "start": 83.794,
+     "end": 83.994
+    },
+    {
+     "w": "bor",
+     "start": 84.014,
+     "end": 84.174
+    }
+   ]
+  },
+  {
+   "text": "Birinchisi bu Claude'ning oʻzi ilovasi orqali.",
+   "start": 84.274,
+   "end": 86.434,
+   "words": [
+    {
+     "w": "Birinchisi",
+     "start": 84.274,
+     "end": 84.634
+    },
+    {
+     "w": "bu",
+     "start": 84.674,
+     "end": 84.754
+    },
+    {
+     "w": "klodning",
+     "start": 84.894,
+     "end": 85.334
+    },
+    {
+     "w": "oʻzi",
+     "start": 85.434,
+     "end": 85.594
+    },
+    {
+     "w": "ilovasi",
+     "start": 85.774,
+     "end": 86.114
+    },
+    {
+     "w": "orqali",
+     "start": 86.154,
+     "end": 86.434
+    }
+   ]
+  },
+  {
+   "text": "Biz oʻtgan darslarimizda ham oʻsha Claude ilovasini yuklab olgandik,",
+   "start": 86.494,
+   "end": 89.194,
+   "words": [
+    {
+     "w": "Biz",
+     "start": 86.494,
+     "end": 86.614
+    },
+    {
+     "w": "oʻtgan",
+     "start": 86.814,
+     "end": 87.014
+    },
+    {
+     "w": "darslarimizda",
+     "start": 87.054,
+     "end": 87.574
+    },
+    {
+     "w": "ham",
+     "start": 87.614,
+     "end": 87.674
+    },
+    {
+     "w": "oʻsha",
+     "start": 87.714,
+     "end": 87.854
+    },
+    {
+     "w": "klod",
+     "start": 87.894,
+     "end": 88.094
+    },
+    {
+     "w": "ilovasini",
+     "start": 88.134,
+     "end": 88.474
+    },
+    {
+     "w": "yuklab",
+     "start": 88.494,
+     "end": 88.774
+    },
+    {
+     "w": "olgandik",
+     "start": 88.794,
+     "end": 89.194
+    }
+   ]
+  },
+  {
+   "text": "va oʻsha yerda, tepadagi burchak qismidagi Code degan funksiyasini, oʻsha icon'ini bosish orqali biz Claude Code'imizni ochishimiz mumkin.",
+   "start": 89.514,
+   "end": 96.476,
+   "words": [
+    {
+     "w": "va",
+     "start": 89.514,
+     "end": 89.574
+    },
+    {
+     "w": "oʻsha",
+     "start": 89.855,
+     "end": 90.055
+    },
+    {
+     "w": "yerda",
+     "start": 90.055,
+     "end": 90.235
+    },
+    {
+     "w": "tepadagi",
+     "start": 90.395,
+     "end": 90.795
+    },
+    {
+     "w": "burchak",
+     "start": 90.835,
+     "end": 91.115
+    },
+    {
+     "w": "qismidagi",
+     "start": 91.155,
+     "end": 91.655
+    },
+    {
+     "w": "kod",
+     "start": 91.815,
+     "end": 91.995
+    },
+    {
+     "w": "degan",
+     "start": 92.055,
+     "end": 92.295
+    },
+    {
+     "w": "funksiyasini",
+     "start": 92.375,
+     "end": 92.875
+    },
+    {
+     "w": "oʻsha",
+     "start": 92.935,
+     "end": 93.455
+    },
+    {
+     "w": "ikonini",
+     "start": 93.495,
+     "end": 93.775
+    },
+    {
+     "w": "bosish",
+     "start": 93.835,
+     "end": 94.075
+    },
+    {
+     "w": "orqali",
+     "start": 94.135,
+     "end": 94.415
+    },
+    {
+     "w": "biz",
+     "start": 94.495,
+     "end": 94.595
+    },
+    {
+     "w": "klod",
+     "start": 94.955,
+     "end": 95.235
+    },
+    {
+     "w": "kodimizni",
+     "start": 95.295,
+     "end": 95.775
+    },
+    {
+     "w": "ochishimiz",
+     "start": 95.835,
+     "end": 96.116
+    },
+    {
+     "w": "mumkin",
+     "start": 96.216,
+     "end": 96.476
+    }
+   ]
+  },
+  {
+   "text": "Va yana ikki xil yoʻli bor.",
+   "start": 96.856,
+   "end": 98.176,
+   "words": [
+    {
+     "w": "Va",
+     "start": 96.856,
+     "end": 96.936
+    },
+    {
+     "w": "yana",
+     "start": 97.116,
+     "end": 97.296
+    },
+    {
+     "w": "ikki",
+     "start": 97.376,
+     "end": 97.516
+    },
+    {
+     "w": "xil",
+     "start": 97.536,
+     "end": 97.676
+    },
+    {
+     "w": "yoʻli",
+     "start": 97.736,
+     "end": 97.936
+    },
+    {
+     "w": "bor",
+     "start": 97.976,
+     "end": 98.176
+    }
+   ]
+  },
+  {
+   "text": "Birinchisi bu terminal orqali, yaʼni CLI deyiladi.",
+   "start": 98.276,
+   "end": 100.856,
+   "words": [
+    {
+     "w": "Birinchisi",
+     "start": 98.276,
+     "end": 98.636
+    },
+    {
+     "w": "bu",
+     "start": 98.656,
+     "end": 98.716
+    },
+    {
+     "w": "terminal",
+     "start": 98.816,
+     "end": 99.276
+    },
+    {
+     "w": "orqali",
+     "start": 99.356,
+     "end": 99.696
+    },
+    {
+     "w": "yani",
+     "start": 99.796,
+     "end": 99.976
+    },
+    {
+     "w": "si",
+     "start": 100.076,
+     "end": 100.156
+    },
+    {
+     "w": "el",
+     "start": 100.236,
+     "end": 100.316
+    },
+    {
+     "w": "ay",
+     "start": 100.376,
+     "end": 100.456
+    },
+    {
+     "w": "deyiladi",
+     "start": 100.476,
+     "end": 100.856
+    }
+   ]
+  },
+  {
+   "text": "Bu sizning kompyuteringizga toʻliq oʻrnatiladi,",
+   "start": 101.216,
+   "end": 103.497,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 101.216,
+     "end": 101.276
+    },
+    {
+     "w": "sizning",
+     "start": 101.416,
+     "end": 101.736
+    },
+    {
+     "w": "kompyuteringizga",
+     "start": 101.756,
+     "end": 102.397
+    },
+    {
+     "w": "toʻliq",
+     "start": 102.557,
+     "end": 102.837
+    },
+    {
+     "w": "oʻrnatiladi",
+     "start": 102.917,
+     "end": 103.497
+    }
+   ]
+  },
+  {
+   "text": "va oʻsha Claude oʻzi sizning kompyuteringizga oʻrnatilib, oʻsha terminal orqali siz Claude Code'ni boshqarsangiz boʻladi.",
+   "start": 104.357,
+   "end": 109.498,
+   "words": [
+    {
+     "w": "va",
+     "start": 104.357,
+     "end": 104.437
+    },
+    {
+     "w": "oʻsha",
+     "start": 104.637,
+     "end": 104.777
+    },
+    {
+     "w": "klod",
+     "start": 104.837,
+     "end": 105.097
+    },
+    {
+     "w": "oʻzi",
+     "start": 105.177,
+     "end": 105.357
+    },
+    {
+     "w": "sizning",
+     "start": 105.417,
+     "end": 105.617
+    },
+    {
+     "w": "kompyuteringizga",
+     "start": 105.617,
+     "end": 106.077
+    },
+    {
+     "w": "oʻrnatilib",
+     "start": 106.137,
+     "end": 106.597
+    },
+    {
+     "w": "oʻsha",
+     "start": 106.657,
+     "end": 106.797
+    },
+    {
+     "w": "terminal",
+     "start": 106.837,
+     "end": 107.217
+    },
+    {
+     "w": "orqali",
+     "start": 107.277,
+     "end": 107.557
+    },
+    {
+     "w": "siz",
+     "start": 107.857,
+     "end": 107.997
+    },
+    {
+     "w": "klod",
+     "start": 108.097,
+     "end": 108.357
+    },
+    {
+     "w": "kodni",
+     "start": 108.398,
+     "end": 108.678
+    },
+    {
+     "w": "boshqarsangiz",
+     "start": 108.718,
+     "end": 109.178
+    },
+    {
+     "w": "boʻladi",
+     "start": 109.218,
+     "end": 109.498
+    }
+   ]
+  },
+  {
+   "text": "Va uchinchi yoʻli bu IDE'da extension orqali, u VS Code yoki Antigravity extension'i boʻlishi mumkin.",
+   "start": 109.838,
+   "end": 115.499,
+   "words": [
+    {
+     "w": "Va",
+     "start": 109.838,
+     "end": 109.878
+    },
+    {
+     "w": "uchinchi",
+     "start": 109.998,
+     "end": 110.298
+    },
+    {
+     "w": "yoʻli",
+     "start": 110.338,
+     "end": 110.538
+    },
+    {
+     "w": "bu",
+     "start": 110.598,
+     "end": 110.678
+    },
+    {
+     "w": "ay",
+     "start": 110.858,
+     "end": 110.978
+    },
+    {
+     "w": "di",
+     "start": 111.018,
+     "end": 111.138
+    },
+    {
+     "w": "ida",
+     "start": 111.238,
+     "end": 111.418
+    },
+    {
+     "w": "ekstenshn",
+     "start": 111.618,
+     "end": 112.058
+    },
+    {
+     "w": "orqali",
+     "start": 112.358,
+     "end": 112.678
+    },
+    {
+     "w": "u",
+     "start": 112.878,
+     "end": 112.898
+    },
+    {
+     "w": "vi",
+     "start": 113.058,
+     "end": 113.138
+    },
+    {
+     "w": "es",
+     "start": 113.218,
+     "end": 113.318
+    },
+    {
+     "w": "kod",
+     "start": 113.378,
+     "end": 113.558
+    },
+    {
+     "w": "yoki",
+     "start": 113.598,
+     "end": 113.798
+    },
+    {
+     "w": "antigraviti",
+     "start": 113.898,
+     "end": 114.418
+    },
+    {
+     "w": "ekstenshni",
+     "start": 114.478,
+     "end": 114.939
+    },
+    {
+     "w": "boʻlishi",
+     "start": 114.979,
+     "end": 115.199
+    },
+    {
+     "w": "mumkin",
+     "start": 115.239,
+     "end": 115.499
+    }
+   ]
+  },
+  {
+   "text": "Unda biz qolgan ikki xil yoʻlini keyingi darsimizda koʻrib, ustanovka qilib, sizga koʻrsatib beraman, toʻliqroq.",
+   "start": 115.939,
+   "end": 121.7,
+   "words": [
+    {
+     "w": "Unda",
+     "start": 115.939,
+     "end": 116.079
+    },
+    {
+     "w": "biz",
+     "start": 116.219,
+     "end": 116.339
+    },
+    {
+     "w": "qolgan",
+     "start": 116.699,
+     "end": 116.979
+    },
+    {
+     "w": "ikki",
+     "start": 117.099,
+     "end": 117.239
+    },
+    {
+     "w": "xil",
+     "start": 117.259,
+     "end": 117.379
+    },
+    {
+     "w": "yoʻlini",
+     "start": 117.439,
+     "end": 117.799
+    },
+    {
+     "w": "keyingi",
+     "start": 117.999,
+     "end": 118.259
+    },
+    {
+     "w": "darsimizda",
+     "start": 118.299,
+     "end": 118.859
+    },
+    {
+     "w": "koʻrib",
+     "start": 118.939,
+     "end": 119.199
+    },
+    {
+     "w": "ustanovka",
+     "start": 119.239,
+     "end": 119.619
+    },
+    {
+     "w": "qilib",
+     "start": 119.659,
+     "end": 119.859
+    },
+    {
+     "w": "sizga",
+     "start": 119.959,
+     "end": 120.159
+    },
+    {
+     "w": "koʻrsatib",
+     "start": 120.219,
+     "end": 120.479
+    },
+    {
+     "w": "beraman",
+     "start": 120.519,
+     "end": 120.88
+    },
+    {
+     "w": "toʻliqroq",
+     "start": 121.2,
+     "end": 121.7
+    }
+   ]
+  },
+  {
+   "text": "Lekin bugun keling, biz Claude Code'ni oʻzi ilovasidan, yaʼni Claude ilovasidan ishlatib koʻramiz.",
+   "start": 121.98,
+   "end": 127.081,
+   "words": [
+    {
+     "w": "Lekin",
+     "start": 121.98,
+     "end": 122.18
+    },
+    {
+     "w": "bugun",
+     "start": 122.22,
+     "end": 122.44
+    },
+    {
+     "w": "keling",
+     "start": 122.48,
+     "end": 122.76
+    },
+    {
+     "w": "biz",
+     "start": 122.78,
+     "end": 122.9
+    },
+    {
+     "w": "klod",
+     "start": 123.12,
+     "end": 123.38
+    },
+    {
+     "w": "kodni",
+     "start": 123.44,
+     "end": 123.76
+    },
+    {
+     "w": "oʻzi",
+     "start": 123.96,
+     "end": 124.1
+    },
+    {
+     "w": "ilovasidan",
+     "start": 124.38,
+     "end": 124.9
+    },
+    {
+     "w": "yani",
+     "start": 124.94,
+     "end": 125.08
+    },
+    {
+     "w": "klod",
+     "start": 125.16,
+     "end": 125.38
+    },
+    {
+     "w": "ilovasidan",
+     "start": 125.48,
+     "end": 126.06
+    },
+    {
+     "w": "ishlatib",
+     "start": 126.38,
+     "end": 126.72
+    },
+    {
+     "w": "koʻramiz",
+     "start": 126.74,
+     "end": 127.081
+    }
+   ]
+  }
+ ]
+}

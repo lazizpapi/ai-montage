@@ -1,0 +1,16 @@
+[cld_heavy] waiting: 4ccd holds the GPU lock since 21:04:32 (../../.venv-win/Scripts/python whisper_segments.py audio16k.wav whisper.json)
+[cld_heavy] waiting: 4ccd holds the GPU lock since 21:04:45 (../../.venv-win/Scripts/python whisper_prompted.py audio16k.wav whisper_p.json)
+[cld_heavy] waiting: 4ccd holds the GPU lock since 21:04:52 (../../.venv-win/Scripts/python whisper_lang.py audio16k.wav)
+[cld_heavy] waiting: 6ccd holds the GPU lock since 21:05:25 (../../.venv-win/Scripts/python whisper_segments.py audio16k.wav whisper.json)
+[cld_heavy] waiting: 6ccd holds the GPU lock since 21:05:38 (../../.venv-win/Scripts/python whisper_prompted.py audio16k.wav whisper_p.json)
+[cld_heavy] lock taken by 3ccd
+== ru
+Таким@0.00 образом,@0.22 если@0.28 у@0.54 нас@0.62 есть@0.64 дискомпьютер,@0.64 то@1.14 мы@1.32 можем@1.38 выбрать@2.00 другой@4.04 компьютер@4.04 или@5.66 телефон,@5.74 если@6.68 у@7.04 нас@7.28 нет@8.90 ремонта.@8.90
+== tr
+Bu@0.00 arada@0.08 biz@0.18 eğer@0.28 disk@0.58 kompüter@0.68 ürünümüzü@1.02 bayağı@1.26 tutken@1.48 o@1.80 zaman@1.98 kompüterimizden@2.10 üçü@2.90 değişiyordu@3.16 ve@3.48 biz@3.60 ilk@3.72 çıkana@3.88 kadar@4.12 başka@4.26 kompüter@4.68 var@5.58 kalıyor.@5.68
+Telefonumuz@6.02 var@6.44 kalıyor.@6.58 Bunları@6.92 zaten@7.12 başkaları@7.26 almıyoruz@7.72 eğer@8.16 remote@8.82 kontrol@9.02 yok@9.40 olmasa.@9.52
+== kk
+Бұлда@0.00 біз@0.18 әгер@0.32 дискомпьютердесе,@0.56 баяту@1.30 өткенім,@1.58 өзімізден@1.88 компьютерімізден@2.26 үші@2.96 де@3.12 ешеді,@3.22
+біздің@3.52 үші@3.84 қаның@3.98 қасыге@4.22 басқа@4.52 компьютер@5.18 орқалайды,@5.64 телефонымыз@6.02 орқалайды,@6.50 бұнар@6.96 сәне@7.10 басқара@7.30 алмайымызды,@7.72
+әгер@8.42 ремонт@8.86 контролу@9.10 еқылмасы.@9.42
+[cld_heavy] lock released by 3ccd

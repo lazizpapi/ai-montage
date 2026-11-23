@@ -1,0 +1,603 @@
+{
+ "model": "mms_fa (text from whisper large-v3, corrected by hand)",
+ "sentences": [
+  {
+   "text": "Xoʻp, bu narsaning nomi oʻzi nima?",
+   "start": 0.12,
+   "end": 1.38,
+   "words": [
+    {
+     "w": "Xoʻp",
+     "start": 0.12,
+     "end": 0.26
+    },
+    {
+     "w": "bu",
+     "start": 0.28,
+     "end": 0.34
+    },
+    {
+     "w": "narsaning",
+     "start": 0.4,
+     "end": 0.78
+    },
+    {
+     "w": "nomi",
+     "start": 0.8,
+     "end": 0.98
+    },
+    {
+     "w": "oʻzi",
+     "start": 1.02,
+     "end": 1.16
+    },
+    {
+     "w": "nima",
+     "start": 1.2,
+     "end": 1.38
+    }
+   ]
+  },
+  {
+   "text": "Bu narsaning nomi Connector deb ataladi.",
+   "start": 1.521,
+   "end": 3.461,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 1.521,
+     "end": 1.581
+    },
+    {
+     "w": "narsaning",
+     "start": 1.621,
+     "end": 2.021
+    },
+    {
+     "w": "nomi",
+     "start": 2.041,
+     "end": 2.241
+    },
+    {
+     "w": "konnektor",
+     "start": 2.341,
+     "end": 2.821
+    },
+    {
+     "w": "deb",
+     "start": 2.861,
+     "end": 3.001
+    },
+    {
+     "w": "ataladi",
+     "start": 3.061,
+     "end": 3.461
+    }
+   ]
+  },
+  {
+   "text": "Misol uchun olaylik, bizda qanaqadir bitta Notion'imiz bor, va oʻsha Notion'imizda biz ssenariy yozganmiz-da.",
+   "start": 3.841,
+   "end": 9.223,
+   "words": [
+    {
+     "w": "Misol",
+     "start": 3.841,
+     "end": 4.081
+    },
+    {
+     "w": "uchun",
+     "start": 4.121,
+     "end": 4.261
+    },
+    {
+     "w": "olaylik",
+     "start": 4.321,
+     "end": 4.642
+    },
+    {
+     "w": "bizda",
+     "start": 4.702,
+     "end": 4.942
+    },
+    {
+     "w": "qanaqadir",
+     "start": 4.982,
+     "end": 5.342
+    },
+    {
+     "w": "bitta",
+     "start": 5.382,
+     "end": 5.602
+    },
+    {
+     "w": "noushnimiz",
+     "start": 5.662,
+     "end": 6.222
+    },
+    {
+     "w": "bor",
+     "start": 6.342,
+     "end": 6.542
+    },
+    {
+     "w": "va",
+     "start": 6.602,
+     "end": 6.642
+    },
+    {
+     "w": "oʻsha",
+     "start": 6.722,
+     "end": 6.862
+    },
+    {
+     "w": "noushnimizda",
+     "start": 6.902,
+     "end": 7.563
+    },
+    {
+     "w": "biz",
+     "start": 8.223,
+     "end": 8.323
+    },
+    {
+     "w": "ssenariy",
+     "start": 8.443,
+     "end": 8.783
+    },
+    {
+     "w": "yozganmizda",
+     "start": 8.803,
+     "end": 9.223
+    }
+   ]
+  },
+  {
+   "text": "Oʻsha ssenariyni qaytatdan Claude'ga berish uchun copy qiladi-da.",
+   "start": 9.583,
+   "end": 12.444,
+   "words": [
+    {
+     "w": "Oʻsha",
+     "start": 9.583,
+     "end": 9.723
+    },
+    {
+     "w": "ssenariyni",
+     "start": 9.763,
+     "end": 10.284
+    },
+    {
+     "w": "qaytatdan",
+     "start": 10.364,
+     "end": 10.764
+    },
+    {
+     "w": "klodga",
+     "start": 10.824,
+     "end": 11.164
+    },
+    {
+     "w": "berish",
+     "start": 11.204,
+     "end": 11.444
+    },
+    {
+     "w": "uchun",
+     "start": 11.464,
+     "end": 11.684
+    },
+    {
+     "w": "kopi",
+     "start": 11.764,
+     "end": 11.964
+    },
+    {
+     "w": "qiladida",
+     "start": 11.964,
+     "end": 12.444
+    }
+   ]
+  },
+  {
+   "text": "99 % odam oʻsha Notion'dagi hamma ssenariyni oʻzi copy qiladi-da, yaʼni nusxa qilib olib, qaytib kelib Claude'ning chatini ochib, chat ochib, unga oʻshani paste qiladi, yaʼni qaytib yuklaydi-da.",
+   "start": 12.524,
+   "end": 22.888,
+   "words": [
+    {
+     "w": "toʻqson",
+     "start": 12.524,
+     "end": 12.804
+    },
+    {
+     "w": "toʻqqiz",
+     "start": 12.864,
+     "end": 13.145
+    },
+    {
+     "w": "foiz",
+     "start": 13.185,
+     "end": 13.365
+    },
+    {
+     "w": "odam",
+     "start": 13.425,
+     "end": 13.625
+    },
+    {
+     "w": "oʻsha",
+     "start": 14.005,
+     "end": 14.185
+    },
+    {
+     "w": "noushndagi",
+     "start": 14.245,
+     "end": 14.805
+    },
+    {
+     "w": "hamma",
+     "start": 14.845,
+     "end": 15.145
+    },
+    {
+     "w": "ssenariyni",
+     "start": 15.906,
+     "end": 16.386
+    },
+    {
+     "w": "oʻzi",
+     "start": 16.446,
+     "end": 16.566
+    },
+    {
+     "w": "kopi",
+     "start": 16.726,
+     "end": 16.926
+    },
+    {
+     "w": "qiladida",
+     "start": 16.986,
+     "end": 17.426
+    },
+    {
+     "w": "yani",
+     "start": 17.586,
+     "end": 17.746
+    },
+    {
+     "w": "nusxa",
+     "start": 17.826,
+     "end": 18.026
+    },
+    {
+     "w": "qilib",
+     "start": 18.026,
+     "end": 18.206
+    },
+    {
+     "w": "olib",
+     "start": 18.246,
+     "end": 18.426
+    },
+    {
+     "w": "qaytib",
+     "start": 18.747,
+     "end": 19.027
+    },
+    {
+     "w": "kelib",
+     "start": 19.047,
+     "end": 19.267
+    },
+    {
+     "w": "klodning",
+     "start": 19.287,
+     "end": 19.687
+    },
+    {
+     "w": "chatini",
+     "start": 19.687,
+     "end": 20.067
+    },
+    {
+     "w": "ochib",
+     "start": 20.147,
+     "end": 20.367
+    },
+    {
+     "w": "chat",
+     "start": 20.407,
+     "end": 20.627
+    },
+    {
+     "w": "ochib",
+     "start": 20.667,
+     "end": 20.887
+    },
+    {
+     "w": "unga",
+     "start": 21.027,
+     "end": 21.187
+    },
+    {
+     "w": "oʻshani",
+     "start": 21.247,
+     "end": 21.527
+    },
+    {
+     "w": "peyst",
+     "start": 21.607,
+     "end": 21.848
+    },
+    {
+     "w": "qiladi",
+     "start": 21.868,
+     "end": 22.048
+    },
+    {
+     "w": "yani",
+     "start": 22.068,
+     "end": 22.208
+    },
+    {
+     "w": "qaytib",
+     "start": 22.248,
+     "end": 22.448
+    },
+    {
+     "w": "yuklaydida",
+     "start": 22.448,
+     "end": 22.888
+    }
+   ]
+  },
+  {
+   "text": "Va shunaqa qilib oʻzi xuddi bir dostavshikka oʻxshab qoladi,",
+   "start": 23.088,
+   "end": 25.629,
+   "words": [
+    {
+     "w": "Va",
+     "start": 23.088,
+     "end": 23.128
+    },
+    {
+     "w": "shunaqa",
+     "start": 23.188,
+     "end": 23.428
+    },
+    {
+     "w": "qilib",
+     "start": 23.448,
+     "end": 23.648
+    },
+    {
+     "w": "oʻzi",
+     "start": 23.748,
+     "end": 24.028
+    },
+    {
+     "w": "xuddi",
+     "start": 24.228,
+     "end": 24.408
+    },
+    {
+     "w": "bir",
+     "start": 24.448,
+     "end": 24.529
+    },
+    {
+     "w": "dostavshikka",
+     "start": 24.589,
+     "end": 25.069
+    },
+    {
+     "w": "oʻxshab",
+     "start": 25.089,
+     "end": 25.309
+    },
+    {
+     "w": "qoladi",
+     "start": 25.349,
+     "end": 25.629
+    }
+   ]
+  },
+  {
+   "text": "yaʼni kuryerga oʻxshab bu app'dan bu app'ga, yaʼni bu dasturdan Claude'ga, sunʼiy intellektga qaytib olib kelib beradi.",
+   "start": 25.689,
+   "end": 32.491,
+   "words": [
+    {
+     "w": "yani",
+     "start": 25.689,
+     "end": 25.829
+    },
+    {
+     "w": "kuryerga",
+     "start": 25.909,
+     "end": 26.269
+    },
+    {
+     "w": "oʻxshab",
+     "start": 26.329,
+     "end": 26.589
+    },
+    {
+     "w": "bu",
+     "start": 27.129,
+     "end": 27.209
+    },
+    {
+     "w": "epdan",
+     "start": 27.39,
+     "end": 27.81
+    },
+    {
+     "w": "bu",
+     "start": 27.91,
+     "end": 27.99
+    },
+    {
+     "w": "epga",
+     "start": 28.13,
+     "end": 28.41
+    },
+    {
+     "w": "yani",
+     "start": 28.51,
+     "end": 28.67
+    },
+    {
+     "w": "bu",
+     "start": 28.71,
+     "end": 28.79
+    },
+    {
+     "w": "dasturdan",
+     "start": 28.85,
+     "end": 29.43
+    },
+    {
+     "w": "klodga",
+     "start": 30.05,
+     "end": 30.351
+    },
+    {
+     "w": "suniy",
+     "start": 30.351,
+     "end": 30.571
+    },
+    {
+     "w": "intellektga",
+     "start": 30.571,
+     "end": 30.991
+    },
+    {
+     "w": "qaytib",
+     "start": 31.291,
+     "end": 31.611
+    },
+    {
+     "w": "olib",
+     "start": 31.691,
+     "end": 31.851
+    },
+    {
+     "w": "kelib",
+     "start": 31.891,
+     "end": 32.131
+    },
+    {
+     "w": "beradi",
+     "start": 32.171,
+     "end": 32.491
+    }
+   ]
+  },
+  {
+   "text": "Va biz xuddi oʻshanaqa narsalarni, bitta Notion'imiz, balki boshqa hamma platformalarni toʻgʻridan-toʻgʻri bir-biriga ulab qoʻysa boʻladi.",
+   "start": 32.831,
+   "end": 39.394,
+   "words": [
+    {
+     "w": "Va",
+     "start": 32.831,
+     "end": 32.911
+    },
+    {
+     "w": "biz",
+     "start": 33.172,
+     "end": 33.292
+    },
+    {
+     "w": "xuddi",
+     "start": 33.532,
+     "end": 33.672
+    },
+    {
+     "w": "oʻshanaqa",
+     "start": 33.672,
+     "end": 33.972
+    },
+    {
+     "w": "narsalarni",
+     "start": 34.012,
+     "end": 34.532
+    },
+    {
+     "w": "bitta",
+     "start": 34.732,
+     "end": 34.912
+    },
+    {
+     "w": "noushnimiz",
+     "start": 34.952,
+     "end": 35.492
+    },
+    {
+     "w": "balki",
+     "start": 35.852,
+     "end": 36.093
+    },
+    {
+     "w": "boshqa",
+     "start": 36.153,
+     "end": 36.393
+    },
+    {
+     "w": "hamma",
+     "start": 36.433,
+     "end": 36.633
+    },
+    {
+     "w": "platformalarni",
+     "start": 36.693,
+     "end": 37.433
+    },
+    {
+     "w": "toʻgʻridantoʻgʻri",
+     "start": 37.733,
+     "end": 38.253
+    },
+    {
+     "w": "birbiriga",
+     "start": 38.293,
+     "end": 38.633
+    },
+    {
+     "w": "ulab",
+     "start": 38.653,
+     "end": 38.793
+    },
+    {
+     "w": "qoʻysa",
+     "start": 38.813,
+     "end": 39.054
+    },
+    {
+     "w": "boʻladi",
+     "start": 39.114,
+     "end": 39.394
+    }
+   ]
+  },
+  {
+   "text": "Connector'lar yordamida.",
+   "start": 39.874,
+   "end": 40.774,
+   "words": [
+    {
+     "w": "konnektorlar",
+     "start": 39.874,
+     "end": 40.354
+    },
+    {
+     "w": "yordamida",
+     "start": 40.354,
+     "end": 40.774
+    }
+   ]
+  }
+ ]
+}

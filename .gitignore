@@ -12,6 +12,7 @@ desktop.ini
 
 # footage and finished renders (too big for git; kept locally)
 sources/
+sourses/
 output/
 education/
 creatives/*.MP4
@@ -46,3 +47,4 @@ _work/*/matte_v*/
 _work/*/stills/
 _work/*/chunks/
 _work/sources/
+_work/.*.lock/
